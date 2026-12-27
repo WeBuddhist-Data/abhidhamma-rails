@@ -29,7 +29,7 @@ status: draft
 translation_of: 3gh4i9ULcqFfNHsgeDBpN
 text_id: OeXoJommzWkKnVx88B3jJ
 edition_id: lXbK7Tt55ABIeyYBtKuZ0
-toc_id: n9g18KMNg9FLGYBjZTlDl
+toc_id: xDwDmDszcLUNWY7ZkHxUY
 aligned_to_edition_id: D7yUTUbDvx3juv8IJ2uiq
 ---
 
@@ -49,15 +49,14 @@ Kính lễ Đức Thế Tôn, bậc Ứng Cúng, bậc Chánh Biến Tri ^T-1
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-1a]]
 
-Có phải người[^f1] được tìm thấy như một chân thể siêu lý[^f2] không? ^5-1a
+Có phải người[^f1] được tìm thấy như một chân thể siêu lý[^f2] không? Đúng vậy. ^5-1a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-1b]]
 
-Đúng vậy. Có phải người ấy được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy không? ^5-1b
+Có phải người ấy được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy không? Không nên nói như vậy. ^5-1b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-1c]]
 
-Không nên nói như vậy.
 Hãy thừa nhận sự bác bỏ. Nếu người được tìm thấy như một chân thể siêu lý, thì này bạn, chắc chắn nên nói – ^5-1c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-1d]]
@@ -66,15 +65,16 @@ Hãy thừa nhận sự bác bỏ. Nếu người được tìm thấy như mộ
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-1e]]
 
-“nên nói – ‘người được tìm thấy như một chân thể siêu lý’, ^5-1e
+“nên nói – ‘người được tìm thấy như một chân thể siêu lý’, nhưng không nên nói – ^5-1e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-1f]]
 
-nhưng không nên nói – ‘người ấy được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy’”. ^5-1f
+‘người ấy được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy’”.
+Còn nếu không nên nói – ^5-1f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-1g]]
 
-Còn nếu không nên nói – “người ấy được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy”, thì này bạn, chắc chắn không nên nói – “người được tìm thấy như một chân thể siêu lý”. ^5-1g
+“người ấy được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy”, thì này bạn, chắc chắn không nên nói – “người được tìm thấy như một chân thể siêu lý”. ^5-1g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-1h]]
 
@@ -87,15 +87,14 @@ Nhóm năm phần thuận tùng[^f3]. ^5-1i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-2a]]
 
-Có phải người[^f4] không được tìm thấy như một chân thể siêu lý không? ^5-2a
+Có phải người[^f4] không được tìm thấy như một chân thể siêu lý không? Đúng vậy. ^5-2a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-2b]]
 
-Đúng vậy. Có phải người ấy không được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy không? ^5-2b
+Có phải người ấy không được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy không? Không nên nói như vậy. ^5-2b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-2c]]
 
-Không nên nói như vậy.
 Hãy thừa nhận sự phản bác. Nếu người không được tìm thấy như một chân thể siêu lý, thì này bạn, chắc chắn nên nói – ^5-2c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-2d]]
@@ -108,11 +107,12 @@ Hãy thừa nhận sự phản bác. Nếu người không được tìm thấy 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-2f]]
 
-‘người ấy không được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy’”. ^5-2f
+‘người ấy không được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy’”.
+Còn nếu không nên nói – ^5-2f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-2g]]
 
-Còn nếu không nên nói – “người ấy không được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy”, thì này bạn, chắc chắn không nên nói – “người không được tìm thấy như một chân thể siêu lý”. ^5-2g
+“người ấy không được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy”, thì này bạn, chắc chắn không nên nói – “người không được tìm thấy như một chân thể siêu lý”. ^5-2g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-2h]]
 
@@ -133,11 +133,11 @@ Còn nếu bạn cho rằng – “nên nói – ‘người không được tì
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-3c]]
 
-thì với chính lời khẳng định này của bạn ở đây, bạn, người thừa nhận như vậy[^f5], nên bị bác bỏ như vậy. ^5-3c
+thì với chính lời khẳng định này của bạn ở đây, bạn, người thừa nhận như vậy[^f5], nên bị bác bỏ như vậy. Do đó, chúng tôi bác bỏ bạn. ^5-3c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-3d]]
 
-Do đó, chúng tôi bác bỏ bạn. Và bạn bị bác bỏ một cách đúng đắn.
+Và bạn bị bác bỏ một cách đúng đắn.
 Nếu người không được tìm thấy như một chân thể siêu lý, thì này bạn, chắc chắn nên nói – ^5-3d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-3e]]
@@ -146,15 +146,16 @@ Nếu người không được tìm thấy như một chân thể siêu lý, th�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-3f]]
 
-“nên nói – ‘người không được tìm thấy như một chân thể siêu lý’, ^5-3f
+“nên nói – ‘người không được tìm thấy như một chân thể siêu lý’, nhưng không nên nói – ^5-3f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-3g]]
 
-nhưng không nên nói – ‘người ấy không được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy’”. ^5-3g
+‘người ấy không được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy’”.
+Còn nếu không nên nói – ^5-3g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-3h]]
 
-Còn nếu không nên nói – “người ấy không được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy”, thì này bạn, chắc chắn không nên nói – “người không được tìm thấy như một chân thể siêu lý”. ^5-3h
+“người ấy không được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy”, thì này bạn, chắc chắn không nên nói – “người không được tìm thấy như một chân thể siêu lý”. ^5-3h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-3i]]
 
@@ -175,11 +176,11 @@ Nếu điều này bị bác bỏ một cách sai trái, thì hãy xem ở đây
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-4c]]
 
-Và với chính lời khẳng định này ở đây, chúng tôi, những người thừa nhận như vậy, không nên bị bạn bác bỏ như vậy. ^5-4c
+Và với chính lời khẳng định này ở đây, chúng tôi, những người thừa nhận như vậy, không nên bị bạn bác bỏ như vậy. Vậy mà bạn bác bỏ tôi. ^5-4c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-4d]]
 
-Vậy mà bạn bác bỏ tôi. Và chúng tôi bị bác bỏ một cách sai trái.
+Và chúng tôi bị bác bỏ một cách sai trái.
 Nếu người được tìm thấy như một chân thể siêu lý, thì này bạn, chắc chắn nên nói – ^5-4d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-4e]]
@@ -188,15 +189,16 @@ Nếu người được tìm thấy như một chân thể siêu lý, thì này 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-4f]]
 
-“nên nói – ‘người được tìm thấy như một chân thể siêu lý’, ^5-4f
+“nên nói – ‘người được tìm thấy như một chân thể siêu lý’, nhưng không nên nói – ^5-4f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-4g]]
 
-nhưng không nên nói – ‘người ấy được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy’”. ^5-4g
+‘người ấy được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy’”.
+Còn nếu không nên nói – ^5-4g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-4h]]
 
-Còn nếu không nên nói – “người ấy được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy”, thì này bạn, chắc chắn không nên nói – “người được tìm thấy như một chân thể siêu lý”. ^5-4h
+“người ấy được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy”, thì này bạn, chắc chắn không nên nói – “người được tìm thấy như một chân thể siêu lý”. ^5-4h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-4i]]
 
@@ -213,19 +215,20 @@ Không nên bị bác bỏ như vậy. Vậy thì, điều bạn đã bác bỏ 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-5b]]
 
-‘người ấy được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy’. Điều bạn nói ở đây là sai – ‘nên nói – ^5-5b
+‘người ấy được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy’. Điều bạn nói ở đây là sai – ^5-5b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-5c]]
 
-người được tìm thấy như một chân thể siêu lý, nhưng không nên nói – người ấy được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy’”. ^5-5c
+‘nên nói – người được tìm thấy như một chân thể siêu lý, nhưng không nên nói – ^5-5c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-5d]]
 
-Còn nếu không nên nói – “người ấy được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy”, ^5-5d
+người ấy được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy’”.
+Còn nếu không nên nói – ^5-5d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-5e]]
 
-thì này bạn, chắc chắn không nên nói – “người được tìm thấy như một chân thể siêu lý”. ^5-5e
+“người ấy được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy”, thì này bạn, chắc chắn không nên nói – “người được tìm thấy như một chân thể siêu lý”. ^5-5e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-5f]]
 
@@ -233,11 +236,11 @@ thì này bạn, chắc chắn không nên nói – “người được tìm th
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-5g]]
 
-‘người ấy được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy’”. Vậy thì, sự bác bỏ nào đã được thực hiện, sự bác bỏ ấy được thực hiện sai trái. ^5-5g
+‘người ấy được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy’”. ^5-5g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-5h]]
 
-Sự phản bác được thực hiện đúng đắn. Việc dẫn dắt lập luận được thực hiện đúng đắn.
+Vậy thì, sự bác bỏ nào đã được thực hiện, sự bác bỏ ấy được thực hiện sai trái. Sự phản bác được thực hiện đúng đắn. Việc dẫn dắt lập luận được thực hiện đúng đắn.
 Nhóm bốn phần về sự kết luận.
 Sự bác bỏ thứ nhất. ^5-5h
 
@@ -251,27 +254,29 @@ Có phải người không được tìm thấy như một chân thể siêu lý
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-6b]]
 
-Có phải người ấy không được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy không? Không nên nói như vậy. ^5-6b
+Có phải người ấy không được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy không? Không nên nói như vậy.
+Hãy thừa nhận sự bác bỏ. ^5-6b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-6c]]
 
-Hãy thừa nhận sự bác bỏ. Nếu người không được tìm thấy như một chân thể siêu lý, thì này bạn, chắc chắn nên nói – ^5-6c
+Nếu người không được tìm thấy như một chân thể siêu lý, thì này bạn, chắc chắn nên nói – ^5-6c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-6d]]
 
-“người ấy không được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy”. Điều bạn nói ở đây là sai – ^5-6d
+“người ấy không được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy”. Điều bạn nói ở đây là sai – “nên nói – ^5-6d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-6e]]
 
-“nên nói – ‘người không được tìm thấy như một chân thể siêu lý’, nhưng không nên nói – ^5-6e
+‘người không được tìm thấy như một chân thể siêu lý’, nhưng không nên nói – ^5-6e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-6f]]
 
-‘người ấy không được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy’”. ^5-6f
+‘người ấy không được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy’”.
+Còn nếu không nên nói – ^5-6f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-6g]]
 
-Còn nếu không nên nói – “người ấy không được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy”, thì này bạn, chắc chắn không nên nói – “người không được tìm thấy như một chân thể siêu lý”. ^5-6g
+“người ấy không được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy”, thì này bạn, chắc chắn không nên nói – “người không được tìm thấy như một chân thể siêu lý”. ^5-6g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-6h]]
 
@@ -288,27 +293,29 @@ Có phải người được tìm thấy như một chân thể siêu lý không
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-7b]]
 
-Có phải người ấy được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy không? Không nên nói như vậy. ^5-7b
+Có phải người ấy được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy không? Không nên nói như vậy.
+Hãy thừa nhận sự phản bác. ^5-7b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-7c]]
 
-Hãy thừa nhận sự phản bác. Nếu người được tìm thấy như một chân thể siêu lý, thì này bạn, chắc chắn nên nói – ^5-7c
+Nếu người được tìm thấy như một chân thể siêu lý, thì này bạn, chắc chắn nên nói – ^5-7c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-7d]]
 
-“người ấy được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy”. Điều bạn nói ở đây là sai – ^5-7d
+“người ấy được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy”. Điều bạn nói ở đây là sai – “nên nói – ^5-7d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-7e]]
 
-“nên nói – ‘người được tìm thấy như một chân thể siêu lý’, nhưng không nên nói – ^5-7e
+‘người được tìm thấy như một chân thể siêu lý’, nhưng không nên nói – ^5-7e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-7f]]
 
-‘người ấy được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy’”. ^5-7f
+‘người ấy được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy’”.
+Còn nếu không nên nói – ^5-7f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-7g]]
 
-Còn nếu không nên nói – “người ấy được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy”, thì này bạn, chắc chắn không nên nói – “người được tìm thấy như một chân thể siêu lý”. ^5-7g
+“người ấy được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy”, thì này bạn, chắc chắn không nên nói – “người được tìm thấy như một chân thể siêu lý”. ^5-7g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-7h]]
 
@@ -342,11 +349,12 @@ Nếu người được tìm thấy như một chân thể siêu lý, thì này 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-8f]]
 
-‘người ấy được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy’”. ^5-8f
+‘người ấy được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy’”.
+Còn nếu không nên nói – ^5-8f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-8g]]
 
-Còn nếu không nên nói – “người ấy được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy”, thì này bạn, chắc chắn không nên nói – “người được tìm thấy như một chân thể siêu lý”. ^5-8g
+“người ấy được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy”, thì này bạn, chắc chắn không nên nói – “người được tìm thấy như một chân thể siêu lý”. ^5-8g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-8h]]
 
@@ -383,11 +391,12 @@ Nếu người không được tìm thấy như một chân thể siêu lý, th�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-9g]]
 
-‘người ấy không được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy’”. ^5-9g
+‘người ấy không được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy’”.
+Còn nếu không nên nói – ^5-9g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-9h]]
 
-Còn nếu không nên nói – “người ấy không được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy”, thì này bạn, chắc chắn không nên nói – “người không được tìm thấy như một chân thể siêu lý”. ^5-9h
+“người ấy không được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy”, thì này bạn, chắc chắn không nên nói – “người không được tìm thấy như một chân thể siêu lý”. ^5-9h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-9i]]
 
@@ -404,19 +413,20 @@ Không nên bị bác bỏ như vậy. Vậy thì, điều bạn đã bác bỏ 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-10b]]
 
-‘người ấy không được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy’. Điều bạn nói ở đây là sai – ‘nên nói – ^5-10b
+‘người ấy không được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy’. Điều bạn nói ở đây là sai – ^5-10b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-10c]]
 
-người không được tìm thấy như một chân thể siêu lý, nhưng không nên nói – người ấy không được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy’”. ^5-10c
+‘nên nói – người không được tìm thấy như một chân thể siêu lý, nhưng không nên nói – ^5-10c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-10d]]
 
-Còn nếu không nên nói – “người ấy không được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy”, ^5-10d
+người ấy không được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy’”.
+Còn nếu không nên nói – ^5-10d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-10e]]
 
-thì này bạn, chắc chắn không nên nói – “người không được tìm thấy như một chân thể siêu lý”. ^5-10e
+“người ấy không được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy”, thì này bạn, chắc chắn không nên nói – “người không được tìm thấy như một chân thể siêu lý”. ^5-10e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-10f]]
 
@@ -424,11 +434,11 @@ thì này bạn, chắc chắn không nên nói – “người không được 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-10g]]
 
-‘người ấy không được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy’”. Vậy thì, sự bác bỏ nào đã được thực hiện, sự bác bỏ ấy được thực hiện sai trái. ^5-10g
+‘người ấy không được tìm thấy như một chân thể siêu lý theo cùng cách như một chân thể siêu lý được tìm thấy’”. ^5-10g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-10h]]
 
-Sự phản bác được thực hiện đúng đắn. Việc dẫn dắt lập luận được thực hiện đúng đắn.
+Vậy thì, sự bác bỏ nào đã được thực hiện, sự bác bỏ ấy được thực hiện sai trái. Sự phản bác được thực hiện đúng đắn. Việc dẫn dắt lập luận được thực hiện đúng đắn.
 Nhóm bốn phần về sự kết luận.
 Sự bác bỏ thứ hai. ^5-10h
 
@@ -443,11 +453,11 @@ Có phải người được tìm thấy như một chân thể siêu lý không
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-11b]]
 
 Không nên nói như vậy.
-Hãy thừa nhận sự bác bỏ. ^5-11b
+Hãy thừa nhận sự bác bỏ. Nếu người được tìm thấy như một chân thể siêu lý, ^5-11b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-11c]]
 
-Nếu người được tìm thấy như một chân thể siêu lý, thì này bạn, chắc chắn nên nói – “người được tìm thấy như một chân thể siêu lý ở mọi nơi”. ^5-11c
+thì này bạn, chắc chắn nên nói – “người được tìm thấy như một chân thể siêu lý ở mọi nơi”. ^5-11c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-11d]]
 
@@ -482,11 +492,11 @@ Có phải người được tìm thấy như một chân thể siêu lý không
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-12b]]
 
 Không nên nói như vậy.
-Hãy thừa nhận sự bác bỏ. ^5-12b
+Hãy thừa nhận sự bác bỏ. Nếu người được tìm thấy như một chân thể siêu lý, ^5-12b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-12c]]
 
-Nếu người được tìm thấy như một chân thể siêu lý, thì này bạn, chắc chắn nên nói – “người được tìm thấy như một chân thể siêu lý vào mọi lúc”. ^5-12c
+thì này bạn, chắc chắn nên nói – “người được tìm thấy như một chân thể siêu lý vào mọi lúc”. ^5-12c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-12d]]
 
@@ -521,11 +531,11 @@ Có phải người được tìm thấy như một chân thể siêu lý không
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-13b]]
 
 Không nên nói như vậy.
-Hãy thừa nhận sự bác bỏ. ^5-13b
+Hãy thừa nhận sự bác bỏ. Nếu người được tìm thấy như một chân thể siêu lý, ^5-13b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-13c]]
 
-Nếu người được tìm thấy như một chân thể siêu lý, thì này bạn, chắc chắn nên nói – “người được tìm thấy như một chân thể siêu lý trong mọi thứ”. ^5-13c
+thì này bạn, chắc chắn nên nói – “người được tìm thấy như một chân thể siêu lý trong mọi thứ”. ^5-13c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-13d]]
 
@@ -560,11 +570,11 @@ Có phải người không được tìm thấy như một chân thể siêu lý
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-14b]]
 
 Không nên nói như vậy.
-Hãy thừa nhận sự bác bỏ. ^5-14b
+Hãy thừa nhận sự bác bỏ. Nếu người không được tìm thấy như một chân thể siêu lý, ^5-14b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-14c]]
 
-Nếu người không được tìm thấy như một chân thể siêu lý, thì này bạn, chắc chắn nên nói – “người không được tìm thấy như một chân thể siêu lý ở mọi nơi”. ^5-14c
+thì này bạn, chắc chắn nên nói – “người không được tìm thấy như một chân thể siêu lý ở mọi nơi”. ^5-14c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-14d]]
 
@@ -572,11 +582,12 @@ Nếu người không được tìm thấy như một chân thể siêu lý, th�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-14e]]
 
-‘người không được tìm thấy như một chân thể siêu lý ở mọi nơi’”. ^5-14e
+‘người không được tìm thấy như một chân thể siêu lý ở mọi nơi’”.
+Còn nếu không nên nói – ^5-14e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-14f]]
 
-Còn nếu không nên nói – “người không được tìm thấy như một chân thể siêu lý ở mọi nơi”, thì này bạn, chắc chắn không nên nói – “người không được tìm thấy như một chân thể siêu lý”. ^5-14f
+“người không được tìm thấy như một chân thể siêu lý ở mọi nơi”, thì này bạn, chắc chắn không nên nói – “người không được tìm thấy như một chân thể siêu lý”. ^5-14f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-14g]]
 
@@ -598,11 +609,11 @@ Có phải người không được tìm thấy như một chân thể siêu lý
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-15b]]
 
 Không nên nói như vậy.
-Hãy thừa nhận sự bác bỏ. ^5-15b
+Hãy thừa nhận sự bác bỏ. Nếu người không được tìm thấy như một chân thể siêu lý, ^5-15b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-15c]]
 
-Nếu người không được tìm thấy như một chân thể siêu lý, thì này bạn, chắc chắn nên nói – “người không được tìm thấy như một chân thể siêu lý vào mọi lúc”. ^5-15c
+thì này bạn, chắc chắn nên nói – “người không được tìm thấy như một chân thể siêu lý vào mọi lúc”. ^5-15c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-15d]]
 
@@ -637,11 +648,11 @@ Có phải người không được tìm thấy như một chân thể siêu lý
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-16b]]
 
 Không nên nói như vậy.
-Hãy thừa nhận sự bác bỏ. ^5-16b
+Hãy thừa nhận sự bác bỏ. Nếu người không được tìm thấy như một chân thể siêu lý, ^5-16b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-16c]]
 
-Nếu người không được tìm thấy như một chân thể siêu lý, thì này bạn, chắc chắn nên nói – “người không được tìm thấy như một chân thể siêu lý trong mọi thứ”. ^5-16c
+thì này bạn, chắc chắn nên nói – “người không được tìm thấy như một chân thể siêu lý trong mọi thứ”. ^5-16c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-16d]]
 
@@ -669,20 +680,20 @@ Nhóm tám sự bác bỏ. ^5-16h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-17a]]
 
-Có phải người được tìm thấy như một chân thể siêu lý, và sắc[^f6] được tìm thấy như một chân thể siêu lý không? ^5-17a
+Có phải người được tìm thấy như một chân thể siêu lý, và sắc[^f6] được tìm thấy như một chân thể siêu lý không? Đúng vậy. ^5-17a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-17b]]
 
-Đúng vậy. Có phải sắc là khác, người là khác không? Không nên nói như vậy.
-Hãy thừa nhận sự bác bỏ. ^5-17b
+Có phải sắc là khác, người là khác không? Không nên nói như vậy.
+Hãy thừa nhận sự bác bỏ. Nếu người được tìm thấy như một chân thể siêu lý, ^5-17b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-17c]]
 
-Nếu người được tìm thấy như một chân thể siêu lý, và sắc được tìm thấy như một chân thể siêu lý, thì này bạn, chắc chắn nên nói – “sắc là khác, người là khác”. Điều bạn nói ở đây là sai – ^5-17c
+và sắc được tìm thấy như một chân thể siêu lý, thì này bạn, chắc chắn nên nói – “sắc là khác, người là khác”. Điều bạn nói ở đây là sai – “nên nói – ^5-17c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-17d]]
 
-“nên nói – ‘người được tìm thấy như một chân thể siêu lý, và sắc được tìm thấy như một chân thể siêu lý’, nhưng không nên nói – ^5-17d
+‘người được tìm thấy như một chân thể siêu lý, và sắc được tìm thấy như một chân thể siêu lý’, nhưng không nên nói – ^5-17d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-17e]]
 
@@ -707,16 +718,16 @@ Có phải người được tìm thấy như một chân thể siêu lý, và t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-18b]]
 
-và tưởng[^f8] được tìm thấy… và các hành[^f9] được tìm thấy… và thức[^f10] được tìm thấy như một chân thể siêu lý không? ^5-18b
+và tưởng[^f8] được tìm thấy… và các hành[^f9] được tìm thấy… và thức[^f10] được tìm thấy như một chân thể siêu lý không? Đúng vậy. ^5-18b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-18c]]
 
-Đúng vậy. Có phải thức là khác, người là khác không? Không nên nói như vậy.
-Hãy thừa nhận sự bác bỏ. ^5-18c
+Có phải thức là khác, người là khác không? Không nên nói như vậy.
+Hãy thừa nhận sự bác bỏ. Nếu người được tìm thấy như một chân thể siêu lý, ^5-18c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-18d]]
 
-Nếu người được tìm thấy như một chân thể siêu lý, và thức được tìm thấy như một chân thể siêu lý, thì này bạn, chắc chắn nên nói – “thức là khác, người là khác”. Điều bạn nói ở đây là sai – ^5-18d
+và thức được tìm thấy như một chân thể siêu lý, thì này bạn, chắc chắn nên nói – “thức là khác, người là khác”. Điều bạn nói ở đây là sai – ^5-18d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-18e]]
 
@@ -781,36 +792,35 @@ Và có phải nhãn quyền[^f16] được tìm thấy như một chân thể s
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-21b]]
 
-và thân quyền được tìm thấy… và ý quyền được tìm thấy… và mạng quyền được tìm thấy… và nữ quyền được tìm thấy… và nam quyền được tìm thấy… ^5-21b
+và thân quyền được tìm thấy… và ý quyền được tìm thấy… và mạng quyền được tìm thấy… ^5-21b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-21c]]
 
-và lạc[^f17] quyền được tìm thấy… và khổ quyền được tìm thấy… và hỷ quyền[^f18] được tìm thấy… và ưu quyền[^f19] được tìm thấy… ^5-21c
+và nữ quyền được tìm thấy… và nam quyền được tìm thấy… và lạc[^f17] quyền được tìm thấy… và khổ quyền được tìm thấy… ^5-21c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-21d]]
 
-và xả[^f20] quyền được tìm thấy… và tín quyền được tìm thấy… và tinh tấn quyền được tìm thấy… và niệm[^f21] quyền được tìm thấy… ^5-21d
+và hỷ quyền[^f18] được tìm thấy… và ưu quyền[^f19] được tìm thấy… và xả[^f20] quyền được tìm thấy… ^5-21d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-21e]]
 
-và định[^f22] quyền được tìm thấy… và tuệ quyền được tìm thấy… và tri vị tri quyền[^f23] được tìm thấy… ^5-21e
+và tín quyền được tìm thấy… và tinh tấn quyền được tìm thấy… và niệm[^f21] quyền được tìm thấy… và định[^f22] quyền được tìm thấy… ^5-21e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-21f]]
 
-và tri dĩ tri quyền[^f24] được tìm thấy… ^5-21f
+và tuệ quyền được tìm thấy… và tri vị tri quyền[^f23] được tìm thấy… và tri dĩ tri quyền[^f24] được tìm thấy… ^5-21f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-21g]]
 
-và tri cụ tri quyền[^f25] được tìm thấy như một chân thể siêu lý không? Đúng vậy. Có phải tri cụ tri quyền là khác, người là khác không? Không nên nói như vậy.
-Hãy thừa nhận sự bác bỏ. ^5-21g
+và tri cụ tri quyền[^f25] được tìm thấy như một chân thể siêu lý không? Đúng vậy. Có phải tri cụ tri quyền là khác, người là khác không? Không nên nói như vậy. ^5-21g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-21h]]
 
-Nếu người được tìm thấy như một chân thể siêu lý, và tri cụ tri quyền được tìm thấy như một chân thể siêu lý, thì này bạn, chắc chắn nên nói – “tri cụ tri quyền là khác, người là khác”. ^5-21h
+Hãy thừa nhận sự bác bỏ. Nếu người được tìm thấy như một chân thể siêu lý, và tri cụ tri quyền được tìm thấy như một chân thể siêu lý, ^5-21h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-21i]]
 
-Điều bạn nói ở đây là sai – “nên nói – ^5-21i
+thì này bạn, chắc chắn nên nói – “tri cụ tri quyền là khác, người là khác”. Điều bạn nói ở đây là sai – “nên nói – ^5-21i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-21j]]
 
@@ -835,11 +845,11 @@ và tri cụ tri quyền được tìm thấy như một chân thể siêu lý�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-22a]]
 
-Có phải người không được tìm thấy như một chân thể siêu lý không? ^5-22a
+Có phải người không được tìm thấy như một chân thể siêu lý không? Đúng vậy. ^5-22a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-22b]]
 
-Đúng vậy. Có phải Đức Thế Tôn đã nói – “có người thực hành vì tự lợi”[^f26], và sắc được tìm thấy như một chân thể siêu lý không? ^5-22b
+Có phải Đức Thế Tôn đã nói – “có người thực hành vì tự lợi”[^f26], và sắc được tìm thấy như một chân thể siêu lý không? ^5-22b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-22c]]
 
@@ -852,11 +862,11 @@ Hãy thừa nhận sự phản bác. Nếu Đức Thế Tôn đã nói – ^5-22
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-22e]]
 
-“sắc là khác, người là khác”. Điều bạn nói ở đây là sai – ^5-22e
+“sắc là khác, người là khác”. Điều bạn nói ở đây là sai – “nên nói – ‘Đức Thế Tôn đã nói – ^5-22e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-22f]]
 
-“nên nói – ‘Đức Thế Tôn đã nói – có người thực hành vì tự lợi, và sắc được tìm thấy như một chân thể siêu lý’, nhưng không nên nói – ^5-22f
+có người thực hành vì tự lợi, và sắc được tìm thấy như một chân thể siêu lý’, nhưng không nên nói – ^5-22f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-22g]]
 
@@ -877,11 +887,11 @@ và sắc được tìm thấy như một chân thể siêu lý’, nhưng khôn
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-23a]]
 
-Có phải người không được tìm thấy như một chân thể siêu lý không? Đúng vậy. ^5-23a
+Có phải người không được tìm thấy như một chân thể siêu lý không? Đúng vậy. Có phải Đức Thế Tôn đã nói – “có người thực hành vì tự lợi”, ^5-23a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-23b]]
 
-Có phải Đức Thế Tôn đã nói – “có người thực hành vì tự lợi”, và thọ được tìm thấy… và tưởng được tìm thấy… và các hành được tìm thấy… và thức được tìm thấy như một chân thể siêu lý không? ^5-23b
+và thọ được tìm thấy… và tưởng được tìm thấy… và các hành được tìm thấy… và thức được tìm thấy như một chân thể siêu lý không? ^5-23b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-23c]]
 
@@ -894,11 +904,11 @@ Hãy thừa nhận sự phản bác. Nếu Đức Thế Tôn đã nói – ^5-23
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-23e]]
 
-“thức là khác, người là khác”. Điều bạn nói ở đây là sai – “nên nói – ^5-23e
+“thức là khác, người là khác”. Điều bạn nói ở đây là sai – “nên nói – ‘Đức Thế Tôn đã nói – ^5-23e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-23f]]
 
-‘Đức Thế Tôn đã nói – có người thực hành vì tự lợi, và thức được tìm thấy như một chân thể siêu lý’, nhưng không nên nói – ^5-23f
+có người thực hành vì tự lợi, và thức được tìm thấy như một chân thể siêu lý’, nhưng không nên nói – ^5-23f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-23g]]
 
@@ -911,11 +921,11 @@ Còn nếu không nên nói – “thức là khác, người là khác”, thì
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-23i]]
 
-Điều bạn nói ở đây là sai – “nên nói – ‘Đức Thế Tôn đã nói – ^5-23i
+Điều bạn nói ở đây là sai – “nên nói – ‘Đức Thế Tôn đã nói – có người thực hành vì tự lợi, ^5-23i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-23j]]
 
-có người thực hành vì tự lợi, và thức được tìm thấy như một chân thể siêu lý’, nhưng không nên nói – ‘thức là khác, người là khác’”… ^5-23j
+và thức được tìm thấy như một chân thể siêu lý’, nhưng không nên nói – ‘thức là khác, người là khác’”… ^5-23j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-24a]]
 
@@ -955,11 +965,11 @@ Có phải người không được tìm thấy như một chân thể siêu lý
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-27b]]
 
-“có người thực hành vì tự lợi”, và tri cụ tri quyền được tìm thấy như một chân thể siêu lý không? ^5-27b
+“có người thực hành vì tự lợi”, và tri cụ tri quyền được tìm thấy như một chân thể siêu lý không? Đúng vậy. ^5-27b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-27c]]
 
-Đúng vậy. Có phải tri cụ tri quyền là khác, người là khác không? Không nên nói như vậy.
+Có phải tri cụ tri quyền là khác, người là khác không? Không nên nói như vậy.
 Hãy thừa nhận sự phản bác. Nếu Đức Thế Tôn đã nói – ^5-27c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-27d]]
@@ -976,15 +986,15 @@ và tri cụ tri quyền được tìm thấy như một chân thể siêu lý�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-27g]]
 
-Còn nếu không nên nói – “tri cụ tri quyền là khác, người là khác”, thì này bạn, chắc chắn không nên nói – ^5-27g
+Còn nếu không nên nói – “tri cụ tri quyền là khác, người là khác”, thì này bạn, chắc chắn không nên nói – “Đức Thế Tôn đã nói – ^5-27g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-27h]]
 
-“Đức Thế Tôn đã nói – ‘có người thực hành vì tự lợi’, và tri cụ tri quyền được tìm thấy như một chân thể siêu lý”. Điều bạn nói ở đây là sai – ^5-27h
+‘có người thực hành vì tự lợi’, và tri cụ tri quyền được tìm thấy như một chân thể siêu lý”. Điều bạn nói ở đây là sai – “nên nói – ^5-27h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-27i]]
 
-“nên nói – ‘Đức Thế Tôn đã nói – có người thực hành vì tự lợi, và tri cụ tri quyền được tìm thấy như một chân thể siêu lý’, nhưng không nên nói – ^5-27i
+‘Đức Thế Tôn đã nói – có người thực hành vì tự lợi, và tri cụ tri quyền được tìm thấy như một chân thể siêu lý’, nhưng không nên nói – ^5-27i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-27j]]
 
@@ -995,15 +1005,15 @@ Sự đối chiếu thuần túy. ^5-27j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-28a]]
 
-Có phải sắc được tìm thấy như một chân thể siêu lý, và thọ được tìm thấy như một chân thể siêu lý, sắc là khác, thọ là khác không? ^5-28a
+Có phải sắc được tìm thấy như một chân thể siêu lý, và thọ được tìm thấy như một chân thể siêu lý, sắc là khác, thọ là khác không? Đúng vậy. ^5-28a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-28b]]
 
-Đúng vậy. Có phải người được tìm thấy như một chân thể siêu lý, và sắc được tìm thấy như một chân thể siêu lý không? Đúng vậy. ^5-28b
+Có phải người được tìm thấy như một chân thể siêu lý, và sắc được tìm thấy như một chân thể siêu lý không? Đúng vậy. Có phải sắc là khác, người là khác không? ^5-28b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-28c]]
 
-Có phải sắc là khác, người là khác không? Không nên nói như vậy.
+Không nên nói như vậy.
 Hãy thừa nhận sự bác bỏ. Nếu sắc được tìm thấy như một chân thể siêu lý, ^5-28c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-28d]]
@@ -1012,11 +1022,11 @@ và thọ được tìm thấy như một chân thể siêu lý, sắc là khác
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-28e]]
 
-thì này bạn, chắc chắn nên nói – “sắc là khác, người là khác”. ^5-28e
+thì này bạn, chắc chắn nên nói – “sắc là khác, người là khác”. Điều bạn nói ở đây là sai – “nên nói – ‘sắc được tìm thấy như một chân thể siêu lý, ^5-28e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-28f]]
 
-Điều bạn nói ở đây là sai – “nên nói – ‘sắc được tìm thấy như một chân thể siêu lý, và thọ được tìm thấy như một chân thể siêu lý, sắc là khác, thọ là khác, người được tìm thấy như một chân thể siêu lý, ^5-28f
+và thọ được tìm thấy như một chân thể siêu lý, sắc là khác, thọ là khác, người được tìm thấy như một chân thể siêu lý, ^5-28f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-28g]]
 
@@ -1048,15 +1058,16 @@ Có phải sắc được tìm thấy như một chân thể siêu lý, và tư�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-29b]]
 
-và thức được tìm thấy như một chân thể siêu lý, sắc là khác, thức là khác không? Đúng vậy. ^5-29b
+và thức được tìm thấy như một chân thể siêu lý, sắc là khác, thức là khác không? Đúng vậy. Có phải người được tìm thấy như một chân thể siêu lý, ^5-29b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-29c]]
 
-Có phải người được tìm thấy như một chân thể siêu lý, và sắc được tìm thấy như một chân thể siêu lý không? Đúng vậy. Có phải sắc là khác, người là khác không? Không nên nói như vậy. ^5-29c
+và sắc được tìm thấy như một chân thể siêu lý không? Đúng vậy. Có phải sắc là khác, người là khác không? Không nên nói như vậy.
+Hãy thừa nhận sự bác bỏ. ^5-29c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-29d]]
 
-Hãy thừa nhận sự bác bỏ. Nếu sắc được tìm thấy như một chân thể siêu lý, và thức được tìm thấy như một chân thể siêu lý, ^5-29d
+Nếu sắc được tìm thấy như một chân thể siêu lý, và thức được tìm thấy như một chân thể siêu lý, ^5-29d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-29e]]
 
@@ -1064,11 +1075,11 @@ sắc là khác, thức là khác, người được tìm thấy như một châ
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-29f]]
 
-thì này bạn, chắc chắn nên nói – “sắc là khác, người là khác”. ^5-29f
+thì này bạn, chắc chắn nên nói – “sắc là khác, người là khác”. Điều bạn nói ở đây là sai – “nên nói – ‘sắc được tìm thấy như một chân thể siêu lý, ^5-29f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-29g]]
 
-Điều bạn nói ở đây là sai – “nên nói – ‘sắc được tìm thấy như một chân thể siêu lý, và thức được tìm thấy như một chân thể siêu lý, sắc là khác, thức là khác, người được tìm thấy như một chân thể siêu lý, ^5-29g
+và thức được tìm thấy như một chân thể siêu lý, sắc là khác, thức là khác, người được tìm thấy như một chân thể siêu lý, ^5-29g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-29h]]
 
@@ -1128,16 +1139,16 @@ và tưởng được tìm thấy… và các hành được tìm thấy như m�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-33c]]
 
-Có phải người được tìm thấy như một chân thể siêu lý, và thức được tìm thấy như một chân thể siêu lý không? ^5-33c
+Có phải người được tìm thấy như một chân thể siêu lý, và thức được tìm thấy như một chân thể siêu lý không? Đúng vậy. ^5-33c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-33d]]
 
-Đúng vậy. Có phải thức là khác, người là khác không? Không nên nói như vậy.
-Hãy thừa nhận sự bác bỏ. ^5-33d
+Có phải thức là khác, người là khác không? Không nên nói như vậy.
+Hãy thừa nhận sự bác bỏ. Nếu thức được tìm thấy như một chân thể siêu lý, ^5-33d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-33e]]
 
-Nếu thức được tìm thấy như một chân thể siêu lý, và các hành được tìm thấy như một chân thể siêu lý, thức là khác, các hành là khác, người được tìm thấy như một chân thể siêu lý, ^5-33e
+và các hành được tìm thấy như một chân thể siêu lý, thức là khác, các hành là khác, người được tìm thấy như một chân thể siêu lý, ^5-33e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-33f]]
 
@@ -1149,10 +1160,11 @@ và thức được tìm thấy như một chân thể siêu lý; thì này bạ
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-33h]]
 
-thức là khác, các hành là khác, người được tìm thấy như một chân thể siêu lý, và thức được tìm thấy như một chân thể siêu lý’, nhưng không nên nói – ‘thức là khác, người là khác’”. ^5-33h
+thức là khác, các hành là khác, người được tìm thấy như một chân thể siêu lý, và thức được tìm thấy như một chân thể siêu lý’, ^5-33h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-33i]]
 
+nhưng không nên nói – ‘thức là khác, người là khác’”.
 Còn nếu không nên nói – “thức là khác, người là khác”, thì này bạn, chắc chắn không nên nói – ^5-33i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-33j]]
@@ -1217,11 +1229,11 @@ và tri dĩ tri quyền được tìm thấy như một chân thể siêu lý, t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-36e]]
 
-Có phải người được tìm thấy như một chân thể siêu lý, và tri cụ tri quyền được tìm thấy như một chân thể siêu lý không? Đúng vậy. ^5-36e
+Có phải người được tìm thấy như một chân thể siêu lý, và tri cụ tri quyền được tìm thấy như một chân thể siêu lý không? ^5-36e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-36f]]
 
-Có phải tri cụ tri quyền là khác, người là khác không? Không nên nói như vậy.
+Đúng vậy. Có phải tri cụ tri quyền là khác, người là khác không? Không nên nói như vậy.
 Hãy thừa nhận sự bác bỏ. ^5-36f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-36g]]
@@ -1259,11 +1271,11 @@ Còn nếu không nên nói – “tri cụ tri quyền là khác, người là 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-36o]]
 
-tri cụ tri quyền là khác, tri dĩ tri quyền là khác, người được tìm thấy như một chân thể siêu lý, và tri cụ tri quyền được tìm thấy như một chân thể siêu lý”. ^5-36o
+tri cụ tri quyền là khác, tri dĩ tri quyền là khác, người được tìm thấy như một chân thể siêu lý, ^5-36o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-36p]]
 
-Điều bạn nói ở đây là sai – “nên nói – ^5-36p
+và tri cụ tri quyền được tìm thấy như một chân thể siêu lý”. Điều bạn nói ở đây là sai – “nên nói – ^5-36p
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-36q]]
 
@@ -1279,20 +1291,20 @@ và tri cụ tri quyền được tìm thấy như một chân thể siêu lý�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-37a]]
 
-Có phải sắc được tìm thấy như một chân thể siêu lý, và thọ được tìm thấy như một chân thể siêu lý, sắc là khác, thọ là khác không? ^5-37a
+Có phải sắc được tìm thấy như một chân thể siêu lý, và thọ được tìm thấy như một chân thể siêu lý, sắc là khác, thọ là khác không? Đúng vậy. ^5-37a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-37b]]
 
-Đúng vậy. Có phải Đức Thế Tôn đã nói – “có người thực hành vì tự lợi”, và sắc được tìm thấy như một chân thể siêu lý không? ^5-37b
+Có phải Đức Thế Tôn đã nói – “có người thực hành vì tự lợi”, và sắc được tìm thấy như một chân thể siêu lý không? Đúng vậy. ^5-37b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-37c]]
 
-Đúng vậy. Có phải sắc là khác, người là khác không? Không nên nói như vậy.
-Hãy thừa nhận sự phản bác. ^5-37c
+Có phải sắc là khác, người là khác không? Không nên nói như vậy.
+Hãy thừa nhận sự phản bác. Nếu sắc được tìm thấy như một chân thể siêu lý, ^5-37c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-37d]]
 
-Nếu sắc được tìm thấy như một chân thể siêu lý, và thọ được tìm thấy như một chân thể siêu lý, sắc là khác, thọ là khác, Đức Thế Tôn đã nói – ^5-37d
+và thọ được tìm thấy như một chân thể siêu lý, sắc là khác, thọ là khác, Đức Thế Tôn đã nói – ^5-37d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-37e]]
 
@@ -1300,11 +1312,11 @@ Nếu sắc được tìm thấy như một chân thể siêu lý, và thọ đ�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-37f]]
 
-“sắc là khác, người là khác”. ^5-37f
+“sắc là khác, người là khác”. Điều bạn nói ở đây là sai – “nên nói – ‘sắc được tìm thấy như một chân thể siêu lý, ^5-37f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-37g]]
 
-Điều bạn nói ở đây là sai – “nên nói – ‘sắc được tìm thấy như một chân thể siêu lý, và thọ được tìm thấy như một chân thể siêu lý, sắc là khác, thọ là khác, Đức Thế Tôn đã nói – ^5-37g
+và thọ được tìm thấy như một chân thể siêu lý, sắc là khác, thọ là khác, Đức Thế Tôn đã nói – ^5-37g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-37h]]
 
@@ -1317,11 +1329,11 @@ Còn nếu không nên nói – “sắc là khác, người là khác”, thì 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-37j]]
 
-“sắc được tìm thấy như một chân thể siêu lý, và thọ được tìm thấy như một chân thể siêu lý, ^5-37j
+“sắc được tìm thấy như một chân thể siêu lý, và thọ được tìm thấy như một chân thể siêu lý, sắc là khác, thọ là khác, ^5-37j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-37k]]
 
-sắc là khác, thọ là khác, Đức Thế Tôn đã nói – ‘có người thực hành vì tự lợi’, và sắc được tìm thấy như một chân thể siêu lý”. ^5-37k
+Đức Thế Tôn đã nói – ‘có người thực hành vì tự lợi’, và sắc được tìm thấy như một chân thể siêu lý”. ^5-37k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-37l]]
 
@@ -1417,11 +1429,11 @@ và tri dĩ tri quyền được tìm thấy như một chân thể siêu lý; t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-45e]]
 
-Có phải Đức Thế Tôn đã nói – “có người thực hành vì tự lợi”, và tri cụ tri quyền được tìm thấy như một chân thể siêu lý không? Đúng vậy. Có phải tri cụ tri quyền là khác, người là khác không? ^5-45e
+Có phải Đức Thế Tôn đã nói – “có người thực hành vì tự lợi”, và tri cụ tri quyền được tìm thấy như một chân thể siêu lý không? Đúng vậy. ^5-45e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-45f]]
 
-Không nên nói như vậy.
+Có phải tri cụ tri quyền là khác, người là khác không? Không nên nói như vậy.
 Hãy thừa nhận sự phản bác. Nếu tri cụ tri quyền được tìm thấy như một chân thể siêu lý, ^5-45f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-45g]]
@@ -1446,11 +1458,12 @@ có người thực hành vì tự lợi, và tri cụ tri quyền được tìm
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-45l]]
 
-‘tri cụ tri quyền là khác, người là khác’”. ^5-45l
+‘tri cụ tri quyền là khác, người là khác’”.
+Còn nếu không nên nói – “tri cụ tri quyền là khác, người là khác”, ^5-45l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-45m]]
 
-Còn nếu không nên nói – “tri cụ tri quyền là khác, người là khác”, thì này bạn, chắc chắn không nên nói – “tri cụ tri quyền được tìm thấy như một chân thể siêu lý, ^5-45m
+thì này bạn, chắc chắn không nên nói – “tri cụ tri quyền được tìm thấy như một chân thể siêu lý, ^5-45m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-45n]]
 
@@ -1481,11 +1494,12 @@ Sự đối chiếu bằng phép so sánh. ^5-45s
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-46a]]
 
-Có phải người được tìm thấy như một chân thể siêu lý không? Đúng vậy. Có phải sắc là người không? Không nên nói như vậy. ^5-46a
+Có phải người được tìm thấy như một chân thể siêu lý không? Đúng vậy. Có phải sắc là người không? Không nên nói như vậy.
+Hãy thừa nhận sự bác bỏ. ^5-46a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-46b]]
 
-Hãy thừa nhận sự bác bỏ. Nếu người được tìm thấy như một chân thể siêu lý, thì này bạn, chắc chắn nên nói – “sắc là người”. ^5-46b
+Nếu người được tìm thấy như một chân thể siêu lý, thì này bạn, chắc chắn nên nói – “sắc là người”. ^5-46b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-46c]]
 
@@ -1522,10 +1536,11 @@ Còn nếu không nên nói – “sắc ở trong người”, thì này bạn,
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-48a]]
 
-Có phải người được tìm thấy như một chân thể siêu lý không? Đúng vậy. Có phải thọ là người… người ở trong thọ… người tách rời khỏi thọ… thọ ở trong người… ^5-48a
+Có phải người được tìm thấy như một chân thể siêu lý không? Đúng vậy. Có phải thọ là người… người ở trong thọ… người tách rời khỏi thọ… ^5-48a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-48b]]
 
+thọ ở trong người…
 Tưởng là người… người ở trong tưởng… người tách rời khỏi tưởng… tưởng ở trong người… ^5-48b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-48c]]
@@ -1548,11 +1563,11 @@ Còn nếu không nên nói – ^5-48f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-48g]]
 
-“thức ở trong người”, thì này bạn, chắc chắn không nên nói – “người được tìm thấy như một chân thể siêu lý”. Điều bạn nói ở đây là sai – ^5-48g
+“thức ở trong người”, thì này bạn, chắc chắn không nên nói – “người được tìm thấy như một chân thể siêu lý”. Điều bạn nói ở đây là sai – “nên nói – ^5-48g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-48h]]
 
-“nên nói – ‘người được tìm thấy như một chân thể siêu lý’, nhưng không nên nói – ‘thức ở trong người’”… ^5-48h
+‘người được tìm thấy như một chân thể siêu lý’, nhưng không nên nói – ‘thức ở trong người’”… ^5-48h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-49a]]
 
@@ -1615,11 +1630,11 @@ Hãy thừa nhận sự phản bác. Nếu Đức Thế Tôn đã nói – ^5-50
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-50c]]
 
-“có người thực hành vì tự lợi”, thì này bạn, chắc chắn nên nói – “sắc là người”. Điều bạn nói ở đây là sai – ^5-50c
+“có người thực hành vì tự lợi”, thì này bạn, chắc chắn nên nói – “sắc là người”. Điều bạn nói ở đây là sai – “nên nói – ^5-50c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-50d]]
 
-“nên nói – ‘Đức Thế Tôn đã nói – có người thực hành vì tự lợi’, nhưng không nên nói – ‘sắc là người’”. ^5-50d
+‘Đức Thế Tôn đã nói – có người thực hành vì tự lợi’, nhưng không nên nói – ‘sắc là người’”. ^5-50d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-50e]]
 
@@ -1631,11 +1646,11 @@ Còn nếu không nên nói – “sắc là người”, thì này bạn, chắ
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-51a]]
 
-Có phải người không được tìm thấy như một chân thể siêu lý không? Đúng vậy. Có phải Đức Thế Tôn đã nói – “có người thực hành vì tự lợi” không? ^5-51a
+Có phải người không được tìm thấy như một chân thể siêu lý không? Đúng vậy. Có phải Đức Thế Tôn đã nói – “có người thực hành vì tự lợi” không? Đúng vậy. ^5-51a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-51b]]
 
-Đúng vậy. Có phải người ở trong sắc… người tách rời khỏi sắc… sắc ở trong người…
+Có phải người ở trong sắc… người tách rời khỏi sắc… sắc ở trong người…
 Thọ là người… người ở trong thọ… ^5-51b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-51c]]
@@ -1667,19 +1682,19 @@ Còn nếu không nên nói – “thức ở trong người”, thì này bạn
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-51i]]
 
-“Đức Thế Tôn đã nói – ‘có người thực hành vì tự lợi’”. Điều bạn nói ở đây là sai – ^5-51i
+“Đức Thế Tôn đã nói – ‘có người thực hành vì tự lợi’”. Điều bạn nói ở đây là sai – “nên nói – ^5-51i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-51j]]
 
-“nên nói – ‘Đức Thế Tôn đã nói – có người thực hành vì tự lợi’, nhưng không nên nói – ‘thức ở trong người’”… ^5-51j
+‘Đức Thế Tôn đã nói – có người thực hành vì tự lợi’, nhưng không nên nói – ‘thức ở trong người’”… ^5-51j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-52a]]
 
-Có phải người không được tìm thấy như một chân thể siêu lý không? Đúng vậy. Có phải Đức Thế Tôn đã nói – “có người thực hành vì tự lợi” không? ^5-52a
+Có phải người không được tìm thấy như một chân thể siêu lý không? Đúng vậy. Có phải Đức Thế Tôn đã nói – “có người thực hành vì tự lợi” không? Đúng vậy. ^5-52a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-52b]]
 
-Đúng vậy. Có phải nhãn xứ là người… người ở trong nhãn xứ… người tách rời khỏi nhãn xứ… nhãn xứ ở trong người… ^5-52b
+Có phải nhãn xứ là người… người ở trong nhãn xứ… người tách rời khỏi nhãn xứ… nhãn xứ ở trong người… ^5-52b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-52c]]
 
@@ -1838,11 +1853,11 @@ Có phải trong sắc giới, chúng sinh có sắc, trong vô sắc giới, ch
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-67a]]
 
-Có phải gọi là thân hay gọi là thân thể, gọi là thân thể hay gọi là thân, khi xem thân như một không thể tách rời, thì đều là một, cùng một nghĩa, như nhau, ngang nhau, cùng một loại không? ^5-67a
+Có phải gọi là thân hay gọi là thân thể, gọi là thân thể hay gọi là thân, khi xem thân như một không thể tách rời, thì đều là một, cùng một nghĩa, như nhau, ngang nhau, cùng một loại không? Đúng vậy. ^5-67a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-67b]]
 
-Đúng vậy. Có phải gọi là người hay gọi là linh hồn, gọi là linh hồn hay gọi là người, khi xem người như một không thể tách rời, thì đều là một, cùng một nghĩa, như nhau, ngang nhau, cùng một loại không? ^5-67b
+Có phải gọi là người hay gọi là linh hồn, gọi là linh hồn hay gọi là người, khi xem người như một không thể tách rời, thì đều là một, cùng một nghĩa, như nhau, ngang nhau, cùng một loại không? ^5-67b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-67c]]
 
@@ -1855,11 +1870,11 @@ Nếu gọi là thân hay gọi là thân thể, gọi là thân thể hay gọi
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-67e]]
 
-gọi là linh hồn hay gọi là người, khi xem người như một không thể tách rời, thì đều là một, cùng một nghĩa, như nhau, ngang nhau, cùng một loại, thân là khác, ^5-67e
+gọi là linh hồn hay gọi là người, khi xem người như một không thể tách rời, thì đều là một, cùng một nghĩa, như nhau, ngang nhau, cùng một loại, thân là khác, người là khác; ^5-67e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-67f]]
 
-người là khác; thì này bạn, chắc chắn nên nói – “linh hồn là khác, thân thể là khác”. Điều bạn nói ở đây là sai – “nên nói – ‘gọi là thân hay gọi là thân thể, ^5-67f
+thì này bạn, chắc chắn nên nói – “linh hồn là khác, thân thể là khác”. Điều bạn nói ở đây là sai – “nên nói – ‘gọi là thân hay gọi là thân thể, ^5-67f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-67g]]
 
@@ -1867,11 +1882,11 @@ gọi là thân thể hay gọi là thân, khi xem thân như một không thể
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-67h]]
 
-gọi là linh hồn hay gọi là người, khi xem người như một không thể tách rời, thì đều là một, cùng một nghĩa, như nhau, ngang nhau, cùng một loại, thân là khác, người là khác’, ^5-67h
+gọi là linh hồn hay gọi là người, khi xem người như một không thể tách rời, thì đều là một, cùng một nghĩa, như nhau, ngang nhau, cùng một loại, thân là khác, người là khác’, nhưng không nên nói – ^5-67h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-67i]]
 
-nhưng không nên nói – ‘linh hồn là khác, thân thể là khác’”.
+‘linh hồn là khác, thân thể là khác’”.
 Còn nếu không nên nói – “linh hồn là khác, thân thể là khác”, thì này bạn, chắc chắn không nên nói – ^5-67i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-67j]]
@@ -1896,39 +1911,41 @@ như nhau, ngang nhau, cùng một loại, thân là khác, người là khác�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-68a]]
 
-Có phải gọi là thân hay gọi là thân thể, gọi là thân thể hay gọi là thân, khi xem thân như một không thể tách rời, thì đều là một, cùng một nghĩa, như nhau, ngang nhau, cùng một loại không? ^5-68a
+Có phải gọi là thân hay gọi là thân thể, gọi là thân thể hay gọi là thân, khi xem thân như một không thể tách rời, thì đều là một, cùng một nghĩa, như nhau, ngang nhau, cùng một loại không? Đúng vậy. ^5-68a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-68b]]
 
-Đúng vậy. Có phải Đức Thế Tôn đã nói – “có người thực hành vì tự lợi” không? Đúng vậy. Có phải thân là khác, người là khác không? Không nên nói như vậy. ^5-68b
+Có phải Đức Thế Tôn đã nói – “có người thực hành vì tự lợi” không? Đúng vậy. Có phải thân là khác, người là khác không? Không nên nói như vậy.
+Hãy thừa nhận sự phản bác. ^5-68b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-68c]]
 
-Hãy thừa nhận sự phản bác. Nếu gọi là thân hay gọi là thân thể, gọi là thân thể hay gọi là thân, khi xem thân như một không thể tách rời, thì đều là một, cùng một nghĩa, như nhau, ngang nhau, cùng một loại, Đức Thế Tôn đã nói – ^5-68c
+Nếu gọi là thân hay gọi là thân thể, gọi là thân thể hay gọi là thân, khi xem thân như một không thể tách rời, thì đều là một, cùng một nghĩa, như nhau, ngang nhau, cùng một loại, Đức Thế Tôn đã nói – ^5-68c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-68d]]
 
-“có người thực hành vì tự lợi”, thì này bạn, chắc chắn nên nói – “thân là khác, người là khác”. Điều bạn nói ở đây là sai – ^5-68d
+“có người thực hành vì tự lợi”, thì này bạn, chắc chắn nên nói – “thân là khác, người là khác”. Điều bạn nói ở đây là sai – “nên nói – ^5-68d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-68e]]
 
-“nên nói – ‘gọi là thân hay gọi là thân thể, gọi là thân thể hay gọi là thân, khi xem thân như một không thể tách rời, thì đều là một, cùng một nghĩa, như nhau, ngang nhau, cùng một loại, Đức Thế Tôn đã nói – ^5-68e
+‘gọi là thân hay gọi là thân thể, gọi là thân thể hay gọi là thân, khi xem thân như một không thể tách rời, thì đều là một, cùng một nghĩa, như nhau, ngang nhau, cùng một loại, Đức Thế Tôn đã nói – ^5-68e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-68f]]
 
-có người thực hành vì tự lợi’, nhưng không nên nói – ‘thân là khác, người là khác’”. ^5-68f
+có người thực hành vì tự lợi’, nhưng không nên nói – ‘thân là khác, người là khác’”.
+Còn nếu không nên nói – “thân là khác, người là khác”, ^5-68f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-68g]]
 
-Còn nếu không nên nói – “thân là khác, người là khác”, thì này bạn, chắc chắn không nên nói – “gọi là thân hay gọi là thân thể, gọi là thân thể hay gọi là thân, khi xem thân như một không thể tách rời, thì đều là một, cùng một nghĩa, ^5-68g
+thì này bạn, chắc chắn không nên nói – “gọi là thân hay gọi là thân thể, gọi là thân thể hay gọi là thân, khi xem thân như một không thể tách rời, thì đều là một, cùng một nghĩa, như nhau, ngang nhau, cùng một loại, ^5-68g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-68h]]
 
-như nhau, ngang nhau, cùng một loại, Đức Thế Tôn đã nói – ‘có người thực hành vì tự lợi’”. Điều bạn nói ở đây là sai – ^5-68h
+Đức Thế Tôn đã nói – ‘có người thực hành vì tự lợi’”. Điều bạn nói ở đây là sai – “nên nói – ^5-68h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-68i]]
 
-“nên nói – ‘gọi là thân hay gọi là thân thể, gọi là thân thể hay gọi là thân, khi xem thân như một không thể tách rời, thì đều là một, cùng một nghĩa, như nhau, ngang nhau, cùng một loại, Đức Thế Tôn đã nói – ^5-68i
+‘gọi là thân hay gọi là thân thể, gọi là thân thể hay gọi là thân, khi xem thân như một không thể tách rời, thì đều là một, cùng một nghĩa, như nhau, ngang nhau, cùng một loại, Đức Thế Tôn đã nói – ^5-68i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-68j]]
 
@@ -1992,11 +2009,11 @@ Có bài kinh như vậy thật không? Đúng vậy. Vậy thì người luân 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-75a]]
 
-Có phải không nên nói – “người luân chuyển từ thế gian này sang thế gian khác, từ thế gian khác sang thế gian này” không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, ^5-75a
+Có phải không nên nói – “người luân chuyển từ thế gian này sang thế gian khác, từ thế gian khác sang thế gian này” không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – ^5-75a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-75b]]
 
-luân hồi này không có khởi điểm có thể biết được. Điểm khởi đầu không được nhận ra đối với những chúng sinh bị vô minh làm cái[^f34], bị ái[^f35] trói buộc như kiết sử, đang luân chuyển, đang luân chuyển”[^f36]! ^5-75b
+“Này các tỳ-khưu, luân hồi này không có khởi điểm có thể biết được. Điểm khởi đầu không được nhận ra đối với những chúng sinh bị vô minh làm cái[^f34], bị ái[^f35] trói buộc như kiết sử, đang luân chuyển, đang luân chuyển”[^f36]! ^5-75b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-75c]]
 
@@ -2179,11 +2196,11 @@ không có các hành… không có thức không? Không nên nói như vậy�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-93a]]
 
-Có phải chính người ấy luân chuyển từ thế gian này sang thế gian khác, từ thế gian khác sang thế gian này không? Đúng vậy. ^5-93a
+Có phải chính người ấy luân chuyển từ thế gian này sang thế gian khác, từ thế gian khác sang thế gian này không? Đúng vậy. Có phải sắc luân chuyển không? ^5-93a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-93b]]
 
-Có phải sắc luân chuyển không? Không nên nói như vậy… có phải sắc luân chuyển không? Đúng vậy. Có phải linh hồn và thân thể là một không? Không nên nói như vậy…
+Không nên nói như vậy… có phải sắc luân chuyển không? Đúng vậy. Có phải linh hồn và thân thể là một không? Không nên nói như vậy…
 Có phải thọ… tưởng… ^5-93b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-93c]]
@@ -2235,11 +2252,11 @@ Có phải dựa vào thọ… dựa vào tưởng… dựa vào các hành… d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-96b]]
 
-Có phải thức là vô thường, hữu vi, duyên sinh, có bản chất diệt tận, có bản chất suy tàn, có bản chất phai nhạt, có bản chất chấm dứt, có bản chất biến đổi không? Đúng vậy. ^5-96b
+Có phải thức là vô thường, hữu vi, duyên sinh, có bản chất diệt tận, có bản chất suy tàn, có bản chất phai nhạt, có bản chất chấm dứt, có bản chất biến đổi không? ^5-96b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-96c]]
 
-Có phải người cũng là vô thường, hữu vi, duyên sinh, có bản chất diệt tận, ^5-96c
+Đúng vậy. Có phải người cũng là vô thường, hữu vi, duyên sinh, có bản chất diệt tận, ^5-96c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-96d]]
 
@@ -2311,11 +2328,11 @@ có bản chất diệt tận, có bản chất suy tàn, có bản chất phai 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-101a]]
 
-Có phải dựa vào tưởng… dựa vào các hành… dựa vào thức mà có chế định người không? Đúng vậy. Có phải dựa vào thức thiện mà có chế định người thiện không? ^5-101a
+Có phải dựa vào tưởng… dựa vào các hành… dựa vào thức mà có chế định người không? Đúng vậy. Có phải dựa vào thức thiện ^5-101a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-101b]]
 
-Không nên nói như vậy… có phải dựa vào thức thiện mà có chế định người thiện không? Đúng vậy. ^5-101b
+mà có chế định người thiện không? Không nên nói như vậy… có phải dựa vào thức thiện mà có chế định người thiện không? Đúng vậy. ^5-101b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-101c]]
 
@@ -2363,39 +2380,39 @@ Có phải dựa vào nhãn mà nên gọi là “người có nhãn” không? 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-104b]]
 
-Không nên nói như vậy… có phải dựa vào nhĩ… dựa vào tỷ… dựa vào thiệt… dựa vào thân… dựa vào ý mà nên gọi là “người có ý” không? Đúng vậy. ^5-104b
+Không nên nói như vậy… có phải dựa vào nhĩ… dựa vào tỷ… dựa vào thiệt… dựa vào thân… dựa vào ý mà nên gọi là “người có ý” không? ^5-104b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-104c]]
 
-Có phải khi ý đã chấm dứt thì nên gọi là “người có ý ấy đã chấm dứt” không? Không nên nói như vậy. ^5-104c
+Đúng vậy. Có phải khi ý đã chấm dứt thì nên gọi là “người có ý ấy đã chấm dứt” không? Không nên nói như vậy. ^5-104c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-105a]]
 
-Có phải dựa vào tà kiến mà nên gọi là “người có tà kiến” không? ^5-105a
+Có phải dựa vào tà kiến mà nên gọi là “người có tà kiến” không? Đúng vậy. ^5-105a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-105b]]
 
-Đúng vậy. Có phải khi tà kiến đã chấm dứt thì nên gọi là “người có tà kiến ấy đã chấm dứt” không? ^5-105b
+Có phải khi tà kiến đã chấm dứt thì nên gọi là “người có tà kiến ấy đã chấm dứt” không? Không nên nói như vậy. ^5-105b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-105c]]
 
-Không nên nói như vậy. Có phải dựa vào tà tư duy… dựa vào tà ngữ… dựa vào tà nghiệp… dựa vào tà mạng… ^5-105c
+Có phải dựa vào tà tư duy… dựa vào tà ngữ… dựa vào tà nghiệp… dựa vào tà mạng… ^5-105c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-105d]]
 
-dựa vào tà tinh tấn… dựa vào tà niệm… dựa vào tà định mà nên gọi là “người có tà định” không? Đúng vậy. ^5-105d
+dựa vào tà tinh tấn… dựa vào tà niệm… dựa vào tà định mà nên gọi là “người có tà định” không? ^5-105d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-105e]]
 
-Có phải khi tà định đã chấm dứt thì nên gọi là “người có tà định ấy đã chấm dứt” không? Không nên nói như vậy. ^5-105e
+Đúng vậy. Có phải khi tà định đã chấm dứt thì nên gọi là “người có tà định ấy đã chấm dứt” không? Không nên nói như vậy. ^5-105e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-106a]]
 
-Có phải dựa vào chánh kiến mà nên gọi là “người có chánh kiến” không? ^5-106a
+Có phải dựa vào chánh kiến mà nên gọi là “người có chánh kiến” không? Đúng vậy. ^5-106a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-106b]]
 
-Đúng vậy. Có phải khi chánh kiến đã chấm dứt thì nên gọi là “người có chánh kiến ấy đã chấm dứt” không? Không nên nói như vậy… ^5-106b
+Có phải khi chánh kiến đã chấm dứt thì nên gọi là “người có chánh kiến ấy đã chấm dứt” không? Không nên nói như vậy… ^5-106b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-106c]]
 
@@ -2451,11 +2468,11 @@ Có phải dựa vào nhãn quyền, dựa vào nhĩ quyền mà có chế đị
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-110b]]
 
-Không nên nói như vậy… có phải dựa vào nhãn quyền, dựa vào nhĩ quyền… dựa vào tri cụ tri quyền mà có chế định người không? Đúng vậy. ^5-110b
+Không nên nói như vậy… có phải dựa vào nhãn quyền, dựa vào nhĩ quyền… dựa vào tri cụ tri quyền mà có chế định người không? ^5-110b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-110c]]
 
-Có phải dựa vào hai mươi hai quyền mà có chế định hai mươi hai người không? Không nên nói như vậy… ^5-110c
+Đúng vậy. Có phải dựa vào hai mươi hai quyền mà có chế định hai mươi hai người không? Không nên nói như vậy… ^5-110c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-111a]]
 
@@ -2527,20 +2544,20 @@ Có phải ở mỗi tâm đều có chế định người không? Đúng vậy
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-116b]]
 
-có phải khi tâm thứ hai đã sinh khởi thì không nên nói là người ấy hay người khác không? Đúng vậy. ^5-116b
+có phải khi tâm thứ hai đã sinh khởi thì không nên nói là người ấy hay người khác không? Đúng vậy. Có phải khi tâm thứ hai đã sinh khởi thì không nên nói là bé trai hay bé gái không? ^5-116b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-116c]]
 
-Có phải khi tâm thứ hai đã sinh khởi thì không nên nói là bé trai hay bé gái không? Nên nói.
-Hãy thừa nhận sự bác bỏ. Nếu khi tâm thứ hai đã sinh khởi, không nên nói – ^5-116c
+Nên nói.
+Hãy thừa nhận sự bác bỏ. Nếu khi tâm thứ hai đã sinh khởi, không nên nói – “người ấy hay người khác”, thì này bạn, chắc chắn nên nói – ^5-116c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-116d]]
 
-“người ấy hay người khác”, thì này bạn, chắc chắn nên nói – “khi tâm thứ hai đã sinh khởi không nên nói – ^5-116d
+“khi tâm thứ hai đã sinh khởi không nên nói – ‘bé trai hay bé gái’”. Điều bạn nói ở đây là sai – “nên nói – ^5-116d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-116e]]
 
-‘bé trai hay bé gái’”. Điều bạn nói ở đây là sai – “nên nói – ‘khi tâm thứ hai đã sinh khởi không nên nói – người ấy hay người khác, khi tâm thứ hai đã sinh khởi nên nói – bé trai hay bé gái’”. ^5-116e
+‘khi tâm thứ hai đã sinh khởi không nên nói – người ấy hay người khác, khi tâm thứ hai đã sinh khởi nên nói – bé trai hay bé gái’”. ^5-116e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-116f]]
 
@@ -2560,28 +2577,29 @@ Có phải khi tâm thứ hai đã sinh khởi không nên nói – “người 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-117b]]
 
-“phụ nữ hay đàn ông hay người tại gia hay người xuất gia hay vị trời hay con người” không? Nên nói. ^5-117b
+“phụ nữ hay đàn ông hay người tại gia hay người xuất gia hay vị trời hay con người” không? Nên nói.
+Hãy thừa nhận sự bác bỏ. ^5-117b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-117c]]
 
-Hãy thừa nhận sự bác bỏ. Nếu khi tâm thứ hai đã sinh khởi, không nên nói – “người ấy hay người khác”, thì này bạn, chắc chắn nên nói – ^5-117c
+Nếu khi tâm thứ hai đã sinh khởi, không nên nói – “người ấy hay người khác”, thì này bạn, chắc chắn nên nói – “khi tâm thứ hai đã sinh khởi không nên nói – ^5-117c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-117d]]
 
-“khi tâm thứ hai đã sinh khởi không nên nói – ‘vị trời hay con người’”. Điều bạn nói ở đây là sai – “nên nói – ^5-117d
+‘vị trời hay con người’”. Điều bạn nói ở đây là sai – “nên nói – ‘khi tâm thứ hai đã sinh khởi không nên nói – ^5-117d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-117e]]
 
-‘khi tâm thứ hai đã sinh khởi không nên nói – người ấy hay người khác, khi tâm thứ hai đã sinh khởi nên nói – vị trời hay con người’”.
+người ấy hay người khác, khi tâm thứ hai đã sinh khởi nên nói – vị trời hay con người’”.
 Hoặc nếu khi tâm thứ hai đã sinh khởi, nên nói – ^5-117e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-117f]]
 
-“vị trời hay con người”, thì này bạn, chắc chắn nên nói – “khi tâm thứ hai đã sinh khởi nên nói – ‘người ấy hay người khác’”. Điều bạn nói ở đây là sai – ^5-117f
+“vị trời hay con người”, thì này bạn, chắc chắn nên nói – “khi tâm thứ hai đã sinh khởi nên nói – ‘người ấy hay người khác’”. Điều bạn nói ở đây là sai – “nên nói – ^5-117f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-117g]]
 
-“nên nói – ‘khi tâm thứ hai đã sinh khởi không nên nói – người ấy hay người khác, khi tâm thứ hai đã sinh khởi nên nói – vị trời hay con người’”… ^5-117g
+‘khi tâm thứ hai đã sinh khởi không nên nói – người ấy hay người khác, khi tâm thứ hai đã sinh khởi nên nói – vị trời hay con người’”… ^5-117g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-118a]]
 
@@ -2657,24 +2675,23 @@ Có phải vì cho rằng Đức Thế Tôn đã nói – “Này các tỳ-khư
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-122b]]
 
-Ta hiểu rõ chúng sinh đi theo nghiệp của mình”, chính vì lý do ấy, người được tìm thấy như một chân thể siêu lý không? ^5-122b
+Ta hiểu rõ chúng sinh đi theo nghiệp của mình”, chính vì lý do ấy, ^5-122b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-122c]]
 
-Đúng vậy. Đức Thế Tôn, với thiên nhãn thanh tịnh, vượt quá nhãn người, thấy sắc hay thấy người? ^5-122c
+người được tìm thấy như một chân thể siêu lý không? Đúng vậy. Đức Thế Tôn, với thiên nhãn thanh tịnh, vượt quá nhãn người, thấy sắc hay thấy người? ^5-122c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-122d]]
 
-Thấy sắc. Có phải sắc là người, sắc chết đi, sắc tái sinh, sắc đi theo nghiệp của mình không? ^5-122d
+Thấy sắc. Có phải sắc là người, sắc chết đi, sắc tái sinh, sắc đi theo nghiệp của mình không? Không nên nói như vậy. ^5-122d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-122e]]
 
-Không nên nói như vậy.
-Đức Thế Tôn, với thiên nhãn thanh tịnh, vượt quá nhãn người, thấy sắc hay thấy người? Thấy người. ^5-122e
+Đức Thế Tôn, với thiên nhãn thanh tịnh, vượt quá nhãn người, thấy sắc hay thấy người? Thấy người. Có phải người là sắc, là sắc xứ, ^5-122e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-122f]]
 
-Có phải người là sắc, là sắc xứ, là sắc giới, là màu xanh, màu vàng, màu đỏ, màu trắng, được nhận biết bằng nhãn, va chạm vào nhãn, đi vào tầm của nhãn không? Không nên nói như vậy. ^5-122f
+là sắc giới, là màu xanh, màu vàng, màu đỏ, màu trắng, được nhận biết bằng nhãn, va chạm vào nhãn, đi vào tầm của nhãn không? Không nên nói như vậy. ^5-122f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-122g]]
 
@@ -2697,11 +2714,11 @@ Có phải các nghiệp tốt đẹp và xấu ác được tìm thấy không?
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-124a]]
 
-Có phải nếu các nghiệp tốt đẹp và xấu ác được tìm thấy, thì người làm và người khiến làm các nghiệp tốt đẹp và xấu ác được tìm thấy không? Đúng vậy. ^5-124a
+Có phải nếu các nghiệp tốt đẹp và xấu ác được tìm thấy, thì người làm và người khiến làm các nghiệp tốt đẹp và xấu ác được tìm thấy không? ^5-124a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-124b]]
 
-Có phải người làm và người khiến làm ra người ấy được tìm thấy không? Không nên nói như vậy… ^5-124b
+Đúng vậy. Có phải người làm và người khiến làm ra người ấy được tìm thấy không? Không nên nói như vậy… ^5-124b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-125a]]
 
@@ -2777,11 +2794,11 @@ Có phải nếu các nghiệp tốt đẹp và xấu ác được tìm thấy, 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-134a]]
 
-Có phải nếu các nghiệp tốt đẹp và xấu ác được tìm thấy, thì người làm và người khiến làm các nghiệp tốt đẹp và xấu ác được tìm thấy không? ^5-134a
+Có phải nếu các nghiệp tốt đẹp và xấu ác được tìm thấy, thì người làm và người khiến làm các nghiệp tốt đẹp và xấu ác được tìm thấy không? Đúng vậy. ^5-134a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-134b]]
 
-Đúng vậy. Có phải nếu cỏ, gỗ và cây rừng được tìm thấy, thì người làm và người khiến làm ra cỏ, gỗ và cây rừng được tìm thấy không? Không nên nói như vậy… ^5-134b
+Có phải nếu cỏ, gỗ và cây rừng được tìm thấy, thì người làm và người khiến làm ra cỏ, gỗ và cây rừng được tìm thấy không? Không nên nói như vậy… ^5-134b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-135a]]
 
@@ -2877,11 +2894,11 @@ không có sự cắt đứt vòng luân chuyển, không có viên tịch khôn
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-146a]]
 
-Có phải nếu lạc cõi trời được tìm thấy, thì người cảm nhận lạc cõi trời được tìm thấy không? ^5-146a
+Có phải nếu lạc cõi trời được tìm thấy, thì người cảm nhận lạc cõi trời được tìm thấy không? Đúng vậy. ^5-146a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-146b]]
 
-Đúng vậy. Có phải nếu người được tìm thấy, thì người cảm nhận người được tìm thấy không? Không nên nói như vậy… ^5-146b
+Có phải nếu người được tìm thấy, thì người cảm nhận người được tìm thấy không? Không nên nói như vậy… ^5-146b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-147a]]
 
@@ -3106,11 +3123,11 @@ Có phải một người làm, một người khác cảm nhận không? Đúng
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-174a]]
 
-Có phải nếu các nghiệp tốt đẹp và xấu ác được tìm thấy, thì người làm và người khiến làm các nghiệp tốt đẹp và xấu ác, người cảm nhận quả được tìm thấy không? Đúng vậy. ^5-174a
+Có phải nếu các nghiệp tốt đẹp và xấu ác được tìm thấy, thì người làm và người khiến làm các nghiệp tốt đẹp và xấu ác, người cảm nhận quả được tìm thấy không? ^5-174a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-174b]]
 
-Có phải người ấy và người khác cùng làm, người ấy và người khác cùng cảm nhận không? Không nên nói như vậy… ^5-174b
+Đúng vậy. Có phải người ấy và người khác cùng làm, người ấy và người khác cùng cảm nhận không? Không nên nói như vậy… ^5-174b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-175]]
 
@@ -3242,11 +3259,11 @@ Chương thứ nhất về điều tốt đẹp. ^5-192b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-193a]]
 
-Có phải không nên nói – “người được tìm thấy như một chân thể siêu lý” không? Đúng vậy. Chẳng phải có ai đó thi triển thần thông sao? ^5-193a
+Có phải không nên nói – “người được tìm thấy như một chân thể siêu lý” không? Đúng vậy. Chẳng phải có ai đó thi triển thần thông sao? Đúng vậy. ^5-193a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-193b]]
 
-Đúng vậy. Nếu có ai đó thi triển thần thông, thì này bạn, chắc chắn nên nói – “người được tìm thấy như một chân thể siêu lý”. ^5-193b
+Nếu có ai đó thi triển thần thông, thì này bạn, chắc chắn nên nói – “người được tìm thấy như một chân thể siêu lý”. ^5-193b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-194a]]
 
@@ -3262,11 +3279,11 @@ Nếu có ai đó tác chứng sự diệt tận các lậu, thì này bạn, ch
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-195a]]
 
-Có phải vì cho rằng có ai đó thi triển thần thông, và vì lý do ấy, người được tìm thấy như một chân thể siêu lý không? Đúng vậy. ^5-195a
+Có phải vì cho rằng có ai đó thi triển thần thông, và vì lý do ấy, người được tìm thấy như một chân thể siêu lý không? ^5-195a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-195b]]
 
-Có phải ai thi triển thần thông thì chính người ấy là người không? Có phải ai không thi triển thần thông thì người ấy không phải là người không? Không nên nói như vậy… ^5-195b
+Đúng vậy. Có phải ai thi triển thần thông thì chính người ấy là người không? Có phải ai không thi triển thần thông thì người ấy không phải là người không? Không nên nói như vậy… ^5-195b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-196a]]
 
@@ -3305,15 +3322,15 @@ bà-la-môn tồn tại… người thuộc giai cấp thương nhân tồn tạ
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-199a]]
 
-Có phải vì cho rằng mẹ tồn tại, và vì lý do ấy, người được tìm thấy như một chân thể siêu lý không? Đúng vậy. Có phải có ai đó không phải là mẹ rồi trở thành mẹ không? Đúng vậy. Có phải có ai đó không phải là người rồi trở thành người không? ^5-199a
+Có phải vì cho rằng mẹ tồn tại, và vì lý do ấy, người được tìm thấy như một chân thể siêu lý không? Đúng vậy. Có phải có ai đó không phải là mẹ rồi trở thành mẹ không? Đúng vậy. ^5-199a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-199b]]
 
-Không nên nói như vậy… có phải có ai đó không phải là cha rồi… không phải là anh em trai rồi… không phải là chị em gái rồi… không phải là người thuộc giai cấp quý tộc rồi… ^5-199b
+Có phải có ai đó không phải là người rồi trở thành người không? Không nên nói như vậy… có phải có ai đó không phải là cha rồi… không phải là anh em trai rồi… không phải là chị em gái rồi… ^5-199b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-199c]]
 
-không phải là bà-la-môn rồi… không phải là người thuộc giai cấp thương nhân rồi… không phải là người thuộc giai cấp lao động rồi… không phải là người tại gia rồi… không phải là người xuất gia rồi… ^5-199c
+không phải là người thuộc giai cấp quý tộc rồi… không phải là bà-la-môn rồi… không phải là người thuộc giai cấp thương nhân rồi… không phải là người thuộc giai cấp lao động rồi… không phải là người tại gia rồi… không phải là người xuất gia rồi… ^5-199c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-199d]]
 
@@ -3325,11 +3342,10 @@ Có phải vì cho rằng mẹ tồn tại, và vì lý do ấy, người đư�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-200b]]
 
-Có phải có ai đó là mẹ rồi trở thành không phải mẹ không? Đúng vậy. Có phải có ai đó là người rồi trở thành không phải người không? ^5-200b
+Có phải có ai đó là mẹ rồi trở thành không phải mẹ không? Đúng vậy. Có phải có ai đó là người rồi trở thành không phải người không? Không nên nói như vậy… ^5-200b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-200c]]
 
-Không nên nói như vậy…
 Có phải có ai đó là cha rồi… là anh em trai rồi… là chị em gái rồi… là người thuộc giai cấp quý tộc rồi… là bà-la-môn rồi… là người thuộc giai cấp thương nhân rồi… là người thuộc giai cấp lao động rồi… là người tại gia rồi… ^5-200c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-200d]]
@@ -3352,11 +3368,11 @@ Có phải không nên nói – “người được tìm thấy như một châ
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-202b]]
 
-người câu giải thoát[^f56] tồn tại… người tuệ giải thoát tồn tại… người thân chứng[^f57] tồn tại… người kiến chí[^f58] tồn tại… người tín giải tồn tại… ^5-202b
+người câu giải thoát[^f56] tồn tại… người tuệ giải thoát tồn tại… người thân chứng[^f57] tồn tại… người kiến chí[^f58] tồn tại… người tín giải tồn tại… người tùy pháp hành[^f59] tồn tại… ^5-202b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-202c]]
 
-người tùy pháp hành[^f59] tồn tại… người tùy tín hành tồn tại sao? Đúng vậy.
+người tùy tín hành tồn tại sao? Đúng vậy.
 Nếu người tùy tín hành tồn tại, thì này bạn, chắc chắn nên nói – “người được tìm thấy như một chân thể siêu lý”. ^5-202c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-203a]]
@@ -3373,11 +3389,11 @@ Có phải có ai đó không phải là bậc nhất lai rồi… không phải
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-204b]]
 
-không phải là người tuệ giải thoát rồi… không phải là người thân chứng rồi… không phải là người kiến chí rồi… không phải là người tín giải rồi… ^5-204b
+không phải là người tuệ giải thoát rồi… không phải là người thân chứng rồi… không phải là người kiến chí rồi… không phải là người tín giải rồi… không phải là người tùy pháp hành rồi… ^5-204b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-204c]]
 
-không phải là người tùy pháp hành rồi… không phải là người tùy tín hành rồi trở thành người tùy tín hành không? Đúng vậy. Có phải có ai đó không phải là người rồi trở thành người không? Không nên nói như vậy… ^5-204c
+không phải là người tùy tín hành rồi trở thành người tùy tín hành không? Đúng vậy. Có phải có ai đó không phải là người rồi trở thành người không? Không nên nói như vậy… ^5-204c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-205a]]
 
@@ -3390,30 +3406,30 @@ Có phải có ai đó là bậc dự lưu rồi trở thành không phải bậ
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-205c]]
 
 Không nên nói như vậy…
-Có phải có ai đó là bậc nhất lai rồi… là bậc bất lai rồi trở thành không phải bậc bất lai không? ^5-205c
+Có phải có ai đó là bậc nhất lai rồi… là bậc bất lai rồi trở thành không phải bậc bất lai không? Đúng vậy. ^5-205c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-205d]]
 
-Đúng vậy. Có phải có ai đó là người rồi trở thành không phải người không? Không nên nói như vậy…
+Có phải có ai đó là người rồi trở thành không phải người không? Không nên nói như vậy…
 Chất vấn về sự thấu triệt. ^5-205d
 
 #### Chất vấn về Tăng đoàn ^5-1-21-0
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-206a]]
 
-Có phải không nên nói – “người được tìm thấy như một chân thể siêu lý” không? Đúng vậy. Chẳng phải bốn đôi người, tám hạng người tồn tại sao? ^5-206a
+Có phải không nên nói – “người được tìm thấy như một chân thể siêu lý” không? Đúng vậy. Chẳng phải bốn đôi người, tám hạng người tồn tại sao? Đúng vậy. ^5-206a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-206b]]
 
-Đúng vậy. Nếu bốn đôi người, tám hạng người tồn tại, thì này bạn, chắc chắn nên nói – “người được tìm thấy như một chân thể siêu lý”. ^5-206b
+Nếu bốn đôi người, tám hạng người tồn tại, thì này bạn, chắc chắn nên nói – “người được tìm thấy như một chân thể siêu lý”. ^5-206b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-207a]]
 
-Có phải vì cho rằng bốn đôi người, tám hạng người tồn tại, và vì lý do ấy, người được tìm thấy như một chân thể siêu lý không? Đúng vậy. ^5-207a
+Có phải vì cho rằng bốn đôi người, tám hạng người tồn tại, và vì lý do ấy, người được tìm thấy như một chân thể siêu lý không? ^5-207a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-207b]]
 
-Có phải bốn đôi người, tám hạng người xuất hiện do sự xuất hiện của Đức Phật không? Đúng vậy. ^5-207b
+Đúng vậy. Có phải bốn đôi người, tám hạng người xuất hiện do sự xuất hiện của Đức Phật không? Đúng vậy. ^5-207b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-207c]]
 
@@ -3441,11 +3457,11 @@ Có phải người không phải hữu vi cũng không phải vô vi không? Đ
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-210a]]
 
-Có phải ngoại trừ điều hữu vi và điều vô vi, có một phạm trù thứ ba khác không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, có hai giới này. ^5-210a
+Có phải ngoại trừ điều hữu vi và điều vô vi, có một phạm trù thứ ba khác không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, có hai giới này. Hai giới nào? ^5-210a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-210b]]
 
-Hai giới nào? Hữu vi giới và vô vi giới. Này các tỳ-khưu, đây là hai giới”[^f60]! ^5-210b
+Hữu vi giới và vô vi giới. Này các tỳ-khưu, đây là hai giới”[^f60]! ^5-210b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-210c]]
 
@@ -3529,11 +3545,11 @@ duyên sinh, có bản chất diệt tận, có bản chất suy tàn, có bản
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-218a]]
 
-Có phải không nên nói – “người được tìm thấy như một chân thể siêu lý” không? ^5-218a
+Có phải không nên nói – “người được tìm thấy như một chân thể siêu lý” không? Đúng vậy. ^5-218a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-218b]]
 
-Đúng vậy. Chẳng phải có ai đó, khi đang cảm nhận lạc thọ, hiểu rõ “tôi đang cảm nhận lạc thọ” sao? Đúng vậy. Nếu có ai đó, khi đang cảm nhận lạc thọ, ^5-218b
+Chẳng phải có ai đó, khi đang cảm nhận lạc thọ, hiểu rõ “tôi đang cảm nhận lạc thọ” sao? Đúng vậy. Nếu có ai đó, khi đang cảm nhận lạc thọ, ^5-218b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-218c]]
 
@@ -3577,11 +3593,11 @@ ai, khi đang cảm nhận phi khổ phi lạc thọ, không hiểu rõ “tôi 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-221a]]
 
-Có phải vì cho rằng có ai đó, khi đang cảm nhận lạc thọ, hiểu rõ “tôi đang cảm nhận lạc thọ”, và vì lý do ấy, người được tìm thấy như một chân thể siêu lý không? ^5-221a
+Có phải vì cho rằng có ai đó, khi đang cảm nhận lạc thọ, hiểu rõ “tôi đang cảm nhận lạc thọ”, và vì lý do ấy, ^5-221a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-221b]]
 
-Đúng vậy. Có phải lạc thọ là khác, người khi đang cảm nhận lạc thọ, hiểu rõ “tôi đang cảm nhận lạc thọ” là khác không? ^5-221b
+người được tìm thấy như một chân thể siêu lý không? Đúng vậy. Có phải lạc thọ là khác, người khi đang cảm nhận lạc thọ, hiểu rõ “tôi đang cảm nhận lạc thọ” là khác không? ^5-221b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-221c]]
 
@@ -3593,11 +3609,11 @@ người khi đang cảm nhận phi khổ phi lạc thọ, hiểu rõ “tôi đ
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-222a]]
 
-Có phải không nên nói – “người được tìm thấy như một chân thể siêu lý” không? Đúng vậy. Chẳng phải có ai đó, đối với thân, sống thường quán[^f64] thân sao? ^5-222a
+Có phải không nên nói – “người được tìm thấy như một chân thể siêu lý” không? Đúng vậy. Chẳng phải có ai đó, đối với thân, sống thường quán[^f64] thân sao? Đúng vậy. ^5-222a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-222b]]
 
-Đúng vậy. Nếu có ai đó, đối với thân, sống thường quán thân, thì này bạn, chắc chắn nên nói – “người được tìm thấy như một chân thể siêu lý”. ^5-222b
+Nếu có ai đó, đối với thân, sống thường quán thân, thì này bạn, chắc chắn nên nói – “người được tìm thấy như một chân thể siêu lý”. ^5-222b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-223a]]
 
@@ -3605,11 +3621,11 @@ Có phải không nên nói – “người được tìm thấy như một châ
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-223b]]
 
-Chẳng phải có ai đó, đối với các thọ… đối với tâm… đối với các pháp, sống thường quán các pháp sao? ^5-223b
+Chẳng phải có ai đó, đối với các thọ… đối với tâm… đối với các pháp, sống thường quán các pháp sao? Đúng vậy. ^5-223b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-223c]]
 
-Đúng vậy. Nếu có ai đó, đối với các pháp, sống thường quán các pháp, thì này bạn, chắc chắn nên nói – “người được tìm thấy như một chân thể siêu lý”. ^5-223c
+Nếu có ai đó, đối với các pháp, sống thường quán các pháp, thì này bạn, chắc chắn nên nói – “người được tìm thấy như một chân thể siêu lý”. ^5-223c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-224a]]
 
@@ -3626,11 +3642,11 @@ Có phải ai, đối với các thọ… đối với tâm… ^5-224b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-225a]]
 
-Có phải vì cho rằng có ai đó, đối với thân, sống thường quán thân, và vì lý do ấy, người được tìm thấy như một chân thể siêu lý không? Đúng vậy. ^5-225a
+Có phải vì cho rằng có ai đó, đối với thân, sống thường quán thân, và vì lý do ấy, người được tìm thấy như một chân thể siêu lý không? ^5-225a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-225b]]
 
-Có phải thân là khác, người đối với thân sống thường quán thân là khác không? Không nên nói như vậy… có phải thọ là khác… ^5-225b
+Đúng vậy. Có phải thân là khác, người đối với thân sống thường quán thân là khác không? Không nên nói như vậy… có phải thọ là khác… ^5-225b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-225c]]
 
@@ -3687,11 +3703,11 @@ Có phải không nên nói – “người được tìm thấy như một châ
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-230b]]
 
-Chẳng phải Đức Thế Tôn là người nói sự thật, nói đúng lúc, nói điều có thật, nói đúng như thật, nói không sai lệch, nói không khác đi sao? Đúng vậy. Đức Thế Tôn đã nói – “Này các tỳ-khưu, ^5-230b
+Chẳng phải Đức Thế Tôn là người nói sự thật, nói đúng lúc, nói điều có thật, nói đúng như thật, nói không sai lệch, nói không khác đi sao? Đúng vậy. Đức Thế Tôn đã nói – “Này các tỳ-khưu, có một người khi sinh ra trên thế gian ^5-230b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-230c]]
 
-có một người khi sinh ra trên thế gian thì sinh ra vì lợi ích của số đông, vì lạc của số đông, vì lòng thương xót thế gian, vì sự tốt lành, vì lợi ích và vì lạc của chư thiên và nhân loại”[^f66]. ^5-230c
+thì sinh ra vì lợi ích của số đông, vì lạc của số đông, vì lòng thương xót thế gian, vì sự tốt lành, vì lợi ích và vì lạc của chư thiên và nhân loại”[^f66]. ^5-230c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-230d]]
 
@@ -3790,11 +3806,11 @@ Có bài kinh như vậy thật không? Đúng vậy. Vậy thì không nên nó
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-235a]]
 
-Có phải người được tìm thấy như một chân thể siêu lý không? Đúng vậy. Chẳng phải Đức Thế Tôn là người nói sự thật, nói đúng lúc, nói điều có thật, nói đúng như thật, nói không sai lệch, nói không khác đi sao? ^5-235a
+Có phải người được tìm thấy như một chân thể siêu lý không? Đúng vậy. Chẳng phải Đức Thế Tôn là người nói sự thật, nói đúng lúc, nói điều có thật, nói đúng như thật, nói không sai lệch, ^5-235a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-235b]]
 
-Đúng vậy. Đức Thế Tôn đã nói – “Này các tỳ-khưu, khi có tự ngã, thì có thể có ý nghĩ ‘cái thuộc về tự ngã của tôi’ không?” “Thưa vâng, bạch Thế Tôn”. ^5-235b
+nói không khác đi sao? Đúng vậy. Đức Thế Tôn đã nói – “Này các tỳ-khưu, khi có tự ngã, thì có thể có ý nghĩ ‘cái thuộc về tự ngã của tôi’ không?” “Thưa vâng, bạch Thế Tôn”. ^5-235b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-235c]]
 
@@ -3814,15 +3830,15 @@ Có bài kinh như vậy thật không? Đúng vậy. Vậy thì không nên nó
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-236a]]
 
-Có phải người được tìm thấy như một chân thể siêu lý không? Đúng vậy. Chẳng phải Đức Thế Tôn là người nói sự thật, nói đúng lúc, nói điều có thật, nói đúng như thật, nói không sai lệch, nói không khác đi sao? ^5-236a
+Có phải người được tìm thấy như một chân thể siêu lý không? Đúng vậy. Chẳng phải Đức Thế Tôn là người nói sự thật, nói đúng lúc, nói điều có thật, nói đúng như thật, nói không sai lệch, ^5-236a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-236b]]
 
-Đúng vậy. Đức Thế Tôn đã nói – “Này Sê-ni-gia, có ba bậc giáo chủ này đang có mặt, thực sự hiện hữu ở thế gian. ^5-236b
+nói không khác đi sao? Đúng vậy. Đức Thế Tôn đã nói – “Này Sê-ni-gia, có ba bậc giáo chủ này đang có mặt, thực sự hiện hữu ở thế gian. Ba bậc nào? ^5-236b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-236c]]
 
-Ba bậc nào? Này Sê-ni-gia, ở đời này, có bậc giáo chủ đề ra tự ngã như là sự thật, như là điều chắc chắn ngay trong đời này, và đề ra tự ngã như là sự thật, như là điều chắc chắn trong đời sau. ^5-236c
+Này Sê-ni-gia, ở đời này, có bậc giáo chủ đề ra tự ngã như là sự thật, như là điều chắc chắn ngay trong đời này, và đề ra tự ngã như là sự thật, như là điều chắc chắn trong đời sau. ^5-236c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-236d]]
 
@@ -3830,11 +3846,12 @@ Ba bậc nào? Này Sê-ni-gia, ở đời này, có bậc giáo chủ đề ra 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-236e]]
 
-nhưng quả thật không đề ra tự ngã như là sự thật, như là điều chắc chắn trong đời sau. ^5-236e
+nhưng quả thật không đề ra tự ngã như là sự thật, như là điều chắc chắn trong đời sau.
+“Lại nữa, này Sê-ni-gia, ^5-236e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-236f]]
 
-“Lại nữa, này Sê-ni-gia, ở đời này, có bậc giáo chủ không đề ra tự ngã như là sự thật, như là điều chắc chắn ngay trong đời này, và không đề ra tự ngã như là sự thật, như là điều chắc chắn trong đời sau. ^5-236f
+ở đời này, có bậc giáo chủ không đề ra tự ngã như là sự thật, như là điều chắc chắn ngay trong đời này, và không đề ra tự ngã như là sự thật, như là điều chắc chắn trong đời sau. ^5-236f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-236g]]
 
@@ -3935,11 +3952,11 @@ Có phải bậc A-la-hán thối thất khỏi trạng thái A-la-hán không? 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-239g]]
 
 Không nên nói như vậy…
-Có phải phú hộ giữ địa vị phú hộ nhờ bốn trăm nghìn, khi một trăm nghìn mất đi, thì thối thất khỏi địa vị phú hộ không? Đúng vậy. ^5-239g
+Có phải phú hộ giữ địa vị phú hộ nhờ bốn trăm nghìn, khi một trăm nghìn mất đi, thì thối thất khỏi địa vị phú hộ không? ^5-239g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-239h]]
 
-Có phải thối thất khỏi toàn bộ tài sản không? Không nên nói như vậy… ^5-239h
+Đúng vậy. Có phải thối thất khỏi toàn bộ tài sản không? Không nên nói như vậy… ^5-239h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-239i]]
 
@@ -3959,21 +3976,21 @@ Có phải bậc A-la-hán thối thất khỏi trạng thái A-la-hán không? 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-240b]]
 
 Đúng vậy. Có phải bậc nhất lai thối thất khỏi quả nhất lai không? Không nên nói như vậy…
-Có phải bậc A-la-hán thối thất khỏi trạng thái A-la-hán không? ^5-240b
+Có phải bậc A-la-hán thối thất khỏi trạng thái A-la-hán không? Đúng vậy. ^5-240b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-240c]]
 
-Đúng vậy. Có phải bậc bất lai thối thất khỏi quả bất lai không? Không nên nói như vậy…
-Có phải bậc bất lai thối thất khỏi quả bất lai không? ^5-240c
+Có phải bậc bất lai thối thất khỏi quả bất lai không? Không nên nói như vậy…
+Có phải bậc bất lai thối thất khỏi quả bất lai không? Đúng vậy. ^5-240c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-240d]]
 
-Đúng vậy. Có phải bậc dự lưu thối thất khỏi quả dự lưu không? Không nên nói như vậy…
-Có phải bậc bất lai thối thất khỏi quả bất lai không? ^5-240d
+Có phải bậc dự lưu thối thất khỏi quả dự lưu không? Không nên nói như vậy…
+Có phải bậc bất lai thối thất khỏi quả bất lai không? Đúng vậy. ^5-240d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-240e]]
 
-Đúng vậy. Có phải bậc nhất lai thối thất khỏi quả nhất lai không? Không nên nói như vậy…
+Có phải bậc nhất lai thối thất khỏi quả nhất lai không? Không nên nói như vậy…
 Có phải bậc nhất lai thối thất khỏi quả nhất lai không? Đúng vậy. ^5-240e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-240f]]
@@ -4006,11 +4023,11 @@ Có phải bậc dự lưu không thối thất khỏi quả dự lưu không? �
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-241a]]
 
-Có phải bậc A-la-hán thối thất khỏi trạng thái A-la-hán không? Đúng vậy. Bậc A-la-hán khi thối thất khỏi trạng thái A-la-hán thì đứng vững ở đâu? ^5-241a
+Có phải bậc A-la-hán thối thất khỏi trạng thái A-la-hán không? Đúng vậy. Bậc A-la-hán khi thối thất khỏi trạng thái A-la-hán thì đứng vững ở đâu? Ở quả bất lai. ^5-241a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-241b]]
 
-Ở quả bất lai. Bậc bất lai khi thối thất khỏi quả bất lai thì đứng vững ở đâu? Ở quả nhất lai. Bậc nhất lai khi thối thất khỏi quả nhất lai thì đứng vững ở đâu? ^5-241b
+Bậc bất lai khi thối thất khỏi quả bất lai thì đứng vững ở đâu? Ở quả nhất lai. Bậc nhất lai khi thối thất khỏi quả nhất lai thì đứng vững ở đâu? ^5-241b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-241c]]
 
@@ -4062,23 +4079,23 @@ Có phải bậc A-la-hán thối thất khỏi trạng thái A-la-hán không? 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-242g]]
 
-Không nên nói như vậy… phiền não của ai đã được đoạn trừ nhiều hơn, của bậc A-la-hán hay của bậc bất lai? ^5-242g
+Không nên nói như vậy… phiền não của ai đã được đoạn trừ nhiều hơn, của bậc A-la-hán hay của bậc bất lai? Của bậc A-la-hán. ^5-242g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-242h]]
 
-Của bậc A-la-hán. Nếu phiền não của bậc A-la-hán đã được đoạn trừ nhiều hơn mà bậc A-la-hán vẫn thối thất khỏi trạng thái A-la-hán; thì này bạn, chắc chắn nên nói – “bậc bất lai thối thất khỏi quả bất lai”. ^5-242h
+Nếu phiền não của bậc A-la-hán đã được đoạn trừ nhiều hơn mà bậc A-la-hán vẫn thối thất khỏi trạng thái A-la-hán; thì này bạn, chắc chắn nên nói – “bậc bất lai thối thất khỏi quả bất lai”. ^5-242h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-242i]]
 
-Có phải bậc bất lai thối thất khỏi quả bất lai không? Đúng vậy. ^5-242i
+Có phải bậc bất lai thối thất khỏi quả bất lai không? Đúng vậy. Có phải bậc dự lưu thối thất khỏi quả dự lưu không? ^5-242i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-242j]]
 
-Có phải bậc dự lưu thối thất khỏi quả dự lưu không? Không nên nói như vậy… phiền não của ai đã được đoạn trừ nhiều hơn, của bậc bất lai hay của bậc dự lưu? Của bậc bất lai. ^5-242j
+Không nên nói như vậy… phiền não của ai đã được đoạn trừ nhiều hơn, của bậc bất lai hay của bậc dự lưu? Của bậc bất lai. Nếu phiền não của bậc bất lai đã được đoạn trừ nhiều hơn ^5-242j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-242k]]
 
-Nếu phiền não của bậc bất lai đã được đoạn trừ nhiều hơn mà bậc bất lai vẫn thối thất khỏi quả bất lai; thì này bạn, chắc chắn nên nói – “bậc dự lưu thối thất khỏi quả dự lưu”. ^5-242k
+mà bậc bất lai vẫn thối thất khỏi quả bất lai; thì này bạn, chắc chắn nên nói – “bậc dự lưu thối thất khỏi quả dự lưu”. ^5-242k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-243a]]
 
@@ -4086,11 +4103,11 @@ Có phải bậc bất lai thối thất khỏi quả bất lai không? Đúng v
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-243b]]
 
-phiền não của ai đã được đoạn trừ nhiều hơn, của bậc bất lai hay của bậc nhất lai? Của bậc bất lai. ^5-243b
+phiền não của ai đã được đoạn trừ nhiều hơn, của bậc bất lai hay của bậc nhất lai? Của bậc bất lai. Nếu phiền não của bậc bất lai đã được đoạn trừ nhiều hơn ^5-243b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-243c]]
 
-Nếu phiền não của bậc bất lai đã được đoạn trừ nhiều hơn mà bậc bất lai vẫn thối thất khỏi quả bất lai; thì này bạn, chắc chắn nên nói – “bậc nhất lai thối thất khỏi quả nhất lai”. ^5-243c
+mà bậc bất lai vẫn thối thất khỏi quả bất lai; thì này bạn, chắc chắn nên nói – “bậc nhất lai thối thất khỏi quả nhất lai”. ^5-243c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-243d]]
 
@@ -4098,11 +4115,11 @@ Có phải bậc nhất lai thối thất khỏi quả nhất lai không? Đúng
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-243e]]
 
-phiền não của ai đã được đoạn trừ nhiều hơn, của bậc nhất lai hay của bậc dự lưu? Của bậc nhất lai. ^5-243e
+phiền não của ai đã được đoạn trừ nhiều hơn, của bậc nhất lai hay của bậc dự lưu? Của bậc nhất lai. Nếu phiền não của bậc nhất lai đã được đoạn trừ nhiều hơn ^5-243e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-243f]]
 
-Nếu phiền não của bậc nhất lai đã được đoạn trừ nhiều hơn mà bậc nhất lai vẫn thối thất khỏi quả nhất lai; thì này bạn, chắc chắn nên nói – “bậc dự lưu thối thất khỏi quả dự lưu”. ^5-243f
+mà bậc nhất lai vẫn thối thất khỏi quả nhất lai; thì này bạn, chắc chắn nên nói – “bậc dự lưu thối thất khỏi quả dự lưu”. ^5-243f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-244a]]
 
@@ -4123,11 +4140,11 @@ Có phải bậc dự lưu thối thất khỏi quả dự lưu không? Không n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-244e]]
 
-sự tu tập các như ý túc[^f78]… sự tu tập các quyền… sự tu tập các lực… sự tu tập các giác chi[^f79], của bậc A-la-hán hay của bậc dự lưu? Của bậc A-la-hán. ^5-244e
+sự tu tập các như ý túc[^f78]… sự tu tập các quyền… sự tu tập các lực… sự tu tập các giác chi[^f79], của bậc A-la-hán hay của bậc dự lưu? ^5-244e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-244f]]
 
-Nếu sự tu tập các giác chi của bậc A-la-hán vượt trội hơn mà bậc A-la-hán vẫn thối thất khỏi trạng thái A-la-hán; thì này bạn, chắc chắn nên nói – ^5-244f
+Của bậc A-la-hán. Nếu sự tu tập các giác chi của bậc A-la-hán vượt trội hơn mà bậc A-la-hán vẫn thối thất khỏi trạng thái A-la-hán; thì này bạn, chắc chắn nên nói – ^5-244f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-244g]]
 
@@ -4136,11 +4153,11 @@ Có phải bậc A-la-hán thối thất khỏi trạng thái A-la-hán không? 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-244h]]
 
-Không nên nói như vậy… sự tu tập đạo của ai vượt trội hơn… sự tu tập các giác chi, của bậc A-la-hán hay của bậc nhất lai? Của bậc A-la-hán. ^5-244h
+Không nên nói như vậy… sự tu tập đạo của ai vượt trội hơn… sự tu tập các giác chi, của bậc A-la-hán hay của bậc nhất lai? ^5-244h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-244i]]
 
-Nếu sự tu tập các giác chi của bậc A-la-hán vượt trội hơn mà bậc A-la-hán vẫn thối thất khỏi trạng thái A-la-hán; thì này bạn, chắc chắn nên nói – ^5-244i
+Của bậc A-la-hán. Nếu sự tu tập các giác chi của bậc A-la-hán vượt trội hơn mà bậc A-la-hán vẫn thối thất khỏi trạng thái A-la-hán; thì này bạn, chắc chắn nên nói – ^5-244i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-244j]]
 
@@ -4178,11 +4195,11 @@ Có phải bậc bất lai thối thất khỏi quả bất lai không? ^5-245d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-245f]]
 
-sự tu tập các giác chi, của bậc bất lai hay của bậc nhất lai? Của bậc bất lai. Nếu sự tu tập các giác chi của bậc bất lai vượt trội hơn mà bậc bất lai vẫn thối thất khỏi quả bất lai; ^5-245f
+sự tu tập các giác chi, của bậc bất lai hay của bậc nhất lai? Của bậc bất lai. Nếu sự tu tập các giác chi của bậc bất lai vượt trội hơn ^5-245f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-245g]]
 
-thì này bạn, chắc chắn nên nói – “bậc nhất lai thối thất khỏi quả nhất lai”. ^5-245g
+mà bậc bất lai vẫn thối thất khỏi quả bất lai; thì này bạn, chắc chắn nên nói – “bậc nhất lai thối thất khỏi quả nhất lai”. ^5-245g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-246a]]
 
@@ -4207,52 +4224,50 @@ Có phải bậc A-la-hán đã thấy khổ mà bậc A-la-hán vẫn thối th
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-247b]]
 
 Không nên nói như vậy…
-Có phải bậc A-la-hán đã thấy tập mà bậc A-la-hán vẫn thối thất khỏi trạng thái A-la-hán không? Đúng vậy. ^5-247b
+Có phải bậc A-la-hán đã thấy tập mà bậc A-la-hán vẫn thối thất khỏi trạng thái A-la-hán không? Đúng vậy. Có phải bậc dự lưu đã thấy tập ^5-247b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-247c]]
 
-Có phải bậc dự lưu đã thấy tập mà bậc dự lưu vẫn thối thất khỏi quả dự lưu không? Không nên nói như vậy…
+mà bậc dự lưu vẫn thối thất khỏi quả dự lưu không? Không nên nói như vậy…
 Có phải bậc A-la-hán đã thấy diệt mà bậc A-la-hán vẫn thối thất khỏi trạng thái A-la-hán không? ^5-247c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-247d]]
 
-Đúng vậy. Có phải bậc dự lưu đã thấy diệt mà bậc dự lưu vẫn thối thất khỏi quả dự lưu không? ^5-247d
+Đúng vậy. Có phải bậc dự lưu đã thấy diệt mà bậc dự lưu vẫn thối thất khỏi quả dự lưu không? Không nên nói như vậy… ^5-247d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-247e]]
 
-Không nên nói như vậy…
 Có phải bậc A-la-hán đã thấy đạo mà bậc A-la-hán vẫn thối thất khỏi trạng thái A-la-hán không? Đúng vậy. Có phải bậc dự lưu đã thấy đạo mà bậc dự lưu vẫn thối thất khỏi quả dự lưu không? ^5-247e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-247f]]
 
 Không nên nói như vậy…
-Có phải bậc A-la-hán đã thấy bốn đế[^f80] mà bậc A-la-hán vẫn thối thất khỏi trạng thái A-la-hán không? Đúng vậy. ^5-247f
+Có phải bậc A-la-hán đã thấy bốn đế[^f80] mà bậc A-la-hán vẫn thối thất khỏi trạng thái A-la-hán không? Đúng vậy. Có phải bậc dự lưu đã thấy bốn đế ^5-247f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-247g]]
 
-Có phải bậc dự lưu đã thấy bốn đế mà bậc dự lưu vẫn thối thất khỏi quả dự lưu không? Không nên nói như vậy…
+mà bậc dự lưu vẫn thối thất khỏi quả dự lưu không? Không nên nói như vậy…
 Có phải bậc A-la-hán đã thấy khổ mà bậc A-la-hán vẫn thối thất khỏi trạng thái A-la-hán không? ^5-247g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-247h]]
 
-Đúng vậy. Có phải bậc nhất lai đã thấy khổ mà bậc nhất lai vẫn thối thất khỏi quả nhất lai không? ^5-247h
+Đúng vậy. Có phải bậc nhất lai đã thấy khổ mà bậc nhất lai vẫn thối thất khỏi quả nhất lai không? Không nên nói như vậy… ^5-247h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-247i]]
 
-Không nên nói như vậy…
-Có phải bậc A-la-hán đã thấy tập… đã thấy diệt… đã thấy đạo… đã thấy bốn đế mà bậc A-la-hán vẫn thối thất khỏi trạng thái A-la-hán không? ^5-247i
+Có phải bậc A-la-hán đã thấy tập… đã thấy diệt… đã thấy đạo… đã thấy bốn đế mà bậc A-la-hán vẫn thối thất khỏi trạng thái A-la-hán không? Đúng vậy. ^5-247i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-247j]]
 
-Đúng vậy. Có phải bậc nhất lai đã thấy bốn đế mà bậc nhất lai vẫn thối thất khỏi quả nhất lai không? Không nên nói như vậy… ^5-247j
+Có phải bậc nhất lai đã thấy bốn đế mà bậc nhất lai vẫn thối thất khỏi quả nhất lai không? Không nên nói như vậy…
+Có phải bậc A-la-hán đã thấy khổ ^5-247j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-247k]]
 
-Có phải bậc A-la-hán đã thấy khổ mà bậc A-la-hán vẫn thối thất khỏi trạng thái A-la-hán không? Đúng vậy. Có phải bậc bất lai đã thấy khổ mà bậc bất lai vẫn thối thất khỏi quả bất lai không? ^5-247k
+mà bậc A-la-hán vẫn thối thất khỏi trạng thái A-la-hán không? Đúng vậy. Có phải bậc bất lai đã thấy khổ mà bậc bất lai vẫn thối thất khỏi quả bất lai không? Không nên nói như vậy… ^5-247k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-247l]]
 
-Không nên nói như vậy…
 Có phải bậc A-la-hán đã thấy tập… đã thấy diệt… đã thấy đạo… đã thấy bốn đế mà bậc A-la-hán vẫn thối thất khỏi trạng thái A-la-hán không? ^5-247l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-247m]]
@@ -4261,20 +4276,20 @@ Có phải bậc A-la-hán đã thấy tập… đã thấy diệt… đã thấ
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-248a]]
 
-Có phải bậc bất lai đã thấy khổ mà bậc bất lai vẫn thối thất khỏi quả bất lai không? Đúng vậy. ^5-248a
+Có phải bậc bất lai đã thấy khổ mà bậc bất lai vẫn thối thất khỏi quả bất lai không? Đúng vậy. Có phải bậc dự lưu đã thấy khổ ^5-248a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-248b]]
 
-Có phải bậc dự lưu đã thấy khổ mà bậc dự lưu vẫn thối thất khỏi quả dự lưu không? Không nên nói như vậy…
+mà bậc dự lưu vẫn thối thất khỏi quả dự lưu không? Không nên nói như vậy…
 Có phải bậc bất lai đã thấy tập… đã thấy diệt… đã thấy đạo… ^5-248b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-248c]]
 
-đã thấy bốn đế mà bậc bất lai vẫn thối thất khỏi quả bất lai không? Đúng vậy. ^5-248c
+đã thấy bốn đế mà bậc bất lai vẫn thối thất khỏi quả bất lai không? Đúng vậy. Có phải bậc dự lưu đã thấy bốn đế ^5-248c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-248d]]
 
-Có phải bậc dự lưu đã thấy bốn đế mà bậc dự lưu vẫn thối thất khỏi quả dự lưu không? Không nên nói như vậy…
+mà bậc dự lưu vẫn thối thất khỏi quả dự lưu không? Không nên nói như vậy…
 Có phải bậc bất lai đã thấy khổ mà bậc bất lai vẫn thối thất khỏi quả bất lai không? ^5-248d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-248e]]
@@ -4291,19 +4306,20 @@ Có phải bậc bất lai đã thấy tập… đã thấy diệt… đã thấ
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-249a]]
 
-Có phải bậc nhất lai đã thấy khổ mà bậc nhất lai vẫn thối thất khỏi quả nhất lai không? Đúng vậy. ^5-249a
+Có phải bậc nhất lai đã thấy khổ mà bậc nhất lai vẫn thối thất khỏi quả nhất lai không? Đúng vậy. Có phải bậc dự lưu đã thấy khổ ^5-249a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-249b]]
 
-Có phải bậc dự lưu đã thấy khổ mà bậc dự lưu vẫn thối thất khỏi quả dự lưu không? Không nên nói như vậy… ^5-249b
+mà bậc dự lưu vẫn thối thất khỏi quả dự lưu không? Không nên nói như vậy…
+Có phải bậc nhất lai đã thấy tập… ^5-249b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-249c]]
 
-Có phải bậc nhất lai đã thấy tập… đã thấy diệt… đã thấy đạo… đã thấy bốn đế mà bậc nhất lai vẫn thối thất khỏi quả nhất lai không? ^5-249c
+đã thấy diệt… đã thấy đạo… đã thấy bốn đế mà bậc nhất lai vẫn thối thất khỏi quả nhất lai không? Đúng vậy. ^5-249c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-249d]]
 
-Đúng vậy. Có phải bậc dự lưu đã thấy bốn đế mà bậc dự lưu vẫn thối thất khỏi quả dự lưu không? Không nên nói như vậy… ^5-249d
+Có phải bậc dự lưu đã thấy bốn đế mà bậc dự lưu vẫn thối thất khỏi quả dự lưu không? Không nên nói như vậy… ^5-249d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-250a]]
 
@@ -4340,28 +4356,27 @@ Có phải bậc bất lai đã thấy khổ… đã thấy bốn đế, thì b�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-250i]]
 
-Có phải bậc dự lưu đã thấy khổ… đã thấy bốn đế, thì bậc dự lưu không thối thất khỏi quả dự lưu không? ^5-250i
+Có phải bậc dự lưu đã thấy khổ… đã thấy bốn đế, thì bậc dự lưu không thối thất khỏi quả dự lưu không? Đúng vậy. ^5-250i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-250j]]
 
-Đúng vậy.
 Có phải bậc bất lai đã thấy khổ… đã thấy bốn đế, thì bậc bất lai không thối thất khỏi quả bất lai không? Không nên nói như vậy… ^5-250j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-250k]]
 
-Có phải bậc nhất lai đã thấy khổ… đã thấy bốn đế, thì bậc nhất lai không thối thất khỏi quả nhất lai không? ^5-250k
+Có phải bậc nhất lai đã thấy khổ… đã thấy bốn đế, thì bậc nhất lai không thối thất khỏi quả nhất lai không? Đúng vậy. ^5-250k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-250l]]
 
-Đúng vậy. Có phải bậc bất lai đã thấy khổ… đã thấy bốn đế, thì bậc bất lai không thối thất khỏi quả bất lai không? Không nên nói như vậy… ^5-250l
+Có phải bậc bất lai đã thấy khổ… đã thấy bốn đế, thì bậc bất lai không thối thất khỏi quả bất lai không? Không nên nói như vậy… ^5-250l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-250m]]
 
-Có phải bậc dự lưu đã thấy khổ… đã thấy bốn đế, thì bậc dự lưu không thối thất khỏi quả dự lưu không? ^5-250m
+Có phải bậc dự lưu đã thấy khổ… đã thấy bốn đế, thì bậc dự lưu không thối thất khỏi quả dự lưu không? Đúng vậy. ^5-250m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-250n]]
 
-Đúng vậy. Có phải bậc nhất lai đã thấy khổ… đã thấy bốn đế, thì bậc nhất lai không thối thất khỏi quả nhất lai không? Không nên nói như vậy… ^5-250n
+Có phải bậc nhất lai đã thấy khổ… đã thấy bốn đế, thì bậc nhất lai không thối thất khỏi quả nhất lai không? Không nên nói như vậy… ^5-250n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-251a]]
 
@@ -4374,11 +4389,11 @@ Có phải ái của bậc A-la-hán đã được đoạn trừ mà bậc A-la-
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-251c]]
 
-giới cấm thủ[^f82] đã được đoạn trừ… ái dẫn đến khổ cảnh đã được đoạn trừ… sân[^f83] dẫn đến khổ cảnh đã được đoạn trừ… ^5-251c
+giới cấm thủ[^f82] đã được đoạn trừ… ái dẫn đến khổ cảnh đã được đoạn trừ… sân[^f83] dẫn đến khổ cảnh đã được đoạn trừ… si[^f84] dẫn đến khổ cảnh đã được đoạn trừ ^5-251c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-251d]]
 
-si[^f84] dẫn đến khổ cảnh đã được đoạn trừ mà bậc dự lưu vẫn thối thất khỏi quả dự lưu không? Không nên nói như vậy…
+mà bậc dự lưu vẫn thối thất khỏi quả dự lưu không? Không nên nói như vậy…
 Có phải sân của bậc A-la-hán đã được đoạn trừ… si đã được đoạn trừ… mạn[^f85] đã được đoạn trừ… kiến đã được đoạn trừ… ^5-251d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-251e]]
@@ -4395,16 +4410,16 @@ Có phải vô quý của bậc A-la-hán đã được đoạn trừ mà bậc 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-251h]]
 
-giới cấm thủ đã được đoạn trừ… ái dẫn đến khổ cảnh đã được đoạn trừ… sân dẫn đến khổ cảnh đã được đoạn trừ… ^5-251h
+giới cấm thủ đã được đoạn trừ… ái dẫn đến khổ cảnh đã được đoạn trừ… sân dẫn đến khổ cảnh đã được đoạn trừ… si dẫn đến khổ cảnh đã được đoạn trừ ^5-251h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-251i]]
 
-si dẫn đến khổ cảnh đã được đoạn trừ mà bậc dự lưu vẫn thối thất khỏi quả dự lưu không? Không nên nói như vậy…
-Có phải ái của bậc A-la-hán đã được đoạn trừ mà bậc A-la-hán vẫn thối thất khỏi trạng thái A-la-hán không? Đúng vậy. ^5-251i
+mà bậc dự lưu vẫn thối thất khỏi quả dự lưu không? Không nên nói như vậy…
+Có phải ái của bậc A-la-hán đã được đoạn trừ mà bậc A-la-hán vẫn thối thất khỏi trạng thái A-la-hán không? ^5-251i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-251j]]
 
-Có phải thân kiến của bậc nhất lai đã được đoạn trừ mà bậc nhất lai vẫn thối thất khỏi quả nhất lai không? Không nên nói như vậy. ^5-251j
+Đúng vậy. Có phải thân kiến của bậc nhất lai đã được đoạn trừ mà bậc nhất lai vẫn thối thất khỏi quả nhất lai không? Không nên nói như vậy. ^5-251j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-251k]]
 
@@ -4439,19 +4454,19 @@ giới cấm thủ đã được đoạn trừ… dục ái ở dạng nhỏ nhi
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-251r]]
 
 Không nên nói như vậy.
-Có phải sân của bậc A-la-hán đã được đoạn trừ… vô quý đã được đoạn trừ mà bậc A-la-hán vẫn thối thất khỏi trạng thái A-la-hán không? ^5-251r
+Có phải sân của bậc A-la-hán đã được đoạn trừ… vô quý đã được đoạn trừ mà bậc A-la-hán vẫn thối thất khỏi trạng thái A-la-hán không? Đúng vậy. ^5-251r
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-251s]]
 
-Đúng vậy. Có phải thân kiến của bậc bất lai đã được đoạn trừ… sân độc ở dạng nhỏ nhiệm đã được đoạn trừ mà bậc bất lai vẫn thối thất khỏi quả bất lai không? Không nên nói như vậy. ^5-251s
+Có phải thân kiến của bậc bất lai đã được đoạn trừ… sân độc ở dạng nhỏ nhiệm đã được đoạn trừ mà bậc bất lai vẫn thối thất khỏi quả bất lai không? Không nên nói như vậy. ^5-251s
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-252a]]
 
-Có phải thân kiến của bậc bất lai đã được đoạn trừ mà bậc bất lai vẫn thối thất khỏi quả bất lai không? Đúng vậy. ^5-252a
+Có phải thân kiến của bậc bất lai đã được đoạn trừ mà bậc bất lai vẫn thối thất khỏi quả bất lai không? Đúng vậy. Có phải thân kiến của bậc dự lưu đã được đoạn trừ ^5-252a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-252b]]
 
-Có phải thân kiến của bậc dự lưu đã được đoạn trừ mà bậc dự lưu vẫn thối thất khỏi quả dự lưu không? Không nên nói như vậy.
+mà bậc dự lưu vẫn thối thất khỏi quả dự lưu không? Không nên nói như vậy.
 Có phải thân kiến của bậc bất lai đã được đoạn trừ mà bậc bất lai vẫn thối thất khỏi quả bất lai không? ^5-252b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-252c]]
@@ -4464,10 +4479,11 @@ Có phải hoài nghi của bậc bất lai đã được đoạn trừ… sân 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-252e]]
 
-Có phải thân kiến của bậc dự lưu đã được đoạn trừ… si dẫn đến khổ cảnh đã được đoạn trừ mà bậc dự lưu vẫn thối thất khỏi quả dự lưu không? Không nên nói như vậy. ^5-252e
+Có phải thân kiến của bậc dự lưu đã được đoạn trừ… si dẫn đến khổ cảnh đã được đoạn trừ mà bậc dự lưu vẫn thối thất khỏi quả dự lưu không? ^5-252e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-252f]]
 
+Không nên nói như vậy.
 Có phải thân kiến của bậc bất lai đã được đoạn trừ mà bậc bất lai vẫn thối thất khỏi quả bất lai không? Đúng vậy. ^5-252f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-252g]]
@@ -4485,27 +4501,27 @@ giới cấm thủ đã được đoạn trừ… dục ái ở dạng thô đã
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-252j]]
 
 Không nên nói như vậy.
-Có phải hoài nghi của bậc bất lai đã được đoạn trừ… sân độc ở dạng nhỏ nhiệm đã được đoạn trừ mà bậc bất lai vẫn thối thất khỏi quả bất lai không? ^5-252j
+Có phải hoài nghi của bậc bất lai đã được đoạn trừ… sân độc ở dạng nhỏ nhiệm đã được đoạn trừ mà bậc bất lai vẫn thối thất khỏi quả bất lai không? Đúng vậy. ^5-252j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-252k]]
 
-Đúng vậy. Có phải thân kiến của bậc nhất lai đã được đoạn trừ… sân độc ở dạng thô đã được đoạn trừ mà bậc nhất lai vẫn thối thất khỏi quả nhất lai không? Không nên nói như vậy. ^5-252k
+Có phải thân kiến của bậc nhất lai đã được đoạn trừ… sân độc ở dạng thô đã được đoạn trừ mà bậc nhất lai vẫn thối thất khỏi quả nhất lai không? Không nên nói như vậy. ^5-252k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-253a]]
 
-Có phải thân kiến của bậc nhất lai đã được đoạn trừ mà bậc nhất lai vẫn thối thất khỏi quả nhất lai không? ^5-253a
+Có phải thân kiến của bậc nhất lai đã được đoạn trừ mà bậc nhất lai vẫn thối thất khỏi quả nhất lai không? Đúng vậy. ^5-253a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-253b]]
 
-Đúng vậy. Có phải thân kiến của bậc dự lưu đã được đoạn trừ mà bậc dự lưu vẫn thối thất khỏi quả dự lưu không? Không nên nói như vậy. ^5-253b
+Có phải thân kiến của bậc dự lưu đã được đoạn trừ mà bậc dự lưu vẫn thối thất khỏi quả dự lưu không? Không nên nói như vậy. ^5-253b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-253c]]
 
-Có phải thân kiến của bậc nhất lai đã được đoạn trừ mà bậc nhất lai vẫn thối thất khỏi quả nhất lai không? ^5-253c
+Có phải thân kiến của bậc nhất lai đã được đoạn trừ mà bậc nhất lai vẫn thối thất khỏi quả nhất lai không? Đúng vậy. ^5-253c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-253d]]
 
-Đúng vậy. Có phải hoài nghi của bậc dự lưu đã được đoạn trừ… si dẫn đến khổ cảnh đã được đoạn trừ mà bậc dự lưu vẫn thối thất khỏi quả dự lưu không? Không nên nói như vậy. ^5-253d
+Có phải hoài nghi của bậc dự lưu đã được đoạn trừ… si dẫn đến khổ cảnh đã được đoạn trừ mà bậc dự lưu vẫn thối thất khỏi quả dự lưu không? Không nên nói như vậy. ^5-253d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-253e]]
 
@@ -4522,19 +4538,19 @@ Có phải thân kiến của bậc dự lưu đã được đoạn trừ, thì 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-254b]]
 
 thì bậc A-la-hán không thối thất khỏi trạng thái A-la-hán không? Không nên nói như vậy.
-Có phải thân kiến của bậc dự lưu đã được đoạn trừ, thì bậc dự lưu không thối thất khỏi quả dự lưu không? Đúng vậy. ^5-254b
+Có phải thân kiến của bậc dự lưu đã được đoạn trừ, thì bậc dự lưu không thối thất khỏi quả dự lưu không? ^5-254b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-254c]]
 
-Có phải sân của bậc A-la-hán đã được đoạn trừ… vô quý đã được đoạn trừ, thì bậc A-la-hán không thối thất khỏi trạng thái A-la-hán không? Không nên nói như vậy. ^5-254c
+Đúng vậy. Có phải sân của bậc A-la-hán đã được đoạn trừ… vô quý đã được đoạn trừ, thì bậc A-la-hán không thối thất khỏi trạng thái A-la-hán không? Không nên nói như vậy. ^5-254c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-254d]]
 
-Có phải hoài nghi của bậc dự lưu đã được đoạn trừ… si dẫn đến khổ cảnh đã được đoạn trừ, thì bậc dự lưu không thối thất khỏi quả dự lưu không? Đúng vậy. ^5-254d
+Có phải hoài nghi của bậc dự lưu đã được đoạn trừ… si dẫn đến khổ cảnh đã được đoạn trừ, thì bậc dự lưu không thối thất khỏi quả dự lưu không? ^5-254d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-254e]]
 
-Có phải ái của bậc A-la-hán đã được đoạn trừ… vô quý đã được đoạn trừ, thì bậc A-la-hán không thối thất khỏi trạng thái A-la-hán không? Không nên nói như vậy. ^5-254e
+Đúng vậy. Có phải ái của bậc A-la-hán đã được đoạn trừ… vô quý đã được đoạn trừ, thì bậc A-la-hán không thối thất khỏi trạng thái A-la-hán không? Không nên nói như vậy. ^5-254e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-255a]]
 
@@ -4546,11 +4562,11 @@ Có phải ái của bậc A-la-hán đã được đoạn trừ… vô quý đ�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-255c]]
 
-Có phải hoài nghi của bậc nhất lai đã được đoạn trừ… sân độc ở dạng thô đã được đoạn trừ, thì bậc nhất lai không thối thất khỏi quả nhất lai không? Đúng vậy. ^5-255c
+Có phải hoài nghi của bậc nhất lai đã được đoạn trừ… sân độc ở dạng thô đã được đoạn trừ, thì bậc nhất lai không thối thất khỏi quả nhất lai không? ^5-255c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-255d]]
 
-Có phải ái của bậc A-la-hán đã được đoạn trừ… vô quý đã được đoạn trừ, thì bậc A-la-hán không thối thất khỏi trạng thái A-la-hán không? Không nên nói như vậy. ^5-255d
+Đúng vậy. Có phải ái của bậc A-la-hán đã được đoạn trừ… vô quý đã được đoạn trừ, thì bậc A-la-hán không thối thất khỏi trạng thái A-la-hán không? Không nên nói như vậy. ^5-255d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-256a]]
 
@@ -4562,11 +4578,11 @@ Có phải ái của bậc A-la-hán đã được đoạn trừ… vô quý đ�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-256c]]
 
-Có phải hoài nghi của bậc bất lai đã được đoạn trừ… sân độc ở dạng nhỏ nhiệm đã được đoạn trừ, thì bậc bất lai không thối thất khỏi quả bất lai không? Đúng vậy. ^5-256c
+Có phải hoài nghi của bậc bất lai đã được đoạn trừ… sân độc ở dạng nhỏ nhiệm đã được đoạn trừ, thì bậc bất lai không thối thất khỏi quả bất lai không? ^5-256c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-256d]]
 
-Có phải ái của bậc A-la-hán đã được đoạn trừ… vô quý đã được đoạn trừ, thì bậc A-la-hán không thối thất khỏi trạng thái A-la-hán không? Không nên nói như vậy. ^5-256d
+Đúng vậy. Có phải ái của bậc A-la-hán đã được đoạn trừ… vô quý đã được đoạn trừ, thì bậc A-la-hán không thối thất khỏi trạng thái A-la-hán không? Không nên nói như vậy. ^5-256d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-257a]]
 
@@ -4586,11 +4602,11 @@ Có phải thân kiến của bậc bất lai đã được đoạn trừ… sâ
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-258a]]
 
-Có phải thân kiến của bậc nhất lai đã được đoạn trừ, thì bậc nhất lai không thối thất khỏi quả nhất lai không? ^5-258a
+Có phải thân kiến của bậc nhất lai đã được đoạn trừ, thì bậc nhất lai không thối thất khỏi quả nhất lai không? Đúng vậy. ^5-258a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-258b]]
 
-Đúng vậy. Có phải thân kiến của bậc bất lai đã được đoạn trừ… sân độc ở dạng nhỏ nhiệm đã được đoạn trừ, thì bậc bất lai không thối thất khỏi quả bất lai không? Không nên nói như vậy. ^5-258b
+Có phải thân kiến của bậc bất lai đã được đoạn trừ… sân độc ở dạng nhỏ nhiệm đã được đoạn trừ, thì bậc bất lai không thối thất khỏi quả bất lai không? Không nên nói như vậy. ^5-258b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-258c]]
 
@@ -4661,11 +4677,11 @@ Chẳng phải bậc A-la-hán, để đoạn trừ ái, đã tu tập các ni�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-260k]]
 
-Có phải bậc A-la-hán thối thất khỏi trạng thái A-la-hán không? Đúng vậy. Chẳng phải bậc A-la-hán, để đoạn trừ sân… để đoạn trừ vô quý, đã tu tập đạo… đã tu tập các giác chi sao? ^5-260k
+Có phải bậc A-la-hán thối thất khỏi trạng thái A-la-hán không? Đúng vậy. Chẳng phải bậc A-la-hán, để đoạn trừ sân… để đoạn trừ vô quý, đã tu tập đạo… đã tu tập các giác chi sao? Đúng vậy. ^5-260k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-260l]]
 
-Đúng vậy. Nếu bậc A-la-hán, để đoạn trừ vô quý, đã tu tập các giác chi, thì này bạn, chắc chắn không nên nói – “bậc A-la-hán thối thất khỏi trạng thái A-la-hán”. ^5-260l
+Nếu bậc A-la-hán, để đoạn trừ vô quý, đã tu tập các giác chi, thì này bạn, chắc chắn không nên nói – “bậc A-la-hán thối thất khỏi trạng thái A-la-hán”. ^5-260l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-261a]]
 
@@ -4681,11 +4697,11 @@ khổ đã được vị ấy biến tri, tập đã được đoạn trừ, di�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-261d]]
 
-điều cần được biến tri đã được biến tri, điều cần đoạn trừ đã được đoạn trừ, điều cần được tu tập đã được tu tập, điều cần được tác chứng đã được tác chứng sao? ^5-261d
+điều cần được biến tri đã được biến tri, điều cần đoạn trừ đã được đoạn trừ, điều cần được tu tập đã được tu tập, điều cần được tác chứng đã được tác chứng sao? Đúng vậy. ^5-261d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-261e]]
 
-Đúng vậy. Nếu bậc A-la-hán đã lìa ái, đã lìa sân, đã lìa si… điều cần được tác chứng đã được tác chứng, thì này bạn, chắc chắn không nên nói – “bậc A-la-hán thối thất khỏi trạng thái A-la-hán”. ^5-261e
+Nếu bậc A-la-hán đã lìa ái, đã lìa sân, đã lìa si… điều cần được tác chứng đã được tác chứng, thì này bạn, chắc chắn không nên nói – “bậc A-la-hán thối thất khỏi trạng thái A-la-hán”. ^5-261e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-262a]]
 
@@ -4693,15 +4709,15 @@ Có phải bậc A-la-hán thối thất khỏi trạng thái A-la-hán không? 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-262b]]
 
-Có phải bậc A-la-hán thời giải thoát thối thất khỏi trạng thái A-la-hán không? Đúng vậy. Có phải bậc A-la-hán phi thời giải thoát thối thất khỏi trạng thái A-la-hán[^d4] không? ^5-262b
+Có phải bậc A-la-hán thời giải thoát thối thất khỏi trạng thái A-la-hán không? Đúng vậy. Có phải bậc A-la-hán phi thời giải thoát thối thất khỏi trạng thái A-la-hán[^d4] không? Không nên nói như vậy. ^5-262b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-262c]]
 
-Không nên nói như vậy.
-Có phải bậc A-la-hán phi thời giải thoát không thối thất khỏi trạng thái A-la-hán không? Đúng vậy. Có phải bậc A-la-hán thời giải thoát không thối thất khỏi trạng thái A-la-hán không? Không nên nói như vậy. ^5-262c
+Có phải bậc A-la-hán phi thời giải thoát không thối thất khỏi trạng thái A-la-hán không? Đúng vậy. Có phải bậc A-la-hán thời giải thoát không thối thất khỏi trạng thái A-la-hán không? ^5-262c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-262d]]
 
+Không nên nói như vậy.
 Có phải ái của bậc A-la-hán thời giải thoát đã được đoạn trừ mà bậc A-la-hán thời giải thoát vẫn thối thất khỏi trạng thái A-la-hán không? Đúng vậy. ^5-262d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-262e]]
@@ -4730,11 +4746,11 @@ Có phải bậc A-la-hán thời giải thoát, để đoạn trừ ái, đã t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-262k]]
 
-đã tu tập các lực… đã tu tập các giác chi mà bậc A-la-hán thời giải thoát vẫn thối thất khỏi trạng thái A-la-hán không? ^5-262k
+đã tu tập các lực… đã tu tập các giác chi mà bậc A-la-hán thời giải thoát vẫn thối thất khỏi trạng thái A-la-hán không? Đúng vậy. ^5-262k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-262l]]
 
-Đúng vậy. Có phải bậc A-la-hán phi thời giải thoát, để đoạn trừ ái, đã tu tập các niệm xứ… đã tu tập các giác chi mà bậc A-la-hán phi thời giải thoát vẫn thối thất khỏi trạng thái A-la-hán không? ^5-262l
+Có phải bậc A-la-hán phi thời giải thoát, để đoạn trừ ái, đã tu tập các niệm xứ… đã tu tập các giác chi mà bậc A-la-hán phi thời giải thoát vẫn thối thất khỏi trạng thái A-la-hán không? ^5-262l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-262m]]
 
@@ -4775,24 +4791,22 @@ khổ đã được vị ấy biến tri, tập đã được đoạn trừ, di�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-263a]]
 
-Có phải ái của bậc A-la-hán phi thời giải thoát đã được đoạn trừ, thì bậc A-la-hán phi thời giải thoát không thối thất khỏi trạng thái A-la-hán không? ^5-263a
+Có phải ái của bậc A-la-hán phi thời giải thoát đã được đoạn trừ, thì bậc A-la-hán phi thời giải thoát không thối thất khỏi trạng thái A-la-hán không? Đúng vậy. ^5-263a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-263b]]
 
-Đúng vậy. Có phải ái của bậc A-la-hán thời giải thoát đã được đoạn trừ, thì bậc A-la-hán thời giải thoát không thối thất khỏi trạng thái A-la-hán không? ^5-263b
+Có phải ái của bậc A-la-hán thời giải thoát đã được đoạn trừ, thì bậc A-la-hán thời giải thoát không thối thất khỏi trạng thái A-la-hán không? Không nên nói như vậy. ^5-263b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-263c]]
 
-Không nên nói như vậy.
-Có phải sân của bậc A-la-hán phi thời giải thoát đã được đoạn trừ… vô quý đã được đoạn trừ, thì bậc A-la-hán phi thời giải thoát không thối thất khỏi trạng thái A-la-hán không? ^5-263c
+Có phải sân của bậc A-la-hán phi thời giải thoát đã được đoạn trừ… vô quý đã được đoạn trừ, thì bậc A-la-hán phi thời giải thoát không thối thất khỏi trạng thái A-la-hán không? Đúng vậy. ^5-263c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-263d]]
 
-Đúng vậy. Có phải vô quý của bậc A-la-hán thời giải thoát đã được đoạn trừ, thì bậc A-la-hán thời giải thoát không thối thất khỏi trạng thái A-la-hán không? ^5-263d
+Có phải vô quý của bậc A-la-hán thời giải thoát đã được đoạn trừ, thì bậc A-la-hán thời giải thoát không thối thất khỏi trạng thái A-la-hán không? Không nên nói như vậy. ^5-263d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-263e]]
 
-Không nên nói như vậy.
 Có phải bậc A-la-hán phi thời giải thoát, để đoạn trừ ái, đã tu tập đạo… đã tu tập các giác chi, thì bậc A-la-hán phi thời giải thoát không thối thất khỏi trạng thái A-la-hán không? ^5-263e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-263f]]
@@ -4806,11 +4820,11 @@ Có phải bậc A-la-hán phi thời giải thoát, để đoạn trừ sân…
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-263h]]
 
-để đoạn trừ vô quý, đã tu tập đạo… đã tu tập các giác chi, thì bậc A-la-hán phi thời giải thoát không thối thất khỏi trạng thái A-la-hán không? ^5-263h
+để đoạn trừ vô quý, đã tu tập đạo… đã tu tập các giác chi, thì bậc A-la-hán phi thời giải thoát không thối thất khỏi trạng thái A-la-hán không? Đúng vậy. ^5-263h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-263i]]
 
-Đúng vậy. Có phải bậc A-la-hán thời giải thoát, để đoạn trừ vô quý, đã tu tập đạo… đã tu tập các giác chi, thì bậc A-la-hán thời giải thoát không thối thất khỏi trạng thái A-la-hán không? ^5-263i
+Có phải bậc A-la-hán thời giải thoát, để đoạn trừ vô quý, đã tu tập đạo… đã tu tập các giác chi, thì bậc A-la-hán thời giải thoát không thối thất khỏi trạng thái A-la-hán không? ^5-263i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-263j]]
 
@@ -4836,20 +4850,20 @@ Có phải trưởng lão Đại Mục-kiền-liên… trưởng lão Đại Ca-
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-264c]]
 
 Không nên nói như vậy.
-Có phải trưởng lão Xá-lợi-phất đã không thối thất khỏi trạng thái A-la-hán không? ^5-264c
+Có phải trưởng lão Xá-lợi-phất đã không thối thất khỏi trạng thái A-la-hán không? Đúng vậy. Nếu trưởng lão Xá-lợi-phất đã không thối thất khỏi trạng thái A-la-hán, ^5-264c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-264d]]
 
-Đúng vậy. Nếu trưởng lão Xá-lợi-phất đã không thối thất khỏi trạng thái A-la-hán, thì này bạn, chắc chắn không nên nói – “bậc A-la-hán thối thất khỏi trạng thái A-la-hán”.
+thì này bạn, chắc chắn không nên nói – “bậc A-la-hán thối thất khỏi trạng thái A-la-hán”.
 Có phải trưởng lão Đại Mục-kiền-liên… ^5-264d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-264e]]
 
-trưởng lão Đại Ca-diếp… trưởng lão Đại Ca-chiên-diên… trưởng lão Đại Câu-hi-la… trưởng lão Đại Bàn-đặc đã không thối thất khỏi trạng thái A-la-hán không? ^5-264e
+trưởng lão Đại Ca-diếp… trưởng lão Đại Ca-chiên-diên… trưởng lão Đại Câu-hi-la… trưởng lão Đại Bàn-đặc đã không thối thất khỏi trạng thái A-la-hán không? Đúng vậy. ^5-264e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-264f]]
 
-Đúng vậy. Nếu trưởng lão Đại Bàn-đặc đã không thối thất khỏi trạng thái A-la-hán, thì này bạn, chắc chắn không nên nói – “bậc A-la-hán thối thất khỏi trạng thái A-la-hán”.
+Nếu trưởng lão Đại Bàn-đặc đã không thối thất khỏi trạng thái A-la-hán, thì này bạn, chắc chắn không nên nói – “bậc A-la-hán thối thất khỏi trạng thái A-la-hán”.
 Sự đối chiếu với các bậc thánh. ^5-264f
 
 #### Thối thất xét theo chứng cứ từ kinh ^5-2-3-0
@@ -4867,11 +4881,10 @@ Có bài kinh như vậy thật không? Đúng vậy. ^5-265b
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-265c]]
 
 Vậy thì không nên nói – “bậc A-la-hán thối thất khỏi trạng thái A-la-hán”.
-Có phải bậc A-la-hán thối thất khỏi trạng thái A-la-hán không? Đúng vậy. Có phải đối với điều đã được cắt, có điều cần cắt không? ^5-265c
+Có phải bậc A-la-hán thối thất khỏi trạng thái A-la-hán không? Đúng vậy. Có phải đối với điều đã được cắt, có điều cần cắt không? Không nên nói như vậy. ^5-265c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-265d]]
 
-Không nên nói như vậy.
 Có phải đối với điều đã được cắt, có điều cần cắt không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao –
 “Người đã lìa ái, không nắm giữ, không có việc gì phải làm; ^5-265d
 
@@ -4883,11 +4896,11 @@ Có bài kinh như vậy thật không? Đúng vậy. Vậy thì không nên nó
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-266a]]
 
 Có phải bậc A-la-hán thối thất khỏi trạng thái A-la-hán không? Đúng vậy. Có phải đối với điều đã làm, có sự bồi đắp thêm không? Không nên nói như vậy.
-Có phải đối với điều đã làm, có sự bồi đắp thêm không? ^5-266a
+Có phải đối với điều đã làm, có sự bồi đắp thêm không? Đúng vậy. ^5-266a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-266b]]
 
-Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao –
+Chẳng phải Đức Thế Tôn đã nói thế này sao –
 “Đối với vị tỳ-khưu ấy, đã được giải thoát đúng đắn, có tâm an tịnh;
 Đối với điều đã làm, không có sự bồi đắp thêm, không có việc cần làm. ^5-266b
 
@@ -4979,11 +4992,11 @@ Có phải bậc A-la-hán thối thất khỏi trạng thái A-la-hán không? 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-268h]]
 
-Đúng vậy. Ở bậc A-la-hán khi thối thất khỏi trạng thái A-la-hán, điều gì tăng trưởng? ^5-268h
+Đúng vậy. Ở bậc A-la-hán khi thối thất khỏi trạng thái A-la-hán, điều gì tăng trưởng? Ái tăng trưởng. ^5-268h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-268i]]
 
-Ái tăng trưởng. Có phải thân kiến tăng trưởng, hoài nghi tăng trưởng, giới cấm thủ tăng trưởng không? Không nên nói như vậy. ^5-268i
+Có phải thân kiến tăng trưởng, hoài nghi tăng trưởng, giới cấm thủ tăng trưởng không? Không nên nói như vậy. ^5-268i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-268j]]
 
@@ -5017,11 +5030,11 @@ Nếu bậc A-la-hán không đoạn trừ cũng không bám víu, đứng vữn
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-268q]]
 
-Chẳng phải bậc A-la-hán không phân tán cũng không gom tụ, đứng vững sau khi đã phân tán sao? Đúng vậy. Nếu bậc A-la-hán không phân tán cũng không gom tụ, đứng vững sau khi đã phân tán, thì này bạn, ^5-268q
+Chẳng phải bậc A-la-hán không phân tán cũng không gom tụ, đứng vững sau khi đã phân tán sao? Đúng vậy. Nếu bậc A-la-hán không phân tán cũng không gom tụ, đứng vững sau khi đã phân tán, ^5-268q
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-268r]]
 
-chắc chắn không nên nói – “bậc A-la-hán thối thất khỏi trạng thái A-la-hán”.
+thì này bạn, chắc chắn không nên nói – “bậc A-la-hán thối thất khỏi trạng thái A-la-hán”.
 Chẳng phải bậc A-la-hán không dập tắt cũng không nhen nhóm, đứng vững sau khi đã dập tắt sao? Đúng vậy. ^5-268r
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-268s]]
@@ -5083,10 +5096,11 @@ có chư thiên không phải là kẻ sát mẫu, không phải là kẻ sát p
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-269m]]
 
-có chư thiên không sát sinh, không trộm cắp, không tà dâm, không vọng ngữ, không lưỡng thiệt, không ác khẩu, không ỷ ngữ, không có tham ác, có tâm không ác ý, có chánh kiến sao? Đúng vậy. ^5-269m
+có chư thiên không sát sinh, không trộm cắp, không tà dâm, không vọng ngữ, không lưỡng thiệt, không ác khẩu, không ỷ ngữ, không có tham ác, có tâm không ác ý, có chánh kiến sao? ^5-269m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-269n]]
 
+Đúng vậy.
 Nếu có chư thiên không đần độn, không câm điếc, có hiểu biết, không giao tiếp bằng cử chỉ tay, đủ khả năng hiểu ý nghĩa của lời nói hay và lời nói dở… ^5-269n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-269o]]
@@ -5112,11 +5126,11 @@ Có phải nơi nào có sự xuất gia, thì chính ở đó có việc sống
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-270e]]
 
-Không nên nói như vậy… có phải nơi nào có sự xuất gia, thì chính ở đó có việc sống phạm hạnh, nơi nào không có sự xuất gia, thì ở đó không có việc sống phạm hạnh không? Đúng vậy. ^5-270e
+Không nên nói như vậy… có phải nơi nào có sự xuất gia, thì chính ở đó có việc sống phạm hạnh, nơi nào không có sự xuất gia, thì ở đó không có việc sống phạm hạnh không? ^5-270e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-270f]]
 
-Có phải ai xuất gia, thì chính người ấy có việc sống phạm hạnh, ai không xuất gia, thì người ấy không có việc sống phạm hạnh không? ^5-270f
+Đúng vậy. Có phải ai xuất gia, thì chính người ấy có việc sống phạm hạnh, ai không xuất gia, thì người ấy không có việc sống phạm hạnh không? ^5-270f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-270g]]
 
@@ -5170,11 +5184,11 @@ có phải nơi nào có sự mang bình bát, thì chính ở đó có việc s
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-270s]]
 
 Không nên nói như vậy…
-Có phải nếu giữa chư thiên các bậc Chánh Đẳng Chánh Giác không xuất hiện, thì giữa chư thiên không có việc sống phạm hạnh không? ^5-270s
+Có phải nếu giữa chư thiên các bậc Chánh Đẳng Chánh Giác không xuất hiện, thì giữa chư thiên không có việc sống phạm hạnh không? Đúng vậy. ^5-270s
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-270t]]
 
-Đúng vậy. Có phải nơi nào các bậc Chánh Đẳng Chánh Giác xuất hiện, thì chính ở đó có việc sống phạm hạnh, nơi nào các bậc Chánh Đẳng Chánh Giác không xuất hiện, thì ở đó không có việc sống phạm hạnh không? ^5-270t
+Có phải nơi nào các bậc Chánh Đẳng Chánh Giác xuất hiện, thì chính ở đó có việc sống phạm hạnh, nơi nào các bậc Chánh Đẳng Chánh Giác không xuất hiện, thì ở đó không có việc sống phạm hạnh không? ^5-270t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-270u]]
 
@@ -5243,11 +5257,10 @@ Có phải giữa nhân loại có việc sống phạm hạnh không? Đúng v�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-271e]]
 
-nơi không có sự lui tới của tỳ-khưu, tỳ-khưu-ni, ưu-bà-tắc, ưu-bà-di không? ^5-271e
+nơi không có sự lui tới của tỳ-khưu, tỳ-khưu-ni, ưu-bà-tắc, ưu-bà-di không? Không nên nói như vậy. ^5-271e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-271f]]
 
-Không nên nói như vậy.
 Có phải giữa chư thiên có việc sống phạm hạnh không? Có nơi có, có nơi không có. Có phải giữa chư thiên Vô Tưởng, có nơi có, ^5-271f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-271g]]
@@ -5281,11 +5294,10 @@ giữa những người man di không thông hiểu, nơi không có sự lui t�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-271n]]
 
-ưu-bà-di, ở các xứ trung tâm, có nơi có, có nơi không có việc sống phạm hạnh không? ^5-271n
+ưu-bà-di, ở các xứ trung tâm, có nơi có, có nơi không có việc sống phạm hạnh không? Không nên nói như vậy. ^5-271n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-271o]]
 
-Không nên nói như vậy.
 Có phải giữa nhân loại, có nơi có, có nơi không có việc sống phạm hạnh không? Đúng vậy. Ở đâu có, ở đâu không có? ^5-271o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-271p]]
@@ -5325,19 +5337,19 @@ Ba phương diện nào? Can đảm, có niệm, ở đây có việc sống ph�
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-271x]]
 
 Vậy thì giữa chư thiên không có việc sống phạm hạnh.
-Có phải Đức Thế Tôn đã nói ở Xá-vệ – “ở đây có việc sống phạm hạnh” không? Đúng vậy. ^5-271x
+Có phải Đức Thế Tôn đã nói ở Xá-vệ – “ở đây có việc sống phạm hạnh” không? ^5-271x
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-271y]]
 
-Có phải chính ở Xá-vệ có việc sống phạm hạnh, ở nơi khác không có việc sống phạm hạnh không? Không nên nói như vậy. ^5-271y
+Đúng vậy. Có phải chính ở Xá-vệ có việc sống phạm hạnh, ở nơi khác không có việc sống phạm hạnh không? Không nên nói như vậy. ^5-271y
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-272a]]
 
-Đối với bậc bất lai, năm kiết sử thuộc phần thấp đã được đoạn trừ, năm kiết sử thuộc phần cao chưa được đoạn trừ, khi chết ở đây và tái sinh ở đó, thì ở đâu quả sinh khởi? ^5-272a
+Đối với bậc bất lai, năm kiết sử thuộc phần thấp đã được đoạn trừ, năm kiết sử thuộc phần cao chưa được đoạn trừ, ^5-272a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-272b]]
 
-Chính ở đó. Nếu đối với bậc bất lai, năm kiết sử thuộc phần thấp đã được đoạn trừ, năm kiết sử thuộc phần cao chưa được đoạn trừ, ^5-272b
+khi chết ở đây và tái sinh ở đó, thì ở đâu quả sinh khởi? Chính ở đó. Nếu đối với bậc bất lai, năm kiết sử thuộc phần thấp đã được đoạn trừ, năm kiết sử thuộc phần cao chưa được đoạn trừ, ^5-272b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-272c]]
 
@@ -5358,11 +5370,11 @@ khi chết ở đây và tái sinh ở đó, thì ở đâu gánh nặng đượ
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-272g]]
 
-Nếu đối với bậc bất lai, năm kiết sử thuộc phần thấp đã được đoạn trừ, năm kiết sử thuộc phần cao chưa được đoạn trừ, khi chết ở đây và tái sinh ở đó, ở đó có sự thấu triệt điều không thể bị lay chuyển; ^5-272g
+Nếu đối với bậc bất lai, năm kiết sử thuộc phần thấp đã được đoạn trừ, năm kiết sử thuộc phần cao chưa được đoạn trừ, khi chết ở đây và tái sinh ở đó, ^5-272g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-272h]]
 
-thì này bạn, chắc chắn không nên nói – “giữa chư thiên không có việc sống phạm hạnh”. ^5-272h
+ở đó có sự thấu triệt điều không thể bị lay chuyển; thì này bạn, chắc chắn không nên nói – “giữa chư thiên không có việc sống phạm hạnh”. ^5-272h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-272i]]
 
@@ -5409,11 +5421,11 @@ Có phải bậc bất lai, nhờ đạo đã tu tập ở đó, tác chứng qu
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-273g]]
 
-Có phải bậc nhất lai, người viên tịch ở đây, nhờ đạo đã tu tập ở đây, tác chứng quả ở đây không? Đúng vậy. ^5-273g
+Có phải bậc nhất lai, người viên tịch ở đây, nhờ đạo đã tu tập ở đây, tác chứng quả ở đây không? ^5-273g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-273h]]
 
-Có phải bậc bất lai, nhờ đạo đã tu tập ở đó, tác chứng quả ở đó không? Không nên nói như vậy… ^5-273h
+Đúng vậy. Có phải bậc bất lai, nhờ đạo đã tu tập ở đó, tác chứng quả ở đó không? Không nên nói như vậy… ^5-273h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-273i]]
 
@@ -5452,11 +5464,10 @@ người đang tiến hành để tác chứng trạng thái A-la-hán, không t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-273q]]
 
-Có phải đối với người đạt đến đích sau khi rời bỏ cõi này, không trước không sau, đạo được tu tập và phiền não được đoạn trừ không? ^5-273q
+Có phải đối với người đạt đến đích sau khi rời bỏ cõi này, không trước không sau, đạo được tu tập và phiền não được đoạn trừ không? Không nên nói như vậy. ^5-273q
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-273r]]
 
-Không nên nói như vậy.
 Có phải bậc bất lai, đã làm xong việc cần làm, đã hoàn tất sự tu tập, tái sinh ở đó không? Đúng vậy. Có phải bậc A-la-hán tái sinh không? Không nên nói như vậy. ^5-273r
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-273s]]
@@ -5470,10 +5481,11 @@ Có phải bậc A-la-hán đi từ hữu đến hữu, đi từ thú hướng �
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-273u]]
 
-Có phải bậc bất lai, đã làm xong việc cần làm, đã hoàn tất sự tu tập, chưa gỡ bỏ gánh nặng, tái sinh ở đó không? Đúng vậy. Có phải tu tập lại đạo để gỡ bỏ gánh nặng không? Không nên nói như vậy. ^5-273u
+Có phải bậc bất lai, đã làm xong việc cần làm, đã hoàn tất sự tu tập, chưa gỡ bỏ gánh nặng, tái sinh ở đó không? Đúng vậy. Có phải tu tập lại đạo để gỡ bỏ gánh nặng không? ^5-273u
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-273v]]
 
+Không nên nói như vậy.
 Có phải bậc bất lai, đã làm xong việc cần làm, đã hoàn tất sự tu tập, chưa biến tri khổ, chưa đoạn trừ phiền não, chưa tác chứng diệt, ^5-273v
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-273w]]
@@ -5856,11 +5868,11 @@ và người ấy đè nén một cách hoàn toàn, đè nén không còn sót 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-279m]]
 
-Có phải phàm phu đoạn trừ dục ái và sân độc, và người ấy không đoạn trừ một cách hoàn toàn, không đoạn trừ không còn sót lại… không đoạn trừ trong khi tác chứng quả bất lai không? Đúng vậy. ^5-279m
+Có phải phàm phu đoạn trừ dục ái và sân độc, và người ấy không đoạn trừ một cách hoàn toàn, không đoạn trừ không còn sót lại… không đoạn trừ trong khi tác chứng quả bất lai không? ^5-279m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-279n]]
 
-Có phải người đang tiến hành để tác chứng quả bất lai đoạn trừ dục ái và sân độc, và người ấy không đoạn trừ một cách hoàn toàn… ^5-279n
+Đúng vậy. Có phải người đang tiến hành để tác chứng quả bất lai đoạn trừ dục ái và sân độc, và người ấy không đoạn trừ một cách hoàn toàn… ^5-279n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-279o]]
 
@@ -5932,11 +5944,11 @@ Có phải phàm phu đã lìa ái đối với các dục lạc, ngay cùng lú
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-280b]]
 
 Không nên nói như vậy…
-Có phải phàm phu đã lìa ái đối với các dục lạc, ngay cùng lúc với sự thấu hiểu Giáo Pháp, đứng vững nơi quả bất lai không? ^5-280b
+Có phải phàm phu đã lìa ái đối với các dục lạc, ngay cùng lúc với sự thấu hiểu Giáo Pháp, đứng vững nơi quả bất lai không? Đúng vậy. ^5-280b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-280c]]
 
-Đúng vậy. Có phải không trước không sau, tu tập ba đạo không? Không nên nói như vậy…
+Có phải không trước không sau, tu tập ba đạo không? Không nên nói như vậy…
 Có phải không trước không sau, tu tập ba đạo không? Đúng vậy. ^5-280c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-280d]]
@@ -5970,11 +5982,11 @@ Bằng đạo bất lai. Có phải đoạn trừ thân kiến, hoài nghi, gi�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-281a]]
 
-Có phải đoạn trừ thân kiến, hoài nghi, giới cấm thủ bằng đạo bất lai không? ^5-281a
+Có phải đoạn trừ thân kiến, hoài nghi, giới cấm thủ bằng đạo bất lai không? Đúng vậy. ^5-281a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-281b]]
 
-Đúng vậy. Chẳng phải Đức Thế Tôn đã nói rằng quả dự lưu là do đoạn trừ ba kiết sử sao? Đúng vậy. ^5-281b
+Chẳng phải Đức Thế Tôn đã nói rằng quả dự lưu là do đoạn trừ ba kiết sử sao? Đúng vậy. ^5-281b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-281c]]
 
@@ -5987,11 +5999,11 @@ hoài nghi, giới cấm thủ bằng đạo bất lai”. Có phải đoạn tr
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-281e]]
 
 Không nên nói như vậy…
-Có phải đoạn trừ dục ái ở dạng thô, sân độc ở dạng thô bằng đạo bất lai không? Đúng vậy. ^5-281e
+Có phải đoạn trừ dục ái ở dạng thô, sân độc ở dạng thô bằng đạo bất lai không? ^5-281e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-281f]]
 
-Chẳng phải Đức Thế Tôn đã nói rằng quả nhất lai là do dục ái và sân độc suy yếu sao? Đúng vậy. ^5-281f
+Đúng vậy. Chẳng phải Đức Thế Tôn đã nói rằng quả nhất lai là do dục ái và sân độc suy yếu sao? Đúng vậy. ^5-281f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-281g]]
 
@@ -6038,11 +6050,11 @@ khổ, ưu và não[^f122]; Ta nói rằng vị ấy không thoát khỏi khổ.
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-281p]]
 
-Vì không hiểu ra, không thấu triệt giới thánh, định thánh, tuệ thánh, vì không hiểu ra, không thấu triệt giải thoát thánh. Này các tỳ-khưu, ^5-281p
+Vì không hiểu ra, không thấu triệt giới thánh, định thánh, tuệ thánh, vì không hiểu ra, không thấu triệt giải thoát thánh. ^5-281p
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-281q]]
 
-nay giới thánh ấy đã được hiểu ra, đã được thấu triệt, định thánh đã được hiểu ra, đã được thấu triệt, tuệ thánh đã được hiểu ra, đã được thấu triệt, ^5-281q
+Này các tỳ-khưu, nay giới thánh ấy đã được hiểu ra, đã được thấu triệt, định thánh đã được hiểu ra, đã được thấu triệt, tuệ thánh đã được hiểu ra, đã được thấu triệt, ^5-281q
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-281r]]
 
@@ -6099,11 +6111,11 @@ Nếu quá khứ đã chấm dứt, đã mất đi, đã biến đổi, đã bi�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-283c]]
 
-Có phải vị lai tồn tại không? Đúng vậy. Chẳng phải vị lai chưa sinh ra, chưa trở thành, chưa sinh thành, chưa phát sinh, chưa phát sinh rõ rệt, chưa hiện ra sao? ^5-283c
+Có phải vị lai tồn tại không? Đúng vậy. Chẳng phải vị lai chưa sinh ra, chưa trở thành, chưa sinh thành, chưa phát sinh, chưa phát sinh rõ rệt, chưa hiện ra sao? Đúng vậy. ^5-283c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-283d]]
 
-Đúng vậy. Nếu vị lai chưa sinh ra, chưa trở thành, chưa sinh thành, chưa phát sinh, chưa phát sinh rõ rệt, chưa hiện ra, thì này bạn, chắc chắn không nên nói – “vị lai tồn tại”. ^5-283d
+Nếu vị lai chưa sinh ra, chưa trở thành, chưa sinh thành, chưa phát sinh, chưa phát sinh rõ rệt, chưa hiện ra, thì này bạn, chắc chắn không nên nói – “vị lai tồn tại”. ^5-283d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-283e]]
 
@@ -6156,20 +6168,19 @@ Có phải sắc vị lai tồn tại không? Đúng vậy. Chẳng phải sắc
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-284e]]
 
-Có phải sắc hiện tại tồn tại, sắc hiện tại chưa chấm dứt, chưa mất đi, chưa biến đổi, chưa biến mất, chưa biến mất hoàn toàn không? ^5-284e
+Có phải sắc hiện tại tồn tại, sắc hiện tại chưa chấm dứt, chưa mất đi, chưa biến đổi, chưa biến mất, chưa biến mất hoàn toàn không? Đúng vậy. ^5-284e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-284f]]
 
-Đúng vậy. Có phải sắc quá khứ tồn tại, sắc quá khứ chưa chấm dứt, chưa mất đi, chưa biến đổi, chưa biến mất, chưa biến mất hoàn toàn không? ^5-284f
+Có phải sắc quá khứ tồn tại, sắc quá khứ chưa chấm dứt, chưa mất đi, chưa biến đổi, chưa biến mất, chưa biến mất hoàn toàn không? Không nên nói như vậy. ^5-284f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-284g]]
 
-Không nên nói như vậy.
-Có phải sắc hiện tại tồn tại, sắc hiện tại đã sinh ra, đã trở thành, đã sinh thành, đã phát sinh, đã phát sinh rõ rệt, đã hiện ra không? ^5-284g
+Có phải sắc hiện tại tồn tại, sắc hiện tại đã sinh ra, đã trở thành, đã sinh thành, đã phát sinh, đã phát sinh rõ rệt, đã hiện ra không? Đúng vậy. ^5-284g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-284h]]
 
-Đúng vậy. Có phải sắc vị lai tồn tại, sắc vị lai đã sinh ra, đã trở thành, đã sinh thành, đã phát sinh, đã phát sinh rõ rệt, đã hiện ra không? Không nên nói như vậy. ^5-284h
+Có phải sắc vị lai tồn tại, sắc vị lai đã sinh ra, đã trở thành, đã sinh thành, đã phát sinh, đã phát sinh rõ rệt, đã hiện ra không? Không nên nói như vậy. ^5-284h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-284i]]
 
@@ -6202,11 +6213,11 @@ Nếu thức quá khứ đã chấm dứt… đã biến mất hoàn toàn, thì
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-284p]]
 
-Có phải thức vị lai tồn tại không? Đúng vậy. Chẳng phải thức vị lai chưa sinh ra, chưa trở thành, chưa sinh thành, chưa phát sinh, chưa phát sinh rõ rệt, chưa hiện ra sao? Đúng vậy. ^5-284p
+Có phải thức vị lai tồn tại không? Đúng vậy. Chẳng phải thức vị lai chưa sinh ra, chưa trở thành, chưa sinh thành, chưa phát sinh, chưa phát sinh rõ rệt, chưa hiện ra sao? ^5-284p
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-284q]]
 
-Nếu thức vị lai chưa sinh ra… chưa hiện ra, thì này bạn, chắc chắn không nên nói – “thức vị lai tồn tại”. ^5-284q
+Đúng vậy. Nếu thức vị lai chưa sinh ra… chưa hiện ra, thì này bạn, chắc chắn không nên nói – “thức vị lai tồn tại”. ^5-284q
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-284r]]
 
@@ -6231,20 +6242,19 @@ Có phải thức quá khứ tồn tại, thức quá khứ đã chấm dứt…
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-284w]]
 
-Không nên nói như vậy. Có phải thức vị lai tồn tại, thức vị lai chưa sinh ra… chưa hiện ra không? ^5-284w
+Không nên nói như vậy. Có phải thức vị lai tồn tại, thức vị lai chưa sinh ra… chưa hiện ra không? Đúng vậy. ^5-284w
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-284x]]
 
-Đúng vậy.
 Có phải thức hiện tại tồn tại, thức hiện tại chưa sinh ra… chưa hiện ra không? Không nên nói như vậy. ^5-284x
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-285a]]
 
-Có phải “gọi là hiện tại hay gọi là sắc”, “gọi là sắc hay gọi là hiện tại”, khi xem sắc hiện tại như một không thể tách rời, thì đều là một, cùng một nghĩa, như nhau, ngang nhau, cùng một loại không? ^5-285a
+Có phải “gọi là hiện tại hay gọi là sắc”, “gọi là sắc hay gọi là hiện tại”, khi xem sắc hiện tại như một không thể tách rời, thì đều là một, cùng một nghĩa, ^5-285a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-285b]]
 
-Đúng vậy. Có phải sắc hiện tại, khi đang chấm dứt, dứt bỏ trạng thái hiện tại không? ^5-285b
+như nhau, ngang nhau, cùng một loại không? Đúng vậy. Có phải sắc hiện tại, khi đang chấm dứt, dứt bỏ trạng thái hiện tại không? ^5-285b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-285c]]
 
@@ -6257,11 +6267,10 @@ Có phải “gọi là hiện tại hay gọi là sắc”, ^5-285c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-285e]]
 
-Có phải sắc hiện tại, khi đang chấm dứt, không dứt bỏ trạng thái sắc không? Đúng vậy. Có phải không dứt bỏ trạng thái hiện tại không? ^5-285e
+Có phải sắc hiện tại, khi đang chấm dứt, không dứt bỏ trạng thái sắc không? Đúng vậy. Có phải không dứt bỏ trạng thái hiện tại không? Không nên nói như vậy… ^5-285e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-285f]]
 
-Không nên nói như vậy…
 Có phải “gọi là màu trắng hay gọi là vải”, “gọi là vải hay gọi là màu trắng”, khi xem vải màu trắng như một không thể tách rời, thì đều là một, cùng một nghĩa, như nhau, ngang nhau, cùng một loại không? ^5-285f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-285g]]
@@ -6290,19 +6299,19 @@ Nếu sắc vô thường, không bền vững, không trường tồn, có bả
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-286d]]
 
-Có phải Niết-bàn không dứt bỏ trạng thái Niết-bàn, Niết-bàn thường còn, bền vững, trường tồn, có bản chất không biến đổi không? Đúng vậy. ^5-286d
+Có phải Niết-bàn không dứt bỏ trạng thái Niết-bàn, Niết-bàn thường còn, bền vững, trường tồn, có bản chất không biến đổi không? ^5-286d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-286e]]
 
-Có phải sắc không dứt bỏ trạng thái sắc, sắc thường còn, bền vững, trường tồn, có bản chất không biến đổi không? ^5-286e
+Đúng vậy. Có phải sắc không dứt bỏ trạng thái sắc, sắc thường còn, bền vững, trường tồn, có bản chất không biến đổi không? ^5-286e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-286f]]
 
-Không nên nói như vậy… có phải sắc không dứt bỏ trạng thái sắc, sắc vô thường, không bền vững, không trường tồn, có bản chất biến đổi không? ^5-286f
+Không nên nói như vậy… có phải sắc không dứt bỏ trạng thái sắc, sắc vô thường, không bền vững, không trường tồn, có bản chất biến đổi không? Đúng vậy. ^5-286f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-286g]]
 
-Đúng vậy. Có phải Niết-bàn không dứt bỏ trạng thái Niết-bàn, Niết-bàn vô thường, không bền vững, không trường tồn, có bản chất biến đổi không? Không nên nói như vậy… ^5-286g
+Có phải Niết-bàn không dứt bỏ trạng thái Niết-bàn, Niết-bàn vô thường, không bền vững, không trường tồn, có bản chất biến đổi không? Không nên nói như vậy… ^5-286g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-286h]]
 
@@ -6320,11 +6329,11 @@ Có phải vị lai tồn tại, vị lai dứt bỏ trạng thái vị lai[^d9]
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-286k]]
 
 Không nên nói như vậy…
-Có phải hiện tại tồn tại, hiện tại dứt bỏ trạng thái hiện tại[^d11][^f126] không? ^5-286k
+Có phải hiện tại tồn tại, hiện tại dứt bỏ trạng thái hiện tại[^d11][^f126] không? Đúng vậy. ^5-286k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-286l]]
 
-Đúng vậy. Có phải quá khứ tồn tại, quá khứ dứt bỏ trạng thái quá khứ[^d12][^f127] không? Không nên nói như vậy.
+Có phải quá khứ tồn tại, quá khứ dứt bỏ trạng thái quá khứ[^d12][^f127] không? Không nên nói như vậy.
 Có phải quá khứ tồn tại, quá khứ không dứt bỏ trạng thái quá khứ không? Đúng vậy. ^5-286l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-286m]]
@@ -6337,19 +6346,19 @@ Có phải quá khứ thường còn, bền vững, trường tồn, có bản c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-286o]]
 
-Có phải Niết-bàn tồn tại, Niết-bàn không dứt bỏ trạng thái Niết-bàn, Niết-bàn thường còn, bền vững, trường tồn, có bản chất không biến đổi không? ^5-286o
+Có phải Niết-bàn tồn tại, Niết-bàn không dứt bỏ trạng thái Niết-bàn, Niết-bàn thường còn, bền vững, trường tồn, có bản chất không biến đổi không? Đúng vậy. ^5-286o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-286p]]
 
-Đúng vậy. Có phải quá khứ tồn tại, quá khứ không dứt bỏ trạng thái quá khứ, quá khứ thường còn, bền vững, trường tồn, có bản chất không biến đổi không? Không nên nói như vậy… ^5-286p
+Có phải quá khứ tồn tại, quá khứ không dứt bỏ trạng thái quá khứ, quá khứ thường còn, bền vững, trường tồn, có bản chất không biến đổi không? Không nên nói như vậy… ^5-286p
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-286q]]
 
-Có phải quá khứ tồn tại, quá khứ không dứt bỏ trạng thái quá khứ, quá khứ vô thường, không bền vững, không trường tồn, có bản chất biến đổi không? ^5-286q
+Có phải quá khứ tồn tại, quá khứ không dứt bỏ trạng thái quá khứ, quá khứ vô thường, không bền vững, không trường tồn, có bản chất biến đổi không? Đúng vậy. ^5-286q
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-286r]]
 
-Đúng vậy. Có phải Niết-bàn tồn tại, Niết-bàn không dứt bỏ trạng thái Niết-bàn, Niết-bàn vô thường, không bền vững, không trường tồn, có bản chất biến đổi không? Không nên nói như vậy… ^5-286r
+Có phải Niết-bàn tồn tại, Niết-bàn không dứt bỏ trạng thái Niết-bàn, Niết-bàn vô thường, không bền vững, không trường tồn, có bản chất biến đổi không? Không nên nói như vậy… ^5-286r
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-287a]]
 
@@ -6361,25 +6370,23 @@ Không nên nói như vậy… có phải sắc quá khứ tồn tại, sắc qu
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-287c]]
 
-Có phải sắc hiện tại tồn tại, sắc hiện tại không dứt bỏ trạng thái hiện tại không? ^5-287c
+Có phải sắc hiện tại tồn tại, sắc hiện tại không dứt bỏ trạng thái hiện tại không? Không nên nói như vậy… ^5-287c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-287d]]
 
-Không nên nói như vậy…
 Có phải sắc vị lai tồn tại, sắc vị lai dứt bỏ trạng thái vị lai[^d13][^f128] không? Đúng vậy. Có phải sắc quá khứ tồn tại, sắc quá khứ dứt bỏ trạng thái quá khứ[^d14][^f129] không? ^5-287d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-287e]]
 
 Không nên nói như vậy…
-Có phải sắc hiện tại tồn tại, sắc hiện tại dứt bỏ trạng thái hiện tại[^d15][^f130] không? Đúng vậy. ^5-287e
+Có phải sắc hiện tại tồn tại, sắc hiện tại dứt bỏ trạng thái hiện tại[^d15][^f130] không? ^5-287e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-287f]]
 
-Có phải sắc quá khứ tồn tại, sắc quá khứ dứt bỏ trạng thái quá khứ[^d16][^f131] không? ^5-287f
+Đúng vậy. Có phải sắc quá khứ tồn tại, sắc quá khứ dứt bỏ trạng thái quá khứ[^d16][^f131] không? Không nên nói như vậy… ^5-287f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-287g]]
 
-Không nên nói như vậy…
 Có phải sắc quá khứ tồn tại, sắc quá khứ không dứt bỏ trạng thái quá khứ không? Đúng vậy. Có phải sắc quá khứ thường còn, bền vững, trường tồn, có bản chất không biến đổi không? ^5-287g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-287h]]
@@ -6396,20 +6403,18 @@ Có phải Niết-bàn tồn tại, Niết-bàn không dứt bỏ trạng thái 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-287k]]
 
-Có phải sắc quá khứ tồn tại, sắc quá khứ không dứt bỏ trạng thái quá khứ, sắc quá khứ thường còn, bền vững, trường tồn, có bản chất không biến đổi không? ^5-287k
+Có phải sắc quá khứ tồn tại, sắc quá khứ không dứt bỏ trạng thái quá khứ, sắc quá khứ thường còn, bền vững, trường tồn, có bản chất không biến đổi không? Không nên nói như vậy… ^5-287k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-287l]]
 
-Không nên nói như vậy…
-Có phải sắc quá khứ tồn tại, sắc quá khứ không dứt bỏ trạng thái quá khứ, sắc quá khứ vô thường, không bền vững, không trường tồn, có bản chất biến đổi không? ^5-287l
+Có phải sắc quá khứ tồn tại, sắc quá khứ không dứt bỏ trạng thái quá khứ, sắc quá khứ vô thường, không bền vững, không trường tồn, có bản chất biến đổi không? Đúng vậy. ^5-287l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-287m]]
 
-Đúng vậy. Có phải Niết-bàn tồn tại, Niết-bàn không dứt bỏ trạng thái Niết-bàn, Niết-bàn vô thường, không bền vững, không trường tồn, có bản chất biến đổi không? ^5-287m
+Có phải Niết-bàn tồn tại, Niết-bàn không dứt bỏ trạng thái Niết-bàn, Niết-bàn vô thường, không bền vững, không trường tồn, có bản chất biến đổi không? Không nên nói như vậy… ^5-287m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-287n]]
 
-Không nên nói như vậy…
 Có phải thọ quá khứ tồn tại… tưởng quá khứ tồn tại… các hành quá khứ tồn tại… thức quá khứ tồn tại, thức quá khứ không dứt bỏ trạng thái quá khứ không? ^5-287n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-287o]]
@@ -6459,16 +6464,15 @@ Có phải Niết-bàn tồn tại, Niết-bàn không dứt bỏ trạng thái 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-287z]]
 
-thức quá khứ không dứt bỏ trạng thái quá khứ, thức quá khứ thường còn, bền vững, trường tồn, có bản chất không biến đổi không? ^5-287z
+thức quá khứ không dứt bỏ trạng thái quá khứ, thức quá khứ thường còn, bền vững, trường tồn, có bản chất không biến đổi không? Không nên nói như vậy… ^5-287z
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-287aa]]
 
-Không nên nói như vậy…
-Có phải thức quá khứ tồn tại, thức quá khứ không dứt bỏ trạng thái quá khứ, thức quá khứ vô thường, không bền vững, không trường tồn, có bản chất biến đổi không? ^5-287aa
+Có phải thức quá khứ tồn tại, thức quá khứ không dứt bỏ trạng thái quá khứ, thức quá khứ vô thường, không bền vững, không trường tồn, có bản chất biến đổi không? Đúng vậy. ^5-287aa
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-287ab]]
 
-Đúng vậy. Có phải Niết-bàn tồn tại, Niết-bàn không dứt bỏ trạng thái Niết-bàn, Niết-bàn vô thường, không bền vững, không trường tồn, có bản chất biến đổi không? Không nên nói như vậy… ^5-287ab
+Có phải Niết-bàn tồn tại, Niết-bàn không dứt bỏ trạng thái Niết-bàn, Niết-bàn vô thường, không bền vững, không trường tồn, có bản chất biến đổi không? Không nên nói như vậy… ^5-287ab
 
 #### Sự làm sáng tỏ từ ngữ ^5-5-3-0
 
@@ -6486,11 +6490,11 @@ Có phải là vị lai rồi trở thành hiện tại không? Đúng vậy. C�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-288d]]
 
-có phải chính cái vị lai ấy là cái hiện tại ấy không? Đúng vậy. Có phải đã có rồi lại có, đã có rồi lại có không? Không nên nói như vậy… có phải đã có rồi lại có, đã có rồi lại có không? ^5-288d
+có phải chính cái vị lai ấy là cái hiện tại ấy không? Đúng vậy. Có phải đã có rồi lại có, đã có rồi lại có không? Không nên nói như vậy… có phải đã có rồi lại có, đã có rồi lại có không? Đúng vậy. ^5-288d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-288e]]
 
-Đúng vậy. Có phải chưa có thì không có, chưa có thì không có không? Không nên nói như vậy…
+Có phải chưa có thì không có, chưa có thì không có không? Không nên nói như vậy…
 Có phải là hiện tại rồi trở thành quá khứ không? Đúng vậy. Có phải chính cái hiện tại ấy là cái quá khứ ấy không? ^5-288e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-288f]]
@@ -6500,11 +6504,11 @@ Không nên nói như vậy… có phải chính cái hiện tại ấy là cái
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-288g]]
 
 Đúng vậy. Có phải chưa có thì không có, chưa có thì không có không? Không nên nói như vậy…
-Có phải là vị lai rồi trở thành hiện tại, là hiện tại rồi trở thành quá khứ không? Đúng vậy. ^5-288g
+Có phải là vị lai rồi trở thành hiện tại, là hiện tại rồi trở thành quá khứ không? ^5-288g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-288h]]
 
-Có phải chính cái vị lai ấy là cái hiện tại ấy, là cái quá khứ ấy không? Không nên nói như vậy… có phải chính cái vị lai ấy là cái hiện tại ấy, là cái quá khứ ấy không? Đúng vậy. ^5-288h
+Đúng vậy. Có phải chính cái vị lai ấy là cái hiện tại ấy, là cái quá khứ ấy không? Không nên nói như vậy… có phải chính cái vị lai ấy là cái hiện tại ấy, là cái quá khứ ấy không? Đúng vậy. ^5-288h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-288i]]
 
@@ -6518,11 +6522,11 @@ Có phải nhãn quá khứ tồn tại, các sắc tồn tại, nhãn thức t�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-289b]]
 
-Không nên nói như vậy… có phải nhĩ quá khứ tồn tại, các thanh tồn tại, nhĩ thức tồn tại, không gian tồn tại, tác ý tồn tại không? ^5-289b
+Không nên nói như vậy… có phải nhĩ quá khứ tồn tại, các thanh tồn tại, nhĩ thức tồn tại, không gian tồn tại, tác ý tồn tại không? Đúng vậy. ^5-289b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-289c]]
 
-Đúng vậy. Có phải bằng nhĩ quá khứ mà nghe thanh quá khứ không? Không nên nói như vậy… có phải tỷ quá khứ tồn tại, các hương tồn tại, tỷ thức tồn tại, ^5-289c
+Có phải bằng nhĩ quá khứ mà nghe thanh quá khứ không? Không nên nói như vậy… có phải tỷ quá khứ tồn tại, các hương tồn tại, tỷ thức tồn tại, ^5-289c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-289d]]
 
@@ -6555,10 +6559,11 @@ Có phải bằng nhãn vị lai mà thấy sắc vị lai không? Không nên n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-289k]]
 
-ý tồn tại, các pháp tồn tại, ý thức tồn tại, vật tồn tại, tác ý tồn tại không? Đúng vậy. Có phải bằng ý vị lai mà nhận biết pháp vị lai không? Không nên nói như vậy… ^5-289k
+ý tồn tại, các pháp tồn tại, ý thức tồn tại, vật tồn tại, tác ý tồn tại không? Đúng vậy. Có phải bằng ý vị lai mà nhận biết pháp vị lai không? ^5-289k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-289l]]
 
+Không nên nói như vậy…
 Có phải nhãn hiện tại tồn tại, các sắc tồn tại, nhãn thức tồn tại, ánh sáng tồn tại, tác ý tồn tại, ^5-289l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-289m]]
@@ -6621,11 +6626,10 @@ thiệt tồn tại… thân tồn tại… ý tồn tại, các pháp tồn t�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-289aa]]
 
-nhưng bằng ý hiện tại mà không nhận biết pháp hiện tại không? ^5-289aa
+nhưng bằng ý hiện tại mà không nhận biết pháp hiện tại không? Không nên nói như vậy… ^5-289aa
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-289ab]]
 
-Không nên nói như vậy…
 Có phải nhãn vị lai tồn tại, các sắc tồn tại, nhãn thức tồn tại, ánh sáng tồn tại, tác ý tồn tại, nhưng bằng nhãn vị lai mà không thấy sắc vị lai không? ^5-289ab
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-289ac]]
@@ -6652,11 +6656,11 @@ nhưng bằng ý hiện tại mà không nhận biết pháp hiện tại không
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-290a]]
 
-Có phải trí quá khứ tồn tại không? Đúng vậy. Có phải bằng trí ấy mà làm việc của trí không? Không nên nói như vậy… có phải bằng trí ấy mà làm việc của trí không? ^5-290a
+Có phải trí quá khứ tồn tại không? Đúng vậy. Có phải bằng trí ấy mà làm việc của trí không? Không nên nói như vậy… có phải bằng trí ấy mà làm việc của trí không? Đúng vậy. ^5-290a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-290b]]
 
-Đúng vậy. Có phải bằng trí ấy mà biến tri khổ, đoạn trừ tập, tác chứng diệt, tu tập đạo không? Không nên nói như vậy… ^5-290b
+Có phải bằng trí ấy mà biến tri khổ, đoạn trừ tập, tác chứng diệt, tu tập đạo không? Không nên nói như vậy… ^5-290b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-290c]]
 
@@ -6669,11 +6673,11 @@ Có phải trí vị lai tồn tại không? Đúng vậy. Có phải bằng tr�
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-290e]]
 
 Không nên nói như vậy…
-Có phải trí hiện tại tồn tại, bằng trí ấy mà làm việc của trí không? ^5-290e
+Có phải trí hiện tại tồn tại, bằng trí ấy mà làm việc của trí không? Đúng vậy. ^5-290e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-290f]]
 
-Đúng vậy. Có phải trí quá khứ tồn tại, bằng trí ấy mà làm việc của trí không? Không nên nói như vậy… có phải trí hiện tại tồn tại, ^5-290f
+Có phải trí quá khứ tồn tại, bằng trí ấy mà làm việc của trí không? Không nên nói như vậy… có phải trí hiện tại tồn tại, ^5-290f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-290g]]
 
@@ -6719,29 +6723,29 @@ Có phải trí hiện tại tồn tại, nhưng bằng trí ấy mà không bi�
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-290q]]
 
 Không nên nói như vậy…
-Có phải trí vị lai tồn tại, nhưng bằng trí ấy mà không làm việc của trí không? ^5-290q
+Có phải trí vị lai tồn tại, nhưng bằng trí ấy mà không làm việc của trí không? Đúng vậy. ^5-290q
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-290r]]
 
-Đúng vậy. Có phải trí hiện tại tồn tại, nhưng bằng trí ấy mà không làm việc của trí không? Không nên nói như vậy… Có phải trí vị lai tồn tại, ^5-290r
+Có phải trí hiện tại tồn tại, nhưng bằng trí ấy mà không làm việc của trí không? Không nên nói như vậy… Có phải trí vị lai tồn tại, ^5-290r
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-290s]]
 
-nhưng bằng trí ấy mà không biến tri khổ, đoạn trừ tập, tác chứng diệt, tu tập đạo không? Đúng vậy. ^5-290s
+nhưng bằng trí ấy mà không biến tri khổ, đoạn trừ tập, tác chứng diệt, tu tập đạo không? Đúng vậy. Có phải trí hiện tại tồn tại, ^5-290s
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-290t]]
 
-Có phải trí hiện tại tồn tại, nhưng bằng trí ấy mà không biến tri khổ, đoạn trừ tập, tác chứng diệt, tu tập đạo không? Không nên nói như vậy… ^5-290t
+nhưng bằng trí ấy mà không biến tri khổ, đoạn trừ tập, tác chứng diệt, tu tập đạo không? Không nên nói như vậy… ^5-290t
 
 #### Bàn về bậc A-la-hán và các mục khác ^5-5-6-0
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-291a]]
 
-Có phải ái quá khứ của bậc A-la-hán tồn tại không? Đúng vậy. Có phải bậc A-la-hán có ái do ái ấy không? Không nên nói như vậy… có phải sân quá khứ của bậc A-la-hán tồn tại không? ^5-291a
+Có phải ái quá khứ của bậc A-la-hán tồn tại không? Đúng vậy. Có phải bậc A-la-hán có ái do ái ấy không? Không nên nói như vậy… có phải sân quá khứ của bậc A-la-hán tồn tại không? Đúng vậy. ^5-291a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-291b]]
 
-Đúng vậy. Có phải bậc A-la-hán có sân do sân ấy không? Không nên nói như vậy… có phải si quá khứ của bậc A-la-hán tồn tại không? Đúng vậy. Có phải bậc A-la-hán có si do si ấy không? ^5-291b
+Có phải bậc A-la-hán có sân do sân ấy không? Không nên nói như vậy… có phải si quá khứ của bậc A-la-hán tồn tại không? Đúng vậy. Có phải bậc A-la-hán có si do si ấy không? ^5-291b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-291c]]
 
@@ -6757,11 +6761,11 @@ Không nên nói như vậy… có phải mạn quá khứ của bậc A-la-hán
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-291f]]
 
-Đúng vậy. Có phải bậc A-la-hán có hôn trầm do hôn trầm ấy không? Không nên nói như vậy… có phải trạo cử quá khứ của bậc A-la-hán tồn tại không? ^5-291f
+Đúng vậy. Có phải bậc A-la-hán có hôn trầm do hôn trầm ấy không? Không nên nói như vậy… có phải trạo cử quá khứ của bậc A-la-hán tồn tại không? Đúng vậy. ^5-291f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-291g]]
 
-Đúng vậy. Có phải bậc A-la-hán có trạo cử do trạo cử ấy không? Không nên nói như vậy… có phải vô tàm quá khứ của bậc A-la-hán tồn tại không? Đúng vậy. Có phải bậc A-la-hán có vô tàm do vô tàm ấy không? ^5-291g
+Có phải bậc A-la-hán có trạo cử do trạo cử ấy không? Không nên nói như vậy… có phải vô tàm quá khứ của bậc A-la-hán tồn tại không? Đúng vậy. Có phải bậc A-la-hán có vô tàm do vô tàm ấy không? ^5-291g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-291h]]
 
@@ -6782,11 +6786,11 @@ Có phải thân kiến quá khứ của bậc nhất lai tồn tại không? Đ
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-291l]]
 
-Có phải bậc nhất lai có kiến do kiến ấy không? Không nên nói như vậy… có phải hoài nghi quá khứ của bậc nhất lai tồn tại… ^5-291l
+Có phải bậc nhất lai có kiến do kiến ấy không? Không nên nói như vậy… có phải hoài nghi quá khứ của bậc nhất lai tồn tại… giới cấm thủ quá khứ tồn tại… ^5-291l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-291m]]
 
-giới cấm thủ quá khứ tồn tại… dục ái ở dạng thô quá khứ tồn tại… sân độc ở dạng thô quá khứ tồn tại không? Đúng vậy. Có phải bậc nhất lai có tâm sân độc do sân độc ấy không? ^5-291m
+dục ái ở dạng thô quá khứ tồn tại… sân độc ở dạng thô quá khứ tồn tại không? Đúng vậy. Có phải bậc nhất lai có tâm sân độc do sân độc ấy không? ^5-291m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-291n]]
 
@@ -6819,15 +6823,15 @@ Có phải thân kiến quá khứ của phàm phu tồn tại, phàm phu có ki
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-292e]]
 
-Có phải thân kiến quá khứ của bậc bất lai tồn tại, bậc bất lai có kiến do kiến ấy không? ^5-292e
+Có phải thân kiến quá khứ của bậc bất lai tồn tại, bậc bất lai có kiến do kiến ấy không? Không nên nói như vậy… ^5-292e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-292f]]
 
-Không nên nói như vậy… có phải hoài nghi quá khứ của phàm phu tồn tại… sân độc ở dạng nhỏ nhiệm quá khứ tồn tại, phàm phu có tâm sân độc do sân độc ấy không? Đúng vậy. ^5-292f
+có phải hoài nghi quá khứ của phàm phu tồn tại… sân độc ở dạng nhỏ nhiệm quá khứ tồn tại, phàm phu có tâm sân độc do sân độc ấy không? ^5-292f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-292g]]
 
-Có phải sân độc ở dạng nhỏ nhiệm quá khứ của bậc bất lai tồn tại, bậc bất lai có tâm sân độc do sân độc ấy không? ^5-292g
+Đúng vậy. Có phải sân độc ở dạng nhỏ nhiệm quá khứ của bậc bất lai tồn tại, bậc bất lai có tâm sân độc do sân độc ấy không? ^5-292g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-292h]]
 
@@ -6857,15 +6861,14 @@ Có phải thân kiến quá khứ của phàm phu tồn tại, phàm phu có ki
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-292n]]
 
-Không nên nói như vậy… có phải hoài nghi quá khứ của phàm phu tồn tại… si dẫn đến khổ cảnh quá khứ tồn tại, phàm phu có si do si ấy không? Đúng vậy. ^5-292n
+Không nên nói như vậy… có phải hoài nghi quá khứ của phàm phu tồn tại… si dẫn đến khổ cảnh quá khứ tồn tại, phàm phu có si do si ấy không? ^5-292n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-292o]]
 
-Có phải si dẫn đến khổ cảnh quá khứ của bậc dự lưu tồn tại, bậc dự lưu có si do si ấy không? ^5-292o
+Đúng vậy. Có phải si dẫn đến khổ cảnh quá khứ của bậc dự lưu tồn tại, bậc dự lưu có si do si ấy không? Không nên nói như vậy… ^5-292o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-292p]]
 
-Không nên nói như vậy…
 Có phải ái quá khứ của bậc A-la-hán tồn tại, nhưng bậc A-la-hán không có ái do ái ấy không? Đúng vậy. Có phải ái quá khứ của phàm phu tồn tại, nhưng phàm phu không có ái do ái ấy không? ^5-292p
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-292q]]
@@ -6883,15 +6886,15 @@ Có phải thân kiến quá khứ của bậc bất lai tồn tại, nhưng b�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-292t]]
 
-Có phải thân kiến quá khứ của phàm phu tồn tại, nhưng phàm phu không có kiến do kiến ấy không? ^5-292t
+Có phải thân kiến quá khứ của phàm phu tồn tại, nhưng phàm phu không có kiến do kiến ấy không? Không nên nói như vậy… ^5-292t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-292u]]
 
-Không nên nói như vậy… có phải hoài nghi quá khứ của bậc bất lai tồn tại… sân độc ở dạng nhỏ nhiệm quá khứ tồn tại, nhưng bậc bất lai không có tâm sân độc do sân độc ấy không? Đúng vậy. ^5-292u
+có phải hoài nghi quá khứ của bậc bất lai tồn tại… sân độc ở dạng nhỏ nhiệm quá khứ tồn tại, nhưng bậc bất lai không có tâm sân độc do sân độc ấy không? ^5-292u
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-292v]]
 
-Có phải sân độc ở dạng nhỏ nhiệm quá khứ của phàm phu tồn tại, nhưng phàm phu không có tâm sân độc do sân độc ấy không? ^5-292v
+Đúng vậy. Có phải sân độc ở dạng nhỏ nhiệm quá khứ của phàm phu tồn tại, nhưng phàm phu không có tâm sân độc do sân độc ấy không? ^5-292v
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-292w]]
 
@@ -6931,11 +6934,11 @@ Không nên nói như vậy… có phải hoài nghi quá khứ của bậc dự
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-293a]]
 
-Có phải các bàn tay quá khứ tồn tại không? Đúng vậy. Có phải khi các bàn tay quá khứ tồn tại, việc cầm lên và đặt xuống được nhận ra không? Không nên nói như vậy… có phải các bàn chân quá khứ tồn tại không? ^5-293a
+Có phải các bàn tay quá khứ tồn tại không? Đúng vậy. Có phải khi các bàn tay quá khứ tồn tại, việc cầm lên và đặt xuống được nhận ra không? Không nên nói như vậy… có phải các bàn chân quá khứ tồn tại không? Đúng vậy. ^5-293a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-293b]]
 
-Đúng vậy. Có phải khi các bàn chân quá khứ tồn tại, việc đi tới và đi lui được nhận ra không? Không nên nói như vậy… có phải các khớp quá khứ tồn tại không? Đúng vậy. ^5-293b
+Có phải khi các bàn chân quá khứ tồn tại, việc đi tới và đi lui được nhận ra không? Không nên nói như vậy… có phải các khớp quá khứ tồn tại không? Đúng vậy. ^5-293b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-293c]]
 
@@ -6961,11 +6964,11 @@ trói bằng sự giam giữ bằng xích sắt, trói bằng sự giam giữ tr
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-293h]]
 
 trói bằng sự giam giữ trong vùng đất, trói bằng các dây trói có cổ là thứ năm không? Không nên nói như vậy…
-Có phải nước quá khứ tồn tại không? ^5-293h
+Có phải nước quá khứ tồn tại không? Đúng vậy. ^5-293h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-293i]]
 
-Đúng vậy. Có phải bằng nước ấy mà làm việc của nước không? Không nên nói như vậy… có phải lửa quá khứ tồn tại không? Đúng vậy. Có phải bằng lửa ấy mà làm việc của lửa không? ^5-293i
+Có phải bằng nước ấy mà làm việc của nước không? Không nên nói như vậy… có phải lửa quá khứ tồn tại không? Đúng vậy. Có phải bằng lửa ấy mà làm việc của lửa không? ^5-293i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-293j]]
 
@@ -6975,11 +6978,11 @@ Không nên nói như vậy… có phải gió quá khứ tồn tại không? Đ
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-294a]]
 
-Có phải sắc uẩn quá khứ tồn tại, sắc uẩn vị lai tồn tại, sắc uẩn hiện tại tồn tại không? ^5-294a
+Có phải sắc uẩn quá khứ tồn tại, sắc uẩn vị lai tồn tại, sắc uẩn hiện tại tồn tại không? Đúng vậy. ^5-294a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-294b]]
 
-Đúng vậy. Có phải có ba sắc uẩn không? Không nên nói như vậy… có phải năm uẩn quá khứ tồn tại, năm uẩn vị lai tồn tại, ^5-294b
+Có phải có ba sắc uẩn không? Không nên nói như vậy… có phải năm uẩn quá khứ tồn tại, năm uẩn vị lai tồn tại, ^5-294b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-294c]]
 
@@ -7012,11 +7015,11 @@ Có phải nhãn quyền quá khứ tồn tại, nhãn quyền vị lai tồn t�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-294j]]
 
-Không nên nói như vậy… có phải hai mươi hai quyền quá khứ tồn tại, hai mươi hai quyền vị lai tồn tại, hai mươi hai quyền hiện tại tồn tại không? Đúng vậy. ^5-294j
+Không nên nói như vậy… có phải hai mươi hai quyền quá khứ tồn tại, hai mươi hai quyền vị lai tồn tại, hai mươi hai quyền hiện tại tồn tại không? ^5-294j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-294k]]
 
-Có phải có sáu mươi sáu quyền không? Không nên nói như vậy…
+Đúng vậy. Có phải có sáu mươi sáu quyền không? Không nên nói như vậy…
 Có phải chuyển luân thánh vương[^f135] quá khứ tồn tại, chuyển luân thánh vương vị lai tồn tại, ^5-294k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-294l]]
@@ -7070,11 +7073,11 @@ Nếu vị lai tồn tại, cái tồn tại đôi khi là vị lai, đôi khi k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-295i]]
 
-Còn nếu không phải rằng vị lai không phải là vị lai, cái không phải là vị lai là vị lai, thì này bạn, chắc chắn không nên nói – “vị lai tồn tại, cái tồn tại đôi khi là vị lai, ^5-295i
+Còn nếu không phải rằng vị lai không phải là vị lai, cái không phải là vị lai là vị lai, thì này bạn, chắc chắn không nên nói – “vị lai tồn tại, cái tồn tại đôi khi là vị lai, đôi khi không phải là vị lai”. ^5-295i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-295j]]
 
-đôi khi không phải là vị lai”. Điều bạn nói ở đây là sai – “nên nói – ‘vị lai tồn tại, cái tồn tại đôi khi là vị lai, đôi khi không phải là vị lai, do đó vị lai không phải là vị lai, ^5-295j
+Điều bạn nói ở đây là sai – “nên nói – ‘vị lai tồn tại, cái tồn tại đôi khi là vị lai, đôi khi không phải là vị lai, do đó vị lai không phải là vị lai, ^5-295j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-295k]]
 
@@ -7096,11 +7099,11 @@ Còn nếu không phải rằng hiện tại không phải là hiện tại, ^5-
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-295o]]
 
-cái không phải là hiện tại là hiện tại, thì này bạn, chắc chắn không nên nói – “hiện tại tồn tại, cái tồn tại đôi khi là hiện tại, ^5-295o
+cái không phải là hiện tại là hiện tại, thì này bạn, chắc chắn không nên nói – “hiện tại tồn tại, cái tồn tại đôi khi là hiện tại, đôi khi không phải là hiện tại”. ^5-295o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-295p]]
 
-đôi khi không phải là hiện tại”. Điều bạn nói ở đây là sai – “nên nói – ‘hiện tại tồn tại, cái tồn tại đôi khi là hiện tại, đôi khi không phải là hiện tại, do đó hiện tại không phải là hiện tại, ^5-295p
+Điều bạn nói ở đây là sai – “nên nói – ‘hiện tại tồn tại, cái tồn tại đôi khi là hiện tại, đôi khi không phải là hiện tại, do đó hiện tại không phải là hiện tại, ^5-295p
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-295q]]
 
@@ -7132,32 +7135,32 @@ Còn nếu không phải rằng Niết-bàn không phải là Niết-bàn, cái 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-296a]]
 
-Có phải không nên nói – “quá khứ tồn tại, vị lai tồn tại” không? Đúng vậy. ^5-296a
+Có phải không nên nói – “quá khứ tồn tại, vị lai tồn tại” không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, bất cứ sắc nào, ^5-296a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-296b]]
 
-Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, bất cứ sắc nào, dù quá khứ, vị lai hay hiện tại, nội phần hay ngoại phần, ở dạng thô hay ở dạng vi tế, ty hạ hay tinh lương, ở xa hay ở gần – ^5-296b
+dù quá khứ, vị lai hay hiện tại, nội phần hay ngoại phần, ở dạng thô hay ở dạng vi tế, ty hạ hay tinh lương, ở xa hay ở gần – ^5-296b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-296c]]
 
-đó được gọi là sắc uẩn. Bất cứ thọ nào… bất cứ tưởng nào… bất cứ hành nào… bất cứ thức nào, dù quá khứ, vị lai hay hiện tại, nội phần hay ngoại phần, ở dạng thô hay ở dạng vi tế, ty hạ hay tinh lương, ở xa hay ở gần – đó được gọi là thức uẩn”[^f136]. ^5-296c
+đó được gọi là sắc uẩn. Bất cứ thọ nào… bất cứ tưởng nào… bất cứ hành nào… bất cứ thức nào, dù quá khứ, vị lai hay hiện tại, ^5-296c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-296d]]
 
-Có bài kinh như vậy thật không? Đúng vậy. ^5-296d
+nội phần hay ngoại phần, ở dạng thô hay ở dạng vi tế, ty hạ hay tinh lương, ở xa hay ở gần – đó được gọi là thức uẩn”[^f136]. ^5-296d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-296e]]
 
-Vậy thì quá khứ tồn tại, vị lai tồn tại.
-Có phải quá khứ tồn tại, vị lai tồn tại không? Đúng vậy. ^5-296e
+Có bài kinh như vậy thật không? Đúng vậy. Vậy thì quá khứ tồn tại, vị lai tồn tại.
+Có phải quá khứ tồn tại, vị lai tồn tại không? ^5-296e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-296f]]
 
-Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, đây là ba phạm vi của cách diễn đạt, phạm vi của tên gọi, phạm vi của chế định, không lẫn lộn, trước đây chưa từng lẫn lộn, nay không bị lẫn lộn, sẽ không bị lẫn lộn, không bị phản đối bởi các sa-môn, bà-la-môn có trí. ^5-296f
+Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, đây là ba phạm vi của cách diễn đạt, phạm vi của tên gọi, phạm vi của chế định, không lẫn lộn, ^5-296f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-296g]]
 
-Ba phạm vi nào? ^5-296g
+trước đây chưa từng lẫn lộn, nay không bị lẫn lộn, sẽ không bị lẫn lộn, không bị phản đối bởi các sa-môn, bà-la-môn có trí. Ba phạm vi nào? ^5-296g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-296h]]
 
@@ -7173,19 +7176,20 @@ thức nào quá khứ, đã chấm dứt, đã mất đi, đã biến đổi, t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-296k]]
 
-cách gọi của nó không phải là ‘tồn tại’, cách gọi của nó không phải là ‘sẽ tồn tại’. ^5-296k
+cách gọi của nó không phải là ‘tồn tại’, cách gọi của nó không phải là ‘sẽ tồn tại’.
+“Này các tỳ-khưu, sắc nào chưa sinh ra, chưa hiện ra, thì cách gọi của nó là ‘sẽ tồn tại’, ^5-296k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-296l]]
 
-“Này các tỳ-khưu, sắc nào chưa sinh ra, chưa hiện ra, thì cách gọi của nó là ‘sẽ tồn tại’, danh xưng chung của nó là ‘sẽ tồn tại’, chế định của nó là ‘sẽ tồn tại’; cách gọi của nó không phải là ‘tồn tại’, cách gọi của nó không phải là ‘đã tồn tại’. ^5-296l
+danh xưng chung của nó là ‘sẽ tồn tại’, chế định của nó là ‘sẽ tồn tại’; cách gọi của nó không phải là ‘tồn tại’, cách gọi của nó không phải là ‘đã tồn tại’. ^5-296l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-296m]]
 
-Thọ nào… tưởng nào… những hành nào… thức nào chưa sinh ra, chưa hiện ra, thì cách gọi của nó là ‘sẽ tồn tại’, danh xưng chung của nó là ‘sẽ tồn tại’, chế định của nó là ‘sẽ tồn tại’; cách gọi của nó không phải là ‘tồn tại’, ^5-296m
+Thọ nào… tưởng nào… những hành nào… thức nào chưa sinh ra, chưa hiện ra, thì cách gọi của nó là ‘sẽ tồn tại’, ^5-296m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-296n]]
 
-cách gọi của nó không phải là ‘đã tồn tại’. ^5-296n
+danh xưng chung của nó là ‘sẽ tồn tại’, chế định của nó là ‘sẽ tồn tại’; cách gọi của nó không phải là ‘tồn tại’, cách gọi của nó không phải là ‘đã tồn tại’. ^5-296n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-296o]]
 
@@ -7201,83 +7205,86 @@ thức nào đã sinh ra, đã hiện ra, thì cách gọi của nó là ‘tồ
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-296r]]
 
-cách gọi của nó không phải là ‘đã tồn tại’, cách gọi của nó không phải là ‘sẽ tồn tại’. Này các tỳ-khưu, đây là ba phạm vi của cách diễn đạt, phạm vi của tên gọi, phạm vi của chế định, không lẫn lộn, trước đây chưa từng lẫn lộn, nay không bị lẫn lộn, sẽ không bị lẫn lộn, không bị phản đối bởi các sa-môn, bà-la-môn có trí. ^5-296r
+cách gọi của nó không phải là ‘đã tồn tại’, cách gọi của nó không phải là ‘sẽ tồn tại’. Này các tỳ-khưu, đây là ba phạm vi của cách diễn đạt, phạm vi của tên gọi, ^5-296r
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-296s]]
 
-“Này các tỳ-khưu, ngay cả những người Vát-sa và Băn-nha ở Ục-ca-la trước kia, những người theo học thuyết không có nhân, những người theo học thuyết không có hành động, những người theo học thuyết hư vô, họ cũng đã nghĩ rằng ba phạm vi của cách diễn đạt, phạm vi của tên gọi, phạm vi của chế định này không nên chê trách, không nên phản đối. ^5-296s
+phạm vi của chế định, không lẫn lộn, trước đây chưa từng lẫn lộn, nay không bị lẫn lộn, sẽ không bị lẫn lộn, không bị phản đối bởi các sa-môn, bà-la-môn có trí. ^5-296s
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-296t]]
 
-Vì sao vậy? ^5-296t
+“Này các tỳ-khưu, ngay cả những người Vát-sa và Băn-nha ở Ục-ca-la trước kia, những người theo học thuyết không có nhân, những người theo học thuyết không có hành động, ^5-296t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-296u]]
 
-Vì sợ bị chê bai, bị công kích, bị chỉ trích”[^f137]. Có bài kinh như vậy thật không? Đúng vậy. Vậy thì không nên nói – “quá khứ tồn tại, vị lai tồn tại”. ^5-296u
+những người theo học thuyết hư vô, họ cũng đã nghĩ rằng ba phạm vi của cách diễn đạt, phạm vi của tên gọi, phạm vi của chế định này không nên chê trách, không nên phản đối. Vì sao vậy? ^5-296u
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-296v]]
 
-Có phải quá khứ tồn tại không? Đúng vậy. ^5-296v
+Vì sợ bị chê bai, bị công kích, bị chỉ trích”[^f137]. Có bài kinh như vậy thật không? Đúng vậy. Vậy thì không nên nói – “quá khứ tồn tại, vị lai tồn tại”. ^5-296v
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-296w]]
 
-Chẳng phải tôn giả Phả-cầu-na đã nói với Đức Thế Tôn điều này sao – “Bạch Thế Tôn, có tồn tại con mắt mà bằng con mắt ấy, khi mô tả các vị Phật quá khứ, đã viên tịch, đã cắt đứt sự suy diễn lan man, đã cắt đứt lối mòn, đã làm cạn kiệt vòng xoay, đã vượt qua mọi khổ, có thể mô tả được không? ^5-296w
+Có phải quá khứ tồn tại không? Đúng vậy. Chẳng phải tôn giả Phả-cầu-na đã nói với Đức Thế Tôn điều này sao – “Bạch Thế Tôn, có tồn tại con mắt mà bằng con mắt ấy, khi mô tả các vị Phật quá khứ, ^5-296w
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-296x]]
 
-Bạch Thế Tôn, có tồn tại cái thiệt… bạch Thế Tôn, có tồn tại cái ý mà bằng cái ý ấy, khi mô tả các vị Phật quá khứ, đã viên tịch, đã cắt đứt sự suy diễn lan man, đã cắt đứt lối mòn, đã làm cạn kiệt vòng xoay, đã vượt qua mọi khổ, có thể mô tả được không?” ^5-296x
+đã viên tịch, đã cắt đứt sự suy diễn lan man, đã cắt đứt lối mòn, đã làm cạn kiệt vòng xoay, đã vượt qua mọi khổ, có thể mô tả được không? ^5-296x
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-296y]]
 
-“Này Phả-cầu-na, không tồn tại con mắt mà bằng con mắt ấy, khi mô tả các vị Phật quá khứ, đã viên tịch, đã cắt đứt sự suy diễn lan man, đã cắt đứt lối mòn, đã làm cạn kiệt vòng xoay, đã vượt qua mọi khổ, có thể mô tả được. ^5-296y
+Bạch Thế Tôn, có tồn tại cái thiệt… bạch Thế Tôn, có tồn tại cái ý mà bằng cái ý ấy, khi mô tả các vị Phật quá khứ, đã viên tịch, đã cắt đứt sự suy diễn lan man, ^5-296y
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-296z]]
 
-Này Phả-cầu-na, không tồn tại cái thiệt… này Phả-cầu-na, không tồn tại cái ý mà bằng cái ý ấy, khi mô tả các vị Phật quá khứ, đã viên tịch, đã cắt đứt sự suy diễn lan man, đã cắt đứt lối mòn, đã làm cạn kiệt vòng xoay, đã vượt qua mọi khổ, có thể mô tả được”[^f138]. ^5-296z
+đã cắt đứt lối mòn, đã làm cạn kiệt vòng xoay, đã vượt qua mọi khổ, có thể mô tả được không?”
+“Này Phả-cầu-na, không tồn tại con mắt mà bằng con mắt ấy, khi mô tả các vị Phật quá khứ, ^5-296z
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-296aa]]
 
-Có bài kinh như vậy thật không? ^5-296aa
+đã viên tịch, đã cắt đứt sự suy diễn lan man, đã cắt đứt lối mòn, đã làm cạn kiệt vòng xoay, đã vượt qua mọi khổ, có thể mô tả được. ^5-296aa
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-296ab]]
 
-Đúng vậy. Vậy thì không nên nói – “quá khứ tồn tại”. ^5-296ab
+Này Phả-cầu-na, không tồn tại cái thiệt… này Phả-cầu-na, không tồn tại cái ý mà bằng cái ý ấy, khi mô tả các vị Phật quá khứ, đã viên tịch, ^5-296ab
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-296ac]]
 
-Có phải quá khứ tồn tại không? Đúng vậy. Chẳng phải tôn giả Nan-đa-ka đã nói điều này sao – “Trước đây tham đã tồn tại, điều ấy đã là bất thiện, nay nó không tồn tại, như vậy đó là thiện. ^5-296ac
+đã cắt đứt sự suy diễn lan man, đã cắt đứt lối mòn, đã làm cạn kiệt vòng xoay, đã vượt qua mọi khổ, có thể mô tả được”[^f138]. ^5-296ac
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-296ad]]
 
-Trước đây sân đã tồn tại… trước đây si đã tồn tại, điều ấy đã là bất thiện, nay nó không tồn tại, như vậy đó là thiện”[^f139]. ^5-296ad
+Có bài kinh như vậy thật không? Đúng vậy. Vậy thì không nên nói – “quá khứ tồn tại”.
+Có phải quá khứ tồn tại không? Đúng vậy. ^5-296ad
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-296ae]]
 
-Có bài kinh như vậy thật không? Đúng vậy. Vậy thì không nên nói – “quá khứ tồn tại”. ^5-296ae
+Chẳng phải tôn giả Nan-đa-ka đã nói điều này sao – “Trước đây tham đã tồn tại, điều ấy đã là bất thiện, nay nó không tồn tại, như vậy đó là thiện. ^5-296ae
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-296af]]
 
-Có phải không nên nói – “vị lai tồn tại” không? ^5-296af
+Trước đây sân đã tồn tại… trước đây si đã tồn tại, điều ấy đã là bất thiện, nay nó không tồn tại, như vậy đó là thiện”[^f139]. ^5-296af
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-296ag]]
 
-Đúng vậy. ^5-296ag
+Có bài kinh như vậy thật không? Đúng vậy. Vậy thì không nên nói – “quá khứ tồn tại”.
+Có phải không nên nói – “vị lai tồn tại” không? ^5-296ag
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-296ah]]
 
-Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, nếu đối với đoàn thực[^f140] mà ái tồn tại, sự thích thú tồn tại, ái tồn tại; ^5-296ah
+Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, nếu đối với đoàn thực[^f140] mà ái tồn tại, sự thích thú tồn tại, ái tồn tại; ^5-296ah
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-296ai]]
 
-ở đó thức được thiết lập và phát triển. Nơi nào thức được thiết lập và phát triển, ở đó sự hình thành của danh[^f141] sắc tồn tại. Nơi nào sự hình thành của danh sắc tồn tại, ở đó sự tăng trưởng của các hành tồn tại. ^5-296ai
+ở đó thức được thiết lập và phát triển. Nơi nào thức được thiết lập và phát triển, ở đó sự hình thành của danh[^f141] sắc tồn tại. ^5-296ai
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-296aj]]
 
-Nơi nào sự tăng trưởng của các hành tồn tại, ở đó sự phát sinh rõ rệt của hữu mới trong tương lai tồn tại. ^5-296aj
+Nơi nào sự hình thành của danh sắc tồn tại, ở đó sự tăng trưởng của các hành tồn tại. Nơi nào sự tăng trưởng của các hành tồn tại, ^5-296aj
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-296ak]]
 
-Nơi nào sự phát sinh rõ rệt của hữu mới trong tương lai tồn tại, ở đó sinh, lão tử[^f142] trong tương lai tồn tại. ^5-296ak
+ở đó sự phát sinh rõ rệt của hữu mới trong tương lai tồn tại. Nơi nào sự phát sinh rõ rệt của hữu mới trong tương lai tồn tại, ở đó sinh, lão tử[^f142] trong tương lai tồn tại. ^5-296ak
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-296al]]
 
@@ -7290,26 +7297,27 @@ Nơi nào sinh, lão tử trong tương lai tồn tại, này các tỳ-khưu, T
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-296an]]
 
 Ta nói rằng có bụi bặm, có tuyệt vọng”[^f144]. Có bài kinh như vậy thật không? Đúng vậy. Vậy thì vị lai tồn tại.
-Có phải vị lai tồn tại không? Đúng vậy. ^5-296an
+Có phải vị lai tồn tại không? ^5-296an
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-296ao]]
 
-Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, nếu đối với đoàn thực mà ái không tồn tại, sự thích thú không tồn tại, ái không tồn tại; ^5-296ao
+Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, nếu đối với đoàn thực mà ái không tồn tại, sự thích thú không tồn tại, ái không tồn tại; ^5-296ao
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-296ap]]
 
-ở đó thức không được thiết lập và không phát triển. Nơi nào thức không được thiết lập và không phát triển, ở đó sự hình thành của danh sắc không tồn tại. Nơi nào sự hình thành của danh sắc không tồn tại, ở đó sự tăng trưởng của các hành không tồn tại. ^5-296ap
+ở đó thức không được thiết lập và không phát triển. Nơi nào thức không được thiết lập và không phát triển, ở đó sự hình thành của danh sắc không tồn tại. ^5-296ap
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-296aq]]
 
-Nơi nào sự tăng trưởng của các hành không tồn tại, ở đó sự phát sinh rõ rệt của hữu mới trong tương lai không tồn tại. ^5-296aq
+Nơi nào sự hình thành của danh sắc không tồn tại, ở đó sự tăng trưởng của các hành không tồn tại. Nơi nào sự tăng trưởng của các hành không tồn tại, ^5-296aq
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-296ar]]
 
-Nơi nào sự phát sinh rõ rệt của hữu mới trong tương lai không tồn tại, ở đó sinh, lão tử trong tương lai không tồn tại. Nơi nào sinh, lão tử trong tương lai không tồn tại, này các tỳ-khưu, Ta nói rằng điều ấy không có sầu muộn, không có bụi bặm, không có tuyệt vọng. ^5-296ar
+ở đó sự phát sinh rõ rệt của hữu mới trong tương lai không tồn tại. Nơi nào sự phát sinh rõ rệt của hữu mới trong tương lai không tồn tại, ở đó sinh, lão tử trong tương lai không tồn tại. ^5-296ar
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-296as]]
 
+Nơi nào sinh, lão tử trong tương lai không tồn tại, này các tỳ-khưu, Ta nói rằng điều ấy không có sầu muộn, không có bụi bặm, không có tuyệt vọng.
 “Này các tỳ-khưu, nếu đối với xúc trong vai trò thực… ^5-296as
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-296at]]
@@ -7378,10 +7386,11 @@ Không nên nói như vậy… có phải hiện tại là giới, hiện tại 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-297m]]
 
-có phải hiện tại là các uẩn, giới, xứ, hiện tại tồn tại không? Đúng vậy. Có phải vị lai là các uẩn, giới, xứ, vị lai tồn tại không? Không nên nói như vậy… ^5-297m
+có phải hiện tại là các uẩn, giới, xứ, hiện tại tồn tại không? Đúng vậy. Có phải vị lai là các uẩn, giới, xứ, vị lai tồn tại không? ^5-297m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-297n]]
 
+Không nên nói như vậy…
 Có phải quá khứ là các uẩn, quá khứ không tồn tại không? Đúng vậy. Có phải hiện tại là các uẩn, hiện tại không tồn tại không? ^5-297n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-297o]]
@@ -7403,11 +7412,11 @@ Có phải vị lai là các uẩn, vị lai không tồn tại không? Đúng v
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-297s]]
 
-Không nên nói như vậy… có phải vị lai là xứ… vị lai là giới… vị lai là các uẩn, giới, xứ, vị lai không tồn tại không? ^5-297s
+Không nên nói như vậy… có phải vị lai là xứ… vị lai là giới… vị lai là các uẩn, giới, xứ, vị lai không tồn tại không? Đúng vậy. ^5-297s
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-297t]]
 
-Đúng vậy. Có phải hiện tại là các uẩn, giới, xứ, hiện tại không tồn tại không? Không nên nói như vậy…
+Có phải hiện tại là các uẩn, giới, xứ, hiện tại không tồn tại không? Không nên nói như vậy…
 Có phải sắc quá khứ là uẩn không? ^5-297t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-297u]]
@@ -7455,11 +7464,10 @@ sắc hiện tại là giới… sắc hiện tại là các uẩn, giới, xứ
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-297ae]]
 
-Đúng vậy. Có phải sắc vị lai là các uẩn, giới, xứ, sắc vị lai tồn tại không? ^5-297ae
+Đúng vậy. Có phải sắc vị lai là các uẩn, giới, xứ, sắc vị lai tồn tại không? Không nên nói như vậy… ^5-297ae
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-297af]]
 
-Không nên nói như vậy…
 Có phải sắc quá khứ là uẩn, sắc quá khứ không tồn tại không? Đúng vậy. Có phải sắc hiện tại là uẩn, sắc hiện tại không tồn tại không? ^5-297af
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-297ag]]
@@ -7472,11 +7480,11 @@ Không nên nói như vậy… có phải sắc quá khứ là xứ… sắc qu�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-297ai]]
 
-Có phải sắc vị lai là uẩn, sắc vị lai không tồn tại không? Đúng vậy. Có phải sắc hiện tại là uẩn, sắc hiện tại không tồn tại không? ^5-297ai
+Có phải sắc vị lai là uẩn, sắc vị lai không tồn tại không? Đúng vậy. Có phải sắc hiện tại là uẩn, sắc hiện tại không tồn tại không? Không nên nói như vậy… ^5-297ai
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-297aj]]
 
-Không nên nói như vậy… có phải sắc vị lai là xứ… sắc vị lai là giới… sắc vị lai là các uẩn, giới, xứ, sắc vị lai không tồn tại không? ^5-297aj
+có phải sắc vị lai là xứ… sắc vị lai là giới… sắc vị lai là các uẩn, giới, xứ, sắc vị lai không tồn tại không? ^5-297aj
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-297ak]]
 
@@ -7488,20 +7496,20 @@ Có phải thọ quá khứ… tưởng quá khứ… các hành quá khứ… t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-297am]]
 
-Không nên nói như vậy… có phải thức quá khứ là xứ… thức quá khứ là giới… thức quá khứ là các uẩn, giới, xứ không? ^5-297am
+Không nên nói như vậy… có phải thức quá khứ là xứ… thức quá khứ là giới… thức quá khứ là các uẩn, giới, xứ không? Đúng vậy. ^5-297am
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-297an]]
 
-Đúng vậy. Có phải thức quá khứ tồn tại không? Không nên nói như vậy…
+Có phải thức quá khứ tồn tại không? Không nên nói như vậy…
 Có phải thức vị lai là uẩn không? Đúng vậy. Có phải thức vị lai tồn tại không? ^5-297an
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-297ao]]
 
-Không nên nói như vậy… có phải thức vị lai là xứ… thức vị lai là giới… thức vị lai là các uẩn, giới, xứ không? ^5-297ao
+Không nên nói như vậy… có phải thức vị lai là xứ… thức vị lai là giới… thức vị lai là các uẩn, giới, xứ không? Đúng vậy. ^5-297ao
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-297ap]]
 
-Đúng vậy. Có phải thức vị lai tồn tại không? Không nên nói như vậy…
+Có phải thức vị lai tồn tại không? Không nên nói như vậy…
 Có phải thức hiện tại là uẩn, thức hiện tại tồn tại không? Đúng vậy. ^5-297ap
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-297aq]]
@@ -7546,19 +7554,19 @@ thức quá khứ không tồn tại không? Đúng vậy. Có phải thức hi�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-297ba]]
 
-Không nên nói như vậy… có phải thức vị lai là uẩn, thức vị lai không tồn tại không? ^5-297ba
+Không nên nói như vậy… có phải thức vị lai là uẩn, thức vị lai không tồn tại không? Đúng vậy. ^5-297ba
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-297bb]]
 
-Đúng vậy. Có phải thức hiện tại là uẩn, thức hiện tại không tồn tại không? Không nên nói như vậy… có phải thức vị lai là xứ… ^5-297bb
+Có phải thức hiện tại là uẩn, thức hiện tại không tồn tại không? Không nên nói như vậy… có phải thức vị lai là xứ… ^5-297bb
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-297bc]]
 
-thức vị lai là giới… thức vị lai là các uẩn, giới, xứ, thức vị lai không tồn tại không? ^5-297bc
+thức vị lai là giới… thức vị lai là các uẩn, giới, xứ, thức vị lai không tồn tại không? Đúng vậy. ^5-297bc
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-297bd]]
 
-Đúng vậy. Có phải thức hiện tại là các uẩn, giới, xứ, thức hiện tại không tồn tại không? Không nên nói như vậy… ^5-297bd
+Có phải thức hiện tại là các uẩn, giới, xứ, thức hiện tại không tồn tại không? Không nên nói như vậy… ^5-297bd
 
 #### Chứng cứ từ kinh ^5-6-2-0
 
@@ -7568,19 +7576,20 @@ Có phải không nên nói – “các uẩn, giới, xứ quá khứ và tươ
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-298b]]
 
-“Này các tỳ-khưu, đây là ba phạm vi của cách diễn đạt, phạm vi của tên gọi, phạm vi của chế định… bởi những người có trí…”. Có bài kinh như vậy thật không? ^5-298b
+“Này các tỳ-khưu, đây là ba phạm vi của cách diễn đạt, phạm vi của tên gọi, phạm vi của chế định… bởi những người có trí…”. Có bài kinh như vậy thật không? Đúng vậy. ^5-298b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-298c]]
 
-Đúng vậy. Vậy thì không nên nói – “các uẩn, giới, xứ quá khứ và tương lai, những điều ấy không tồn tại”. ^5-298c
+Vậy thì không nên nói – “các uẩn, giới, xứ quá khứ và tương lai, những điều ấy không tồn tại”.
+Có phải các uẩn, giới, xứ quá khứ và tương lai, những điều ấy không tồn tại không? ^5-298c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-298d]]
 
-Có phải các uẩn, giới, xứ quá khứ và tương lai, những điều ấy không tồn tại không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – ^5-298d
+Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, bất cứ sắc nào, dù quá khứ, vị lai hay hiện tại, ^5-298d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-298e]]
 
-“Này các tỳ-khưu, bất cứ sắc nào, dù quá khứ, vị lai hay hiện tại, nội phần hay ngoại phần, ở dạng thô hay ở dạng vi tế, ty hạ hay tinh lương, ở xa hay ở gần, đó được gọi là sắc uẩn. ^5-298e
+nội phần hay ngoại phần, ở dạng thô hay ở dạng vi tế, ty hạ hay tinh lương, ở xa hay ở gần, đó được gọi là sắc uẩn. ^5-298e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-298f]]
 
@@ -7732,24 +7741,24 @@ chúng tồn tại không? Đúng vậy. Có phải các pháp vị lai không c
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-300k]]
 
 Đúng vậy. Có phải các pháp vị lai có tính chất sinh khởi chưa sinh ra – chúng không tồn tại không? Không nên nói như vậy…
-Có phải không nên nói – “các pháp vị lai có tính chất sinh khởi – chúng tồn tại” không? ^5-300k
+Có phải không nên nói – “các pháp vị lai có tính chất sinh khởi – chúng tồn tại” không? Đúng vậy. ^5-300k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-300l]]
 
-Đúng vậy. Chẳng phải các pháp vị lai có tính chất sinh khởi sẽ sinh sao? Đúng vậy. Nếu các pháp vị lai có tính chất sinh khởi sẽ sinh, thì này bạn, chắc chắn nên nói – ^5-300l
+Chẳng phải các pháp vị lai có tính chất sinh khởi sẽ sinh sao? Đúng vậy. Nếu các pháp vị lai có tính chất sinh khởi sẽ sinh, thì này bạn, chắc chắn nên nói – ^5-300l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-300m]]
 
 “các pháp vị lai có tính chất sinh khởi – chúng tồn tại”.
-Có phải vì cho rằng các pháp vị lai có tính chất sinh khởi sẽ sinh, nên chúng tồn tại không? ^5-300m
+Có phải vì cho rằng các pháp vị lai có tính chất sinh khởi sẽ sinh, nên chúng tồn tại không? Đúng vậy. ^5-300m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-300n]]
 
-Đúng vậy. Có phải vì cho rằng chúng sẽ sinh, nên chúng hiện tại không? Không nên nói như vậy… có phải vì cho rằng chúng sẽ sinh, nên chúng hiện tại không? ^5-300n
+Có phải vì cho rằng chúng sẽ sinh, nên chúng hiện tại không? Không nên nói như vậy… có phải vì cho rằng chúng sẽ sinh, nên chúng hiện tại không? Đúng vậy. ^5-300n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-300o]]
 
-Đúng vậy. Có phải vì cho rằng các pháp hiện tại sẽ chấm dứt, nên chúng không tồn tại không? Không nên nói như vậy…
+Có phải vì cho rằng các pháp hiện tại sẽ chấm dứt, nên chúng không tồn tại không? Không nên nói như vậy…
 Phần bàn về việc một số tồn tại đã hoàn tất. ^5-300o
 
 ### Bàn về niệm xứ ^5-8-0
@@ -7798,15 +7807,15 @@ Không nên nói như vậy… có phải vô quý là niệm xứ không? Đún
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-301k]]
 
 niệm hướng về thân, sự nhớ lại sự lắng dịu không? Không nên nói như vậy…
-Có phải niệm là niệm xứ, và điều ấy là niệm không? ^5-301k
+Có phải niệm là niệm xứ, và điều ấy là niệm không? Đúng vậy. ^5-301k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-301l]]
 
-Đúng vậy. Có phải nhãn xứ là niệm xứ, và điều ấy là niệm không? Không nên nói như vậy… có phải niệm là niệm xứ, và điều ấy là niệm không? ^5-301l
+Có phải nhãn xứ là niệm xứ, và điều ấy là niệm không? Không nên nói như vậy… có phải niệm là niệm xứ, và điều ấy là niệm không? Đúng vậy. ^5-301l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-301m]]
 
-Đúng vậy. Có phải nhĩ xứ… thân xứ… sắc xứ… xúc xứ… ái… sân… si… vô quý là niệm xứ, và điều ấy là niệm không? ^5-301m
+Có phải nhĩ xứ… thân xứ… sắc xứ… xúc xứ… ái… sân… si… vô quý là niệm xứ, và điều ấy là niệm không? ^5-301m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-301n]]
 
@@ -7850,11 +7859,11 @@ Có phải vì lấy mọi pháp làm cảnh mà niệm đứng vững, nên t�
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-302g]]
 
 tư đứng vững… tâm đứng vững, nên tất cả các pháp là các sự thiết lập tâm không? Không nên nói như vậy…
-Có phải tất cả các pháp là các niệm xứ không? ^5-302g
+Có phải tất cả các pháp là các niệm xứ không? Đúng vậy. ^5-302g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-302h]]
 
-Đúng vậy. Có phải tất cả chúng sinh có niệm được thiết lập, hiệp với niệm, được kết hợp với niệm; niệm hiện diện nơi tất cả chúng sinh không? Không nên nói như vậy… ^5-302h
+Có phải tất cả chúng sinh có niệm được thiết lập, hiệp với niệm, được kết hợp với niệm; niệm hiện diện nơi tất cả chúng sinh không? Không nên nói như vậy… ^5-302h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-303a]]
 
@@ -7871,19 +7880,19 @@ Này các tỳ-khưu, những ai thọ hưởng niệm hướng về thân, nh�
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-303d]]
 
 Không nên nói như vậy…
-Có phải tất cả các pháp là các niệm xứ không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, ^5-303d
+Có phải tất cả các pháp là các niệm xứ không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – ^5-303d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-303e]]
 
-đây là đạo duy nhất vì sự thanh tịnh của chúng sinh, để vượt qua sầu và bi, để làm biến mất khổ và ưu, để chứng đắc phương pháp đúng đắn, ^5-303e
+“Này các tỳ-khưu, đây là đạo duy nhất vì sự thanh tịnh của chúng sinh, để vượt qua sầu và bi, để làm biến mất khổ và ưu, để chứng đắc phương pháp đúng đắn, ^5-303e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-303f]]
 
-để tác chứng Niết-bàn, ^5-303f
+để tác chứng Niết-bàn, tức là bốn niệm xứ”[^f148]! ^5-303f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-303g]]
 
-tức là bốn niệm xứ”[^f148]! Có bài kinh như vậy thật không? Đúng vậy? Có phải tất cả các pháp là đạo duy nhất không? Không nên nói như vậy…
+Có bài kinh như vậy thật không? Đúng vậy? Có phải tất cả các pháp là đạo duy nhất không? Không nên nói như vậy…
 Có phải tất cả các pháp là các niệm xứ không? Đúng vậy. ^5-303g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-303h]]
@@ -7912,11 +7921,11 @@ có sự xuất hiện của báu vật tinh tấn giác chi, có sự xuất hi
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-303n]]
 
-có sự xuất hiện của báu vật định giác chi, có sự xuất hiện của báu vật xả giác chi. Này các tỳ-khưu, ^5-303n
+có sự xuất hiện của báu vật định giác chi, có sự xuất hiện của báu vật xả giác chi. ^5-303n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-303o]]
 
-do sự xuất hiện của Như Lai, bậc Ứng Cúng, bậc Chánh Biến Tri, có sự xuất hiện của bảy báu vật giác chi này”[^f152]. ^5-303o
+Này các tỳ-khưu, do sự xuất hiện của Như Lai, bậc Ứng Cúng, bậc Chánh Biến Tri, có sự xuất hiện của bảy báu vật giác chi này”[^f152]. ^5-303o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-303p]]
 
@@ -7935,11 +7944,11 @@ Phần bàn về niệm xứ đã hoàn tất. ^5-303r
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-304a]]
 
-Có phải quá khứ tồn tại không? Tồn tại theo cách như vậy, không tồn tại theo cách như vậy. Có phải chính cái ấy tồn tại, chính cái ấy không tồn tại không? Không nên nói như vậy… có phải chính cái ấy tồn tại, chính cái ấy không tồn tại không? ^5-304a
+Có phải quá khứ tồn tại không? Tồn tại theo cách như vậy, không tồn tại theo cách như vậy. Có phải chính cái ấy tồn tại, chính cái ấy không tồn tại không? Không nên nói như vậy… có phải chính cái ấy tồn tại, chính cái ấy không tồn tại không? Đúng vậy. ^5-304a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-304b]]
 
-Đúng vậy. Có phải ý nghĩa tồn tại và ý nghĩa không tồn tại, ý nghĩa không tồn tại và ý nghĩa tồn tại, trạng thái tồn tại và trạng thái không tồn tại, trạng thái không tồn tại và trạng thái tồn tại, ^5-304b
+Có phải ý nghĩa tồn tại và ý nghĩa không tồn tại, ý nghĩa không tồn tại và ý nghĩa tồn tại, trạng thái tồn tại và trạng thái không tồn tại, trạng thái không tồn tại và trạng thái tồn tại, ^5-304b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-304c]]
 
@@ -7948,11 +7957,11 @@ Có phải vị lai tồn tại không? Tồn tại theo cách như vậy, khôn
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-304d]]
 
-Có phải chính cái ấy tồn tại, chính cái ấy không tồn tại không? Không nên nói như vậy… có phải chính cái ấy tồn tại, chính cái ấy không tồn tại không? Đúng vậy. ^5-304d
+Có phải chính cái ấy tồn tại, chính cái ấy không tồn tại không? Không nên nói như vậy… có phải chính cái ấy tồn tại, chính cái ấy không tồn tại không? Đúng vậy. Có phải ý nghĩa tồn tại và ý nghĩa không tồn tại, ý nghĩa không tồn tại và ý nghĩa tồn tại, ^5-304d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-304e]]
 
-Có phải ý nghĩa tồn tại và ý nghĩa không tồn tại, ý nghĩa không tồn tại và ý nghĩa tồn tại, trạng thái tồn tại và trạng thái không tồn tại, trạng thái không tồn tại và trạng thái tồn tại, gọi là tồn tại hay gọi là không tồn tại, gọi là không tồn tại hay gọi là tồn tại, thì đều là một, cùng một nghĩa, như nhau, ngang nhau, cùng một loại không? ^5-304e
+trạng thái tồn tại và trạng thái không tồn tại, trạng thái không tồn tại và trạng thái tồn tại, gọi là tồn tại hay gọi là không tồn tại, gọi là không tồn tại hay gọi là tồn tại, thì đều là một, cùng một nghĩa, như nhau, ngang nhau, cùng một loại không? ^5-304e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-304f]]
 
@@ -7978,11 +7987,11 @@ Có phải ý nghĩa tồn tại và ý nghĩa không tồn tại, ý nghĩa kh�
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-305d]]
 
 gọi là không tồn tại hay gọi là tồn tại, thì đều là một, cùng một nghĩa, như nhau, ngang nhau, cùng một loại không? Không nên nói như vậy…
-Có phải vị lai tồn tại theo cách như vậy, không tồn tại theo cách như vậy không? ^5-305d
+Có phải vị lai tồn tại theo cách như vậy, không tồn tại theo cách như vậy không? Đúng vậy. ^5-305d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-305e]]
 
-Đúng vậy. Tồn tại theo cách nào, không tồn tại theo cách nào? Tương lai xét như là vị lai thì tồn tại theo cách như vậy, vị lai xét như là quá khứ thì không tồn tại theo cách như vậy, vị lai xét như là hiện tại thì không tồn tại theo cách như vậy. ^5-305e
+Tồn tại theo cách nào, không tồn tại theo cách nào? Tương lai xét như là vị lai thì tồn tại theo cách như vậy, vị lai xét như là quá khứ thì không tồn tại theo cách như vậy, vị lai xét như là hiện tại thì không tồn tại theo cách như vậy. ^5-305e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-305f]]
 
@@ -8028,33 +8037,30 @@ Có phải sắc tồn tại không? Tồn tại theo cách như vậy, không t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-306c]]
 
-trạng thái không tồn tại và trạng thái tồn tại, gọi là tồn tại hay gọi là không tồn tại, gọi là không tồn tại hay gọi là tồn tại, thì đều là một, cùng một nghĩa, như nhau, ngang nhau, cùng một loại không? ^5-306c
+trạng thái không tồn tại và trạng thái tồn tại, gọi là tồn tại hay gọi là không tồn tại, gọi là không tồn tại hay gọi là tồn tại, thì đều là một, cùng một nghĩa, như nhau, ngang nhau, cùng một loại không? Không nên nói như vậy… ^5-306c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-306d]]
 
-Không nên nói như vậy…
 Có phải thọ… tưởng… các hành… thức tồn tại không? Tồn tại theo cách như vậy, không tồn tại theo cách như vậy. Có phải chính cái ấy tồn tại, chính cái ấy không tồn tại không? ^5-306d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-306e]]
 
-Không nên nói như vậy… có phải chính cái ấy tồn tại, chính cái ấy không tồn tại không? Đúng vậy. Có phải ý nghĩa tồn tại và ý nghĩa không tồn tại… như nhau, ngang nhau, cùng một loại không? ^5-306e
+Không nên nói như vậy… có phải chính cái ấy tồn tại, chính cái ấy không tồn tại không? Đúng vậy. Có phải ý nghĩa tồn tại và ý nghĩa không tồn tại… như nhau, ngang nhau, cùng một loại không? Không nên nói như vậy… ^5-306e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-306f]]
 
-Không nên nói như vậy…
 Có phải sắc tồn tại theo cách như vậy, không tồn tại theo cách như vậy không? Đúng vậy. Tồn tại theo cách nào, không tồn tại theo cách nào? Sắc xét như là sắc thì tồn tại theo cách như vậy, sắc xét như là thọ thì không tồn tại theo cách như vậy… ^5-306f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-306g]]
 
-sắc xét như là tưởng thì không tồn tại theo cách như vậy… sắc xét như là các hành thì không tồn tại theo cách như vậy… sắc xét như là thức thì không tồn tại theo cách như vậy. ^5-306g
+sắc xét như là tưởng thì không tồn tại theo cách như vậy… sắc xét như là các hành thì không tồn tại theo cách như vậy… sắc xét như là thức thì không tồn tại theo cách như vậy. Có phải chính cái ấy tồn tại, chính cái ấy không tồn tại không? ^5-306g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-306h]]
 
-Có phải chính cái ấy tồn tại, chính cái ấy không tồn tại không? Không nên nói như vậy… có phải chính cái ấy tồn tại, chính cái ấy không tồn tại không? Đúng vậy. Có phải ý nghĩa tồn tại và ý nghĩa không tồn tại… như nhau, ngang nhau, cùng một loại không? ^5-306h
+Không nên nói như vậy… có phải chính cái ấy tồn tại, chính cái ấy không tồn tại không? Đúng vậy. Có phải ý nghĩa tồn tại và ý nghĩa không tồn tại… như nhau, ngang nhau, cùng một loại không? Không nên nói như vậy… ^5-306h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-306i]]
 
-Không nên nói như vậy…
 Có phải thọ… tưởng… các hành… thức tồn tại theo cách như vậy, không tồn tại theo cách như vậy không? Đúng vậy. Tồn tại theo cách nào, không tồn tại theo cách nào? Thức xét như là thức thì tồn tại theo cách như vậy. ^5-306i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-306j]]
@@ -8080,17 +8086,18 @@ thức xét như là sắc thì tồn tại theo cách như vậy… thức xét
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-306o]]
 
-Không nên nói như vậy… vậy thì sắc tồn tại theo cách như vậy, không tồn tại theo cách như vậy; thọ… tưởng… các hành… thức tồn tại theo cách như vậy, không tồn tại theo cách như vậy.
-Phần bàn về việc tồn tại theo cách như vậy đã hoàn tất. ^5-306o
+Không nên nói như vậy… vậy thì sắc tồn tại theo cách như vậy, không tồn tại theo cách như vậy; thọ… tưởng… các hành… thức tồn tại theo cách như vậy, không tồn tại theo cách như vậy. ^5-306o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-306p]]
 
+Phần bàn về việc tồn tại theo cách như vậy đã hoàn tất.
 Tóm tắt của chương này –
 Sự được tìm thấy, thối thất, việc sống phạm hạnh, từng phần;
-Sự biến tri, sự đoạn trừ dục ái, học thuyết cho rằng tất cả tồn tại, xứ; ^5-306p
+Sự biến tri, sự đoạn trừ dục ái, ^5-306p
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-306q]]
 
+học thuyết cho rằng tất cả tồn tại, xứ;
 Quá khứ và tương lai, sự phân chia đúng đắn[^d26], tất cả các pháp là các niệm xứ.
 Tồn tại theo cách như vậy, không tồn tại theo cách như vậy.
 Chương thứ nhất.
@@ -8196,11 +8203,11 @@ Có phải các vị thiên thuộc nhóm Ma vương đưa sự xuất tinh bấ
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-308b]]
 
 Vì họ có ý: “Nào, chúng ta sẽ khiến vị ấy rơi vào sự phân vân”. Có phải bậc A-la-hán có sự phân vân không? Không nên nói như vậy…
-Có phải bậc A-la-hán có sự phân vân không? ^5-308b
+Có phải bậc A-la-hán có sự phân vân không? Đúng vậy. ^5-308b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-308c]]
 
-Đúng vậy. Có phải bậc A-la-hán có sự phân vân về Bậc Giáo Chủ, sự phân vân về Giáo Pháp, sự phân vân về Tăng đoàn, sự phân vân về sự tu học, sự phân vân về quá khứ, ^5-308c
+Có phải bậc A-la-hán có sự phân vân về Bậc Giáo Chủ, sự phân vân về Giáo Pháp, sự phân vân về Tăng đoàn, sự phân vân về sự tu học, sự phân vân về quá khứ, ^5-308c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-308d]]
 
@@ -8254,11 +8261,10 @@ Có phải bất cứ ai ăn, uống, nhai, nếm, thì tất cả những ngư�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-308p]]
 
-Đúng vậy. Có phải trẻ em ăn, uống, nhai, nếm, trẻ em có sự xuất tinh bất tịnh không? ^5-308p
+Đúng vậy. Có phải trẻ em ăn, uống, nhai, nếm, trẻ em có sự xuất tinh bất tịnh không? Không nên nói như vậy. ^5-308p
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-308q]]
 
-Không nên nói như vậy.
 Có phải những người ái nam ái nữ ăn, uống, nhai, nếm, những người ái nam ái nữ có sự xuất tinh bất tịnh không? Không nên nói như vậy… ^5-308q
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-308r]]
@@ -8331,19 +8337,19 @@ sống trên chiếc giường chật chội vì con cái, thụ hưởng gỗ �
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-310k]]
 
 nhận vàng và bạc không? Không nên nói như vậy.
-Có phải bậc A-la-hán có sự xuất tinh bất tịnh không? ^5-310k
+Có phải bậc A-la-hán có sự xuất tinh bất tịnh không? Đúng vậy. ^5-310k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-310l]]
 
-Đúng vậy. Chẳng phải ái của bậc A-la-hán đã được đoạn trừ, đã bị cắt đứt tận gốc, đã bị làm như cây thốt nốt bị chặt ngọn, đã bị làm cho không còn hiện hữu, có bản chất không sinh khởi trong tương lai sao? Đúng vậy. ^5-310l
+Chẳng phải ái của bậc A-la-hán đã được đoạn trừ, đã bị cắt đứt tận gốc, đã bị làm như cây thốt nốt bị chặt ngọn, đã bị làm cho không còn hiện hữu, có bản chất không sinh khởi trong tương lai sao? Đúng vậy. ^5-310l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-310m]]
 
-Nếu ái của bậc A-la-hán đã được đoạn trừ, đã bị cắt đứt tận gốc, đã bị làm như cây thốt nốt bị chặt ngọn, đã bị làm cho không còn hiện hữu, có bản chất không sinh khởi trong tương lai, thì này bạn, ^5-310m
+Nếu ái của bậc A-la-hán đã được đoạn trừ, đã bị cắt đứt tận gốc, đã bị làm như cây thốt nốt bị chặt ngọn, đã bị làm cho không còn hiện hữu, có bản chất không sinh khởi trong tương lai, thì này bạn, chắc chắn không nên nói – ^5-310m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-310n]]
 
-chắc chắn không nên nói – “bậc A-la-hán có sự xuất tinh bất tịnh”.
+“bậc A-la-hán có sự xuất tinh bất tịnh”.
 Có phải bậc A-la-hán có sự xuất tinh bất tịnh không? Đúng vậy. Chẳng phải sân của bậc A-la-hán đã được đoạn trừ… si đã được đoạn trừ… ^5-310n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-310o]]
@@ -8421,11 +8427,11 @@ Có phải bậc A-la-hán có sự xuất tinh bất tịnh không? Bậc A-la-
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-312b]]
 
-bậc A-la-hán thông thạo cả các lĩnh vực khác không có sự xuất tinh bất tịnh. Có phải bậc A-la-hán thông thạo lĩnh vực của riêng mình có sự xuất tinh bất tịnh không? Đúng vậy. ^5-312b
+bậc A-la-hán thông thạo cả các lĩnh vực khác không có sự xuất tinh bất tịnh. Có phải bậc A-la-hán thông thạo lĩnh vực của riêng mình có sự xuất tinh bất tịnh không? ^5-312b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-312c]]
 
-Có phải bậc A-la-hán thông thạo cả các lĩnh vực khác có sự xuất tinh bất tịnh không? Không nên nói như vậy… ^5-312c
+Đúng vậy. Có phải bậc A-la-hán thông thạo cả các lĩnh vực khác có sự xuất tinh bất tịnh không? Không nên nói như vậy… ^5-312c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-312d]]
 
@@ -8471,11 +8477,11 @@ Có phải bậc A-la-hán thông thạo cả các lĩnh vực khác đã lìa �
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-312n]]
 
 Không nên nói như vậy…
-Có phải ái của bậc A-la-hán thông thạo cả các lĩnh vực khác đã được đoạn trừ, người ấy không có sự xuất tinh bất tịnh không? Đúng vậy. ^5-312n
+Có phải ái của bậc A-la-hán thông thạo cả các lĩnh vực khác đã được đoạn trừ, người ấy không có sự xuất tinh bất tịnh không? ^5-312n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-312o]]
 
-Có phải ái của bậc A-la-hán thông thạo lĩnh vực của riêng mình đã được đoạn trừ, người ấy không có sự xuất tinh bất tịnh không? Không nên nói như vậy… ^5-312o
+Đúng vậy. Có phải ái của bậc A-la-hán thông thạo lĩnh vực của riêng mình đã được đoạn trừ, người ấy không có sự xuất tinh bất tịnh không? Không nên nói như vậy… ^5-312o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-312p]]
 
@@ -8512,15 +8518,15 @@ người ấy không có sự xuất tinh bất tịnh không? Đúng vậy. Có
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-313a]]
 
-Có phải bậc A-la-hán có sự xuất tinh bất tịnh không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, ^5-313a
+Có phải bậc A-la-hán có sự xuất tinh bất tịnh không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – ^5-313a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-313b]]
 
-những vị tỳ-khưu là phàm phu nào thành tựu giới, có niệm, tỉnh giác[^f153] mà bước vào giấc ngủ, thì chất bất tịnh của họ không thoát ra. Này các tỳ-khưu, ^5-313b
+“Này các tỳ-khưu, những vị tỳ-khưu là phàm phu nào thành tựu giới, có niệm, tỉnh giác[^f153] mà bước vào giấc ngủ, thì chất bất tịnh của họ không thoát ra. ^5-313b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-313c]]
 
-ngay cả những ẩn sĩ bên ngoài đã lìa ái đối với các dục lạc, thì chất bất tịnh của họ cũng không thoát ra. Này các tỳ-khưu, đây là điều không thể xảy ra, ^5-313c
+Này các tỳ-khưu, ngay cả những ẩn sĩ bên ngoài đã lìa ái đối với các dục lạc, thì chất bất tịnh của họ cũng không thoát ra. Này các tỳ-khưu, đây là điều không thể xảy ra, ^5-313c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-313d]]
 
@@ -8533,11 +8539,11 @@ Có phải không nên nói – “bậc A-la-hán có việc người khác đ�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-313f]]
 
-Chẳng phải người khác có thể đưa y, vật thực khất thực, sàng tọa, y dược đến bậc A-la-hán sao? ^5-313f
+Chẳng phải người khác có thể đưa y, vật thực khất thực, sàng tọa, y dược đến bậc A-la-hán sao? Đúng vậy. ^5-313f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-313g]]
 
-Đúng vậy. Nếu người khác có thể đưa y, vật thực khất thực, sàng tọa, y dược đến bậc A-la-hán, thì này bạn, chắc chắn nên nói – ^5-313g
+Nếu người khác có thể đưa y, vật thực khất thực, sàng tọa, y dược đến bậc A-la-hán, thì này bạn, chắc chắn nên nói – ^5-313g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-313h]]
 
@@ -8571,11 +8577,11 @@ Có phải bậc A-la-hán không có vô minh, vô minh bộc lưu, vô minh á
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-314d]]
 
-Nếu bậc A-la-hán không có vô minh, vô minh bộc lưu, vô minh ách, vô minh tùy miên, vô minh triền, vô minh kiết sử, vô minh cái, thì này bạn, ^5-314d
+Nếu bậc A-la-hán không có vô minh, vô minh bộc lưu, vô minh ách, vô minh tùy miên, vô minh triền, vô minh kiết sử, vô minh cái, ^5-314d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-314e]]
 
-chắc chắn không nên nói – “bậc A-la-hán có vô tri”.
+thì này bạn, chắc chắn không nên nói – “bậc A-la-hán có vô tri”.
 Có phải phàm phu có vô tri, ^5-314e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-314f]]
@@ -8584,10 +8590,11 @@ người ấy có vô minh, vô minh bộc lưu, vô minh ách, vô minh tùy mi
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-314g]]
 
-Có phải bậc A-la-hán có vô tri, người ấy có vô minh, vô minh bộc lưu, vô minh ách, vô minh tùy miên, vô minh triền, vô minh kiết sử, vô minh cái không? Không nên nói như vậy. ^5-314g
+Có phải bậc A-la-hán có vô tri, người ấy có vô minh, vô minh bộc lưu, vô minh ách, vô minh tùy miên, vô minh triền, vô minh kiết sử, vô minh cái không? ^5-314g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-314h]]
 
+Không nên nói như vậy.
 Có phải bậc A-la-hán có vô tri, người ấy không có vô minh, vô minh bộc lưu, vô minh ách, ^5-314h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-314i]]
@@ -8617,10 +8624,11 @@ phàm phu, bị vô tri chi phối, có thể sát sinh, trộm cắp, vọng ng
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-314o]]
 
-Có phải bậc A-la-hán có vô tri, bậc A-la-hán, bị vô tri chi phối, có thể sát sinh, trộm cắp… cướp phá làng, cướp phá thị trấn không? Không nên nói như vậy. ^5-314o
+Có phải bậc A-la-hán có vô tri, bậc A-la-hán, bị vô tri chi phối, có thể sát sinh, trộm cắp… cướp phá làng, cướp phá thị trấn không? ^5-314o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-314p]]
 
+Không nên nói như vậy.
 Có phải bậc A-la-hán có vô tri, nhưng bậc A-la-hán, bị vô tri chi phối, không thể sát sinh, trộm cắp… ^5-314p
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-314q]]
@@ -8650,11 +8658,11 @@ vô tri về tương lai, vô tri về quá khứ và tương lai, vô tri về 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-314w]]
 
-Nếu bậc A-la-hán không có vô tri về Bậc Giáo Chủ, vô tri về Giáo Pháp, vô tri về Tăng đoàn… vô tri về quy luật tùy thuộc vào duyên và các pháp duyên sinh, thì này bạn, ^5-314w
+Nếu bậc A-la-hán không có vô tri về Bậc Giáo Chủ, vô tri về Giáo Pháp, vô tri về Tăng đoàn… vô tri về quy luật tùy thuộc vào duyên và các pháp duyên sinh, ^5-314w
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-314x]]
 
-chắc chắn không nên nói – “bậc A-la-hán có vô tri”.
+thì này bạn, chắc chắn không nên nói – “bậc A-la-hán có vô tri”.
 Có phải phàm phu có vô tri, người ấy có vô tri về Bậc Giáo Chủ, vô tri về Giáo Pháp, ^5-314x
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-314y]]
@@ -8680,11 +8688,11 @@ vô tri về Giáo Pháp, vô tri về Tăng đoàn… vô tri về quy luật t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-315a]]
 
-Có phải bậc A-la-hán có vô tri không? Đúng vậy. Chẳng phải ái của bậc A-la-hán đã được đoạn trừ, đã bị cắt đứt tận gốc, đã bị làm như cây thốt nốt bị chặt ngọn, đã bị làm cho không còn hiện hữu, có bản chất không sinh khởi trong tương lai sao? ^5-315a
+Có phải bậc A-la-hán có vô tri không? Đúng vậy. Chẳng phải ái của bậc A-la-hán đã được đoạn trừ, đã bị cắt đứt tận gốc, đã bị làm như cây thốt nốt bị chặt ngọn, đã bị làm cho không còn hiện hữu, có bản chất không sinh khởi trong tương lai sao? Đúng vậy. ^5-315a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-315b]]
 
-Đúng vậy. Nếu ái của bậc A-la-hán đã được đoạn trừ, đã bị cắt đứt tận gốc, đã bị làm như cây thốt nốt bị chặt ngọn, đã bị làm cho không còn hiện hữu, có bản chất không sinh khởi trong tương lai, thì này bạn, chắc chắn không nên nói – ^5-315b
+Nếu ái của bậc A-la-hán đã được đoạn trừ, đã bị cắt đứt tận gốc, đã bị làm như cây thốt nốt bị chặt ngọn, đã bị làm cho không còn hiện hữu, có bản chất không sinh khởi trong tương lai, thì này bạn, chắc chắn không nên nói – ^5-315b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-315c]]
 
@@ -8693,11 +8701,11 @@ Có phải bậc A-la-hán có vô tri không? Đúng vậy. Chẳng phải sân
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-315d]]
 
-vô quý đã được đoạn trừ, đã bị cắt đứt tận gốc, đã bị làm như cây thốt nốt bị chặt ngọn, đã bị làm cho không còn hiện hữu, có bản chất không sinh khởi trong tương lai sao? ^5-315d
+vô quý đã được đoạn trừ, đã bị cắt đứt tận gốc, đã bị làm như cây thốt nốt bị chặt ngọn, đã bị làm cho không còn hiện hữu, có bản chất không sinh khởi trong tương lai sao? Đúng vậy. ^5-315d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-315e]]
 
-Đúng vậy. Nếu vô quý của bậc A-la-hán đã được đoạn trừ, đã bị cắt đứt tận gốc, đã bị làm như cây thốt nốt bị chặt ngọn, đã bị làm cho không còn hiện hữu, có bản chất không sinh khởi trong tương lai, thì này bạn, chắc chắn không nên nói – ^5-315e
+Nếu vô quý của bậc A-la-hán đã được đoạn trừ, đã bị cắt đứt tận gốc, đã bị làm như cây thốt nốt bị chặt ngọn, đã bị làm cho không còn hiện hữu, có bản chất không sinh khởi trong tương lai, thì này bạn, chắc chắn không nên nói – ^5-315e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-315f]]
 
@@ -8719,11 +8727,11 @@ Chẳng phải bậc A-la-hán, để đoạn trừ sân… để đoạn trừ 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-315j]]
 
-Có phải bậc A-la-hán có vô tri không? Đúng vậy. Chẳng phải bậc A-la-hán đã lìa ái, đã lìa sân, đã lìa si… điều cần được tác chứng đã được tác chứng sao? ^5-315j
+Có phải bậc A-la-hán có vô tri không? Đúng vậy. Chẳng phải bậc A-la-hán đã lìa ái, đã lìa sân, đã lìa si… điều cần được tác chứng đã được tác chứng sao? Đúng vậy. ^5-315j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-315k]]
 
-Đúng vậy. Nếu bậc A-la-hán đã lìa ái… điều cần được tác chứng đã được tác chứng, thì này bạn, chắc chắn không nên nói – “bậc A-la-hán có vô tri”. ^5-315k
+Nếu bậc A-la-hán đã lìa ái… điều cần được tác chứng đã được tác chứng, thì này bạn, chắc chắn không nên nói – “bậc A-la-hán có vô tri”. ^5-315k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-316a]]
 
@@ -8778,11 +8786,11 @@ Có phải bậc A-la-hán thông thạo cả các lĩnh vực khác đã lìa �
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-316m]]
 
 Không nên nói như vậy…
-Có phải ái của bậc A-la-hán thông thạo cả các lĩnh vực khác đã được đoạn trừ, người ấy không có vô tri không? Đúng vậy. ^5-316m
+Có phải ái của bậc A-la-hán thông thạo cả các lĩnh vực khác đã được đoạn trừ, người ấy không có vô tri không? ^5-316m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-316n]]
 
-Có phải ái của bậc A-la-hán thông thạo lĩnh vực của riêng mình đã được đoạn trừ, người ấy không có vô tri không? Không nên nói như vậy… ^5-316n
+Đúng vậy. Có phải ái của bậc A-la-hán thông thạo lĩnh vực của riêng mình đã được đoạn trừ, người ấy không có vô tri không? Không nên nói như vậy… ^5-316n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-316o]]
 
@@ -8822,15 +8830,15 @@ Và này các tỳ-khưu, đối với người biết điều gì, người th�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-317c]]
 
-tưởng là như vậy… các hành là như vậy… thức là như vậy, sự phát sinh của thức là như vậy, sự biến mất của thức là như vậy’ – này các tỳ-khưu, ^5-317c
+tưởng là như vậy… các hành là như vậy… thức là như vậy, sự phát sinh của thức là như vậy, sự biến mất của thức là như vậy’ – ^5-317c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-317d]]
 
-đối với người biết như vậy, người thấy như vậy, thì có sự diệt tận các lậu”[^f155]. Có bài kinh như vậy thật không? Đúng vậy. Vậy thì không nên nói – ^5-317d
+này các tỳ-khưu, đối với người biết như vậy, người thấy như vậy, thì có sự diệt tận các lậu”[^f155]. Có bài kinh như vậy thật không? Đúng vậy. ^5-317d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-317e]]
 
-“bậc A-la-hán có vô tri”.
+Vậy thì không nên nói – “bậc A-la-hán có vô tri”.
 Có phải bậc A-la-hán có vô tri không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – ^5-317e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-317f]]
@@ -8860,11 +8868,11 @@ Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-317l]]
 
-và này các tỳ-khưu, người hiểu biết trực tiếp, biến tri, làm phai nhạt, đoạn trừ tất cả, ^5-317l
+và này các tỳ-khưu, người hiểu biết trực tiếp, biến tri, làm phai nhạt, đoạn trừ tất cả, thì có khả năng đi đến sự diệt tận khổ”[^f160]! ^5-317l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-317m]]
 
-thì có khả năng đi đến sự diệt tận khổ”[^f160]! Có bài kinh như vậy thật không? Đúng vậy. Vậy thì không nên nói – “bậc A-la-hán có vô tri”. ^5-317m
+Có bài kinh như vậy thật không? Đúng vậy. Vậy thì không nên nói – “bậc A-la-hán có vô tri”. ^5-317m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-317n]]
 
@@ -8933,20 +8941,20 @@ Có phải bậc A-la-hán không có hoài nghi, hoài nghi triền, hoài nghi
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-318c]]
 
-Nếu bậc A-la-hán không có hoài nghi, hoài nghi triền, hoài nghi kiết sử, hoài nghi cái, thì này bạn, ^5-318c
+Nếu bậc A-la-hán không có hoài nghi, hoài nghi triền, hoài nghi kiết sử, hoài nghi cái, ^5-318c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-318d]]
 
-chắc chắn không nên nói – “bậc A-la-hán có nghi”.
+thì này bạn, chắc chắn không nên nói – “bậc A-la-hán có nghi”.
 Có phải phàm phu có nghi, ^5-318d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-318e]]
 
-người ấy có hoài nghi, hoài nghi triền, hoài nghi kiết sử, hoài nghi cái không? ^5-318e
+người ấy có hoài nghi, hoài nghi triền, hoài nghi kiết sử, hoài nghi cái không? Đúng vậy. Có phải bậc A-la-hán có nghi, ^5-318e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-318f]]
 
-Đúng vậy. Có phải bậc A-la-hán có nghi, người ấy có hoài nghi, hoài nghi triền, hoài nghi kiết sử, hoài nghi cái không? Không nên nói như vậy… ^5-318f
+người ấy có hoài nghi, hoài nghi triền, hoài nghi kiết sử, hoài nghi cái không? Không nên nói như vậy… ^5-318f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-318g]]
 
@@ -8963,11 +8971,10 @@ Có phải bậc A-la-hán có nghi không? Đúng vậy. Có phải bậc A-la-
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-318j]]
 
-nghi về quá khứ, nghi về tương lai, nghi về quá khứ và tương lai, nghi về quy luật tùy thuộc vào duyên và các pháp duyên sinh không? ^5-318j
+nghi về quá khứ, nghi về tương lai, nghi về quá khứ và tương lai, nghi về quy luật tùy thuộc vào duyên và các pháp duyên sinh không? Không nên nói như vậy. ^5-318j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-318k]]
 
-Không nên nói như vậy.
 Có phải bậc A-la-hán không có nghi về Bậc Giáo Chủ, nghi về Giáo Pháp… nghi về quy luật tùy thuộc vào duyên và các pháp duyên sinh không? Đúng vậy. ^5-318k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-318l]]
@@ -8998,11 +9005,11 @@ người ấy không có nghi về Bậc Giáo Chủ, nghi về Giáo Pháp… n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-319a]]
 
-Có phải bậc A-la-hán có nghi không? Đúng vậy. Chẳng phải ái của bậc A-la-hán đã được đoạn trừ, đã bị cắt đứt tận gốc, đã bị làm như cây thốt nốt bị chặt ngọn, đã bị làm cho không còn hiện hữu, có bản chất không sinh khởi trong tương lai sao? ^5-319a
+Có phải bậc A-la-hán có nghi không? Đúng vậy. Chẳng phải ái của bậc A-la-hán đã được đoạn trừ, đã bị cắt đứt tận gốc, đã bị làm như cây thốt nốt bị chặt ngọn, đã bị làm cho không còn hiện hữu, có bản chất không sinh khởi trong tương lai sao? Đúng vậy. ^5-319a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-319b]]
 
-Đúng vậy. Nếu ái của bậc A-la-hán đã được đoạn trừ, đã bị cắt đứt tận gốc, đã bị làm như cây thốt nốt bị chặt ngọn, đã bị làm cho không còn hiện hữu, có bản chất không sinh khởi trong tương lai, thì này bạn, chắc chắn không nên nói – ^5-319b
+Nếu ái của bậc A-la-hán đã được đoạn trừ, đã bị cắt đứt tận gốc, đã bị làm như cây thốt nốt bị chặt ngọn, đã bị làm cho không còn hiện hữu, có bản chất không sinh khởi trong tương lai, thì này bạn, chắc chắn không nên nói – ^5-319b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-319c]]
 
@@ -9015,11 +9022,11 @@ vô quý đã được đoạn trừ… để đoạn trừ ái, đã tu tập �
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-319e]]
 
-đã tu tập các giác chi; chẳng phải bậc A-la-hán đã lìa ái, đã lìa sân, đã lìa si… điều cần được tác chứng đã được tác chứng sao? ^5-319e
+đã tu tập các giác chi; chẳng phải bậc A-la-hán đã lìa ái, đã lìa sân, đã lìa si… điều cần được tác chứng đã được tác chứng sao? Đúng vậy. ^5-319e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-319f]]
 
-Đúng vậy. Nếu bậc A-la-hán đã lìa ái, đã lìa sân, đã lìa si… điều cần được tác chứng đã được tác chứng, thì này bạn, chắc chắn không nên nói – “bậc A-la-hán có nghi”. ^5-319f
+Nếu bậc A-la-hán đã lìa ái, đã lìa sân, đã lìa si… điều cần được tác chứng đã được tác chứng, thì này bạn, chắc chắn không nên nói – “bậc A-la-hán có nghi”. ^5-319f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-320a]]
 
@@ -9069,11 +9076,11 @@ Có phải sân của bậc A-la-hán thông thạo cả các lĩnh vực khác 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-320l]]
 
-đã tu tập các giác chi… bậc A-la-hán thông thạo cả các lĩnh vực khác đã lìa ái, đã lìa sân, đã lìa si… điều cần được tác chứng đã được tác chứng, người ấy không có nghi không? Đúng vậy. ^5-320l
+đã tu tập các giác chi… bậc A-la-hán thông thạo cả các lĩnh vực khác đã lìa ái, đã lìa sân, đã lìa si… điều cần được tác chứng đã được tác chứng, người ấy không có nghi không? ^5-320l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-320m]]
 
-Có phải bậc A-la-hán thông thạo lĩnh vực của riêng mình đã lìa ái, đã lìa sân, đã lìa si… điều cần được tác chứng đã được tác chứng, người ấy không có nghi không? Không nên nói như vậy… ^5-320m
+Đúng vậy. Có phải bậc A-la-hán thông thạo lĩnh vực của riêng mình đã lìa ái, đã lìa sân, đã lìa si… điều cần được tác chứng đã được tác chứng, người ấy không có nghi không? Không nên nói như vậy… ^5-320m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-321a]]
 
@@ -9081,11 +9088,11 @@ Có phải bậc A-la-hán có nghi không? Đúng vậy. Chẳng phải Đức 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-321b]]
 
-Và này các tỳ-khưu, đối với người biết điều gì, người thấy điều gì, thì có sự diệt tận các lậu? ‘Sắc là như vậy’… ‘sự biến mất của thức là như vậy’ – này các tỳ-khưu, ^5-321b
+Và này các tỳ-khưu, đối với người biết điều gì, người thấy điều gì, thì có sự diệt tận các lậu? ‘Sắc là như vậy’… ‘sự biến mất của thức là như vậy’ – ^5-321b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-321c]]
 
-đối với người biết như vậy, người thấy như vậy, thì có sự diệt tận các lậu”. Có bài kinh như vậy thật không? Đúng vậy. ^5-321c
+này các tỳ-khưu, đối với người biết như vậy, người thấy như vậy, thì có sự diệt tận các lậu”. Có bài kinh như vậy thật không? Đúng vậy. ^5-321c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-321d]]
 
@@ -9098,11 +9105,11 @@ Có phải bậc A-la-hán có nghi không? Đúng vậy. Chẳng phải Đức 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-321f]]
 
-‘Đây là khổ’, này các tỳ-khưu… ‘đây là khổ diệt tiến hành’, đối với người biết, người thấy, thì có sự diệt tận các lậu. Này các tỳ-khưu, ^5-321f
+‘Đây là khổ’, này các tỳ-khưu… ‘đây là khổ diệt tiến hành’, đối với người biết, người thấy, thì có sự diệt tận các lậu. ^5-321f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-321g]]
 
-đối với người biết như vậy, người thấy như vậy, thì có sự diệt tận các lậu”. Có bài kinh như vậy thật không? Đúng vậy. ^5-321g
+Này các tỳ-khưu, đối với người biết như vậy, người thấy như vậy, thì có sự diệt tận các lậu”. Có bài kinh như vậy thật không? Đúng vậy. ^5-321g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-321h]]
 
@@ -9275,20 +9282,20 @@ Có phải bậc A-la-hán không có việc được người khác giảng gi�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-322o]]
 
-Nếu bậc A-la-hán không có việc được người khác giảng giải về Bậc Giáo Chủ, việc được người khác giảng giải về Giáo Pháp… việc được người khác giảng giải về quy luật tùy thuộc vào duyên và các pháp duyên sinh, thì này bạn, ^5-322o
+Nếu bậc A-la-hán không có việc được người khác giảng giải về Bậc Giáo Chủ, việc được người khác giảng giải về Giáo Pháp… việc được người khác giảng giải về quy luật tùy thuộc vào duyên và các pháp duyên sinh, ^5-322o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-322p]]
 
-chắc chắn không nên nói – “bậc A-la-hán có việc được người khác giảng giải”.
+thì này bạn, chắc chắn không nên nói – “bậc A-la-hán có việc được người khác giảng giải”.
 Có phải phàm phu có việc được người khác giảng giải, ^5-322p
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-322q]]
 
-người ấy có việc được người khác giảng giải về Bậc Giáo Chủ, việc được người khác giảng giải về Giáo Pháp… việc được người khác giảng giải về quy luật tùy thuộc vào duyên và các pháp duyên sinh không? Đúng vậy. ^5-322q
+người ấy có việc được người khác giảng giải về Bậc Giáo Chủ, việc được người khác giảng giải về Giáo Pháp… việc được người khác giảng giải về quy luật tùy thuộc vào duyên và các pháp duyên sinh không? ^5-322q
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-322r]]
 
-Có phải bậc A-la-hán có việc được người khác giảng giải, người ấy có việc được người khác giảng giải về Bậc Giáo Chủ, việc được người khác giảng giải về Giáo Pháp… ^5-322r
+Đúng vậy. Có phải bậc A-la-hán có việc được người khác giảng giải, người ấy có việc được người khác giảng giải về Bậc Giáo Chủ, việc được người khác giảng giải về Giáo Pháp… ^5-322r
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-322s]]
 
@@ -9355,11 +9362,10 @@ Có phải ái của bậc A-la-hán thông thạo lĩnh vực của riêng mìn
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-324e]]
 
-Đúng vậy. Có phải ái của bậc A-la-hán thông thạo cả các lĩnh vực khác đã được đoạn trừ, người ấy có việc được người khác giảng giải không? ^5-324e
+Đúng vậy. Có phải ái của bậc A-la-hán thông thạo cả các lĩnh vực khác đã được đoạn trừ, người ấy có việc được người khác giảng giải không? Không nên nói như vậy. ^5-324e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-324f]]
 
-Không nên nói như vậy.
 Có phải sân của bậc A-la-hán thông thạo lĩnh vực của riêng mình đã được đoạn trừ… si đã được đoạn trừ… vô quý đã được đoạn trừ… để đoạn trừ ái, đã tu tập đạo… ^5-324f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-324g]]
@@ -9381,11 +9387,10 @@ Có phải ái của bậc A-la-hán thông thạo cả các lĩnh vực khác �
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-324k]]
 
-Đúng vậy. Có phải ái của bậc A-la-hán thông thạo lĩnh vực của riêng mình đã được đoạn trừ, người ấy không có việc được người khác giảng giải không? ^5-324k
+Đúng vậy. Có phải ái của bậc A-la-hán thông thạo lĩnh vực của riêng mình đã được đoạn trừ, người ấy không có việc được người khác giảng giải không? Không nên nói như vậy. ^5-324k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-324l]]
 
-Không nên nói như vậy.
 Có phải sân của bậc A-la-hán thông thạo cả các lĩnh vực khác đã được đoạn trừ, si đã được đoạn trừ… vô quý đã được đoạn trừ… để đoạn trừ ái, đã tu tập đạo… ^5-324l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-324m]]
@@ -9458,11 +9463,11 @@ Chẳng phải Đức Thế Tôn đã nói thế này sao – “ngay khi vị �
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-325n]]
 
 Đúng vậy. Vậy thì không nên nói – “bậc A-la-hán có việc được người khác giảng giải”.
-Có phải bậc A-la-hán có việc được người khác giảng giải không? ^5-325n
+Có phải bậc A-la-hán có việc được người khác giảng giải không? Đúng vậy. ^5-325n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-325o]]
 
-Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, vào lúc nào nơi vị đệ tử của bậc thánh, pháp nhãn không bụi bặm, không cấu uế sinh khởi – ^5-325o
+Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, vào lúc nào nơi vị đệ tử của bậc thánh, pháp nhãn không bụi bặm, không cấu uế sinh khởi – ^5-325o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-325p]]
 
@@ -9575,29 +9580,29 @@ Có phải trong khi biết rằng đó là đạo, nhưng không nói ra lời 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-328a]]
 
-Có phải người đang nhập thiền có sự phát ra lời nói không? Đúng vậy. Trí có phạm vi là gì? Trí có phạm vi là sự thật. ^5-328a
+Có phải người đang nhập thiền có sự phát ra lời nói không? Đúng vậy. Trí có phạm vi là gì? Trí có phạm vi là sự thật. Có phải nhĩ có phạm vi là sự thật không? ^5-328a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-328b]]
 
-Có phải nhĩ có phạm vi là sự thật không? Không nên nói như vậy…
+Không nên nói như vậy…
 Có phải người đang nhập thiền có sự phát ra lời nói không? Đúng vậy. Nhĩ có phạm vi là gì? Nhĩ có phạm vi là thanh. ^5-328b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-328c]]
 
 Có phải trí có phạm vi là thanh không? Không nên nói như vậy.
-Có phải người đang nhập thiền có sự phát ra lời nói, trí có phạm vi là sự thật, nhĩ có phạm vi là thanh không? ^5-328c
+Có phải người đang nhập thiền có sự phát ra lời nói, trí có phạm vi là sự thật, nhĩ có phạm vi là thanh không? Đúng vậy. ^5-328c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-328d]]
 
-Đúng vậy. Nếu trí có phạm vi là sự thật, nhĩ có phạm vi là thanh, thì này bạn, chắc chắn không nên nói – “người đang nhập thiền có sự phát ra lời nói”. ^5-328d
+Nếu trí có phạm vi là sự thật, nhĩ có phạm vi là thanh, thì này bạn, chắc chắn không nên nói – “người đang nhập thiền có sự phát ra lời nói”. ^5-328d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-328e]]
 
-Có phải người đang nhập thiền có sự phát ra lời nói, trí có phạm vi là sự thật, nhĩ có phạm vi là thanh không? ^5-328e
+Có phải người đang nhập thiền có sự phát ra lời nói, trí có phạm vi là sự thật, nhĩ có phạm vi là thanh không? Đúng vậy. ^5-328e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-328f]]
 
-Đúng vậy. Có phải có sự tụ hợp của hai xúc, hai thọ, hai tưởng, hai tư, hai tâm không? Không nên nói như vậy. ^5-328f
+Có phải có sự tụ hợp của hai xúc, hai thọ, hai tưởng, hai tư, hai tâm không? Không nên nói như vậy. ^5-328f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-329a]]
 
@@ -9619,11 +9624,11 @@ thức vô biên xứ[^f168]… vô sở hữu xứ[^f169]… phi tưởng phi p
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-329e]]
 
 Không nên nói như vậy…
-Có phải người đang nhập thiền với địa biến xứ không có sự phát ra lời nói không? ^5-329e
+Có phải người đang nhập thiền với địa biến xứ không có sự phát ra lời nói không? Đúng vậy. ^5-329e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-329f]]
 
-Đúng vậy. Nếu người đang nhập thiền với địa biến xứ không có sự phát ra lời nói, thì này bạn, chắc chắn không nên nói – “người đang nhập thiền có sự phát ra lời nói”. ^5-329f
+Nếu người đang nhập thiền với địa biến xứ không có sự phát ra lời nói, thì này bạn, chắc chắn không nên nói – “người đang nhập thiền có sự phát ra lời nói”. ^5-329f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-329g]]
 
@@ -9631,19 +9636,18 @@ Có phải người đang nhập thủy biến xứ… hỏa biến xứ… phon
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-329h]]
 
-thức vô biên xứ… vô sở hữu xứ… phi tưởng phi phi tưởng xứ không có sự phát ra lời nói không? ^5-329h
+thức vô biên xứ… vô sở hữu xứ… phi tưởng phi phi tưởng xứ không có sự phát ra lời nói không? Đúng vậy. ^5-329h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-329i]]
 
-Đúng vậy. Nếu người đang nhập phi tưởng phi phi tưởng xứ không có sự phát ra lời nói, thì này bạn, chắc chắn không nên nói – “người đang nhập thiền có sự phát ra lời nói”. ^5-329i
+Nếu người đang nhập phi tưởng phi phi tưởng xứ không có sự phát ra lời nói, thì này bạn, chắc chắn không nên nói – “người đang nhập thiền có sự phát ra lời nói”. ^5-329i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-329j]]
 
-Có phải người đang nhập thiền có sự phát ra lời nói không? Đúng vậy. Có phải người đang nhập thiền hiệp thế[^f171] có sự phát ra lời nói không? ^5-329j
+Có phải người đang nhập thiền có sự phát ra lời nói không? Đúng vậy. Có phải người đang nhập thiền hiệp thế[^f171] có sự phát ra lời nói không? Không nên nói như vậy… ^5-329j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-329k]]
 
-Không nên nói như vậy…
 Có phải người đang nhập thiền có sự phát ra lời nói không? Đúng vậy. Có phải người đang nhập sơ thiền hiệp thế có sự phát ra lời nói không? ^5-329k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-329l]]
@@ -9662,19 +9666,19 @@ Có phải người đang nhập thiền hiệp thế không có sự phát ra l
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-329o]]
 
 “người đang nhập thiền có sự phát ra lời nói”.
-Có phải người đang nhập sơ thiền hiệp thế không có sự phát ra lời nói không? ^5-329o
+Có phải người đang nhập sơ thiền hiệp thế không có sự phát ra lời nói không? Đúng vậy. ^5-329o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-329p]]
 
-Đúng vậy. Nếu người đang nhập sơ thiền hiệp thế không có sự phát ra lời nói, thì này bạn, chắc chắn không nên nói – “người đang nhập thiền có sự phát ra lời nói”. ^5-329p
+Nếu người đang nhập sơ thiền hiệp thế không có sự phát ra lời nói, thì này bạn, chắc chắn không nên nói – “người đang nhập thiền có sự phát ra lời nói”. ^5-329p
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-329q]]
 
-Có phải người đang nhập nhị thiền… tam thiền… tứ thiền hiệp thế không có sự phát ra lời nói không? ^5-329q
+Có phải người đang nhập nhị thiền… tam thiền… tứ thiền hiệp thế không có sự phát ra lời nói không? Đúng vậy. ^5-329q
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-329r]]
 
-Đúng vậy. Nếu người đang nhập tứ thiền hiệp thế không có sự phát ra lời nói, thì này bạn, chắc chắn không nên nói – “người đang nhập thiền có sự phát ra lời nói”. ^5-329r
+Nếu người đang nhập tứ thiền hiệp thế không có sự phát ra lời nói, thì này bạn, chắc chắn không nên nói – “người đang nhập thiền có sự phát ra lời nói”. ^5-329r
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-330a]]
 
@@ -9687,11 +9691,10 @@ Có phải người đang nhập sơ thiền siêu thế có sự phát ra lời
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-330c]]
 
-Có phải người đang nhập nhị thiền… tam thiền… tứ thiền hiệp thế có sự phát ra lời nói không? ^5-330c
+Có phải người đang nhập nhị thiền… tam thiền… tứ thiền hiệp thế có sự phát ra lời nói không? Không nên nói như vậy… ^5-330c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-330d]]
 
-Không nên nói như vậy…
 Có phải người đang nhập sơ thiền hiệp thế không có sự phát ra lời nói không? Đúng vậy. Có phải người đang nhập sơ thiền siêu thế không có sự phát ra lời nói không? ^5-330d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-330e]]
@@ -9714,11 +9717,10 @@ Có phải người đang nhập sơ thiền siêu thế có sự phát ra lời
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-331c]]
 
-Có phải người đang nhập tam thiền… tứ thiền siêu thế có sự phát ra lời nói không? ^5-331c
+Có phải người đang nhập tam thiền… tứ thiền siêu thế có sự phát ra lời nói không? Không nên nói như vậy… ^5-331c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-331d]]
 
-Không nên nói như vậy…
 Có phải người đang nhập nhị thiền siêu thế không có sự phát ra lời nói không? Đúng vậy. Có phải người đang nhập sơ thiền siêu thế không có sự phát ra lời nói không? ^5-331d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-331e]]
@@ -9744,15 +9746,14 @@ Có phải không nên nói – “người đang nhập thiền có sự phát 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-332d]]
 
-Có phải nếu Đức Thế Tôn đã nói rằng tầm và tứ là các khẩu hành – “người đang nhập sơ thiền hữu tầm hữu tứ”, thì người ấy có sự phát ra lời nói không? ^5-332d
+Có phải nếu Đức Thế Tôn đã nói rằng tầm và tứ là các khẩu hành – “người đang nhập sơ thiền hữu tầm hữu tứ”, thì người ấy có sự phát ra lời nói không? Đúng vậy. ^5-332d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-332e]]
 
-Đúng vậy. Có phải người đang nhập sơ thiền với địa biến xứ hữu tầm hữu tứ, người ấy có sự phát ra lời nói không? ^5-332e
+Có phải người đang nhập sơ thiền với địa biến xứ hữu tầm hữu tứ, người ấy có sự phát ra lời nói không? Không nên nói như vậy… ^5-332e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-332f]]
 
-Không nên nói như vậy…
 Có phải nếu Đức Thế Tôn đã nói rằng tầm và tứ là các khẩu hành – “người đang nhập sơ thiền hữu tầm hữu tứ”, thì người ấy có sự phát ra lời nói không? ^5-332f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-332g]]
@@ -9761,11 +9762,10 @@ Có phải nếu Đức Thế Tôn đã nói rằng tầm và tứ là các kh�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-332h]]
 
-với biến xứ màu trắng hữu tầm hữu tứ, người ấy có sự phát ra lời nói không? ^5-332h
+với biến xứ màu trắng hữu tầm hữu tứ, người ấy có sự phát ra lời nói không? Không nên nói như vậy… ^5-332h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-332i]]
 
-Không nên nói như vậy…
 Có phải không nên nói – “người đang nhập thiền có sự phát ra lời nói” không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói rằng lời nói có tầm làm sở sinh[^f177] – ^5-332i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-332j]]
@@ -9778,15 +9778,14 @@ Có phải không nên nói – “người đang nhập thiền có sự phát 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-332l]]
 
-Có phải nếu Đức Thế Tôn đã nói rằng lời nói có tầm làm sở sinh – “người đang nhập sơ thiền hữu tầm hữu tứ”, thì người ấy có sự phát ra lời nói không? ^5-332l
+Có phải nếu Đức Thế Tôn đã nói rằng lời nói có tầm làm sở sinh – “người đang nhập sơ thiền hữu tầm hữu tứ”, thì người ấy có sự phát ra lời nói không? Đúng vậy. ^5-332l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-332m]]
 
-Đúng vậy. Có phải Đức Thế Tôn đã nói rằng lời nói do tưởng sinh ra – “người đang nhập nhị thiền có tưởng, người ấy hữu tầm hữu tứ” không? ^5-332m
+Có phải Đức Thế Tôn đã nói rằng lời nói do tưởng sinh ra – “người đang nhập nhị thiền có tưởng, người ấy hữu tầm hữu tứ” không? Không nên nói như vậy… ^5-332m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-332n]]
 
-Không nên nói như vậy…
 Có phải nếu Đức Thế Tôn đã nói rằng lời nói có tầm làm sở sinh – “người đang nhập sơ thiền hữu tầm hữu tứ”, thì người ấy có sự phát ra lời nói không? ^5-332n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-332o]]
@@ -9816,11 +9815,10 @@ có bài kinh như vậy thật, người ấy có sự phát ra lời nói khô
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-333e]]
 
-có bài kinh như vậy thật, người ấy hữu tầm hữu tứ không? ^5-333e
+có bài kinh như vậy thật, người ấy hữu tầm hữu tứ không? Không nên nói như vậy… ^5-333e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-333f]]
 
-Không nên nói như vậy…
 Có phải “đối với người đang nhập sơ thiền, lời nói đã chấm dứt”[^f181], có bài kinh như vậy thật, người ấy có sự phát ra lời nói không? Đúng vậy. ^5-333f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-333g]]
@@ -9841,11 +9839,10 @@ tưởng về vô sở hữu xứ đã chấm dứt, đối với người đang
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-333k]]
 
-có bài kinh như vậy thật, người ấy có thọ tưởng không? ^5-333k
+có bài kinh như vậy thật, người ấy có thọ tưởng không? Không nên nói như vậy… ^5-333k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-333l]]
 
-Không nên nói như vậy…
 Có phải không nên nói – “người đang nhập thiền có sự phát ra lời nói” không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói rằng đối với sơ thiền, thanh là cái gai sao[^f184]? ^5-333l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-333m]]
@@ -9879,10 +9876,11 @@ tưởng về không vô biên xứ là cái gai… Đức Thế Tôn đã nói 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-333t]]
 
-Đức Thế Tôn đã nói rằng đối với người đang nhập diệt thọ tưởng, thọ tưởng là cái gai[^f186], người ấy có thọ tưởng không? Không nên nói như vậy… ^5-333t
+Đức Thế Tôn đã nói rằng đối với người đang nhập diệt thọ tưởng, thọ tưởng là cái gai[^f186], người ấy có thọ tưởng không? ^5-333t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-333u]]
 
+Không nên nói như vậy…
 Có phải không nên nói – “người đang nhập thiền có sự phát ra lời nói” không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – ^5-333u
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-333v]]
@@ -9931,16 +9929,14 @@ Phần bàn về việc nêu lên khổ đã hoàn tất. ^5-334d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-335a]]
 
-Có phải một tâm duy trì suốt một ngày không? Đúng vậy. Có phải nửa ngày là sát-na sinh khởi, nửa ngày là sát-na suy tàn không? ^5-335a
+Có phải một tâm duy trì suốt một ngày không? Đúng vậy. Có phải nửa ngày là sát-na sinh khởi, nửa ngày là sát-na suy tàn không? Không nên nói như vậy. ^5-335a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-335b]]
 
-Không nên nói như vậy.
-Có phải một tâm duy trì suốt hai ngày không? Đúng vậy. Có phải một ngày là sát-na sinh khởi, một ngày là sát-na suy tàn không? ^5-335b
+Có phải một tâm duy trì suốt hai ngày không? Đúng vậy. Có phải một ngày là sát-na sinh khởi, một ngày là sát-na suy tàn không? Không nên nói như vậy. ^5-335b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-335c]]
 
-Không nên nói như vậy.
 Có phải một tâm duy trì suốt bốn ngày… duy trì suốt tám ngày… duy trì suốt mười ngày… duy trì suốt hai mươi ngày… duy trì suốt một tháng… ^5-335c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-335d]]
@@ -9991,20 +9987,20 @@ Có phải những pháp ấy thay đổi nhanh hơn tâm không? Đúng vậy. 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-335o]]
 
-Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, Ta không thấy một pháp nào khác thay đổi nhanh như tâm này. Này các tỳ-khưu, ^5-335o
+Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, Ta không thấy một pháp nào khác thay đổi nhanh như tâm này. ^5-335o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-335p]]
 
-tâm thay đổi nhanh đến mức ngay cả một ví dụ cũng không dễ đưa ra”[^f188]. Có bài kinh như vậy thật không? Đúng vậy. Vậy thì không nên nói – ^5-335p
+Này các tỳ-khưu, tâm thay đổi nhanh đến mức ngay cả một ví dụ cũng không dễ đưa ra”[^f188]. Có bài kinh như vậy thật không? Đúng vậy. Vậy thì không nên nói – ^5-335p
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-335q]]
 
 “những pháp ấy thay đổi nhanh hơn tâm”.
-Có phải những pháp ấy thay đổi nhanh hơn tâm không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, ^5-335q
+Có phải những pháp ấy thay đổi nhanh hơn tâm không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – ^5-335q
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-335r]]
 
-cũng như con khỉ đi lang thang trong rừng, trong khu rừng rậm, nắm lấy một cành cây, buông cành ấy ra rồi nắm lấy cành khác, buông cành ấy ra rồi nắm lấy cành khác; ^5-335r
+“Này các tỳ-khưu, cũng như con khỉ đi lang thang trong rừng, trong khu rừng rậm, nắm lấy một cành cây, buông cành ấy ra rồi nắm lấy cành khác, buông cành ấy ra rồi nắm lấy cành khác; ^5-335r
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-335s]]
 
@@ -10029,11 +10025,11 @@ câu hành với hoài nghi… câu hành với hôn trầm… câu hành với 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-336d]]
 
 Không nên nói như vậy…
-Có phải một tâm duy trì suốt một ngày không? Đúng vậy. ^5-336d
+Có phải một tâm duy trì suốt một ngày không? Đúng vậy. Có phải với chính tâm nào mà thấy sắc bằng mắt, ^5-336d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-336e]]
 
-Có phải với chính tâm nào mà thấy sắc bằng mắt, cũng với chính tâm ấy mà nghe thanh bằng tai… ngửi hương bằng mũi… nếm vị bằng lưỡi… chạm vào xúc bằng thân… ^5-336e
+cũng với chính tâm ấy mà nghe thanh bằng tai… ngửi hương bằng mũi… nếm vị bằng lưỡi… chạm vào xúc bằng thân… ^5-336e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-336f]]
 
@@ -10042,11 +10038,11 @@ nhận biết pháp bằng ý… với chính tâm nào mà nhận biết pháp 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-336g]]
 
 ngửi hương bằng mũi… nếm vị bằng lưỡi… chạm vào xúc bằng thân không? Không nên nói như vậy…
-Có phải một tâm duy trì suốt một ngày không? Đúng vậy. ^5-336g
+Có phải một tâm duy trì suốt một ngày không? ^5-336g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-336h]]
 
-Có phải với chính tâm nào mà đi tới, cũng với chính tâm ấy mà đi lui; với chính tâm nào mà đi lui, cũng với chính tâm ấy mà đi tới; ^5-336h
+Đúng vậy. Có phải với chính tâm nào mà đi tới, cũng với chính tâm ấy mà đi lui; với chính tâm nào mà đi lui, cũng với chính tâm ấy mà đi tới; ^5-336h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-336i]]
 
@@ -10075,66 +10071,70 @@ chư thiên Tha Hóa Tự Tại… chư thiên Phạm Chúng… chư thiên Ph�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-337e]]
 
-chư thiên Thiểu Tịnh… chư thiên Vô Lượng Tịnh… chư thiên Biến Tịnh… chư thiên Quảng Quả… chư thiên Vô Phiền… chư thiên Vô Nhiệt… ^5-337e
+chư thiên Thiểu Tịnh… chư thiên Vô Lượng Tịnh… chư thiên Biến Tịnh… chư thiên Quảng Quả… ^5-337e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-337f]]
 
-chư thiên Thiện Hiện… chư thiên Thiện Kiến… chư thiên Sắc Cứu Cánh, một tâm duy trì suốt tuổi thọ không? Không nên nói như vậy. ^5-337f
+chư thiên Vô Phiền… chư thiên Vô Nhiệt… chư thiên Thiện Hiện… chư thiên Thiện Kiến… chư thiên Sắc Cứu Cánh, một tâm duy trì suốt tuổi thọ không? ^5-337f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-337g]]
 
-Có phải tuổi thọ của chư thiên sinh vào không vô biên xứ là hai mươi nghìn kiếp, đối với chư thiên sinh vào không vô biên xứ, một tâm duy trì suốt hai mươi nghìn kiếp không? ^5-337g
+Không nên nói như vậy.
+Có phải tuổi thọ của chư thiên sinh vào không vô biên xứ là hai mươi nghìn kiếp, ^5-337g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-337h]]
 
-Đúng vậy. Có phải tuổi thọ của nhân loại là một trăm năm, đối với nhân loại, một tâm duy trì suốt một trăm năm không? ^5-337h
+đối với chư thiên sinh vào không vô biên xứ, một tâm duy trì suốt hai mươi nghìn kiếp không? Đúng vậy. Có phải tuổi thọ của nhân loại là một trăm năm, ^5-337h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-337i]]
 
-Không nên nói như vậy. ^5-337i
+đối với nhân loại, một tâm duy trì suốt một trăm năm không? Không nên nói như vậy.
+Có phải tuổi thọ của chư thiên sinh vào không vô biên xứ là hai mươi nghìn kiếp, ^5-337i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-337j]]
 
-Có phải tuổi thọ của chư thiên sinh vào không vô biên xứ là hai mươi nghìn kiếp, đối với chư thiên sinh vào không vô biên xứ, một tâm duy trì suốt hai mươi nghìn kiếp không? ^5-337j
+đối với chư thiên sinh vào không vô biên xứ, một tâm duy trì suốt hai mươi nghìn kiếp không? Đúng vậy. ^5-337j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-337k]]
 
-Đúng vậy. Có phải tuổi thọ của chư thiên Tứ Thiên Vương là năm trăm năm, đối với chư thiên Tứ Thiên Vương, một tâm duy trì suốt năm trăm năm… ^5-337k
+Có phải tuổi thọ của chư thiên Tứ Thiên Vương là năm trăm năm, đối với chư thiên Tứ Thiên Vương, một tâm duy trì suốt năm trăm năm… ^5-337k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-337l]]
 
-duy trì suốt một nghìn năm… duy trì suốt hai nghìn năm… duy trì suốt bốn nghìn năm… duy trì suốt tám nghìn năm… duy trì suốt mười sáu nghìn năm… ^5-337l
+duy trì suốt một nghìn năm… duy trì suốt hai nghìn năm… duy trì suốt bốn nghìn năm… duy trì suốt tám nghìn năm… ^5-337l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-337m]]
 
-duy trì suốt một phần ba của kiếp… duy trì suốt nửa kiếp… duy trì suốt một kiếp… duy trì suốt hai kiếp… ^5-337m
+duy trì suốt mười sáu nghìn năm… duy trì suốt một phần ba của kiếp… duy trì suốt nửa kiếp… ^5-337m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-337n]]
 
-duy trì suốt bốn kiếp… duy trì suốt tám kiếp… duy trì suốt mười sáu kiếp… duy trì suốt ba mươi hai kiếp… duy trì suốt sáu mươi bốn kiếp… ^5-337n
+duy trì suốt một kiếp… duy trì suốt hai kiếp… duy trì suốt bốn kiếp… duy trì suốt tám kiếp… duy trì suốt mười sáu kiếp… ^5-337n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-337o]]
 
-duy trì suốt năm trăm kiếp… duy trì suốt một nghìn kiếp… duy trì suốt hai nghìn kiếp… duy trì suốt bốn nghìn kiếp… ^5-337o
+duy trì suốt ba mươi hai kiếp… duy trì suốt sáu mươi bốn kiếp… duy trì suốt năm trăm kiếp… duy trì suốt một nghìn kiếp… ^5-337o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-337p]]
 
-duy trì suốt tám nghìn kiếp… ^5-337p
+duy trì suốt hai nghìn kiếp… duy trì suốt bốn nghìn kiếp… duy trì suốt tám nghìn kiếp… ^5-337p
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-337q]]
 
-tuổi thọ của chư thiên Sắc Cứu Cánh là mười sáu nghìn kiếp, đối với chư thiên Sắc Cứu Cánh, một tâm duy trì suốt mười sáu nghìn kiếp không? Không nên nói như vậy. ^5-337q
+tuổi thọ của chư thiên Sắc Cứu Cánh là mười sáu nghìn kiếp, đối với chư thiên Sắc Cứu Cánh, một tâm duy trì suốt mười sáu nghìn kiếp không? ^5-337q
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-337r]]
 
-Có phải tâm của chư thiên sinh vào không vô biên xứ sinh khởi từng thời khắc, chấm dứt từng thời khắc không? Đúng vậy. Có phải chư thiên sinh vào không vô biên xứ chết đi từng thời khắc, sinh khởi từng thời khắc không? ^5-337r
+Không nên nói như vậy.
+Có phải tâm của chư thiên sinh vào không vô biên xứ sinh khởi từng thời khắc, chấm dứt từng thời khắc không? ^5-337r
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-337s]]
 
-Không nên nói như vậy. ^5-337s
+Đúng vậy. Có phải chư thiên sinh vào không vô biên xứ chết đi từng thời khắc, sinh khởi từng thời khắc không? ^5-337s
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-337t]]
 
+Không nên nói như vậy.
 Có phải đối với chư thiên sinh vào không vô biên xứ, một tâm duy trì suốt tuổi thọ không? Đúng vậy. ^5-337t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-337u]]
@@ -10169,15 +10169,14 @@ lạc của sự lắng dịu, lạc của sự giác ngộ sao? Đúng vậy. N
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-338f]]
 
 “tất cả các hành, không trừ ra phần nào, đều là tro nóng”.
-Có phải tất cả các hành, không trừ ra phần nào, đều là tro nóng không? ^5-338f
+Có phải tất cả các hành, không trừ ra phần nào, đều là tro nóng không? Đúng vậy. ^5-338f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-338g]]
 
-Đúng vậy. Có phải tất cả các hành đều là khổ thọ, khổ nơi thân, khổ trong tâm, sầu, bi, khổ, ưu và não không? ^5-338g
+Có phải tất cả các hành đều là khổ thọ, khổ nơi thân, khổ trong tâm, sầu, bi, khổ, ưu và não không? Không nên nói như vậy. ^5-338g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-338h]]
 
-Không nên nói như vậy.
 Có phải không nên nói – “tất cả các hành, không trừ ra phần nào, đều là tro nóng” không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, tất cả đều đang bốc cháy! ^5-338h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-338i]]
@@ -10190,11 +10189,11 @@ cảm nhận nào sinh khởi do nhãn xúc làm duyên, dù lạc, hoặc khổ
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-338k]]
 
-Ta nói rằng ‘bốc cháy bởi lửa ái, lửa sân, lửa si, bốc cháy bởi sinh, lão, tử, sầu, bi, khổ, ưu và não’. Nhĩ đang bốc cháy, các thanh đang bốc cháy… ^5-338k
+Ta nói rằng ‘bốc cháy bởi lửa ái, lửa sân, lửa si, bốc cháy bởi sinh, lão, tử, sầu, bi, khổ, ưu và não’. ^5-338k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-338l]]
 
-tỷ đang bốc cháy, các hương đang bốc cháy… thiệt đang bốc cháy, các vị đang bốc cháy… thân đang bốc cháy, các xúc đang bốc cháy… ^5-338l
+Nhĩ đang bốc cháy, các thanh đang bốc cháy… tỷ đang bốc cháy, các hương đang bốc cháy… thiệt đang bốc cháy, các vị đang bốc cháy… thân đang bốc cháy, các xúc đang bốc cháy… ^5-338l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-338m]]
 
@@ -10214,19 +10213,19 @@ Có bài kinh như vậy thật không? Đúng vậy. Vậy thì nên nói[^d29]
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-338q]]
 
-Có phải tất cả các hành, không trừ ra phần nào, đều là tro nóng không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, ^5-338q
+Có phải tất cả các hành, không trừ ra phần nào, đều là tro nóng không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, có năm loại dục lạc này! ^5-338q
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-338r]]
 
-có năm loại dục lạc này! Năm loại nào? Các sắc được nhận biết bằng nhãn, đáng mong muốn, đáng yêu mến, đáng ưa thích, có vẻ đáng yêu, gắn liền với dục lạc, hấp dẫn; các thanh được nhận biết bằng nhĩ… ^5-338r
+Năm loại nào? Các sắc được nhận biết bằng nhãn, đáng mong muốn, đáng yêu mến, đáng ưa thích, có vẻ đáng yêu, gắn liền với dục lạc, hấp dẫn; các thanh được nhận biết bằng nhĩ… ^5-338r
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-338s]]
 
-các hương được nhận biết bằng tỷ… các vị được nhận biết bằng thiệt… các xúc được nhận biết bằng thân, đáng mong muốn, đáng yêu mến, đáng ưa thích, có vẻ đáng yêu, gắn liền với dục lạc, ^5-338s
+các hương được nhận biết bằng tỷ… các vị được nhận biết bằng thiệt… các xúc được nhận biết bằng thân, đáng mong muốn, đáng yêu mến, đáng ưa thích, có vẻ đáng yêu, gắn liền với dục lạc, hấp dẫn. ^5-338s
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-338t]]
 
-hấp dẫn. Này các tỳ-khưu, đây là năm loại dục lạc”[^f192]. Có bài kinh như vậy thật không? Đúng vậy. ^5-338t
+Này các tỳ-khưu, đây là năm loại dục lạc”[^f192]. Có bài kinh như vậy thật không? Đúng vậy. ^5-338t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-338u]]
 
@@ -10235,11 +10234,11 @@ Có phải không nên nói – “tất cả các hành, không trừ ra phần
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-338v]]
 
-Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, đó là lợi lộc cho các ông, này các tỳ-khưu, các ông đã khéo được lợi, các ông đã có được[^d30] thời cơ để sống phạm hạnh! Này các tỳ-khưu, ^5-338v
+Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, đó là lợi lộc cho các ông, này các tỳ-khưu, các ông đã khéo được lợi, các ông đã có được[^d30] thời cơ để sống phạm hạnh! ^5-338v
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-338w]]
 
-Ta đã thấy các địa ngục có tên là lục xúc xứ. Ở đó, dù thấy bất cứ sắc nào bằng mắt, thì chỉ thấy điều có vẻ không đáng mong muốn, ^5-338w
+Này các tỳ-khưu, Ta đã thấy các địa ngục có tên là lục xúc xứ. Ở đó, dù thấy bất cứ sắc nào bằng mắt, thì chỉ thấy điều có vẻ không đáng mong muốn, ^5-338w
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-338x]]
 
@@ -10247,11 +10246,11 @@ không thấy điều có vẻ đáng mong muốn; chỉ thấy điều có vẻ
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-338y]]
 
-Dù nghe bất cứ thanh nào bằng tai… ngửi hương bằng mũi… nếm vị bằng lưỡi… chạm vào xúc bằng thân… nhận biết pháp bằng ý, thì chỉ nhận biết điều có vẻ không đáng mong muốn, không nhận biết điều có vẻ đáng mong muốn; ^5-338y
+Dù nghe bất cứ thanh nào bằng tai… ngửi hương bằng mũi… nếm vị bằng lưỡi… chạm vào xúc bằng thân… nhận biết pháp bằng ý, thì chỉ nhận biết điều có vẻ không đáng mong muốn, ^5-338y
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-338z]]
 
-chỉ nhận biết điều có vẻ không đáng yêu mến, không nhận biết điều có vẻ đáng yêu mến; chỉ nhận biết điều có vẻ không đáng ưa thích, không nhận biết điều có vẻ đáng ưa thích”[^f193]. ^5-338z
+không nhận biết điều có vẻ đáng mong muốn; chỉ nhận biết điều có vẻ không đáng yêu mến, không nhận biết điều có vẻ đáng yêu mến; chỉ nhận biết điều có vẻ không đáng ưa thích, không nhận biết điều có vẻ đáng ưa thích”[^f193]. ^5-338z
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-338aa]]
 
@@ -10259,11 +10258,11 @@ Có bài kinh như vậy thật không? Đúng vậy. Vậy thì nên nói[^d31]
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-338ab]]
 
-Có phải tất cả các hành, không trừ ra phần nào, đều là tro nóng không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, đó là lợi lộc cho các ông, này các tỳ-khưu, ^5-338ab
+Có phải tất cả các hành, không trừ ra phần nào, đều là tro nóng không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, đó là lợi lộc cho các ông, ^5-338ab
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-338ac]]
 
-các ông đã khéo được lợi, các ông đã có được thời cơ để sống phạm hạnh! Này các tỳ-khưu, Ta đã thấy các cõi trời có tên là lục xúc xứ. Ở đó, dù thấy bất cứ sắc nào bằng mắt, thì chỉ thấy điều có vẻ đáng mong muốn, ^5-338ac
+này các tỳ-khưu, các ông đã khéo được lợi, các ông đã có được thời cơ để sống phạm hạnh! Này các tỳ-khưu, Ta đã thấy các cõi trời có tên là lục xúc xứ. Ở đó, dù thấy bất cứ sắc nào bằng mắt, thì chỉ thấy điều có vẻ đáng mong muốn, ^5-338ac
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-338ad]]
 
@@ -10271,11 +10270,11 @@ không thấy điều có vẻ không đáng mong muốn; chỉ thấy điều c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-338ae]]
 
-Dù nghe bất cứ thanh nào bằng tai… ngửi hương bằng mũi… nếm vị bằng lưỡi… chạm vào xúc bằng thân… nhận biết pháp bằng ý, thì chỉ nhận biết điều có vẻ đáng mong muốn, không nhận biết điều có vẻ không đáng mong muốn; ^5-338ae
+Dù nghe bất cứ thanh nào bằng tai… ngửi hương bằng mũi… nếm vị bằng lưỡi… chạm vào xúc bằng thân… nhận biết pháp bằng ý, thì chỉ nhận biết điều có vẻ đáng mong muốn, ^5-338ae
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-338af]]
 
-chỉ nhận biết điều có vẻ đáng yêu mến, không nhận biết điều có vẻ không đáng yêu mến; chỉ nhận biết điều có vẻ đáng ưa thích, không nhận biết điều có vẻ không đáng ưa thích”[^f194]. ^5-338af
+không nhận biết điều có vẻ không đáng mong muốn; chỉ nhận biết điều có vẻ đáng yêu mến, không nhận biết điều có vẻ không đáng yêu mến; chỉ nhận biết điều có vẻ đáng ưa thích, không nhận biết điều có vẻ không đáng ưa thích”[^f194]. ^5-338af
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-338ag]]
 
@@ -10305,10 +10304,11 @@ Có phải giới… bát quan trai… ^5-338al
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-338am]]
 
-sự tu tập… phạm hạnh có kết quả không đáng mong muốn, có kết quả không đáng yêu mến, có kết quả không đáng ưa thích, có kết quả pha tạp, đưa đến khổ, có quả trổ là khổ không? Không nên nói như vậy. ^5-338am
+sự tu tập… phạm hạnh có kết quả không đáng mong muốn, có kết quả không đáng yêu mến, có kết quả không đáng ưa thích, có kết quả pha tạp, đưa đến khổ, có quả trổ là khổ không? ^5-338am
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-338an]]
 
+Không nên nói như vậy.
 Chẳng phải sự bố thí có kết quả đáng mong muốn, có kết quả đáng yêu mến, có kết quả đáng ưa thích, có kết quả không pha tạp, đưa đến lạc, có quả trổ là lạc sao? ^5-338an
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-338ao]]
@@ -10322,11 +10322,11 @@ Chẳng phải giới… bát quan trai… ^5-338ap
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-338aq]]
 
-sự tu tập… phạm hạnh có kết quả đáng mong muốn, có kết quả đáng yêu mến, có kết quả đáng ưa thích, có kết quả không pha tạp, đưa đến lạc, có quả trổ là lạc sao? ^5-338aq
+sự tu tập… phạm hạnh có kết quả đáng mong muốn, có kết quả đáng yêu mến, có kết quả đáng ưa thích, có kết quả không pha tạp, đưa đến lạc, có quả trổ là lạc sao? Đúng vậy. ^5-338aq
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-338ar]]
 
-Đúng vậy. Nếu phạm hạnh có kết quả đáng mong muốn, có kết quả đáng yêu mến, có kết quả đáng ưa thích, có kết quả không pha tạp, đưa đến lạc, có quả trổ là lạc, thì này bạn, chắc chắn không nên nói – ^5-338ar
+Nếu phạm hạnh có kết quả đáng mong muốn, có kết quả đáng yêu mến, có kết quả đáng ưa thích, có kết quả không pha tạp, đưa đến lạc, có quả trổ là lạc, thì này bạn, chắc chắn không nên nói – ^5-338ar
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-338as]]
 
@@ -10385,19 +10385,19 @@ Không nên nói như vậy. Có phải theo tuần tự tu tập đạo A-la-h�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-340a]]
 
-Người đang tiến hành để tác chứng quả dự lưu, bằng việc thấy khổ, đoạn trừ cái gì? ^5-340a
+Người đang tiến hành để tác chứng quả dự lưu, bằng việc thấy khổ, đoạn trừ cái gì? Đoạn trừ một phần tư thân kiến, ^5-340a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-340b]]
 
-Đoạn trừ một phần tư thân kiến, hoài nghi, giới cấm thủ, và các phiền não cùng hiện diện với chúng. Có phải một phần tư là bậc dự lưu, một phần tư không phải là bậc dự lưu, ^5-340b
+hoài nghi, giới cấm thủ, và các phiền não cùng hiện diện với chúng. Có phải một phần tư là bậc dự lưu, một phần tư không phải là bậc dự lưu, ^5-340b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-340c]]
 
-một phần tư đã đạt đến quả dự lưu, đã có được, đã chứng đắc, đã tác chứng, chứng nhập và an trú, chạm đến bằng thân rồi an trú, một phần tư không chạm đến bằng thân rồi an trú, ^5-340c
+một phần tư đã đạt đến quả dự lưu, đã có được, đã chứng đắc, đã tác chứng, chứng nhập và an trú, chạm đến bằng thân rồi an trú, ^5-340c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-340d]]
 
-một phần tư là người thất lai, người gia gia, người nhất chủng, hiệp với niềm tin trong sáng không lay chuyển nơi Đức Phật, ^5-340d
+một phần tư không chạm đến bằng thân rồi an trú, một phần tư là người thất lai, người gia gia, người nhất chủng, hiệp với niềm tin trong sáng không lay chuyển nơi Đức Phật, ^5-340d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-340e]]
 
@@ -10405,19 +10405,19 @@ nơi Giáo Pháp… nơi Tăng đoàn… hiệp với giới được các bậc
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-340f]]
 
-Bằng việc thấy tập… bằng việc thấy diệt… bằng việc thấy đạo, đoạn trừ cái gì? ^5-340f
+Bằng việc thấy tập… bằng việc thấy diệt… bằng việc thấy đạo, đoạn trừ cái gì? Đoạn trừ một phần tư thân kiến, ^5-340f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-340g]]
 
-Đoạn trừ một phần tư thân kiến, hoài nghi, giới cấm thủ, và các phiền não cùng hiện diện với chúng. Có phải một phần tư là bậc dự lưu, một phần tư không phải là bậc dự lưu, ^5-340g
+hoài nghi, giới cấm thủ, và các phiền não cùng hiện diện với chúng. Có phải một phần tư là bậc dự lưu, một phần tư không phải là bậc dự lưu, ^5-340g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-340h]]
 
-một phần tư đã đạt đến quả dự lưu, đã có được, đã chứng đắc, đã tác chứng, chứng nhập và an trú, chạm đến bằng thân rồi an trú, một phần tư không chạm đến bằng thân rồi an trú, ^5-340h
+một phần tư đã đạt đến quả dự lưu, đã có được, đã chứng đắc, đã tác chứng, chứng nhập và an trú, chạm đến bằng thân rồi an trú, ^5-340h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-340i]]
 
-một phần tư là người thất lai, người gia gia, người nhất chủng, hiệp với niềm tin trong sáng không lay chuyển nơi Đức Phật, ^5-340i
+một phần tư không chạm đến bằng thân rồi an trú, một phần tư là người thất lai, người gia gia, người nhất chủng, hiệp với niềm tin trong sáng không lay chuyển nơi Đức Phật, ^5-340i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-340j]]
 
@@ -10425,11 +10425,11 @@ nơi Giáo Pháp… nơi Tăng đoàn… hiệp với giới được các bậc
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-341a]]
 
-Người đang tiến hành để tác chứng quả nhất lai, bằng việc thấy khổ, đoạn trừ cái gì? ^5-341a
+Người đang tiến hành để tác chứng quả nhất lai, bằng việc thấy khổ, đoạn trừ cái gì? Đoạn trừ một phần tư dục ái ở dạng thô, ^5-341a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-341b]]
 
-Đoạn trừ một phần tư dục ái ở dạng thô, sân độc ở dạng thô, và các phiền não cùng hiện diện với chúng. Có phải một phần tư là bậc nhất lai, một phần tư không phải là bậc nhất lai, ^5-341b
+sân độc ở dạng thô, và các phiền não cùng hiện diện với chúng. Có phải một phần tư là bậc nhất lai, một phần tư không phải là bậc nhất lai, ^5-341b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-341c]]
 
@@ -10441,11 +10441,11 @@ một phần tư không chạm đến bằng thân rồi an trú không? Không 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-341e]]
 
-bằng việc thấy đạo, đoạn trừ cái gì? Đoạn trừ một phần tư dục ái ở dạng thô, sân độc ở dạng thô, và các phiền não cùng hiện diện với chúng. ^5-341e
+bằng việc thấy đạo, đoạn trừ cái gì? Đoạn trừ một phần tư dục ái ở dạng thô, sân độc ở dạng thô, và các phiền não cùng hiện diện với chúng. Có phải một phần tư là bậc nhất lai, ^5-341e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-341f]]
 
-Có phải một phần tư là bậc nhất lai, một phần tư không phải là bậc nhất lai, một phần tư đã đạt đến quả nhất lai, đã có được, đã chứng đắc, đã tác chứng, ^5-341f
+một phần tư không phải là bậc nhất lai, một phần tư đã đạt đến quả nhất lai, đã có được, đã chứng đắc, đã tác chứng, ^5-341f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-341g]]
 
@@ -10461,11 +10461,11 @@ Người đang tiến hành để tác chứng quả bất lai, bằng việc th
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-342c]]
 
-Có phải một phần tư là bậc bất lai, một phần tư không phải là bậc bất lai, một phần tư đã đạt đến quả bất lai, đã có được, đã chứng đắc, đã tác chứng, chứng nhập và an trú, chạm đến bằng thân rồi an trú, ^5-342c
+Có phải một phần tư là bậc bất lai, một phần tư không phải là bậc bất lai, một phần tư đã đạt đến quả bất lai, đã có được, đã chứng đắc, đã tác chứng, chứng nhập và an trú, ^5-342c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-342d]]
 
-một phần tư không chạm đến bằng thân rồi an trú, một phần tư là người trung gian Bát-niết-bàn… người sinh Bát-niết-bàn… người vô hành Bát-niết-bàn… ^5-342d
+chạm đến bằng thân rồi an trú, một phần tư không chạm đến bằng thân rồi an trú, một phần tư là người trung gian Bát-niết-bàn… người sinh Bát-niết-bàn… người vô hành Bát-niết-bàn… ^5-342d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-342e]]
 
@@ -10482,11 +10482,11 @@ Bằng việc thấy tập… bằng việc thấy diệt… bằng việc thấ
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-342h]]
 
-một phần tư đã đạt đến quả bất lai, đã có được, đã chứng đắc, đã tác chứng, chứng nhập và an trú, chạm đến bằng thân rồi an trú, một phần tư không chạm đến bằng thân rồi an trú, ^5-342h
+một phần tư đã đạt đến quả bất lai, đã có được, đã chứng đắc, đã tác chứng, chứng nhập và an trú, chạm đến bằng thân rồi an trú, ^5-342h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-342i]]
 
-một phần tư là người trung gian Bát-niết-bàn… người sinh Bát-niết-bàn… người vô hành Bát-niết-bàn… ^5-342i
+một phần tư không chạm đến bằng thân rồi an trú, một phần tư là người trung gian Bát-niết-bàn… người sinh Bát-niết-bàn… người vô hành Bát-niết-bàn… ^5-342i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-342j]]
 
@@ -10510,15 +10510,15 @@ chạm đến bằng thân rồi an trú, một phần tư không chạm đến 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-343e]]
 
-đã làm xong việc cần làm, đã đặt gánh nặng xuống, đã đạt đến mục đích của mình, đã hoàn toàn diệt tận hữu kiết sử, được giải thoát nhờ biến tri đúng đắn, đã nhấc bỏ thanh chắn, đã lấp hào, đã nhổ cột trụ, không còn then cửa, là bậc thánh, đã hạ ngọn cờ, ^5-343e
+đã làm xong việc cần làm, đã đặt gánh nặng xuống, đã đạt đến mục đích của mình, đã hoàn toàn diệt tận hữu kiết sử, được giải thoát nhờ biến tri đúng đắn, đã nhấc bỏ thanh chắn, đã lấp hào, ^5-343e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-343f]]
 
-đã hạ gánh nặng, đã thoát khỏi trói buộc, đã chiến thắng trọn vẹn, khổ đã được vị ấy biến tri, tập đã được đoạn trừ, diệt đã được tác chứng, ^5-343f
+đã nhổ cột trụ, không còn then cửa, là bậc thánh, đã hạ ngọn cờ, đã hạ gánh nặng, đã thoát khỏi trói buộc, đã chiến thắng trọn vẹn, khổ đã được vị ấy biến tri, tập đã được đoạn trừ, ^5-343f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-343g]]
 
-đạo đã được tu tập, điều cần được hiểu biết trực tiếp đã được hiểu biết trực tiếp, điều cần được biến tri đã được biến tri, ^5-343g
+diệt đã được tác chứng, đạo đã được tu tập, điều cần được hiểu biết trực tiếp đã được hiểu biết trực tiếp, điều cần được biến tri đã được biến tri, ^5-343g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-343h]]
 
@@ -10535,19 +10535,19 @@ Bằng việc thấy tập… bằng việc thấy diệt… bằng việc thấ
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-343k]]
 
-Có phải một phần tư là bậc A-la-hán, một phần tư không phải là bậc A-la-hán, một phần tư đã đạt đến trạng thái A-la-hán, đã có được, đã chứng đắc, đã tác chứng, chứng nhập và an trú, chạm đến bằng thân rồi an trú, ^5-343k
+Có phải một phần tư là bậc A-la-hán, một phần tư không phải là bậc A-la-hán, một phần tư đã đạt đến trạng thái A-la-hán, đã có được, đã chứng đắc, đã tác chứng, ^5-343k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-343l]]
 
-một phần tư không chạm đến bằng thân rồi an trú, một phần tư đã lìa ái… đã lìa sân… đã lìa si… ^5-343l
+chứng nhập và an trú, chạm đến bằng thân rồi an trú, một phần tư không chạm đến bằng thân rồi an trú, một phần tư đã lìa ái… đã lìa sân… đã lìa si… ^5-343l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-343m]]
 
-đã làm xong việc cần làm, đã đặt gánh nặng xuống, đã đạt đến mục đích của mình, đã hoàn toàn diệt tận hữu kiết sử, được giải thoát nhờ biến tri đúng đắn, đã nhấc bỏ thanh chắn, đã lấp hào, đã nhổ cột trụ, không còn then cửa, là bậc thánh, đã hạ ngọn cờ, ^5-343m
+đã làm xong việc cần làm, đã đặt gánh nặng xuống, đã đạt đến mục đích của mình, đã hoàn toàn diệt tận hữu kiết sử, được giải thoát nhờ biến tri đúng đắn, đã nhấc bỏ thanh chắn, đã lấp hào, ^5-343m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-343n]]
 
-đã hạ gánh nặng, đã thoát khỏi trói buộc, đã chiến thắng trọn vẹn, khổ đã được vị ấy biến tri, tập đã được đoạn trừ, diệt đã được tác chứng, đạo đã được tu tập, ^5-343n
+đã nhổ cột trụ, không còn then cửa, là bậc thánh, đã hạ ngọn cờ, đã hạ gánh nặng, đã thoát khỏi trói buộc, đã chiến thắng trọn vẹn, khổ đã được vị ấy biến tri, tập đã được đoạn trừ, diệt đã được tác chứng, đạo đã được tu tập, ^5-343n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-343o]]
 
@@ -10559,19 +10559,18 @@ một phần tư không chạm đến bằng thân rồi an trú, một phần t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-344a]]
 
-Có phải người đang tiến hành để tác chứng quả dự lưu, trong khi thấy khổ, nên gọi là người đang tiến hành không? Đúng vậy. ^5-344a
+Có phải người đang tiến hành để tác chứng quả dự lưu, trong khi thấy khổ, nên gọi là người đang tiến hành không? ^5-344a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-344b]]
 
-Có phải khi khổ đã được thấy, nên gọi là người đứng vững nơi quả không? Không nên nói như vậy. Có phải trong khi thấy tập… ^5-344b
+Đúng vậy. Có phải khi khổ đã được thấy, nên gọi là người đứng vững nơi quả không? Không nên nói như vậy. Có phải trong khi thấy tập… ^5-344b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-344c]]
 
-trong khi thấy diệt, nên gọi là người đang tiến hành không? Đúng vậy. Có phải khi diệt đã được thấy, nên gọi là người đứng vững nơi quả không? ^5-344c
+trong khi thấy diệt, nên gọi là người đang tiến hành không? Đúng vậy. Có phải khi diệt đã được thấy, nên gọi là người đứng vững nơi quả không? Không nên nói như vậy. ^5-344c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-344d]]
 
-Không nên nói như vậy.
 Có phải người đang tiến hành để tác chứng quả dự lưu, trong khi thấy đạo, nên gọi là người đang tiến hành, khi đạo đã được thấy, nên gọi là người đứng vững nơi quả không? ^5-344d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-344e]]
@@ -10580,11 +10579,11 @@ Có phải người đang tiến hành để tác chứng quả dự lưu, trong
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-344f]]
 
-Không nên nói như vậy… có phải trong khi thấy đạo, nên gọi là người đang tiến hành, khi đạo đã được thấy, nên gọi là người đứng vững nơi quả không? ^5-344f
+Không nên nói như vậy… có phải trong khi thấy đạo, nên gọi là người đang tiến hành, khi đạo đã được thấy, nên gọi là người đứng vững nơi quả không? Đúng vậy. ^5-344f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-344g]]
 
-Đúng vậy. Có phải trong khi thấy tập… trong khi thấy diệt, nên gọi là người đang tiến hành, khi diệt đã được thấy, nên gọi là người đứng vững nơi quả không? ^5-344g
+Có phải trong khi thấy tập… trong khi thấy diệt, nên gọi là người đang tiến hành, khi diệt đã được thấy, nên gọi là người đứng vững nơi quả không? ^5-344g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-344h]]
 
@@ -10593,32 +10592,31 @@ Có phải người đang tiến hành để tác chứng quả dự lưu, trong
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-344i]]
 
-nên gọi là người đang tiến hành, khi khổ đã được thấy, không nên nói – “nên gọi là người đứng vững nơi quả” không? Đúng vậy. ^5-344i
+nên gọi là người đang tiến hành, khi khổ đã được thấy, không nên nói – “nên gọi là người đứng vững nơi quả” không? Đúng vậy. Có phải trong khi thấy đạo, nên gọi là người đang tiến hành, ^5-344i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-344j]]
 
-Có phải trong khi thấy đạo, nên gọi là người đang tiến hành, khi đạo đã được thấy, không nên nói – “nên gọi là người đứng vững nơi quả” không? Không nên nói như vậy… ^5-344j
+khi đạo đã được thấy, không nên nói – “nên gọi là người đứng vững nơi quả” không? Không nên nói như vậy… có phải trong khi thấy tập… ^5-344j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-344k]]
 
-có phải trong khi thấy tập… trong khi thấy diệt, nên gọi là người đang tiến hành, khi diệt đã được thấy, không nên nói – “nên gọi là người đứng vững nơi quả” không? ^5-344k
+trong khi thấy diệt, nên gọi là người đang tiến hành, khi diệt đã được thấy, không nên nói – “nên gọi là người đứng vững nơi quả” không? Đúng vậy. ^5-344k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-344l]]
 
-Đúng vậy. Có phải trong khi thấy đạo, nên gọi là “người đang tiến hành”, khi đạo đã được thấy, không nên nói – “nên gọi là người đứng vững nơi quả” không? ^5-344l
+Có phải trong khi thấy đạo, nên gọi là “người đang tiến hành”, khi đạo đã được thấy, không nên nói – “nên gọi là người đứng vững nơi quả” không? Không nên nói như vậy… ^5-344l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-344m]]
 
-Không nên nói như vậy…
 Có phải người đang tiến hành để tác chứng quả dự lưu[^f198], trong khi thấy khổ, ^5-344m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-344n]]
 
-nên gọi là người đang tiến hành, khi khổ đã được thấy, không nên nói – “nên gọi là người đứng vững nơi quả” không? Đúng vậy. ^5-344n
+nên gọi là người đang tiến hành, khi khổ đã được thấy, không nên nói – “nên gọi là người đứng vững nơi quả” không? Đúng vậy. Có phải việc thấy khổ là vô ích không? ^5-344n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-344o]]
 
-Có phải việc thấy khổ là vô ích không? Không nên nói như vậy… có phải trong khi thấy tập… trong khi thấy diệt, nên gọi là người đang tiến hành, khi diệt đã được thấy, không nên nói – ^5-344o
+Không nên nói như vậy… có phải trong khi thấy tập… trong khi thấy diệt, nên gọi là người đang tiến hành, khi diệt đã được thấy, không nên nói – ^5-344o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-344p]]
 
@@ -10631,11 +10629,11 @@ Có phải khi khổ[^f199] đã được thấy, bốn đế đã được th�
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-345b]]
 
 Không nên nói như vậy…
-Có phải khi sắc uẩn[^f200] đã được thấy là vô thường, năm uẩn đã được thấy là vô thường không? ^5-345b
+Có phải khi sắc uẩn[^f200] đã được thấy là vô thường, năm uẩn đã được thấy là vô thường không? Đúng vậy. ^5-345b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-345c]]
 
-Đúng vậy. Có phải sắc uẩn là năm uẩn không? Không nên nói như vậy…
+Có phải sắc uẩn là năm uẩn không? Không nên nói như vậy…
 Có phải khi nhãn xứ[^f201] đã được thấy là vô thường, ^5-345c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-345d]]
@@ -10644,11 +10642,11 @@ mười hai xứ đã được thấy là vô thường không? Đúng vậy. C�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-345e]]
 
-Có phải khi nhãn giới[^f202] đã được thấy là vô thường, mười tám giới đã được thấy là vô thường không? ^5-345e
+Có phải khi nhãn giới[^f202] đã được thấy là vô thường, mười tám giới đã được thấy là vô thường không? Đúng vậy. ^5-345e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-345f]]
 
-Đúng vậy. Có phải nhãn giới là mười tám giới không? Không nên nói như vậy…
+Có phải nhãn giới là mười tám giới không? Không nên nói như vậy…
 Có phải khi nhãn quyền[^f203] đã được thấy là vô thường, ^5-345f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-345g]]
@@ -10677,15 +10675,15 @@ có phải tác chứng quả dự lưu bằng bảy mươi bảy trí không? �
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-346a]]
 
-Có phải không nên nói – “có sự thấu hiểu tuần tự” không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, ^5-346a
+Có phải không nên nói – “có sự thấu hiểu tuần tự” không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, cũng như đại dương thấp xuống tuần tự, ^5-346a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-346b]]
 
-cũng như đại dương thấp xuống tuần tự, nghiêng xuống tuần tự, dốc xuống tuần tự, chứ không đột ngột dốc thẳng xuống như vực; cũng y như vậy, này các tỳ-khưu, ^5-346b
+nghiêng xuống tuần tự, dốc xuống tuần tự, chứ không đột ngột dốc thẳng xuống như vực; cũng y như vậy, ^5-346b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-346c]]
 
-trong Giáo Pháp và Giới Luật này, có sự tu học tuần tự, việc làm tuần tự, cách thực hành tuần tự, chứ không đột ngột có sự thấu triệt hiểu biết trọn vẹn”[^f205]. ^5-346c
+này các tỳ-khưu, trong Giáo Pháp và Giới Luật này, có sự tu học tuần tự, việc làm tuần tự, cách thực hành tuần tự, chứ không đột ngột có sự thấu triệt hiểu biết trọn vẹn”[^f205]. ^5-346c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-346d]]
 
@@ -10721,16 +10719,16 @@ cũng thấy khổ diệt tiến hành; ai thấy khổ diệt thì người ấ
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-346k]]
 
-ai thấy khổ diệt tiến hành thì người ấy cũng thấy khổ, cũng thấy khổ tập, ^5-346k
+ai thấy khổ diệt tiến hành thì người ấy cũng thấy khổ, cũng thấy khổ tập, cũng thấy khổ diệt’”[^f207]! ^5-346k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-346l]]
 
-cũng thấy khổ diệt’”[^f207]! Có bài kinh như vậy thật không? Đúng vậy. Vậy thì không nên nói – “có sự thấu hiểu tuần tự”.
-Có phải có sự thấu hiểu tuần tự không? ^5-346l
+Có bài kinh như vậy thật không? Đúng vậy. Vậy thì không nên nói – “có sự thấu hiểu tuần tự”.
+Có phải có sự thấu hiểu tuần tự không? Đúng vậy. ^5-346l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-346m]]
 
-Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao –
+Chẳng phải Đức Thế Tôn đã nói thế này sao –
 “Ngay khi vị ấy thành tựu sự thấy chân lý,
 Ba pháp được đoạn trừ;
 Thân kiến và hoài nghi, ^5-346m
@@ -10745,19 +10743,19 @@ Có bài kinh như vậy thật không? Đúng vậy. ^5-346n
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-346o]]
 
 Vậy thì không nên nói – “có sự thấu hiểu tuần tự”.
-Có phải có sự thấu hiểu tuần tự không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, ^5-346o
+Có phải có sự thấu hiểu tuần tự không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – ^5-346o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-346p]]
 
-vào lúc nào nơi vị đệ tử của bậc thánh, pháp nhãn không bụi bặm, không cấu uế sinh khởi – ‘bất cứ điều nào có bản chất phát sinh, tất cả điều ấy đều có bản chất chấm dứt’, ^5-346p
+“Này các tỳ-khưu, vào lúc nào nơi vị đệ tử của bậc thánh, pháp nhãn không bụi bặm, không cấu uế sinh khởi – ‘bất cứ điều nào có bản chất phát sinh, tất cả điều ấy đều có bản chất chấm dứt’, ^5-346p
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-346q]]
 
-thì này các tỳ-khưu, ngay khi việc thấy chân lý sinh khởi, ba kiết sử của vị đệ tử của bậc thánh được đoạn trừ – thân kiến, hoài nghi, ^5-346q
+thì này các tỳ-khưu, ngay khi việc thấy chân lý sinh khởi, ba kiết sử của vị đệ tử của bậc thánh được đoạn trừ – thân kiến, hoài nghi, giới cấm thủ”! ^5-346q
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-346r]]
 
-giới cấm thủ”! Có bài kinh như vậy thật không? Đúng vậy. Vậy thì không nên nói – “có sự thấu hiểu tuần tự”.
+Có bài kinh như vậy thật không? Đúng vậy. Vậy thì không nên nói – “có sự thấu hiểu tuần tự”.
 Phần bàn về sự thấu hiểu tuần tự đã hoàn tất. ^5-346r
 
 #### Chương thứ hai ^5-10-11-0
@@ -10789,11 +10787,11 @@ Chẳng phải người ta nhận biết rõ lời nói của Đức Phật, Đ�
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-347f]]
 
 “lời nói của Đức Phật, Đức Thế Tôn siêu thế”.
-Chẳng phải những phàm phu nhận biết rõ lời nói của Đức Phật, Đức Thế Tôn sao? ^5-347f
+Chẳng phải những phàm phu nhận biết rõ lời nói của Đức Phật, Đức Thế Tôn sao? Đúng vậy. ^5-347f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-347g]]
 
-Đúng vậy. Nếu những phàm phu nhận biết rõ lời nói của Đức Phật, Đức Thế Tôn, thì này bạn, chắc chắn không nên nói – “lời nói của Đức Phật, Đức Thế Tôn siêu thế”. ^5-347g
+Nếu những phàm phu nhận biết rõ lời nói của Đức Phật, Đức Thế Tôn, thì này bạn, chắc chắn không nên nói – “lời nói của Đức Phật, Đức Thế Tôn siêu thế”. ^5-347g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-348a]]
 
@@ -10984,19 +10982,19 @@ Phần bàn về lời nói đã hoàn tất. ^5-352n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-353a]]
 
-Có phải có hai diệt không? Đúng vậy. Có phải có hai khổ diệt không? Không nên nói như vậy… có phải có hai khổ diệt không? ^5-353a
+Có phải có hai diệt không? Đúng vậy. Có phải có hai khổ diệt không? Không nên nói như vậy… có phải có hai khổ diệt không? Đúng vậy. ^5-353a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-353b]]
 
-Đúng vậy. Có phải có hai diệt đế không? Không nên nói như vậy… có phải có hai diệt đế không? Đúng vậy. Có phải có hai khổ đế không? ^5-353b
+Có phải có hai diệt đế không? Không nên nói như vậy… có phải có hai diệt đế không? Đúng vậy. Có phải có hai khổ đế không? ^5-353b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-353c]]
 
-Không nên nói như vậy… có phải có hai diệt đế không? Đúng vậy. Có phải có hai tập đế không? Không nên nói như vậy… có phải có hai diệt đế không? ^5-353c
+Không nên nói như vậy… có phải có hai diệt đế không? Đúng vậy. Có phải có hai tập đế không? Không nên nói như vậy… có phải có hai diệt đế không? Đúng vậy. ^5-353c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-353d]]
 
-Đúng vậy. Có phải có hai đạo đế không? Không nên nói như vậy…
+Có phải có hai đạo đế không? Không nên nói như vậy…
 Có phải có hai diệt đế không? Đúng vậy. Có phải có hai nơi che chở… hai nơi ẩn náu… hai nơi nương tựa… ^5-353d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-353e]]
@@ -11020,25 +11018,25 @@ Có phải không nên nói – “có hai diệt” không? ^5-353h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-353i]]
 
-Đúng vậy. Chẳng phải các hành đã chấm dứt không do suy xét cũng bị phá vỡ hoàn toàn, các hành đã chấm dứt do suy xét cũng bị phá vỡ hoàn toàn sao? ^5-353i
+Đúng vậy. Chẳng phải các hành đã chấm dứt không do suy xét cũng bị phá vỡ hoàn toàn, các hành đã chấm dứt do suy xét cũng bị phá vỡ hoàn toàn sao? Đúng vậy. ^5-353i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-353j]]
 
-Đúng vậy. Nếu các hành đã chấm dứt không do suy xét cũng bị phá vỡ hoàn toàn, các hành đã chấm dứt do suy xét cũng bị phá vỡ hoàn toàn, thì này bạn, chắc chắn nên nói – ^5-353j
+Nếu các hành đã chấm dứt không do suy xét cũng bị phá vỡ hoàn toàn, các hành đã chấm dứt do suy xét cũng bị phá vỡ hoàn toàn, thì này bạn, chắc chắn nên nói – ^5-353j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-353k]]
 
 “có hai diệt”.
-Có phải có hai diệt không? Đúng vậy. Có phải các hành đã chấm dứt do suy xét cũng đã chấm dứt nhờ dựa vào thánh đạo không? ^5-353k
+Có phải có hai diệt không? Đúng vậy. Có phải các hành đã chấm dứt do suy xét cũng đã chấm dứt nhờ dựa vào thánh đạo không? Đúng vậy. ^5-353k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-353l]]
 
-Đúng vậy. Có phải các hành đã chấm dứt không do suy xét đã chấm dứt nhờ dựa vào thánh đạo không? Không nên nói như vậy…
-Có phải có hai diệt không? ^5-353l
+Có phải các hành đã chấm dứt không do suy xét đã chấm dứt nhờ dựa vào thánh đạo không? Không nên nói như vậy…
+Có phải có hai diệt không? Đúng vậy. ^5-353l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-353m]]
 
-Đúng vậy. Có phải các hành đã chấm dứt do suy xét không sinh khởi lại không? Đúng vậy. Có phải các hành đã chấm dứt không do suy xét không sinh khởi lại không? ^5-353m
+Có phải các hành đã chấm dứt do suy xét không sinh khởi lại không? Đúng vậy. Có phải các hành đã chấm dứt không do suy xét không sinh khởi lại không? ^5-353m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-353n]]
 
@@ -11082,15 +11080,15 @@ Có phải Như Lai lực là chung cho thanh văn không? ^5-354d
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-354f]]
 
 việc giảng giải Giáo Pháp, việc thuyết pháp của vị thanh văn cũng như thế ấy không? Không nên nói như vậy…
-Có phải Như Lai lực là chung cho thanh văn không? Đúng vậy. ^5-354f
+Có phải Như Lai lực là chung cho thanh văn không? ^5-354f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-354g]]
 
-Có phải Như Lai là bậc chiến thắng, bậc giáo chủ, bậc Chánh Đẳng Chánh Giác, bậc toàn tri, bậc thấy tất cả, bậc làm chủ Giáo Pháp, chỗ nương tựa về Giáo Pháp không? Đúng vậy. ^5-354g
+Đúng vậy. Có phải Như Lai là bậc chiến thắng, bậc giáo chủ, bậc Chánh Đẳng Chánh Giác, bậc toàn tri, bậc thấy tất cả, bậc làm chủ Giáo Pháp, chỗ nương tựa về Giáo Pháp không? ^5-354g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-354h]]
 
-Có phải vị thanh văn là bậc chiến thắng, bậc giáo chủ, bậc Chánh Đẳng Chánh Giác, bậc toàn tri, bậc thấy tất cả, bậc làm chủ Giáo Pháp, chỗ nương tựa về Giáo Pháp không? ^5-354h
+Đúng vậy. Có phải vị thanh văn là bậc chiến thắng, bậc giáo chủ, bậc Chánh Đẳng Chánh Giác, bậc toàn tri, bậc thấy tất cả, bậc làm chủ Giáo Pháp, chỗ nương tựa về Giáo Pháp không? ^5-354h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-354i]]
 
@@ -11124,11 +11122,11 @@ Có phải vị thanh văn biết điều có thể xảy ra và điều không 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-355c]]
 
-Có phải vị thanh văn biết quả của các nghiệp đã thực hiện trong quá khứ, tương lai và hiện tại, theo hoàn cảnh, theo nhân không? ^5-355c
+Có phải vị thanh văn biết quả của các nghiệp đã thực hiện trong quá khứ, tương lai và hiện tại, theo hoàn cảnh, theo nhân không? Đúng vậy. ^5-355c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-355d]]
 
-Đúng vậy. Nếu vị thanh văn biết quả của các nghiệp đã thực hiện trong quá khứ, tương lai và hiện tại, theo hoàn cảnh, theo nhân, thì này bạn, chắc chắn nên nói – ^5-355d
+Nếu vị thanh văn biết quả của các nghiệp đã thực hiện trong quá khứ, tương lai và hiện tại, theo hoàn cảnh, theo nhân, thì này bạn, chắc chắn nên nói – ^5-355d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-355e]]
 
@@ -11181,19 +11179,20 @@ Có phải vị thanh văn biết sinh tử của chúng sinh không? Đúng v�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-355q]]
 
-Nếu vị thanh văn biết sinh tử của chúng sinh, thì này bạn, chắc chắn nên nói – “trí đúng như thật về sinh tử của chúng sinh, Như Lai lực, là chung cho thanh văn”. ^5-355q
+Nếu vị thanh văn biết sinh tử của chúng sinh, thì này bạn, chắc chắn nên nói – “trí đúng như thật về sinh tử của chúng sinh, ^5-355q
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-355r]]
 
-Chẳng phải các lậu của Như Lai cũng đã bị diệt tận, các lậu của vị thanh văn cũng đã bị diệt tận sao? ^5-355r
+Như Lai lực, là chung cho thanh văn”.
+Chẳng phải các lậu của Như Lai cũng đã bị diệt tận, các lậu của vị thanh văn cũng đã bị diệt tận sao? Đúng vậy. ^5-355r
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-355s]]
 
-Đúng vậy. Có phải có bất cứ sự khác biệt nào giữa Như Lai và vị thanh văn, giữa lậu tận và lậu tận, giữa giải thoát và giải thoát không? ^5-355s
+Có phải có bất cứ sự khác biệt nào giữa Như Lai và vị thanh văn, giữa lậu tận và lậu tận, giữa giải thoát và giải thoát không? Không có. ^5-355s
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-355t]]
 
-Không có. Nếu không có bất cứ sự khác biệt nào giữa Như Lai và vị thanh văn, giữa lậu tận và lậu tận, giữa giải thoát và giải thoát, ^5-355t
+Nếu không có bất cứ sự khác biệt nào giữa Như Lai và vị thanh văn, giữa lậu tận và lậu tận, giữa giải thoát và giải thoát, ^5-355t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-355u]]
 
@@ -11215,19 +11214,19 @@ Có phải trí đúng như thật về sự diệt tận các lậu, Như Lai l
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-356d]]
 
 Không nên nói như vậy…
-Có phải trí đúng như thật về điều có thể xảy ra và điều không thể xảy ra, Như Lai lực, không chung cho thanh văn không? ^5-356d
+Có phải trí đúng như thật về điều có thể xảy ra và điều không thể xảy ra, Như Lai lực, không chung cho thanh văn không? Đúng vậy. ^5-356d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-356e]]
 
-Đúng vậy. Có phải trí đúng như thật về sự diệt tận các lậu, Như Lai lực, không chung cho thanh văn không? Không nên nói như vậy… ^5-356e
+Có phải trí đúng như thật về sự diệt tận các lậu, Như Lai lực, không chung cho thanh văn không? Không nên nói như vậy… ^5-356e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-356f]]
 
-Có phải trí đúng như thật về sinh tử của chúng sinh, Như Lai lực, không chung cho thanh văn không? ^5-356f
+Có phải trí đúng như thật về sinh tử của chúng sinh, Như Lai lực, không chung cho thanh văn không? Đúng vậy. ^5-356f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-356g]]
 
-Đúng vậy. Có phải trí đúng như thật về sự diệt tận các lậu, Như Lai lực, không chung cho thanh văn không? Không nên nói như vậy… ^5-356g
+Có phải trí đúng như thật về sự diệt tận các lậu, Như Lai lực, không chung cho thanh văn không? Không nên nói như vậy… ^5-356g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-356h]]
 
@@ -11261,11 +11260,11 @@ Có phải trí đúng như thật về điều có thể xảy ra và điều k
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-356o]]
 
 Không nên nói như vậy…
-Có phải trí đúng như thật về sự diệt tận các lậu, Như Lai lực, là chung cho thanh văn không? ^5-356o
+Có phải trí đúng như thật về sự diệt tận các lậu, Như Lai lực, là chung cho thanh văn không? Đúng vậy. ^5-356o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-356p]]
 
-Đúng vậy. Có phải trí đúng như thật về mức độ cao thấp của các quyền, Như Lai lực, là chung cho thanh văn không? Không nên nói như vậy…
+Có phải trí đúng như thật về mức độ cao thấp của các quyền, Như Lai lực, là chung cho thanh văn không? Không nên nói như vậy…
 Phần bàn về lực đã hoàn tất. ^5-356p
 
 #### Chương thứ ba ^5-11-2-0
@@ -11320,15 +11319,14 @@ Có phải các niệm xứ là thánh, có cảnh là tánh không không? Đú
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-358b]]
 
 Không nên nói như vậy…
-Có phải các niệm xứ là thánh, có cảnh là cái vô tướng… có cảnh là cái vô nguyện không? ^5-358b
+Có phải các niệm xứ là thánh, có cảnh là cái vô tướng… có cảnh là cái vô nguyện không? Đúng vậy. ^5-358b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-358c]]
 
-Đúng vậy. Có phải trí đúng như thật về điều có thể xảy ra và điều không thể xảy ra, Như Lai lực, là thánh, có cảnh là cái vô nguyện không? ^5-358c
+Có phải trí đúng như thật về điều có thể xảy ra và điều không thể xảy ra, Như Lai lực, là thánh, có cảnh là cái vô nguyện không? Không nên nói như vậy… ^5-358c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-358d]]
 
-Không nên nói như vậy…
 Có phải các chánh cần, các như ý túc, các quyền, các lực, các giác chi là thánh, có cảnh là tánh không không? Đúng vậy. ^5-358d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-358e]]
@@ -11402,19 +11400,19 @@ Có phải vừa chú tâm đến sinh tử của chúng sinh, vừa chú tâm �
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-361a]]
 
-Có phải các niệm xứ là thánh, có cảnh là tánh không… có cảnh là cái vô tướng… có cảnh là cái vô nguyện không? ^5-361a
+Có phải các niệm xứ là thánh, có cảnh là tánh không… có cảnh là cái vô tướng… có cảnh là cái vô nguyện không? Đúng vậy. ^5-361a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-361b]]
 
-Đúng vậy. Có phải trí đúng như thật về sinh tử của chúng sinh, Như Lai lực, là thánh, có cảnh là cái vô nguyện không? Không nên nói như vậy… ^5-361b
+Có phải trí đúng như thật về sinh tử của chúng sinh, Như Lai lực, là thánh, có cảnh là cái vô nguyện không? Không nên nói như vậy… ^5-361b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-361c]]
 
-Có phải chánh cần… các giác chi là thánh, có cảnh là tánh không… có cảnh là cái vô tướng… có cảnh là cái vô nguyện không? ^5-361c
+Có phải chánh cần… các giác chi là thánh, có cảnh là tánh không… có cảnh là cái vô tướng… có cảnh là cái vô nguyện không? Đúng vậy. ^5-361c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-361d]]
 
-Đúng vậy. Có phải trí đúng như thật về sinh tử của chúng sinh, Như Lai lực, là thánh, có cảnh là cái vô nguyện không? Không nên nói như vậy… ^5-361d
+Có phải trí đúng như thật về sinh tử của chúng sinh, Như Lai lực, là thánh, có cảnh là cái vô nguyện không? Không nên nói như vậy… ^5-361d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-361e]]
 
@@ -11439,52 +11437,47 @@ Có phải trí đúng như thật về sự diệt tận các lậu, Như Lai l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-362d]]
 
-Đúng vậy. Có phải trí đúng như thật về điều có thể xảy ra và điều không thể xảy ra, Như Lai lực, là thánh không? ^5-362d
+Đúng vậy. Có phải trí đúng như thật về điều có thể xảy ra và điều không thể xảy ra, Như Lai lực, là thánh không? Không nên nói như vậy… ^5-362d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-362e]]
 
-Không nên nói như vậy…
 Có phải trí đúng như thật về sự diệt tận các lậu, Như Lai lực, là thánh không? Đúng vậy. Có phải trí đúng như thật về sinh tử của chúng sinh, Như Lai lực, là thánh không? ^5-362e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-362f]]
 
 Không nên nói như vậy…
-Có phải đối với trí đúng như thật về điều có thể xảy ra và điều không thể xảy ra, Như Lai lực, không nên nói – “thánh” không? ^5-362f
+Có phải đối với trí đúng như thật về điều có thể xảy ra và điều không thể xảy ra, Như Lai lực, không nên nói – “thánh” không? Đúng vậy. ^5-362f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-362g]]
 
-Đúng vậy. Có phải đối với trí đúng như thật về sự diệt tận các lậu, Như Lai lực, không nên nói – “thánh” không? ^5-362g
+Có phải đối với trí đúng như thật về sự diệt tận các lậu, Như Lai lực, không nên nói – “thánh” không? Không nên nói như vậy… ^5-362g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-362h]]
 
-Không nên nói như vậy…
 Có phải đối với trí đúng như thật về sinh tử của chúng sinh, Như Lai lực, không nên nói – “thánh” không? Đúng vậy. ^5-362h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-362i]]
 
-Có phải đối với trí đúng như thật về sự diệt tận các lậu, Như Lai lực, không nên nói – “thánh” không? ^5-362i
+Có phải đối với trí đúng như thật về sự diệt tận các lậu, Như Lai lực, không nên nói – “thánh” không? Không nên nói như vậy… ^5-362i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-362j]]
 
-Không nên nói như vậy…
 Có phải trí đúng như thật về sự diệt tận các lậu, Như Lai lực, là thánh, có cảnh là tánh không không? Đúng vậy. ^5-362j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-362k]]
 
-Có phải trí đúng như thật về điều có thể xảy ra và điều không thể xảy ra, Như Lai lực, là thánh, có cảnh là tánh không không? ^5-362k
+Có phải trí đúng như thật về điều có thể xảy ra và điều không thể xảy ra, Như Lai lực, là thánh, có cảnh là tánh không không? Không nên nói như vậy… ^5-362k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-362l]]
 
-Không nên nói như vậy…
 Có phải trí đúng như thật về sự diệt tận các lậu, Như Lai lực, là thánh, có cảnh là cái vô tướng… có cảnh là cái vô nguyện không? Đúng vậy. ^5-362l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-362m]]
 
-Có phải trí đúng như thật về điều có thể xảy ra và điều không thể xảy ra, Như Lai lực, là thánh, có cảnh là cái vô nguyện không? ^5-362m
+Có phải trí đúng như thật về điều có thể xảy ra và điều không thể xảy ra, Như Lai lực, là thánh, có cảnh là cái vô nguyện không? Không nên nói như vậy… ^5-362m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-362n]]
 
-Không nên nói như vậy…
 Có phải trí đúng như thật về sự diệt tận các lậu, Như Lai lực, là thánh, có cảnh là tánh không… có cảnh là cái vô tướng… có cảnh là cái vô nguyện không? ^5-362n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-362o]]
@@ -11494,15 +11487,14 @@ Có phải trí đúng như thật về sự diệt tận các lậu, Như Lai l
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-362p]]
 
 Không nên nói như vậy…
-Có phải đối với trí đúng như thật về điều có thể xảy ra và điều không thể xảy ra, Như Lai lực thánh, không nên nói – “có cảnh là tánh không” không? ^5-362p
+Có phải đối với trí đúng như thật về điều có thể xảy ra và điều không thể xảy ra, Như Lai lực thánh, không nên nói – “có cảnh là tánh không” không? Đúng vậy. ^5-362p
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-362q]]
 
-Đúng vậy. Có phải đối với trí đúng như thật về sự diệt tận các lậu, Như Lai lực thánh, không nên nói – “có cảnh là tánh không” không? ^5-362q
+Có phải đối với trí đúng như thật về sự diệt tận các lậu, Như Lai lực thánh, không nên nói – “có cảnh là tánh không” không? Không nên nói như vậy… ^5-362q
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-362r]]
 
-Không nên nói như vậy…
 Có phải đối với trí đúng như thật về điều có thể xảy ra và điều không thể xảy ra, Như Lai lực thánh, không nên nói – “có cảnh là cái vô tướng… có cảnh là cái vô nguyện” không? ^5-362r
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-362s]]
@@ -11511,11 +11503,12 @@ Có phải đối với trí đúng như thật về điều có thể xảy ra 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-362t]]
 
-Không nên nói như vậy… ^5-362t
+Không nên nói như vậy…
+Có phải đối với trí đúng như thật về sinh tử của chúng sinh, Như Lai lực thánh, không nên nói – “có cảnh là tánh không… ^5-362t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-362u]]
 
-Có phải đối với trí đúng như thật về sinh tử của chúng sinh, Như Lai lực thánh, không nên nói – “có cảnh là tánh không… có cảnh là cái vô tướng… có cảnh là cái vô nguyện” không? Đúng vậy. Có phải đối với trí đúng như thật về sự diệt tận các lậu, Như Lai lực thánh, không nên nói – ^5-362u
+có cảnh là cái vô tướng… có cảnh là cái vô nguyện” không? Đúng vậy. Có phải đối với trí đúng như thật về sự diệt tận các lậu, Như Lai lực thánh, không nên nói – ^5-362u
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-362v]]
 
@@ -11570,25 +11563,25 @@ Có phải tâm có sân được giải thoát không? Đúng vậy. Có phải
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-364b]]
 
-cùng tồn tại với sân, vận hành theo sân, bất thiện, hiệp thế, là cảnh lậu… là cảnh phiền não được giải thoát không? ^5-364b
+cùng tồn tại với sân, vận hành theo sân, bất thiện, hiệp thế, là cảnh lậu… là cảnh phiền não được giải thoát không? Không nên nói như vậy… ^5-364b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-364c]]
 
-Không nên nói như vậy…
-Có phải tâm có xúc được giải thoát, cả xúc và tâm đều được giải thoát không? Đúng vậy. ^5-364c
+Có phải tâm có xúc được giải thoát, cả xúc và tâm đều được giải thoát không? Đúng vậy. Có phải tâm có sân được giải thoát, cả sân và tâm đều được giải thoát không? ^5-364c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-364d]]
 
-Có phải tâm có sân được giải thoát, cả sân và tâm đều được giải thoát không? Không nên nói như vậy…
+Không nên nói như vậy…
 Có phải tâm có thọ… có tưởng… có tư… có tuệ được giải thoát, cả tuệ và tâm đều được giải thoát không? ^5-364d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-364e]]
 
-Đúng vậy. Có phải tâm có sân được giải thoát, cả sân và tâm đều được giải thoát không? Không nên nói như vậy… ^5-364e
+Đúng vậy. Có phải tâm có sân được giải thoát, cả sân và tâm đều được giải thoát không? Không nên nói như vậy…
+Có phải tâm có xúc, có sân được giải thoát, ^5-364e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-364f]]
 
-Có phải tâm có xúc, có sân được giải thoát, cả xúc và tâm đều được giải thoát không? Đúng vậy. Có phải tâm có sân được giải thoát, cả sân và tâm đều được giải thoát không? ^5-364f
+cả xúc và tâm đều được giải thoát không? Đúng vậy. Có phải tâm có sân được giải thoát, cả sân và tâm đều được giải thoát không? ^5-364f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-364g]]
 
@@ -11601,15 +11594,14 @@ cả tuệ và tâm đều được giải thoát không? Đúng vậy. Có ph�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-365a]]
 
-Có phải tâm có si được giải thoát không? Đúng vậy. ^5-365a
+Có phải tâm có si được giải thoát không? Đúng vậy. Có phải tâm câu hành với si, cùng sinh với si, hòa với si, tương ưng với si, cùng tồn tại với si, ^5-365a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-365b]]
 
-Có phải tâm câu hành với si, cùng sinh với si, hòa với si, tương ưng với si, cùng tồn tại với si, vận hành theo si, bất thiện, hiệp thế, là cảnh lậu… là cảnh phiền não được giải thoát không? ^5-365b
+vận hành theo si, bất thiện, hiệp thế, là cảnh lậu… là cảnh phiền não được giải thoát không? Không nên nói như vậy… ^5-365b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-365c]]
 
-Không nên nói như vậy…
 Có phải tâm có xúc được giải thoát, cả xúc và tâm đều được giải thoát không? Đúng vậy. Có phải tâm có si được giải thoát, cả si và tâm đều được giải thoát không? ^5-365c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-365d]]
@@ -11619,25 +11611,23 @@ Có phải tâm có thọ… có tưởng… có tư… có tuệ được giả
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-365e]]
 
-Đúng vậy. Có phải tâm có si được giải thoát, cả si và tâm đều được giải thoát không? ^5-365e
+Đúng vậy. Có phải tâm có si được giải thoát, cả si và tâm đều được giải thoát không? Không nên nói như vậy… ^5-365e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-365f]]
 
-Không nên nói như vậy…
 Có phải tâm có xúc, có si được giải thoát, cả xúc và tâm đều được giải thoát không? Đúng vậy. Có phải cả si và tâm đều được giải thoát không? ^5-365f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-365g]]
 
 Không nên nói như vậy…
-Có phải tâm có thọ, có si… có tưởng, có si… có tư, có si… có tuệ, có si được giải thoát, cả tuệ và tâm đều được giải thoát không? ^5-365g
+Có phải tâm có thọ, có si… có tưởng, có si… có tư, có si… có tuệ, có si được giải thoát, ^5-365g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-365h]]
 
-Đúng vậy. Có phải cả si và tâm đều được giải thoát không? ^5-365h
+cả tuệ và tâm đều được giải thoát không? Đúng vậy. Có phải cả si và tâm đều được giải thoát không? Không nên nói như vậy… ^5-365h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-365i]]
 
-Không nên nói như vậy…
 Có phải tâm có ái, có sân, có si được giải thoát không? Đúng vậy. Có phải tâm đã lìa ái, đã lìa sân, đã lìa si, không còn phiền não được giải thoát không? ^5-365i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-365j]]
@@ -11730,11 +11720,11 @@ Có phải cái đã được giải thoát là cái đang được giải thoá
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-367d]]
 
-trong sạch, trong sáng, không còn uế nhiễm, đã lìa tùy phiền não, đã trở nên mềm dẻo, thích dụng[^f216], vững vàng, đạt đến sự bất động, ^5-367d
+trong sạch, trong sáng, không còn uế nhiễm, đã lìa tùy phiền não, đã trở nên mềm dẻo, thích dụng[^f216], vững vàng, đạt đến sự bất động, vị ấy dẫn tâm đến trí về sự diệt tận các lậu”! ^5-367d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-367e]]
 
-vị ấy dẫn tâm đến trí về sự diệt tận các lậu”! Có bài kinh như vậy thật không? Đúng vậy. Vậy thì không nên nói – “cái đã được giải thoát là cái đang được giải thoát”.
+Có bài kinh như vậy thật không? Đúng vậy. Vậy thì không nên nói – “cái đã được giải thoát là cái đang được giải thoát”.
 Có phải có tâm đang được giải thoát không? Đúng vậy. ^5-367e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-367f]]
@@ -11743,11 +11733,11 @@ Có phải có tâm đang tham đắm, đang sân hận, đang si mê, đang b�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-367g]]
 
-hoặc đã sân hận hoặc không sân hận, hoặc đã si mê hoặc không si mê, hoặc đã được cắt hoặc không được cắt, hoặc đã bị phá vỡ hoặc không bị phá vỡ, hoặc đã được làm hoặc không được làm sao? ^5-367g
+hoặc đã sân hận hoặc không sân hận, hoặc đã si mê hoặc không si mê, hoặc đã được cắt hoặc không được cắt, hoặc đã bị phá vỡ hoặc không bị phá vỡ, hoặc đã được làm hoặc không được làm sao? Đúng vậy. ^5-367g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-367h]]
 
-Đúng vậy. Nếu hoặc đã tham đắm hoặc không tham đắm, hoặc đã sân hận hoặc không sân hận, hoặc đã si mê hoặc không si mê, hoặc đã được cắt hoặc không được cắt, hoặc đã bị phá vỡ hoặc không bị phá vỡ, ^5-367h
+Nếu hoặc đã tham đắm hoặc không tham đắm, hoặc đã sân hận hoặc không sân hận, hoặc đã si mê hoặc không si mê, hoặc đã được cắt hoặc không được cắt, hoặc đã bị phá vỡ hoặc không bị phá vỡ, ^5-367h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-367i]]
 
@@ -11773,12 +11763,11 @@ Có phải đối với người thứ tám, hoài nghi triền đã được đ
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-368d]]
 
-Có phải người thứ tám là bậc dự lưu, đã đạt đến quả dự lưu… chạm đến bằng thân rồi an trú không? Không nên nói như vậy…
-Có phải đối với người thứ tám, kiến triền đã được đoạn trừ không? ^5-368d
+Có phải người thứ tám là bậc dự lưu, đã đạt đến quả dự lưu… chạm đến bằng thân rồi an trú không? Không nên nói như vậy… ^5-368d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-368e]]
 
-Đúng vậy. Có phải đối với người thứ tám, tùy miên kiến đã được đoạn trừ không? ^5-368e
+Có phải đối với người thứ tám, kiến triền đã được đoạn trừ không? Đúng vậy. Có phải đối với người thứ tám, tùy miên kiến đã được đoạn trừ không? ^5-368e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-368f]]
 
@@ -11786,11 +11775,10 @@ Không nên nói như vậy… có phải đối với người thứ tám, ki�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-368g]]
 
-Có phải đối với người thứ tám, tùy miên hoài nghi… giới cấm thủ đã được đoạn trừ không? ^5-368g
+Có phải đối với người thứ tám, tùy miên hoài nghi… giới cấm thủ đã được đoạn trừ không? Không nên nói như vậy… ^5-368g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-368h]]
 
-Không nên nói như vậy…
 Có phải đối với người thứ tám, hoài nghi triền đã được đoạn trừ không? Đúng vậy. Có phải đối với người thứ tám, tùy miên hoài nghi đã được đoạn trừ không? ^5-368h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-368i]]
@@ -11799,11 +11787,10 @@ Không nên nói như vậy… có phải đối với người thứ tám, hoà
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-368j]]
 
-Có phải đối với người thứ tám, tùy miên kiến… giới cấm thủ đã được đoạn trừ không? ^5-368j
+Có phải đối với người thứ tám, tùy miên kiến… giới cấm thủ đã được đoạn trừ không? Không nên nói như vậy… ^5-368j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-368k]]
 
-Không nên nói như vậy…
 Có phải đối với người thứ tám, tùy miên kiến chưa được đoạn trừ không? Đúng vậy. Có phải đối với người thứ tám, kiến triền chưa được đoạn trừ không? ^5-368k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-368l]]
@@ -11812,19 +11799,20 @@ Không nên nói như vậy… có phải đối với người thứ tám, tùy
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-368m]]
 
-Có phải đối với người thứ tám, hoài nghi triền chưa được đoạn trừ không? Không nên nói như vậy… ^5-368m
+Có phải đối với người thứ tám, hoài nghi triền chưa được đoạn trừ không? Không nên nói như vậy…
+Có phải đối với người thứ tám, tùy miên hoài nghi… ^5-368m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-368n]]
 
-Có phải đối với người thứ tám, tùy miên hoài nghi… giới cấm thủ chưa được đoạn trừ không? Đúng vậy. Có phải đối với người thứ tám, kiến triền chưa được đoạn trừ không? ^5-368n
+giới cấm thủ chưa được đoạn trừ không? Đúng vậy. Có phải đối với người thứ tám, kiến triền chưa được đoạn trừ không? ^5-368n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-368o]]
 
-Không nên nói như vậy… có phải đối với người thứ tám, giới cấm thủ chưa được đoạn trừ không? ^5-368o
+Không nên nói như vậy… có phải đối với người thứ tám, giới cấm thủ chưa được đoạn trừ không? Đúng vậy. ^5-368o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-368p]]
 
-Đúng vậy. Có phải đối với người thứ tám, hoài nghi triền chưa được đoạn trừ không? Không nên nói như vậy… ^5-368p
+Có phải đối với người thứ tám, hoài nghi triền chưa được đoạn trừ không? Không nên nói như vậy… ^5-368p
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-369a]]
 
@@ -11836,10 +11824,11 @@ Có phải đối với người thứ tám, kiến triền đã được đoạ
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-369c]]
 
-Có phải người thứ tám, để đoạn trừ kiến triền, đã tu tập các niệm xứ… các chánh cần… đã tu tập các giác chi không? Không nên nói như vậy. ^5-369c
+Có phải người thứ tám, để đoạn trừ kiến triền, đã tu tập các niệm xứ… các chánh cần… đã tu tập các giác chi không? ^5-369c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-369d]]
 
+Không nên nói như vậy.
 Có phải đối với người thứ tám, hoài nghi triền đã được đoạn trừ không? Đúng vậy. ^5-369d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-369e]]
@@ -11852,19 +11841,19 @@ Có phải người thứ tám, để đoạn trừ kiến triền, chưa tu t�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-369g]]
 
-là cảnh phiền não không? Không nên nói như vậy… có phải người thứ tám, để đoạn trừ kiến triền, chưa tu tập các niệm xứ… các giác chi không? Đúng vậy. ^5-369g
+là cảnh phiền não không? Không nên nói như vậy… có phải người thứ tám, để đoạn trừ kiến triền, chưa tu tập các niệm xứ… các giác chi không? ^5-369g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-369h]]
 
-Có phải đã được đoạn trừ bằng cái không phải là đạo, hiệp thế, là cảnh lậu… là cảnh phiền não không? Không nên nói như vậy… ^5-369h
+Đúng vậy. Có phải đã được đoạn trừ bằng cái không phải là đạo, hiệp thế, là cảnh lậu… là cảnh phiền não không? Không nên nói như vậy… ^5-369h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-369i]]
 
-Có phải người thứ tám, để đoạn trừ hoài nghi triền, chưa tu tập đạo… các niệm xứ… chưa tu tập các giác chi không? Đúng vậy. ^5-369i
+Có phải người thứ tám, để đoạn trừ hoài nghi triền, chưa tu tập đạo… các niệm xứ… chưa tu tập các giác chi không? ^5-369i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-369j]]
 
-Có phải đã được đoạn trừ bằng cái không phải là đạo, hiệp thế, là cảnh lậu… là cảnh phiền não không? Không nên nói như vậy… ^5-369j
+Đúng vậy. Có phải đã được đoạn trừ bằng cái không phải là đạo, hiệp thế, là cảnh lậu… là cảnh phiền não không? Không nên nói như vậy… ^5-369j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-370a]]
 
@@ -11880,21 +11869,19 @@ Có phải không nên nói – “đối với người thứ tám, hoài nghi 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-370d]]
 
-Nếu sẽ không sinh khởi, thì này bạn, chắc chắn nên nói – “đối với người thứ tám, hoài nghi triền đã được đoạn trừ”.
-Có phải vì cho rằng đối với người thứ tám, kiến triền sẽ không sinh khởi, nên nó đã được đoạn trừ không? ^5-370d
+Nếu sẽ không sinh khởi, thì này bạn, chắc chắn nên nói – “đối với người thứ tám, hoài nghi triền đã được đoạn trừ”. ^5-370d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-370e]]
 
-Đúng vậy. Có phải vì cho rằng đối với người thứ tám, tùy miên kiến sẽ không sinh khởi, nên nó đã được đoạn trừ không? ^5-370e
+Có phải vì cho rằng đối với người thứ tám, kiến triền sẽ không sinh khởi, nên nó đã được đoạn trừ không? Đúng vậy. ^5-370e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-370f]]
 
-Không nên nói như vậy…
-Có phải vì cho rằng đối với người thứ tám, kiến triền sẽ không sinh khởi, nên nó đã được đoạn trừ không? ^5-370f
+Có phải vì cho rằng đối với người thứ tám, tùy miên kiến sẽ không sinh khởi, nên nó đã được đoạn trừ không? Không nên nói như vậy… ^5-370f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-370g]]
 
-Đúng vậy. ^5-370g
+Có phải vì cho rằng đối với người thứ tám, kiến triền sẽ không sinh khởi, nên nó đã được đoạn trừ không? Đúng vậy. ^5-370g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-370h]]
 
@@ -11903,20 +11890,20 @@ Có phải vì cho rằng đối với người thứ tám, tùy miên hoài ngh
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-370i]]
 
 Không nên nói như vậy…
-Có phải vì cho rằng đối với người thứ tám, hoài nghi triền sẽ không sinh khởi, nên nó đã được đoạn trừ không? Đúng vậy. ^5-370i
+Có phải vì cho rằng đối với người thứ tám, hoài nghi triền sẽ không sinh khởi, nên nó đã được đoạn trừ không? ^5-370i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-370j]]
 
-Có phải vì cho rằng đối với người thứ tám, tùy miên hoài nghi… giới cấm thủ sẽ không sinh khởi, nên nó đã được đoạn trừ không? ^5-370j
+Đúng vậy. Có phải vì cho rằng đối với người thứ tám, tùy miên hoài nghi… giới cấm thủ sẽ không sinh khởi, nên nó đã được đoạn trừ không? ^5-370j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-370k]]
 
 Không nên nói như vậy…
-Có phải vì cho rằng đối với người thứ tám, kiến triền sẽ không sinh khởi, nên nó đã được đoạn trừ không? Đúng vậy. ^5-370k
+Có phải vì cho rằng đối với người thứ tám, kiến triền sẽ không sinh khởi, nên nó đã được đoạn trừ không? ^5-370k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-370l]]
 
-Có phải vì cho rằng đối với người chuyển tộc[^f218], kiến triền sẽ không sinh khởi, nên nó đã được đoạn trừ không? ^5-370l
+Đúng vậy. Có phải vì cho rằng đối với người chuyển tộc[^f218], kiến triền sẽ không sinh khởi, nên nó đã được đoạn trừ không? ^5-370l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-370m]]
 
@@ -11966,19 +11953,18 @@ có ý quyền không? Đúng vậy. Có phải người thứ tám có tuệ, c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-371i]]
 
-Có phải người thứ tám có hỷ thọ, có hỷ quyền, có mạng, có mạng quyền không? ^5-371i
+Có phải người thứ tám có hỷ thọ, có hỷ quyền, có mạng, có mạng quyền không? Đúng vậy. ^5-371i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-371j]]
 
-Đúng vậy. Có phải người thứ tám có tín, có tín quyền không? Không nên nói như vậy… có phải người thứ tám có mạng, ^5-371j
+Có phải người thứ tám có tín, có tín quyền không? Không nên nói như vậy… có phải người thứ tám có mạng, ^5-371j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-371k]]
 
-có mạng quyền không? Đúng vậy. Có phải người thứ tám… có tuệ, có tuệ quyền không? ^5-371k
+có mạng quyền không? Đúng vậy. Có phải người thứ tám… có tuệ, có tuệ quyền không? Không nên nói như vậy… ^5-371k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-371l]]
 
-Không nên nói như vậy…
 Có phải người thứ tám có tín, không có tín quyền không? Đúng vậy. Có phải người thứ tám có ý, không có ý quyền không? ^5-371l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-371m]]
@@ -12009,11 +11995,11 @@ Có phải người thứ tám là người bất tín không? Không nên nói 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-371s]]
 
-Có phải người thứ tám là người lười biếng, kém tinh tấn không? Không nên nói như vậy… có phải người thứ tám không có niệm quyền không? ^5-371s
+Có phải người thứ tám là người lười biếng, kém tinh tấn không? Không nên nói như vậy… có phải người thứ tám không có niệm quyền không? Đúng vậy. ^5-371s
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-371t]]
 
-Đúng vậy. Có phải người thứ tám là người thất niệm, không tỉnh giác không? Không nên nói như vậy… có phải người thứ tám không có định quyền không? Đúng vậy. ^5-371t
+Có phải người thứ tám là người thất niệm, không tỉnh giác không? Không nên nói như vậy… có phải người thứ tám không có định quyền không? Đúng vậy. ^5-371t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-371u]]
 
@@ -12038,11 +12024,11 @@ có niệm, và niệm ấy nhân xuất luân hồi; có định, và định �
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-371z]]
 
-và tuệ ấy nhân xuất luân hồi không? Đúng vậy. Nếu người thứ tám có tuệ, và tuệ ấy nhân xuất luân hồi, ^5-371z
+và tuệ ấy nhân xuất luân hồi không? Đúng vậy. Nếu người thứ tám có tuệ, ^5-371z
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-371aa]]
 
-thì này bạn, chắc chắn không nên nói – “người thứ tám không có tuệ quyền”. ^5-371aa
+và tuệ ấy nhân xuất luân hồi, thì này bạn, chắc chắn không nên nói – “người thứ tám không có tuệ quyền”. ^5-371aa
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-372a]]
 
@@ -12054,15 +12040,14 @@ Có phải người đang tiến hành để tác chứng quả nhất lai có t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-372c]]
 
-có phải người đang tiến hành để tác chứng quả nhất lai có tuệ, có tuệ quyền không? Đúng vậy. ^5-372c
+có phải người đang tiến hành để tác chứng quả nhất lai có tuệ, có tuệ quyền không? ^5-372c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-372d]]
 
-Có phải người thứ tám có tuệ, có tuệ quyền không? ^5-372d
+Đúng vậy. Có phải người thứ tám có tuệ, có tuệ quyền không? Không nên nói như vậy… ^5-372d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-372e]]
 
-Không nên nói như vậy…
 Có phải người đang tiến hành để tác chứng quả bất lai… người đang tiến hành để tác chứng trạng thái A-la-hán có tín, ^5-372e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-372f]]
@@ -12072,19 +12057,19 @@ có tín quyền… có tuệ, có tuệ quyền không? Đúng vậy. Có phả
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-372g]]
 
 Không nên nói như vậy…
-Có phải người thứ tám có tín, không có tín quyền không? ^5-372g
+Có phải người thứ tám có tín, không có tín quyền không? Đúng vậy. ^5-372g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-372h]]
 
-Đúng vậy. Có phải người đang tiến hành để tác chứng quả nhất lai có tín, không có tín quyền không? ^5-372h
+Có phải người đang tiến hành để tác chứng quả nhất lai có tín, không có tín quyền không? ^5-372h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-372i]]
 
-Không nên nói như vậy… có phải người thứ tám có tuệ, không có tuệ quyền không? ^5-372i
+Không nên nói như vậy… có phải người thứ tám có tuệ, không có tuệ quyền không? Đúng vậy. ^5-372i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-372j]]
 
-Đúng vậy. Có phải người đang tiến hành để tác chứng quả nhất lai có tuệ, không có tuệ quyền không? ^5-372j
+Có phải người đang tiến hành để tác chứng quả nhất lai có tuệ, không có tuệ quyền không? ^5-372j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-372k]]
 
@@ -12105,11 +12090,11 @@ Có phải người thứ tám không có năm quyền không? Đúng vậy. Ch�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-372o]]
 
-Tín quyền, tinh tấn quyền, niệm quyền, định quyền, tuệ quyền – này các tỳ-khưu, đây là năm quyền. Này các tỳ-khưu, do năm quyền này được trọn vẹn, ^5-372o
+Tín quyền, tinh tấn quyền, niệm quyền, định quyền, tuệ quyền – này các tỳ-khưu, đây là năm quyền. ^5-372o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-372p]]
 
-được viên mãn, mà trở thành bậc A-la-hán. Ở mức yếu hơn thế thì trở thành người đang tiến hành để tác chứng trạng thái A-la-hán, ^5-372p
+Này các tỳ-khưu, do năm quyền này được trọn vẹn, được viên mãn, mà trở thành bậc A-la-hán. Ở mức yếu hơn thế thì trở thành người đang tiến hành để tác chứng trạng thái A-la-hán, ^5-372p
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-372q]]
 
@@ -12121,11 +12106,11 @@ Tín quyền, tinh tấn quyền, niệm quyền, định quyền, tuệ quyền
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-372s]]
 
-ở mức yếu hơn thế thì trở thành bậc dự lưu, ở mức yếu hơn thế thì trở thành người đang tiến hành để tác chứng quả dự lưu. Này các tỳ-khưu, ^5-372s
+ở mức yếu hơn thế thì trở thành bậc dự lưu, ở mức yếu hơn thế thì trở thành người đang tiến hành để tác chứng quả dự lưu. ^5-372s
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-372t]]
 
-người nào không có năm quyền này theo mọi cách, bằng mọi phương diện, Ta nói rằng người ấy là ‘người ở bên ngoài, đứng ở phía phàm phu’”[^f219]. ^5-372t
+Này các tỳ-khưu, người nào không có năm quyền này theo mọi cách, bằng mọi phương diện, Ta nói rằng người ấy là ‘người ở bên ngoài, đứng ở phía phàm phu’”[^f219]. ^5-372t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-372u]]
 
@@ -12202,11 +12187,11 @@ Có phải nhục nhãn, được pháp hỗ trợ, trở thành thiên nhãn kh
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-374e]]
 
-Có phải nhục nhãn, được pháp hỗ trợ, trở thành thiên nhãn không? Đúng vậy. Có phải chỉ có hai loại nhãn không? Không nên nói như vậy… có phải chỉ có hai loại nhãn không? ^5-374e
+Có phải nhục nhãn, được pháp hỗ trợ, trở thành thiên nhãn không? Đúng vậy. Có phải chỉ có hai loại nhãn không? Không nên nói như vậy… có phải chỉ có hai loại nhãn không? Đúng vậy. ^5-374e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-374f]]
 
-Đúng vậy. Chẳng phải Đức Thế Tôn đã nói đến ba loại nhãn – nhục nhãn, thiên nhãn, tuệ nhãn sao? Đúng vậy. Nếu Đức Thế Tôn đã nói đến ba loại nhãn – ^5-374f
+Chẳng phải Đức Thế Tôn đã nói đến ba loại nhãn – nhục nhãn, thiên nhãn, tuệ nhãn sao? Đúng vậy. Nếu Đức Thế Tôn đã nói đến ba loại nhãn – ^5-374f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-374g]]
 
@@ -12220,11 +12205,11 @@ Có phải chỉ có hai loại nhãn không? Đúng vậy. Chẳng phải Đứ
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-374i]]
 
 “Nhục nhãn, thiên nhãn, tuệ nhãn vô thượng;
-Ba loại mắt này, bậc tối thượng giữa con người đã giảng.
-“Sự sinh khởi của nhục nhãn là con đường dẫn đến thiên nhãn; ^5-374i
+Ba loại mắt này, bậc tối thượng giữa con người đã giảng. ^5-374i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-374j]]
 
+“Sự sinh khởi của nhục nhãn là con đường dẫn đến thiên nhãn;
 Và khi trí sinh khởi, tuệ nhãn vô thượng;
 Do có được con mắt ấy, được giải thoát khỏi mọi khổ”[^f221]. ^5-374j
 
@@ -12257,11 +12242,11 @@ Có phải nhục nhĩ, được pháp hỗ trợ, trở thành thiên nhĩ khô
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-375e]]
 
 Không nên nói như vậy…
-Có phải nhục nhĩ, được pháp hỗ trợ, trở thành thiên nhĩ không? ^5-375e
+Có phải nhục nhĩ, được pháp hỗ trợ, trở thành thiên nhĩ không? Đúng vậy. ^5-375e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-375f]]
 
-Đúng vậy. Có phải phạm vi, uy lực, vùng hoạt động của nhục nhĩ như thế nào, thì phạm vi, uy lực, vùng hoạt động của thiên nhĩ cũng như thế ấy không? Không nên nói như vậy… ^5-375f
+Có phải phạm vi, uy lực, vùng hoạt động của nhục nhĩ như thế nào, thì phạm vi, uy lực, vùng hoạt động của thiên nhĩ cũng như thế ấy không? Không nên nói như vậy… ^5-375f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-375g]]
 
@@ -12291,11 +12276,11 @@ Có phải nhục nhĩ, được pháp hỗ trợ, trở thành thiên nhĩ khô
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-376c]]
 
 Không nên nói như vậy…
-Có phải chỉ có một loại nhĩ không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói đến hai loại nhĩ – “nhục nhĩ, thiên nhĩ” sao? ^5-376c
+Có phải chỉ có một loại nhĩ không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói đến hai loại nhĩ – “nhục nhĩ, thiên nhĩ” sao? Đúng vậy. ^5-376c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-376d]]
 
-Đúng vậy. Nếu Đức Thế Tôn đã nói đến hai loại nhĩ – nhục nhĩ, thiên nhĩ, thì này bạn, chắc chắn không nên nói – “chỉ có một loại nhĩ”.
+Nếu Đức Thế Tôn đã nói đến hai loại nhĩ – nhục nhĩ, thiên nhĩ, thì này bạn, chắc chắn không nên nói – “chỉ có một loại nhĩ”.
 Phần bàn về thiên nhĩ đã hoàn tất. ^5-376d
 
 #### Chương thứ ba ^5-11-9-0
@@ -12380,11 +12365,11 @@ Có phải tôn giả Xá-lợi-phất biết tùy nghiệp thông không? Đún
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-378f]]
 
 thì này bạn, chắc chắn không nên nói – “tùy nghiệp thông là thiên nhãn”.
-Có phải tùy nghiệp thông là thiên nhãn không? ^5-378f
+Có phải tùy nghiệp thông là thiên nhãn không? Đúng vậy. ^5-378f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-378g]]
 
-Đúng vậy. Có phải tôn giả Xá-lợi-phất biết tùy nghiệp thông không? Đúng vậy. Có phải tôn giả Xá-lợi-phất có thiên nhãn không? Không nên nói như vậy… ^5-378g
+Có phải tôn giả Xá-lợi-phất biết tùy nghiệp thông không? Đúng vậy. Có phải tôn giả Xá-lợi-phất có thiên nhãn không? Không nên nói như vậy… ^5-378g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-378h]]
 
@@ -12408,16 +12393,16 @@ Phần bàn về tùy nghiệp thông đã hoàn tất. ^5-378j
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-379a]]
 
 Có phải giữa chư thiên có sự thu thúc không? Đúng vậy. Có phải giữa chư thiên có sự không thu thúc không? Không nên nói như vậy…
-Có phải giữa chư thiên không có sự không thu thúc không? ^5-379a
+Có phải giữa chư thiên không có sự không thu thúc không? Đúng vậy. ^5-379a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-379b]]
 
-Đúng vậy. Có phải giữa chư thiên không có sự thu thúc không? Không nên nói như vậy…
-Chẳng phải sự thu thúc khỏi sự không thu thúc là giới, giữa chư thiên có sự thu thúc sao? ^5-379b
+Có phải giữa chư thiên không có sự thu thúc không? Không nên nói như vậy…
+Chẳng phải sự thu thúc khỏi sự không thu thúc là giới, giữa chư thiên có sự thu thúc sao? Đúng vậy. ^5-379b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-379c]]
 
-Đúng vậy. Có phải giữa chư thiên có sự không thu thúc, mà sự thu thúc khỏi sự không thu thúc ấy là giới không? Không nên nói như vậy…
+Có phải giữa chư thiên có sự không thu thúc, mà sự thu thúc khỏi sự không thu thúc ấy là giới không? Không nên nói như vậy…
 Hãy thừa nhận sự bác bỏ. Nếu sự thu thúc khỏi sự không thu thúc là giới, ^5-379c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-379d]]
@@ -12472,11 +12457,11 @@ Có phải giữa nhân loại có sự tránh xa sát sinh, ở đó có sát s
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-380f]]
 
 Không nên nói như vậy…
-Có phải giữa nhân loại có sự tránh xa việc dùng rượu nấu, rượu men và chất gây say dẫn đến phóng dật, ở đó có việc dùng rượu nấu, rượu men và chất gây say dẫn đến phóng dật không? ^5-380f
+Có phải giữa nhân loại có sự tránh xa việc dùng rượu nấu, rượu men và chất gây say dẫn đến phóng dật, ở đó có việc dùng rượu nấu, rượu men và chất gây say dẫn đến phóng dật không? Đúng vậy. ^5-380f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-380g]]
 
-Đúng vậy. Có phải giữa chư thiên có sự tránh xa việc dùng rượu nấu, rượu men và chất gây say dẫn đến phóng dật, ở đó có việc dùng rượu nấu, rượu men và chất gây say dẫn đến phóng dật không? Không nên nói như vậy… ^5-380g
+Có phải giữa chư thiên có sự tránh xa việc dùng rượu nấu, rượu men và chất gây say dẫn đến phóng dật, ở đó có việc dùng rượu nấu, rượu men và chất gây say dẫn đến phóng dật không? Không nên nói như vậy… ^5-380g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-380h]]
 
@@ -12485,11 +12470,11 @@ Có phải giữa chư thiên có sự tránh xa sát sinh, ở đó không có 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-380i]]
 
 Không nên nói như vậy…
-Có phải giữa chư thiên có sự tránh xa việc dùng rượu nấu, rượu men và chất gây say dẫn đến phóng dật, ở đó không có việc dùng rượu nấu, rượu men và chất gây say dẫn đến phóng dật không? ^5-380i
+Có phải giữa chư thiên có sự tránh xa việc dùng rượu nấu, rượu men và chất gây say dẫn đến phóng dật, ở đó không có việc dùng rượu nấu, rượu men và chất gây say dẫn đến phóng dật không? Đúng vậy. ^5-380i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-380j]]
 
-Đúng vậy. Có phải giữa nhân loại có sự tránh xa việc dùng rượu nấu, rượu men và chất gây say dẫn đến phóng dật, ở đó không có việc dùng rượu nấu, rượu men và chất gây say dẫn đến phóng dật không? Không nên nói như vậy… ^5-380j
+Có phải giữa nhân loại có sự tránh xa việc dùng rượu nấu, rượu men và chất gây say dẫn đến phóng dật, ở đó không có việc dùng rượu nấu, rượu men và chất gây say dẫn đến phóng dật không? Không nên nói như vậy… ^5-380j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-380k]]
 
@@ -12528,11 +12513,11 @@ Có phải đó là ngũ uẩn hữu, thú hướng, nơi cư trú của chúng 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-381f]]
 
-Chẳng phải đó là nhất uẩn hữu, thú hướng, nơi cư trú của chúng sinh, luân hồi, cách sinh, sự có được sự tồn tại cá nhân sao? ^5-381f
+Chẳng phải đó là nhất uẩn hữu, thú hướng, nơi cư trú của chúng sinh, luân hồi, cách sinh, sự có được sự tồn tại cá nhân sao? Đúng vậy. ^5-381f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-381g]]
 
-Đúng vậy. Nếu đó là nhất uẩn hữu, thú hướng, nơi cư trú của chúng sinh, luân hồi, cách sinh, sự có được sự tồn tại cá nhân, thì này bạn, chắc chắn không nên nói – “giữa các chúng sinh Vô Tưởng có tưởng”. ^5-381g
+Nếu đó là nhất uẩn hữu, thú hướng, nơi cư trú của chúng sinh, luân hồi, cách sinh, sự có được sự tồn tại cá nhân, thì này bạn, chắc chắn không nên nói – “giữa các chúng sinh Vô Tưởng có tưởng”. ^5-381g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-381h]]
 
@@ -12558,19 +12543,19 @@ Có phải giữa nhân loại có tưởng, và đó là ngũ uẩn hữu, thú
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-382e]]
 
 Không nên nói như vậy…
-Có phải giữa nhân loại có tưởng, bằng tưởng ấy mà làm việc của tưởng không? ^5-382e
+Có phải giữa nhân loại có tưởng, bằng tưởng ấy mà làm việc của tưởng không? Đúng vậy. ^5-382e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-382f]]
 
-Đúng vậy. Có phải giữa các chúng sinh Vô Tưởng có tưởng, bằng tưởng ấy mà làm việc của tưởng không? Không nên nói như vậy… ^5-382f
+Có phải giữa các chúng sinh Vô Tưởng có tưởng, bằng tưởng ấy mà làm việc của tưởng không? Không nên nói như vậy… ^5-382f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-382g]]
 
-Có phải giữa các chúng sinh Vô Tưởng có tưởng, và đó là hữu không có tưởng, thú hướng không có tưởng, nơi cư trú của chúng sinh không có tưởng, luân hồi không có tưởng, cách sinh không có tưởng, sự có được sự tồn tại cá nhân không có tưởng không? ^5-382g
+Có phải giữa các chúng sinh Vô Tưởng có tưởng, và đó là hữu không có tưởng, thú hướng không có tưởng, nơi cư trú của chúng sinh không có tưởng, luân hồi không có tưởng, cách sinh không có tưởng, sự có được sự tồn tại cá nhân không có tưởng không? Đúng vậy. ^5-382g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-382h]]
 
-Đúng vậy. Có phải giữa nhân loại có tưởng, và đó là hữu không có tưởng, thú hướng không có tưởng… sự có được sự tồn tại cá nhân không có tưởng không? Không nên nói như vậy… ^5-382h
+Có phải giữa nhân loại có tưởng, và đó là hữu không có tưởng, thú hướng không có tưởng… sự có được sự tồn tại cá nhân không có tưởng không? Không nên nói như vậy… ^5-382h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-382i]]
 
@@ -12599,20 +12584,20 @@ và do sự sinh khởi của tưởng, chư thiên ấy chết đi khỏi thân
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-383c]]
 
-Có phải giữa các chúng sinh Vô Tưởng có tưởng không? Có lúc có, có lúc không có. ^5-383c
+Có phải giữa các chúng sinh Vô Tưởng có tưởng không? Có lúc có, có lúc không có. Có phải có lúc là chúng sinh có tưởng, có lúc là chúng sinh Vô Tưởng, ^5-383c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-383d]]
 
-Có phải có lúc là chúng sinh có tưởng, có lúc là chúng sinh Vô Tưởng, có lúc là hữu có tưởng, có lúc là hữu không có tưởng, có lúc là ngũ uẩn hữu, có lúc là nhất uẩn hữu không? ^5-383d
+có lúc là hữu có tưởng, có lúc là hữu không có tưởng, có lúc là ngũ uẩn hữu, có lúc là nhất uẩn hữu không? ^5-383d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-383e]]
 
 Không nên nói như vậy…
-Có phải giữa các chúng sinh Vô Tưởng, có lúc có tưởng, có lúc không có không? ^5-383e
+Có phải giữa các chúng sinh Vô Tưởng, có lúc có tưởng, có lúc không có không? Đúng vậy. ^5-383e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-383f]]
 
-Đúng vậy. Lúc nào có, lúc nào không có? Lúc chết, lúc tái sinh thì có, lúc duy trì thì không có. ^5-383f
+Lúc nào có, lúc nào không có? Lúc chết, lúc tái sinh thì có, lúc duy trì thì không có. ^5-383f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-383g]]
 
@@ -12647,16 +12632,16 @@ Chẳng phải đó là tưởng hữu, thú hướng có tưởng, nơi cư tr�
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-384e]]
 
 “ở phi tưởng phi phi tưởng xứ, không nên nói – ‘có tưởng’”.
-Có phải ở phi tưởng phi phi tưởng xứ, không nên nói – “có tưởng” không? ^5-384e
+Có phải ở phi tưởng phi phi tưởng xứ, không nên nói – “có tưởng” không? Đúng vậy. ^5-384e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-384f]]
 
-Đúng vậy. Có phải đó là nhất uẩn hữu, thú hướng… sự có được sự tồn tại cá nhân không? Không nên nói như vậy…
-Chẳng phải đó là tứ uẩn hữu, thú hướng… sự có được sự tồn tại cá nhân sao? ^5-384f
+Có phải đó là nhất uẩn hữu, thú hướng… sự có được sự tồn tại cá nhân không? Không nên nói như vậy…
+Chẳng phải đó là tứ uẩn hữu, thú hướng… sự có được sự tồn tại cá nhân sao? Đúng vậy. ^5-384f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-384g]]
 
-Đúng vậy. Nếu đó là tứ uẩn hữu, thú hướng… sự có được sự tồn tại cá nhân, thì này bạn, chắc chắn không nên nói – “ở phi tưởng phi phi tưởng xứ, không nên nói – ‘có tưởng’”. ^5-384g
+Nếu đó là tứ uẩn hữu, thú hướng… sự có được sự tồn tại cá nhân, thì này bạn, chắc chắn không nên nói – “ở phi tưởng phi phi tưởng xứ, không nên nói – ‘có tưởng’”. ^5-384g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-385a]]
 
@@ -12664,20 +12649,20 @@ Có phải giữa các chúng sinh Vô Tưởng, không nên nói – “có tư
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-385b]]
 
-luân hồi không có tưởng, cách sinh không có tưởng, sự có được sự tồn tại cá nhân không có tưởng không? Đúng vậy. Có phải ở phi tưởng phi phi tưởng xứ, không nên nói – “có tưởng”, ^5-385b
+luân hồi không có tưởng, cách sinh không có tưởng, sự có được sự tồn tại cá nhân không có tưởng không? Đúng vậy. Có phải ở phi tưởng phi phi tưởng xứ, không nên nói – ^5-385b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-385c]]
 
-và đó là hữu không có tưởng, thú hướng không có tưởng, nơi cư trú của chúng sinh không có tưởng, luân hồi không có tưởng, cách sinh không có tưởng, sự có được sự tồn tại cá nhân không có tưởng không? ^5-385c
+“có tưởng”, và đó là hữu không có tưởng, thú hướng không có tưởng, nơi cư trú của chúng sinh không có tưởng, luân hồi không có tưởng, cách sinh không có tưởng, sự có được sự tồn tại cá nhân không có tưởng không? ^5-385c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-385d]]
 
 Không nên nói như vậy…
-Có phải giữa các chúng sinh Vô Tưởng, không nên nói – “có tưởng”, và đó là nhất uẩn hữu, thú hướng… sự có được sự tồn tại cá nhân không? ^5-385d
+Có phải giữa các chúng sinh Vô Tưởng, không nên nói – “có tưởng”, và đó là nhất uẩn hữu, thú hướng… sự có được sự tồn tại cá nhân không? Đúng vậy. ^5-385d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-385e]]
 
-Đúng vậy. Có phải ở phi tưởng phi phi tưởng xứ, không nên nói – “có tưởng”, và đó là nhất uẩn hữu, thú hướng, nơi cư trú của chúng sinh, luân hồi, cách sinh, sự có được sự tồn tại cá nhân không? ^5-385e
+Có phải ở phi tưởng phi phi tưởng xứ, không nên nói – “có tưởng”, và đó là nhất uẩn hữu, thú hướng, nơi cư trú của chúng sinh, luân hồi, cách sinh, sự có được sự tồn tại cá nhân không? ^5-385e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-385f]]
 
@@ -12690,11 +12675,11 @@ Có phải ở phi tưởng phi phi tưởng xứ, không nên nói – “có t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-385h]]
 
-Có phải ở phi tưởng phi phi tưởng xứ, không nên nói – “có tưởng”, và đó là tứ uẩn hữu, thú hướng… sự có được sự tồn tại cá nhân không? ^5-385h
+Có phải ở phi tưởng phi phi tưởng xứ, không nên nói – “có tưởng”, và đó là tứ uẩn hữu, thú hướng… sự có được sự tồn tại cá nhân không? Đúng vậy. ^5-385h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-385i]]
 
-Đúng vậy. Có phải giữa các chúng sinh Vô Tưởng, không nên nói – “có tưởng”, và đó là tứ uẩn hữu, thú hướng… sự có được sự tồn tại cá nhân không? Không nên nói như vậy… ^5-385i
+Có phải giữa các chúng sinh Vô Tưởng, không nên nói – “có tưởng”, và đó là tứ uẩn hữu, thú hướng… sự có được sự tồn tại cá nhân không? Không nên nói như vậy… ^5-385i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-385j]]
 
@@ -12706,19 +12691,19 @@ Nếu phi tưởng phi phi tưởng xứ là tứ uẩn hữu, thì này bạn, 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-386a]]
 
-Có phải phi tưởng phi phi tưởng xứ là tứ uẩn hữu, ở phi tưởng phi phi tưởng xứ, không nên nói – “có tưởng” không? ^5-386a
+Có phải phi tưởng phi phi tưởng xứ là tứ uẩn hữu, ở phi tưởng phi phi tưởng xứ, không nên nói – “có tưởng” không? Đúng vậy. ^5-386a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-386b]]
 
-Đúng vậy. Có phải không vô biên xứ là tứ uẩn hữu, ở không vô biên xứ, không nên nói – “có tưởng” không? Không nên nói như vậy… ^5-386b
+Có phải không vô biên xứ là tứ uẩn hữu, ở không vô biên xứ, không nên nói – “có tưởng” không? Không nên nói như vậy… ^5-386b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-386c]]
 
-Có phải phi tưởng phi phi tưởng xứ là tứ uẩn hữu, ở phi tưởng phi phi tưởng xứ, không nên nói – “có tưởng” không? ^5-386c
+Có phải phi tưởng phi phi tưởng xứ là tứ uẩn hữu, ở phi tưởng phi phi tưởng xứ, không nên nói – “có tưởng” không? Đúng vậy. ^5-386c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-386d]]
 
-Đúng vậy. Có phải thức vô biên xứ… vô sở hữu xứ là tứ uẩn hữu, ở vô sở hữu xứ, không nên nói – “có tưởng” không? Không nên nói như vậy… ^5-386d
+Có phải thức vô biên xứ… vô sở hữu xứ là tứ uẩn hữu, ở vô sở hữu xứ, không nên nói – “có tưởng” không? Không nên nói như vậy… ^5-386d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-386e]]
 
@@ -12727,19 +12712,19 @@ Có phải không vô biên xứ là tứ uẩn hữu, ở đó có tưởng kh�
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-386f]]
 
 Không nên nói như vậy…
-Có phải thức vô biên xứ… vô sở hữu xứ là tứ uẩn hữu, ở đó có tưởng không? Đúng vậy. ^5-386f
+Có phải thức vô biên xứ… vô sở hữu xứ là tứ uẩn hữu, ở đó có tưởng không? ^5-386f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-386g]]
 
-Có phải phi tưởng phi phi tưởng xứ là tứ uẩn hữu, ở đó có tưởng không? Không nên nói như vậy… ^5-386g
+Đúng vậy. Có phải phi tưởng phi phi tưởng xứ là tứ uẩn hữu, ở đó có tưởng không? Không nên nói như vậy… ^5-386g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-386h]]
 
-Có phải ở phi tưởng phi phi tưởng xứ, không nên nói – “có tưởng” hay “không có” không? Đúng vậy. Chẳng phải phi tưởng phi phi tưởng xứ là tứ uẩn hữu sao? Đúng vậy. ^5-386h
+Có phải ở phi tưởng phi phi tưởng xứ, không nên nói – “có tưởng” hay “không có” không? Đúng vậy. Chẳng phải phi tưởng phi phi tưởng xứ là tứ uẩn hữu sao? ^5-386h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-386i]]
 
-Nếu phi tưởng phi phi tưởng xứ là tứ uẩn hữu, thì này bạn, chắc chắn không nên nói – “ở phi tưởng phi phi tưởng xứ, không nên nói – ^5-386i
+Đúng vậy. Nếu phi tưởng phi phi tưởng xứ là tứ uẩn hữu, thì này bạn, chắc chắn không nên nói – “ở phi tưởng phi phi tưởng xứ, không nên nói – ^5-386i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-386j]]
 
@@ -12777,11 +12762,11 @@ Nếu đó là phi tưởng phi phi tưởng xứ, thì này bạn, chắc chắ
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-386r]]
 
-Có phải vì cho rằng đó là phi tưởng phi phi tưởng xứ, nên ở phi tưởng phi phi tưởng xứ, không nên nói – “có tưởng” hay “không có” không? ^5-386r
+Có phải vì cho rằng đó là phi tưởng phi phi tưởng xứ, nên ở phi tưởng phi phi tưởng xứ, không nên nói – “có tưởng” hay “không có” không? Đúng vậy. ^5-386r
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-386s]]
 
-Đúng vậy. Có phải vì cho rằng đó là phi khổ phi lạc thọ, nên đối với phi khổ phi lạc thọ, không nên nói – “thọ” hay “không phải thọ” không? ^5-386s
+Có phải vì cho rằng đó là phi khổ phi lạc thọ, nên đối với phi khổ phi lạc thọ, không nên nói – “thọ” hay “không phải thọ” không? ^5-386s
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-386t]]
 
@@ -12820,20 +12805,20 @@ Có phải cư sĩ có thể là bậc A-la-hán không? Đúng vậy. ^5-387b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-387c]]
 
-Chẳng phải kiết sử của cư sĩ ở bậc A-la-hán đã được đoạn trừ, đã bị cắt đứt tận gốc, đã bị làm như cây thốt nốt bị chặt ngọn, đã bị làm cho không còn hiện hữu, có bản chất không sinh khởi trong tương lai sao? ^5-387c
+Chẳng phải kiết sử của cư sĩ ở bậc A-la-hán đã được đoạn trừ, đã bị cắt đứt tận gốc, đã bị làm như cây thốt nốt bị chặt ngọn, đã bị làm cho không còn hiện hữu, có bản chất không sinh khởi trong tương lai sao? Đúng vậy. ^5-387c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-387d]]
 
-Đúng vậy. Nếu kiết sử của cư sĩ ở bậc A-la-hán đã được đoạn trừ, đã bị cắt đứt tận gốc, đã bị làm như cây thốt nốt bị chặt ngọn, đã bị làm cho không còn hiện hữu, có bản chất không sinh khởi trong tương lai, thì này bạn, chắc chắn không nên nói – ^5-387d
+Nếu kiết sử của cư sĩ ở bậc A-la-hán đã được đoạn trừ, đã bị cắt đứt tận gốc, đã bị làm như cây thốt nốt bị chặt ngọn, đã bị làm cho không còn hiện hữu, có bản chất không sinh khởi trong tương lai, thì này bạn, chắc chắn không nên nói – ^5-387d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-387e]]
 
 “cư sĩ có thể là bậc A-la-hán”.
-Có phải cư sĩ có thể là bậc A-la-hán không? Đúng vậy. Có phải có cư sĩ nào, khi chưa đoạn trừ kiết sử của cư sĩ, mà ngay trong đời này là người đi đến tận cùng của khổ[^f225] không? Không có. ^5-387e
+Có phải cư sĩ có thể là bậc A-la-hán không? Đúng vậy. Có phải có cư sĩ nào, khi chưa đoạn trừ kiết sử của cư sĩ, mà ngay trong đời này là người đi đến tận cùng của khổ[^f225] không? ^5-387e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-387f]]
 
-Nếu không có cư sĩ nào, khi chưa đoạn trừ kiết sử của cư sĩ, mà ngay trong đời này là người đi đến tận cùng của khổ, thì này bạn, chắc chắn không nên nói – ^5-387f
+Không có. Nếu không có cư sĩ nào, khi chưa đoạn trừ kiết sử của cư sĩ, mà ngay trong đời này là người đi đến tận cùng của khổ, thì này bạn, chắc chắn không nên nói – ^5-387f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-387g]]
 
@@ -12913,20 +12898,20 @@ Có phải không trở thành bậc bất lai ngay khi tái sinh không? Đúng
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-389a]]
 
-Có phải là bậc A-la-hán ngay khi tái sinh không? Đúng vậy. Có phải trưởng lão Xá-lợi-phất là bậc A-la-hán ngay khi tái sinh không? ^5-389a
+Có phải là bậc A-la-hán ngay khi tái sinh không? Đúng vậy. Có phải trưởng lão Xá-lợi-phất là bậc A-la-hán ngay khi tái sinh không? Không nên nói như vậy. ^5-389a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-389b]]
 
-Không nên nói như vậy. Có phải trưởng lão Đại Mục-kiền-liên… trưởng lão Đại Ca-diếp… trưởng lão Đại Ca-chiên-diên… trưởng lão Đại Câu-hi-la… ^5-389b
+Có phải trưởng lão Đại Mục-kiền-liên… trưởng lão Đại Ca-diếp… trưởng lão Đại Ca-chiên-diên… trưởng lão Đại Câu-hi-la… ^5-389b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-389c]]
 
 trưởng lão Đại Bàn-đặc là bậc A-la-hán ngay khi tái sinh không? Không nên nói như vậy…
-Có phải trưởng lão Xá-lợi-phất không phải là bậc A-la-hán ngay khi tái sinh không? ^5-389c
+Có phải trưởng lão Xá-lợi-phất không phải là bậc A-la-hán ngay khi tái sinh không? Đúng vậy. ^5-389c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-389d]]
 
-Đúng vậy. Nếu trưởng lão Xá-lợi-phất không phải là bậc A-la-hán ngay khi tái sinh, thì này bạn, chắc chắn không nên nói – “là bậc A-la-hán ngay khi tái sinh”.
+Nếu trưởng lão Xá-lợi-phất không phải là bậc A-la-hán ngay khi tái sinh, thì này bạn, chắc chắn không nên nói – “là bậc A-la-hán ngay khi tái sinh”.
 Có phải trưởng lão Đại Mục-kiền-liên… ^5-389d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-389e]]
@@ -12962,11 +12947,10 @@ Có phải là bậc A-la-hán ngay khi tái sinh không? Đúng vậy. ^5-390e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-390f]]
 
-Có phải bằng tâm tìm cầu sự tái sinh mà đoạn trừ ái, đoạn trừ sân, đoạn trừ si, đoạn trừ vô quý không? ^5-390f
+Có phải bằng tâm tìm cầu sự tái sinh mà đoạn trừ ái, đoạn trừ sân, đoạn trừ si, đoạn trừ vô quý không? Không nên nói như vậy… ^5-390f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-390g]]
 
-Không nên nói như vậy…
 Có phải là bậc A-la-hán ngay khi tái sinh không? Đúng vậy. Có phải tâm tìm cầu sự tái sinh là đạo… niệm xứ… chánh cần… như ý túc… quyền… lực… ^5-390g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-390h]]
@@ -12976,11 +12960,11 @@ Có phải là bậc A-la-hán ngay khi tái sinh không? Đúng vậy. Có ph�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-390i]]
 
-đoạn trừ tập, tác chứng diệt, tu tập đạo không? Không nên nói như vậy… có phải là bậc A-la-hán ngay khi tái sinh không? ^5-390i
+đoạn trừ tập, tác chứng diệt, tu tập đạo không? Không nên nói như vậy… có phải là bậc A-la-hán ngay khi tái sinh không? Đúng vậy. ^5-390i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-390j]]
 
-Đúng vậy. Có phải tâm lúc chết là tâm đạo, tâm tìm cầu sự tái sinh là tâm quả không? Không nên nói như vậy…
+Có phải tâm lúc chết là tâm đạo, tâm tìm cầu sự tái sinh là tâm quả không? Không nên nói như vậy…
 Phần bàn về sự tái sinh đã hoàn tất. ^5-390j
 
 #### Chương thứ tư ^5-12-3-0
@@ -13002,24 +12986,23 @@ Có phải tất cả các pháp của bậc A-la-hán đều phi cảnh lậu k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-391d]]
 
-Có phải nhãn của bậc A-la-hán phi cảnh lậu không? Đúng vậy. Có phải là đạo, quả, Niết-bàn, đạo dự lưu, quả dự lưu… giác chi không? ^5-391d
+Có phải nhãn của bậc A-la-hán phi cảnh lậu không? Đúng vậy. Có phải là đạo, quả, Niết-bàn, đạo dự lưu, quả dự lưu… giác chi không? Không nên nói như vậy… ^5-391d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-391e]]
 
-Không nên nói như vậy…
-Có phải nhĩ của bậc A-la-hán… tỷ của bậc A-la-hán… thiệt của bậc A-la-hán… thân của bậc A-la-hán phi cảnh lậu không? Không nên nói như vậy… có phải thân của bậc A-la-hán phi cảnh lậu không? Đúng vậy. ^5-391e
+Có phải nhĩ của bậc A-la-hán… tỷ của bậc A-la-hán… thiệt của bậc A-la-hán… thân của bậc A-la-hán phi cảnh lậu không? Không nên nói như vậy… có phải thân của bậc A-la-hán phi cảnh lậu không? ^5-391e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-391f]]
 
-Có phải là đạo, quả, Niết-bàn, đạo dự lưu, quả dự lưu… giác chi không? Không nên nói như vậy… ^5-391f
+Đúng vậy. Có phải là đạo, quả, Niết-bàn, đạo dự lưu, quả dự lưu… giác chi không? Không nên nói như vậy… ^5-391f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-391g]]
 
-Có phải thân của bậc A-la-hán phi cảnh lậu không? Đúng vậy. Có phải thân của bậc A-la-hán có thể bị nhấc lên và bị đè xuống, có thể bị cắt và bị đập vỡ, là thứ chung cho quạ, kền kền, diều hâu không? Đúng vậy. ^5-391g
+Có phải thân của bậc A-la-hán phi cảnh lậu không? Đúng vậy. Có phải thân của bậc A-la-hán có thể bị nhấc lên và bị đè xuống, có thể bị cắt và bị đập vỡ, là thứ chung cho quạ, kền kền, diều hâu không? ^5-391g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-391h]]
 
-Có phải pháp phi cảnh lậu có thể bị nhấc lên và bị đè xuống, có thể bị cắt và bị đập vỡ, là thứ chung cho quạ, kền kền, diều hâu không? ^5-391h
+Đúng vậy. Có phải pháp phi cảnh lậu có thể bị nhấc lên và bị đè xuống, có thể bị cắt và bị đập vỡ, là thứ chung cho quạ, kền kền, diều hâu không? ^5-391h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-391i]]
 
@@ -13085,11 +13068,10 @@ Có phải chính cái là cảnh lậu ấy là cái phi cảnh lậu ấy khô
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-392j]]
 
-Không nên nói như vậy… có phải sân… si… vô quý là cảnh lậu rồi trở thành phi cảnh lậu không? ^5-392j
+Không nên nói như vậy… có phải sân… si… vô quý là cảnh lậu rồi trở thành phi cảnh lậu không? Không nên nói như vậy… ^5-392j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-392k]]
 
-Không nên nói như vậy…
 Có phải nếu phàm phu cho bậc A-la-hán vật thực khất thực, cho sàng tọa, cho y dược, thì nó là cảnh lậu rồi trở thành phi cảnh lậu không? ^5-392k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-392l]]
@@ -13149,16 +13131,16 @@ Có phải bậc bất lai hiệp với quả dự lưu không? Đúng vậy. ^5
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-393i]]
 
-Có phải bậc bất lai là bậc dự lưu, người thất lai, người gia gia, người nhất chủng không? Không nên nói như vậy… có phải bậc bất lai hiệp với quả nhất lai không? Đúng vậy. ^5-393i
+Có phải bậc bất lai là bậc dự lưu, người thất lai, người gia gia, người nhất chủng không? Không nên nói như vậy… có phải bậc bất lai hiệp với quả nhất lai không? ^5-393i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-393j]]
 
-Có phải bậc bất lai là bậc nhất lai không? Không nên nói như vậy…
-Có phải bậc nhất lai hiệp với quả dự lưu không? Đúng vậy. ^5-393j
+Đúng vậy. Có phải bậc bất lai là bậc nhất lai không? Không nên nói như vậy…
+Có phải bậc nhất lai hiệp với quả dự lưu không? ^5-393j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-393k]]
 
-Có phải bậc nhất lai là bậc dự lưu, người thất lai, người gia gia, người nhất chủng không? Không nên nói như vậy… ^5-393k
+Đúng vậy. Có phải bậc nhất lai là bậc dự lưu, người thất lai, người gia gia, người nhất chủng không? Không nên nói như vậy… ^5-393k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-394a]]
 
@@ -13167,37 +13149,37 @@ Có phải người hiệp với quả dự lưu nên gọi là “bậc dự l�
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-394b]]
 
 Có phải chính bậc A-la-hán ấy là bậc dự lưu ấy không? Không nên nói như vậy…
-Có phải người hiệp với quả nhất lai nên gọi là “bậc nhất lai” không? Đúng vậy. ^5-394b
+Có phải người hiệp với quả nhất lai nên gọi là “bậc nhất lai” không? ^5-394b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-394c]]
 
-Có phải bậc A-la-hán hiệp với quả nhất lai không? Đúng vậy. Có phải chính bậc A-la-hán ấy là bậc nhất lai ấy không? Không nên nói như vậy… ^5-394c
+Đúng vậy. Có phải bậc A-la-hán hiệp với quả nhất lai không? Đúng vậy. Có phải chính bậc A-la-hán ấy là bậc nhất lai ấy không? Không nên nói như vậy… ^5-394c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-394d]]
 
-Có phải người hiệp với quả bất lai nên gọi là “bậc bất lai” không? Đúng vậy. Có phải bậc A-la-hán hiệp với quả bất lai không? ^5-394d
+Có phải người hiệp với quả bất lai nên gọi là “bậc bất lai” không? Đúng vậy. Có phải bậc A-la-hán hiệp với quả bất lai không? Đúng vậy. ^5-394d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-394e]]
 
-Đúng vậy. Có phải chính bậc A-la-hán ấy là bậc bất lai ấy không? Không nên nói như vậy…
-Có phải người hiệp với quả dự lưu nên gọi là “bậc dự lưu” không? ^5-394e
+Có phải chính bậc A-la-hán ấy là bậc bất lai ấy không? Không nên nói như vậy…
+Có phải người hiệp với quả dự lưu nên gọi là “bậc dự lưu” không? Đúng vậy. ^5-394e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-394f]]
 
-Đúng vậy. Có phải bậc bất lai hiệp với quả dự lưu không? Đúng vậy. Có phải chính bậc bất lai ấy là bậc dự lưu ấy không? Không nên nói như vậy… ^5-394f
+Có phải bậc bất lai hiệp với quả dự lưu không? Đúng vậy. Có phải chính bậc bất lai ấy là bậc dự lưu ấy không? Không nên nói như vậy… ^5-394f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-394g]]
 
-Có phải người hiệp với quả nhất lai nên gọi là “bậc nhất lai” không? Đúng vậy. Có phải bậc bất lai hiệp với quả nhất lai không? ^5-394g
+Có phải người hiệp với quả nhất lai nên gọi là “bậc nhất lai” không? Đúng vậy. Có phải bậc bất lai hiệp với quả nhất lai không? Đúng vậy. ^5-394g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-394h]]
 
-Đúng vậy. Có phải chính bậc bất lai ấy là bậc nhất lai ấy không? Không nên nói như vậy…
-Có phải người hiệp với quả dự lưu nên gọi là “bậc dự lưu” không? ^5-394h
+Có phải chính bậc bất lai ấy là bậc nhất lai ấy không? Không nên nói như vậy…
+Có phải người hiệp với quả dự lưu nên gọi là “bậc dự lưu” không? Đúng vậy. ^5-394h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-394i]]
 
-Đúng vậy. Có phải bậc nhất lai hiệp với quả dự lưu không? Đúng vậy. Có phải chính bậc nhất lai ấy là bậc dự lưu ấy không? Không nên nói như vậy… ^5-394i
+Có phải bậc nhất lai hiệp với quả dự lưu không? Đúng vậy. Có phải chính bậc nhất lai ấy là bậc dự lưu ấy không? Không nên nói như vậy… ^5-394i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-395a]]
 
@@ -13224,11 +13206,11 @@ Chẳng phải bậc A-la-hán đã vượt qua quả nhất lai sao? Đúng v�
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-395f]]
 
 “bậc A-la-hán hiệp với quả nhất lai”.
-Có phải bậc A-la-hán đã vượt qua quả nhất lai mà hiệp với cái ấy không? ^5-395f
+Có phải bậc A-la-hán đã vượt qua quả nhất lai mà hiệp với cái ấy không? Đúng vậy. ^5-395f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-395g]]
 
-Đúng vậy. Có phải bậc A-la-hán đã vượt qua đạo nhất lai, đã vượt qua dục ái ở dạng thô, sân độc ở dạng thô mà hiệp với cái ấy không? ^5-395g
+Có phải bậc A-la-hán đã vượt qua đạo nhất lai, đã vượt qua dục ái ở dạng thô, sân độc ở dạng thô mà hiệp với cái ấy không? ^5-395g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-395h]]
 
@@ -13246,28 +13228,28 @@ Có phải bậc A-la-hán đã vượt qua quả bất lai mà hiệp với cá
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-395k]]
 
 sân độc ở dạng nhỏ nhiệm mà hiệp với cái ấy không? Không nên nói như vậy…
-Có phải bậc bất lai hiệp với quả dự lưu không? ^5-395k
+Có phải bậc bất lai hiệp với quả dự lưu không? Đúng vậy. ^5-395k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-395l]]
 
-Đúng vậy. Chẳng phải bậc bất lai đã vượt qua quả dự lưu sao? Đúng vậy. Nếu bậc bất lai đã vượt qua quả dự lưu, thì này bạn, chắc chắn không nên nói – ^5-395l
+Chẳng phải bậc bất lai đã vượt qua quả dự lưu sao? Đúng vậy. Nếu bậc bất lai đã vượt qua quả dự lưu, thì này bạn, chắc chắn không nên nói – ^5-395l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-395m]]
 
 “bậc bất lai hiệp với quả dự lưu”.
-Có phải bậc bất lai đã vượt qua quả dự lưu mà hiệp với cái ấy không? ^5-395m
+Có phải bậc bất lai đã vượt qua quả dự lưu mà hiệp với cái ấy không? Đúng vậy. ^5-395m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-395n]]
 
-Đúng vậy. Có phải bậc bất lai đã vượt qua đạo dự lưu, đã vượt qua thân kiến… si dẫn đến khổ cảnh mà hiệp với cái ấy không? Không nên nói như vậy… ^5-395n
+Có phải bậc bất lai đã vượt qua đạo dự lưu, đã vượt qua thân kiến… si dẫn đến khổ cảnh mà hiệp với cái ấy không? Không nên nói như vậy… ^5-395n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-395o]]
 
-Có phải bậc bất lai hiệp với quả nhất lai không? Đúng vậy. Chẳng phải bậc bất lai đã vượt qua quả nhất lai sao? ^5-395o
+Có phải bậc bất lai hiệp với quả nhất lai không? Đúng vậy. Chẳng phải bậc bất lai đã vượt qua quả nhất lai sao? Đúng vậy. ^5-395o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-395p]]
 
-Đúng vậy. Nếu bậc bất lai đã vượt qua quả nhất lai, thì này bạn, chắc chắn không nên nói – “bậc bất lai hiệp với quả nhất lai”. ^5-395p
+Nếu bậc bất lai đã vượt qua quả nhất lai, thì này bạn, chắc chắn không nên nói – “bậc bất lai hiệp với quả nhất lai”. ^5-395p
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-395q]]
 
@@ -13276,20 +13258,20 @@ Có phải bậc bất lai đã vượt qua quả nhất lai mà hiệp với c�
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-395r]]
 
 sân độc ở dạng thô mà hiệp với cái ấy không? Không nên nói như vậy…
-Có phải bậc nhất lai hiệp với quả dự lưu không? ^5-395r
+Có phải bậc nhất lai hiệp với quả dự lưu không? Đúng vậy. ^5-395r
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-395s]]
 
-Đúng vậy. Chẳng phải bậc nhất lai đã vượt qua quả dự lưu sao? Đúng vậy. Nếu bậc nhất lai đã vượt qua quả dự lưu, thì này bạn, chắc chắn không nên nói – ^5-395s
+Chẳng phải bậc nhất lai đã vượt qua quả dự lưu sao? Đúng vậy. Nếu bậc nhất lai đã vượt qua quả dự lưu, thì này bạn, chắc chắn không nên nói – ^5-395s
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-395t]]
 
 “bậc nhất lai hiệp với quả dự lưu”.
-Có phải bậc nhất lai đã vượt qua quả dự lưu mà hiệp với cái ấy không? ^5-395t
+Có phải bậc nhất lai đã vượt qua quả dự lưu mà hiệp với cái ấy không? Đúng vậy. ^5-395t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-395u]]
 
-Đúng vậy. Có phải bậc nhất lai đã vượt qua đạo dự lưu, đã vượt qua thân kiến… si dẫn đến khổ cảnh mà hiệp với cái ấy không? Không nên nói như vậy… ^5-395u
+Có phải bậc nhất lai đã vượt qua đạo dự lưu, đã vượt qua thân kiến… si dẫn đến khổ cảnh mà hiệp với cái ấy không? Không nên nói như vậy… ^5-395u
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-396a]]
 
@@ -13309,11 +13291,11 @@ Nếu bậc bất lai đã có được ba quả và không thối thất khỏi
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-396e]]
 
-Có phải không nên nói – “bậc nhất lai hiệp với hai quả” không? Đúng vậy. Chẳng phải bậc nhất lai đã có được hai quả, và không thối thất khỏi chúng sao? Đúng vậy. ^5-396e
+Có phải không nên nói – “bậc nhất lai hiệp với hai quả” không? Đúng vậy. Chẳng phải bậc nhất lai đã có được hai quả, và không thối thất khỏi chúng sao? ^5-396e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-396f]]
 
-Nếu bậc nhất lai đã có được hai quả và không thối thất khỏi chúng, thì này bạn, chắc chắn nên nói – “bậc nhất lai hiệp với hai quả”. ^5-396f
+Đúng vậy. Nếu bậc nhất lai đã có được hai quả và không thối thất khỏi chúng, thì này bạn, chắc chắn nên nói – “bậc nhất lai hiệp với hai quả”. ^5-396f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-396g]]
 
@@ -13325,11 +13307,11 @@ Có phải vì bậc A-la-hán đã có được bốn đạo và không thối 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-396i]]
 
-Có phải vì bậc bất lai đã có được ba quả và không thối thất khỏi chúng, nên bậc bất lai hiệp với ba quả không? Đúng vậy. ^5-396i
+Có phải vì bậc bất lai đã có được ba quả và không thối thất khỏi chúng, nên bậc bất lai hiệp với ba quả không? ^5-396i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-396j]]
 
-Có phải vì bậc bất lai đã có được ba đạo và không thối thất khỏi chúng, nên bậc bất lai hiệp với ba đạo không? ^5-396j
+Đúng vậy. Có phải vì bậc bất lai đã có được ba đạo và không thối thất khỏi chúng, nên bậc bất lai hiệp với ba đạo không? ^5-396j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-396k]]
 
@@ -13369,11 +13351,11 @@ nhận biết pháp bằng ý… trong khi nhận biết pháp bằng ý, thì t
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-397e]]
 
 nếm vị bằng lưỡi, chạm vào xúc bằng thân không? Không nên nói như vậy…
-Có phải bậc A-la-hán hiệp với sáu xả không? Đúng vậy. ^5-397e
+Có phải bậc A-la-hán hiệp với sáu xả không? ^5-397e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-397f]]
 
-Có phải thường xuyên, liên tục, liền mạch hiệp với sáu xả, được kết hợp[^d36], sáu xả hiện diện không? ^5-397f
+Đúng vậy. Có phải thường xuyên, liên tục, liền mạch hiệp với sáu xả, được kết hợp[^d36], sáu xả hiện diện không? ^5-397f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-397g]]
 
@@ -13395,16 +13377,16 @@ Có phải là bậc giác ngộ nhờ sự giác ngộ không? Đúng vậy. C�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-398b]]
 
-Có phải là bậc giác ngộ nhờ sự giác ngộ không? Đúng vậy. Có phải là bậc giác ngộ nhờ sự giác ngộ quá khứ không? Không nên nói như vậy… có phải là bậc giác ngộ nhờ sự giác ngộ quá khứ không? ^5-398b
+Có phải là bậc giác ngộ nhờ sự giác ngộ không? Đúng vậy. Có phải là bậc giác ngộ nhờ sự giác ngộ quá khứ không? Không nên nói như vậy… có phải là bậc giác ngộ nhờ sự giác ngộ quá khứ không? Đúng vậy. ^5-398b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-398c]]
 
-Đúng vậy. Có phải bằng sự giác ngộ ấy mà làm việc của sự giác ngộ không? Không nên nói như vậy…
-Có phải bằng sự giác ngộ ấy mà làm việc của sự giác ngộ không? ^5-398c
+Có phải bằng sự giác ngộ ấy mà làm việc của sự giác ngộ không? Không nên nói như vậy…
+Có phải bằng sự giác ngộ ấy mà làm việc của sự giác ngộ không? Đúng vậy. ^5-398c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-398d]]
 
-Đúng vậy. Có phải bằng sự giác ngộ ấy mà biến tri khổ, đoạn trừ tập, tác chứng diệt, tu tập đạo không? Không nên nói như vậy…
+Có phải bằng sự giác ngộ ấy mà biến tri khổ, đoạn trừ tập, tác chứng diệt, tu tập đạo không? Không nên nói như vậy…
 Có phải là bậc giác ngộ nhờ sự giác ngộ không? ^5-398d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-398e]]
@@ -13428,11 +13410,11 @@ Có phải là bậc giác ngộ nhờ sự giác ngộ hiện tại, bằng s�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-398i]]
 
-Có phải là bậc giác ngộ nhờ sự giác ngộ hiện tại, bằng sự giác ngộ ấy mà biến tri khổ, đoạn trừ tập, tác chứng diệt, tu tập đạo không? ^5-398i
+Có phải là bậc giác ngộ nhờ sự giác ngộ hiện tại, bằng sự giác ngộ ấy mà biến tri khổ, đoạn trừ tập, tác chứng diệt, tu tập đạo không? Đúng vậy. ^5-398i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-398j]]
 
-Đúng vậy. Có phải là bậc giác ngộ nhờ sự giác ngộ quá khứ, bằng sự giác ngộ ấy mà biến tri khổ… tu tập đạo không? Không nên nói như vậy…
+Có phải là bậc giác ngộ nhờ sự giác ngộ quá khứ, bằng sự giác ngộ ấy mà biến tri khổ… tu tập đạo không? Không nên nói như vậy…
 Có phải là bậc giác ngộ nhờ sự giác ngộ hiện tại, ^5-398j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-398k]]
@@ -13465,19 +13447,19 @@ Có phải là bậc giác ngộ nhờ sự giác ngộ quá khứ, nhưng khôn
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-398q]]
 
 Không nên nói như vậy…
-Có phải là bậc giác ngộ nhờ sự giác ngộ vị lai, nhưng không dùng sự giác ngộ ấy để làm việc của sự giác ngộ không? ^5-398q
+Có phải là bậc giác ngộ nhờ sự giác ngộ vị lai, nhưng không dùng sự giác ngộ ấy để làm việc của sự giác ngộ không? Đúng vậy. ^5-398q
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-398r]]
 
-Đúng vậy. Có phải là bậc giác ngộ nhờ sự giác ngộ hiện tại, nhưng không dùng sự giác ngộ ấy để làm việc của sự giác ngộ không? Không nên nói như vậy… ^5-398r
+Có phải là bậc giác ngộ nhờ sự giác ngộ hiện tại, nhưng không dùng sự giác ngộ ấy để làm việc của sự giác ngộ không? Không nên nói như vậy… ^5-398r
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-398s]]
 
-Có phải là bậc giác ngộ nhờ sự giác ngộ vị lai, nhưng không dùng sự giác ngộ ấy để biến tri khổ… tu tập đạo không? ^5-398s
+Có phải là bậc giác ngộ nhờ sự giác ngộ vị lai, nhưng không dùng sự giác ngộ ấy để biến tri khổ… tu tập đạo không? Đúng vậy. ^5-398s
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-398t]]
 
-Đúng vậy. Có phải là bậc giác ngộ nhờ sự giác ngộ hiện tại, nhưng không dùng sự giác ngộ ấy để biến tri khổ… tu tập đạo không? Không nên nói như vậy… ^5-398t
+Có phải là bậc giác ngộ nhờ sự giác ngộ hiện tại, nhưng không dùng sự giác ngộ ấy để biến tri khổ… tu tập đạo không? Không nên nói như vậy… ^5-398t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-399a]]
 
@@ -13525,11 +13507,11 @@ Có phải người hiệp với các tướng hảo là Bồ-tát không? Đún
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-400e]]
 
 Không nên nói như vậy…
-Có phải người làm chuyển luân thánh vương hiệp với các tướng hảo, người làm chuyển luân thánh vương là Bồ-tát không? Đúng vậy. ^5-400e
+Có phải người làm chuyển luân thánh vương hiệp với các tướng hảo, người làm chuyển luân thánh vương là Bồ-tát không? ^5-400e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-400f]]
 
-Có phải sự rèn luyện trước đây, sự thực hành trước đây, việc giảng giải Giáo Pháp, việc thuyết pháp của Bồ-tát như thế nào, thì sự rèn luyện trước đây, ^5-400f
+Đúng vậy. Có phải sự rèn luyện trước đây, sự thực hành trước đây, việc giảng giải Giáo Pháp, việc thuyết pháp của Bồ-tát như thế nào, thì sự rèn luyện trước đây, ^5-400f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-400g]]
 
@@ -13608,11 +13590,11 @@ Có phải cũng như Bồ-tát thấy giấc mộng lớn, cũng y như vậy, 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-402a]]
 
-Có phải không nên nói – “người hiệp với các tướng hảo là Bồ-tát” không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, ^5-402a
+Có phải không nên nói – “người hiệp với các tướng hảo là Bồ-tát” không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – ^5-402a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-402b]]
 
-đây là ba mươi hai tướng đại nhân của bậc đại nhân, bậc đại nhân hiệp với những tướng ấy chỉ có hai hướng đi, không có hướng khác! ^5-402b
+“Này các tỳ-khưu, đây là ba mươi hai tướng đại nhân của bậc đại nhân, bậc đại nhân hiệp với những tướng ấy chỉ có hai hướng đi, không có hướng khác! ^5-402b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-402c]]
 
@@ -13645,11 +13627,11 @@ Phần bàn về các tướng hảo đã hoàn tất. ^5-402h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-403a]]
 
-Có phải Bồ-tát đã bước vào quyết định, đã sống phạm hạnh trong lời dạy của Đức Thế Tôn Ca-diếp[^f228] không? Đúng vậy. ^5-403a
+Có phải Bồ-tát đã bước vào quyết định, đã sống phạm hạnh trong lời dạy của Đức Thế Tôn Ca-diếp[^f228] không? ^5-403a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-403b]]
 
-Có phải Bồ-tát là vị thanh văn của Đức Thế Tôn Ca-diếp không? Không nên nói như vậy…
+Đúng vậy. Có phải Bồ-tát là vị thanh văn của Đức Thế Tôn Ca-diếp không? Không nên nói như vậy…
 Có phải Bồ-tát là vị thanh văn của Đức Thế Tôn Ca-diếp không? ^5-403b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-403c]]
@@ -13673,11 +13655,11 @@ Có phải Bồ-tát đã bước vào quyết định, đã sống phạm hạn
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-403g]]
 
-Chẳng phải dưới gốc cây Bồ-đề, Đức Thế Tôn đã giác ngộ hoàn toàn bốn quả sa-môn sao? ^5-403g
+Chẳng phải dưới gốc cây Bồ-đề, Đức Thế Tôn đã giác ngộ hoàn toàn bốn quả sa-môn sao? Đúng vậy. ^5-403g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-403h]]
 
-Đúng vậy. Nếu dưới gốc cây Bồ-đề, Đức Thế Tôn đã giác ngộ hoàn toàn bốn quả sa-môn, thì này bạn, chắc chắn không nên nói – ^5-403h
+Nếu dưới gốc cây Bồ-đề, Đức Thế Tôn đã giác ngộ hoàn toàn bốn quả sa-môn, thì này bạn, chắc chắn không nên nói – ^5-403h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-403i]]
 
@@ -13698,11 +13680,11 @@ Có phải Bồ-tát đã làm khổ hạnh khác[^f229], đã tôn xưng một 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-404d]]
 
 Không nên nói như vậy…
-Có phải tôn giả A-nan đã bước vào quyết định, đã sống phạm hạnh trong lời dạy của Đức Thế Tôn, tôn giả A-nan là vị thanh văn của Đức Thế Tôn không? ^5-404d
+Có phải tôn giả A-nan đã bước vào quyết định, đã sống phạm hạnh trong lời dạy của Đức Thế Tôn, tôn giả A-nan là vị thanh văn của Đức Thế Tôn không? Đúng vậy. ^5-404d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-404e]]
 
-Đúng vậy. Có phải Bồ-tát đã bước vào quyết định, đã sống phạm hạnh trong lời dạy của Đức Thế Tôn Ca-diếp, Bồ-tát là vị thanh văn của Đức Thế Tôn Ca-diếp không? ^5-404e
+Có phải Bồ-tát đã bước vào quyết định, đã sống phạm hạnh trong lời dạy của Đức Thế Tôn Ca-diếp, Bồ-tát là vị thanh văn của Đức Thế Tôn Ca-diếp không? ^5-404e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-404f]]
 
@@ -13800,11 +13782,11 @@ Có phải Bồ-tát đã bước vào quyết định, đã sống phạm hạn
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-405m]]
 
-hiểu biết chân thật đã sinh khởi, ánh sáng đã sinh khởi. ‘Khổ thánh đế ấy cần được biến tri’, nơi Ta, này các tỳ-khưu… đã được biến tri, nơi Ta, này các tỳ-khưu, ^5-405m
+hiểu biết chân thật đã sinh khởi, ánh sáng đã sinh khởi. ‘Khổ thánh đế ấy cần được biến tri’, nơi Ta, này các tỳ-khưu… đã được biến tri, nơi Ta, ^5-405m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-405n]]
 
-trong những điều chưa từng được nghe trước đây, con mắt đã sinh khởi… ánh sáng đã sinh khởi. ‘Đây là khổ tập thánh đế’, nơi Ta, này các tỳ-khưu… ^5-405n
+này các tỳ-khưu, trong những điều chưa từng được nghe trước đây, con mắt đã sinh khởi… ánh sáng đã sinh khởi. ‘Đây là khổ tập thánh đế’, nơi Ta, này các tỳ-khưu… ^5-405n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-405o]]
 
@@ -13854,29 +13836,29 @@ bốn thọ, bốn tưởng, bốn tư, bốn tâm, bốn tín, bốn tinh tấn
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-406d]]
 
 Không nên nói như vậy…
-Có phải người đang tiến hành để tác chứng quả bất lai hiệp với hai quả không? ^5-406d
+Có phải người đang tiến hành để tác chứng quả bất lai hiệp với hai quả không? Đúng vậy. ^5-406d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-406e]]
 
-Đúng vậy. Có phải người đang tiến hành để tác chứng quả bất lai hiệp với ba xúc, ba thọ… ba tuệ không? ^5-406e
+Có phải người đang tiến hành để tác chứng quả bất lai hiệp với ba xúc, ba thọ… ba tuệ không? ^5-406e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-406f]]
 
 Không nên nói như vậy…
-Có phải người đang tiến hành để tác chứng quả nhất lai hiệp với quả dự lưu không? ^5-406f
+Có phải người đang tiến hành để tác chứng quả nhất lai hiệp với quả dự lưu không? Đúng vậy. ^5-406f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-406g]]
 
-Đúng vậy. Có phải người đang tiến hành để tác chứng quả nhất lai hiệp với hai xúc, hai thọ… hai tuệ không? ^5-406g
+Có phải người đang tiến hành để tác chứng quả nhất lai hiệp với hai xúc, hai thọ… hai tuệ không? ^5-406g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-406h]]
 
 Không nên nói như vậy…
-Có phải người đang tiến hành để tác chứng trạng thái A-la-hán hiệp với quả dự lưu không? Đúng vậy. ^5-406h
+Có phải người đang tiến hành để tác chứng trạng thái A-la-hán hiệp với quả dự lưu không? ^5-406h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-406i]]
 
-Có phải người đang tiến hành để tác chứng trạng thái A-la-hán là bậc dự lưu, người thất lai, người gia gia, người nhất chủng không? ^5-406i
+Đúng vậy. Có phải người đang tiến hành để tác chứng trạng thái A-la-hán là bậc dự lưu, người thất lai, người gia gia, người nhất chủng không? ^5-406i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-406j]]
 
@@ -13910,11 +13892,11 @@ Có phải người đang tiến hành để tác chứng quả bất lai là b�
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-406q]]
 
 Không nên nói như vậy…
-Có phải người đang tiến hành để tác chứng quả bất lai hiệp với quả nhất lai không? Đúng vậy. ^5-406q
+Có phải người đang tiến hành để tác chứng quả bất lai hiệp với quả nhất lai không? ^5-406q
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-406r]]
 
-Có phải người đang tiến hành để tác chứng quả bất lai là bậc nhất lai không? Không nên nói như vậy… ^5-406r
+Đúng vậy. Có phải người đang tiến hành để tác chứng quả bất lai là bậc nhất lai không? Không nên nói như vậy… ^5-406r
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-406s]]
 
@@ -13930,42 +13912,41 @@ Có phải người hiệp với quả dự lưu nên gọi là bậc dự lưu 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-407b]]
 
-Có phải người đang tiến hành để tác chứng trạng thái A-la-hán hiệp với quả dự lưu không? Đúng vậy. Có phải chính người đang tiến hành để tác chứng trạng thái A-la-hán ấy là bậc dự lưu ấy không? ^5-407b
+Có phải người đang tiến hành để tác chứng trạng thái A-la-hán hiệp với quả dự lưu không? Đúng vậy. Có phải chính người đang tiến hành để tác chứng trạng thái A-la-hán ấy ^5-407b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-407c]]
 
-Không nên nói như vậy…
+là bậc dự lưu ấy không? Không nên nói như vậy…
 Có phải người hiệp với quả nhất lai nên gọi là bậc nhất lai không? Đúng vậy. ^5-407c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-407d]]
 
-Có phải người đang tiến hành để tác chứng trạng thái A-la-hán hiệp với quả nhất lai không? Đúng vậy. Có phải chính người đang tiến hành để tác chứng trạng thái A-la-hán ấy là bậc nhất lai ấy không? ^5-407d
+Có phải người đang tiến hành để tác chứng trạng thái A-la-hán hiệp với quả nhất lai không? Đúng vậy. Có phải chính người đang tiến hành để tác chứng trạng thái A-la-hán ấy ^5-407d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-407e]]
 
-Không nên nói như vậy…
-Có phải người hiệp với quả bất lai nên gọi là bậc bất lai không? ^5-407e
+là bậc nhất lai ấy không? Không nên nói như vậy…
+Có phải người hiệp với quả bất lai nên gọi là bậc bất lai không? Đúng vậy. ^5-407e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-407f]]
 
-Đúng vậy. Có phải người đang tiến hành để tác chứng trạng thái A-la-hán hiệp với quả bất lai không? Đúng vậy. ^5-407f
+Có phải người đang tiến hành để tác chứng trạng thái A-la-hán hiệp với quả bất lai không? Đúng vậy. Có phải chính người đang tiến hành để tác chứng trạng thái A-la-hán ấy ^5-407f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-407g]]
 
-Có phải chính người đang tiến hành để tác chứng trạng thái A-la-hán ấy là bậc bất lai ấy không? Không nên nói như vậy…
+là bậc bất lai ấy không? Không nên nói như vậy…
 Có phải người hiệp với quả dự lưu nên gọi là bậc dự lưu không? ^5-407g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-407h]]
 
-Đúng vậy. Có phải người đang tiến hành để tác chứng quả bất lai hiệp với quả dự lưu không? ^5-407h
+Đúng vậy. Có phải người đang tiến hành để tác chứng quả bất lai hiệp với quả dự lưu không? Đúng vậy. ^5-407h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-407i]]
 
-Đúng vậy. Có phải chính người đang tiến hành để tác chứng quả bất lai ấy là bậc dự lưu ấy không? ^5-407i
+Có phải chính người đang tiến hành để tác chứng quả bất lai ấy là bậc dự lưu ấy không? Không nên nói như vậy… ^5-407i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-407j]]
 
-Không nên nói như vậy…
 Có phải người hiệp với quả nhất lai nên gọi là bậc nhất lai không? Đúng vậy. ^5-407j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-407k]]
@@ -13975,15 +13956,15 @@ Có phải người đang tiến hành để tác chứng quả bất lai hiệp
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-407l]]
 
 Không nên nói như vậy…
-Có phải người hiệp với quả dự lưu nên gọi là bậc dự lưu không? ^5-407l
+Có phải người hiệp với quả dự lưu nên gọi là bậc dự lưu không? Đúng vậy. ^5-407l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-407m]]
 
-Đúng vậy. Có phải người đang tiến hành để tác chứng quả nhất lai hiệp với quả dự lưu không? ^5-407m
+Có phải người đang tiến hành để tác chứng quả nhất lai hiệp với quả dự lưu không? Đúng vậy. ^5-407m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-407n]]
 
-Đúng vậy. Có phải chính người đang tiến hành để tác chứng quả nhất lai ấy là bậc dự lưu ấy không? Không nên nói như vậy… ^5-407n
+Có phải chính người đang tiến hành để tác chứng quả nhất lai ấy là bậc dự lưu ấy không? Không nên nói như vậy… ^5-407n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-408a]]
 
@@ -14003,24 +13984,24 @@ Nếu người đang tiến hành để tác chứng trạng thái A-la-hán đ�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-408e]]
 
-Có phải người đang tiến hành để tác chứng trạng thái A-la-hán đã vượt qua quả dự lưu, mà hiệp với cái ấy không? Đúng vậy. ^5-408e
+Có phải người đang tiến hành để tác chứng trạng thái A-la-hán đã vượt qua quả dự lưu, mà hiệp với cái ấy không? ^5-408e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-408f]]
 
-Có phải người đang tiến hành để tác chứng trạng thái A-la-hán đã vượt qua đạo dự lưu, ^5-408f
+Đúng vậy. Có phải người đang tiến hành để tác chứng trạng thái A-la-hán đã vượt qua đạo dự lưu, ^5-408f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-408g]]
 
-đã vượt qua thân kiến, hoài nghi, giới cấm thủ, ái dẫn đến khổ cảnh, sân dẫn đến khổ cảnh, si dẫn đến khổ cảnh, mà hiệp với cái ấy không? ^5-408g
+đã vượt qua thân kiến, hoài nghi, giới cấm thủ, ái dẫn đến khổ cảnh, sân dẫn đến khổ cảnh, si dẫn đến khổ cảnh, ^5-408g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-408h]]
 
-Không nên nói như vậy…
-Có phải người đang tiến hành để tác chứng trạng thái A-la-hán hiệp với quả nhất lai không? Đúng vậy. ^5-408h
+mà hiệp với cái ấy không? Không nên nói như vậy…
+Có phải người đang tiến hành để tác chứng trạng thái A-la-hán hiệp với quả nhất lai không? ^5-408h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-408i]]
 
-Chẳng phải người đang tiến hành để tác chứng trạng thái A-la-hán đã vượt qua quả nhất lai sao? Đúng vậy. ^5-408i
+Đúng vậy. Chẳng phải người đang tiến hành để tác chứng trạng thái A-la-hán đã vượt qua quả nhất lai sao? Đúng vậy. ^5-408i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-408j]]
 
@@ -14036,16 +14017,16 @@ Có phải người đang tiến hành để tác chứng trạng thái A-la-há
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-408m]]
 
-Có phải người đang tiến hành để tác chứng trạng thái A-la-hán đã vượt qua đạo nhất lai, đã vượt qua dục ái ở dạng thô, sân độc ở dạng thô, mà hiệp với cái ấy không? ^5-408m
+Có phải người đang tiến hành để tác chứng trạng thái A-la-hán đã vượt qua đạo nhất lai, đã vượt qua dục ái ở dạng thô, sân độc ở dạng thô, ^5-408m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-408n]]
 
-Không nên nói như vậy…
-Có phải người đang tiến hành để tác chứng trạng thái A-la-hán hiệp với quả bất lai không? Đúng vậy. ^5-408n
+mà hiệp với cái ấy không? Không nên nói như vậy…
+Có phải người đang tiến hành để tác chứng trạng thái A-la-hán hiệp với quả bất lai không? ^5-408n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-408o]]
 
-Chẳng phải người đang tiến hành để tác chứng trạng thái A-la-hán đã vượt qua quả bất lai sao? Đúng vậy. ^5-408o
+Đúng vậy. Chẳng phải người đang tiến hành để tác chứng trạng thái A-la-hán đã vượt qua quả bất lai sao? Đúng vậy. ^5-408o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-408p]]
 
@@ -14061,11 +14042,11 @@ Có phải người đang tiến hành để tác chứng trạng thái A-la-há
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-408s]]
 
-Đúng vậy. ^5-408s
+Đúng vậy. Có phải người đang tiến hành để tác chứng trạng thái A-la-hán đã vượt qua đạo bất lai, ^5-408s
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-408t]]
 
-Có phải người đang tiến hành để tác chứng trạng thái A-la-hán đã vượt qua đạo bất lai, đã vượt qua dục ái ở dạng nhỏ nhiệm, sân độc ở dạng nhỏ nhiệm, mà hiệp với cái ấy không? Không nên nói như vậy… ^5-408t
+đã vượt qua dục ái ở dạng nhỏ nhiệm, sân độc ở dạng nhỏ nhiệm, mà hiệp với cái ấy không? Không nên nói như vậy… ^5-408t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-409a]]
 
@@ -14073,11 +14054,11 @@ Có phải người đang tiến hành để tác chứng quả bất lai hiệp
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-409b]]
 
-Chẳng phải người đang tiến hành để tác chứng quả bất lai đã vượt qua quả dự lưu sao? ^5-409b
+Chẳng phải người đang tiến hành để tác chứng quả bất lai đã vượt qua quả dự lưu sao? Đúng vậy. ^5-409b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-409c]]
 
-Đúng vậy. Nếu người đang tiến hành để tác chứng quả bất lai đã vượt qua quả dự lưu, thì này bạn, chắc chắn không nên nói – ^5-409c
+Nếu người đang tiến hành để tác chứng quả bất lai đã vượt qua quả dự lưu, thì này bạn, chắc chắn không nên nói – ^5-409c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-409d]]
 
@@ -14089,16 +14070,16 @@ Có phải người đang tiến hành để tác chứng quả bất lai đã v
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-409f]]
 
-Có phải người đang tiến hành để tác chứng quả bất lai đã vượt qua đạo dự lưu, đã vượt qua thân kiến… si dẫn đến khổ cảnh, mà hiệp với cái ấy không? ^5-409f
+Có phải người đang tiến hành để tác chứng quả bất lai đã vượt qua đạo dự lưu, đã vượt qua thân kiến… si dẫn đến khổ cảnh, ^5-409f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-409g]]
 
-Không nên nói như vậy…
-Có phải người đang tiến hành để tác chứng quả bất lai hiệp với quả nhất lai không? Đúng vậy. ^5-409g
+mà hiệp với cái ấy không? Không nên nói như vậy…
+Có phải người đang tiến hành để tác chứng quả bất lai hiệp với quả nhất lai không? ^5-409g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-409h]]
 
-Chẳng phải người đang tiến hành để tác chứng quả bất lai đã vượt qua quả nhất lai sao? Đúng vậy. ^5-409h
+Đúng vậy. Chẳng phải người đang tiến hành để tác chứng quả bất lai đã vượt qua quả nhất lai sao? Đúng vậy. ^5-409h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-409i]]
 
@@ -14122,15 +14103,15 @@ Có phải người đang tiến hành để tác chứng quả bất lai đã v
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-410a]]
 
-Có phải người đang tiến hành để tác chứng quả nhất lai hiệp với quả dự lưu không? ^5-410a
+Có phải người đang tiến hành để tác chứng quả nhất lai hiệp với quả dự lưu không? Đúng vậy. ^5-410a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-410b]]
 
-Đúng vậy. Chẳng phải người đang tiến hành để tác chứng quả nhất lai đã vượt qua quả dự lưu sao? ^5-410b
+Chẳng phải người đang tiến hành để tác chứng quả nhất lai đã vượt qua quả dự lưu sao? Đúng vậy. ^5-410b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-410c]]
 
-Đúng vậy. Nếu người đang tiến hành để tác chứng quả nhất lai đã vượt qua quả dự lưu, thì này bạn, chắc chắn không nên nói – ^5-410c
+Nếu người đang tiến hành để tác chứng quả nhất lai đã vượt qua quả dự lưu, thì này bạn, chắc chắn không nên nói – ^5-410c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-410d]]
 
@@ -14150,11 +14131,11 @@ Có phải người đang tiến hành để tác chứng quả nhất lai đã 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-411a]]
 
-Có phải không nên nói – “người đang tiến hành để tác chứng trạng thái A-la-hán hiệp với ba quả” không? ^5-411a
+Có phải không nên nói – “người đang tiến hành để tác chứng trạng thái A-la-hán hiệp với ba quả” không? Đúng vậy. ^5-411a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-411b]]
 
-Đúng vậy. Chẳng phải người đang tiến hành để tác chứng trạng thái A-la-hán đã có được ba quả, và không thối thất khỏi chúng sao? ^5-411b
+Chẳng phải người đang tiến hành để tác chứng trạng thái A-la-hán đã có được ba quả, và không thối thất khỏi chúng sao? ^5-411b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-411c]]
 
@@ -14166,15 +14147,15 @@ thì này bạn, chắc chắn nên nói – “người đang tiến hành đ�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-411e]]
 
-Có phải không nên nói – “người đang tiến hành để tác chứng quả bất lai hiệp với hai quả” không? ^5-411e
+Có phải không nên nói – “người đang tiến hành để tác chứng quả bất lai hiệp với hai quả” không? Đúng vậy. ^5-411e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-411f]]
 
-Đúng vậy. Chẳng phải người đang tiến hành để tác chứng quả bất lai đã có được hai quả, và không thối thất khỏi chúng sao? ^5-411f
+Chẳng phải người đang tiến hành để tác chứng quả bất lai đã có được hai quả, và không thối thất khỏi chúng sao? Đúng vậy. ^5-411f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-411g]]
 
-Đúng vậy. Nếu người đang tiến hành để tác chứng quả bất lai đã có được hai quả và không thối thất khỏi chúng, thì này bạn, chắc chắn nên nói – ^5-411g
+Nếu người đang tiến hành để tác chứng quả bất lai đã có được hai quả và không thối thất khỏi chúng, thì này bạn, chắc chắn nên nói – ^5-411g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-411h]]
 
@@ -14183,15 +14164,15 @@ Có phải không nên nói – ^5-411h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-411i]]
 
-“người đang tiến hành để tác chứng quả nhất lai hiệp với quả dự lưu” không? ^5-411i
+“người đang tiến hành để tác chứng quả nhất lai hiệp với quả dự lưu” không? Đúng vậy. ^5-411i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-411j]]
 
-Đúng vậy. Chẳng phải người đang tiến hành để tác chứng quả nhất lai đã có được quả dự lưu, và không thối thất khỏi nó sao? ^5-411j
+Chẳng phải người đang tiến hành để tác chứng quả nhất lai đã có được quả dự lưu, và không thối thất khỏi nó sao? Đúng vậy. ^5-411j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-411k]]
 
-Đúng vậy. Nếu người đang tiến hành để tác chứng quả nhất lai đã có được quả dự lưu và không thối thất khỏi nó, thì này bạn, chắc chắn nên nói – ^5-411k
+Nếu người đang tiến hành để tác chứng quả nhất lai đã có được quả dự lưu và không thối thất khỏi nó, thì này bạn, chắc chắn nên nói – ^5-411k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-411l]]
 
@@ -14203,11 +14184,11 @@ Có phải vì người đang tiến hành để tác chứng trạng thái A-la
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-412b]]
 
-nên người đang tiến hành để tác chứng trạng thái A-la-hán hiệp với ba quả không? ^5-412b
+nên người đang tiến hành để tác chứng trạng thái A-la-hán hiệp với ba quả không? Đúng vậy. ^5-412b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-412c]]
 
-Đúng vậy. Có phải vì người đang tiến hành để tác chứng trạng thái A-la-hán đã có được bốn đạo và không thối thất khỏi chúng, ^5-412c
+Có phải vì người đang tiến hành để tác chứng trạng thái A-la-hán đã có được bốn đạo và không thối thất khỏi chúng, ^5-412c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-412d]]
 
@@ -14219,11 +14200,11 @@ Có phải vì người đang tiến hành để tác chứng quả bất lai đ
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-412f]]
 
-nên người đang tiến hành để tác chứng quả bất lai hiệp với hai quả không? ^5-412f
+nên người đang tiến hành để tác chứng quả bất lai hiệp với hai quả không? Đúng vậy. ^5-412f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-412g]]
 
-Đúng vậy. Có phải vì người đang tiến hành để tác chứng quả bất lai đã có được ba đạo và không thối thất khỏi chúng, ^5-412g
+Có phải vì người đang tiến hành để tác chứng quả bất lai đã có được ba đạo và không thối thất khỏi chúng, ^5-412g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-412h]]
 
@@ -14261,23 +14242,23 @@ Có phải tất cả các kiết sử được đoạn trừ bằng đạo A-la
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-413c]]
 
 Không nên nói như vậy…
-Có phải đoạn trừ thân kiến, hoài nghi, giới cấm thủ bằng đạo A-la-hán không? ^5-413c
+Có phải đoạn trừ thân kiến, hoài nghi, giới cấm thủ bằng đạo A-la-hán không? Đúng vậy. ^5-413c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-413d]]
 
-Đúng vậy. Chẳng phải Đức Thế Tôn đã nói rằng sự đoạn trừ ba kiết sử là quả dự lưu sao? Đúng vậy. Nếu Đức Thế Tôn đã nói rằng sự đoạn trừ ba kiết sử là quả dự lưu, ^5-413d
+Chẳng phải Đức Thế Tôn đã nói rằng sự đoạn trừ ba kiết sử là quả dự lưu sao? Đúng vậy. Nếu Đức Thế Tôn đã nói rằng sự đoạn trừ ba kiết sử ^5-413d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-413e]]
 
-thì này bạn, chắc chắn không nên nói – “tất cả các kiết sử được đoạn trừ bằng đạo A-la-hán”. ^5-413e
+là quả dự lưu, thì này bạn, chắc chắn không nên nói – “tất cả các kiết sử được đoạn trừ bằng đạo A-la-hán”. ^5-413e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-414a]]
 
-Có phải tất cả các kiết sử được đoạn trừ bằng đạo A-la-hán không? ^5-414a
+Có phải tất cả các kiết sử được đoạn trừ bằng đạo A-la-hán không? Đúng vậy. ^5-414a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-414b]]
 
-Đúng vậy. Có phải đoạn trừ dục ái ở dạng thô, sân độc ở dạng thô bằng đạo A-la-hán không? Không nên nói như vậy… ^5-414b
+Có phải đoạn trừ dục ái ở dạng thô, sân độc ở dạng thô bằng đạo A-la-hán không? Không nên nói như vậy… ^5-414b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-415a]]
 
@@ -14294,11 +14275,11 @@ Nếu Đức Thế Tôn đã nói rằng sự suy yếu của dục ái và sân
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-415d]]
 
 “tất cả các kiết sử được đoạn trừ bằng đạo A-la-hán”.
-Có phải tất cả các kiết sử được đoạn trừ bằng đạo A-la-hán không? ^5-415d
+Có phải tất cả các kiết sử được đoạn trừ bằng đạo A-la-hán không? Đúng vậy. ^5-415d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-415e]]
 
-Đúng vậy. Có phải đoạn trừ dục ái ở dạng nhỏ nhiệm, sân độc ở dạng nhỏ nhiệm bằng đạo A-la-hán không? Không nên nói như vậy… ^5-415e
+Có phải đoạn trừ dục ái ở dạng nhỏ nhiệm, sân độc ở dạng nhỏ nhiệm bằng đạo A-la-hán không? Không nên nói như vậy… ^5-415e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-416a]]
 
@@ -14319,11 +14300,11 @@ Có phải tất cả các kiết sử được đoạn trừ bằng đạo A-la
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-416e]]
 
-Chẳng phải Đức Thế Tôn đã nói rằng sự đoạn trừ ái sắc giới, ái vô sắc giới, mạn, trạo cử và vô minh không còn sót lại là trạng thái A-la-hán sao? Đúng vậy. ^5-416e
+Chẳng phải Đức Thế Tôn đã nói rằng sự đoạn trừ ái sắc giới, ái vô sắc giới, mạn, trạo cử và vô minh không còn sót lại là trạng thái A-la-hán sao? ^5-416e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-416f]]
 
-Nếu Đức Thế Tôn đã nói rằng sự đoạn trừ ái sắc giới, ái vô sắc giới, mạn, trạo cử và vô minh không còn sót lại là trạng thái A-la-hán, ^5-416f
+Đúng vậy. Nếu Đức Thế Tôn đã nói rằng sự đoạn trừ ái sắc giới, ái vô sắc giới, mạn, trạo cử và vô minh không còn sót lại là trạng thái A-la-hán, ^5-416f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-416g]]
 
@@ -14331,11 +14312,11 @@ thì này bạn, chắc chắn không nên nói – “tất cả các kiết s�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-417a]]
 
-Có phải không nên nói – “sự đoạn trừ tất cả các kiết sử là trạng thái A-la-hán” không? Đúng vậy. Chẳng phải tất cả các kiết sử của bậc A-la-hán đã được đoạn trừ sao? ^5-417a
+Có phải không nên nói – “sự đoạn trừ tất cả các kiết sử là trạng thái A-la-hán” không? Đúng vậy. Chẳng phải tất cả các kiết sử của bậc A-la-hán đã được đoạn trừ sao? Đúng vậy. ^5-417a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-417b]]
 
-Đúng vậy. Nếu tất cả các kiết sử của bậc A-la-hán đã được đoạn trừ, thì này bạn, chắc chắn nên nói – “sự đoạn trừ tất cả các kiết sử là trạng thái A-la-hán”. ^5-417b
+Nếu tất cả các kiết sử của bậc A-la-hán đã được đoạn trừ, thì này bạn, chắc chắn nên nói – “sự đoạn trừ tất cả các kiết sử là trạng thái A-la-hán”. ^5-417b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-417c]]
 
@@ -14386,11 +14367,11 @@ Không nên nói như vậy… có phải trí về giải thoát của người
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-418h]]
 
-Không nên nói như vậy… có phải trí về giải thoát của người đang tiến hành để tác chứng quả bất lai được giải thoát không? Đúng vậy. ^5-418h
+Không nên nói như vậy… có phải trí về giải thoát của người đang tiến hành để tác chứng quả bất lai được giải thoát không? ^5-418h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-418i]]
 
-Có phải đó là trí của bậc bất lai, trí của người đã đạt đến, đã có được, đã chứng đắc, đã tác chứng quả bất lai không? ^5-418i
+Đúng vậy. Có phải đó là trí của bậc bất lai, trí của người đã đạt đến, đã có được, đã chứng đắc, đã tác chứng quả bất lai không? ^5-418i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-418j]]
 
@@ -14410,11 +14391,11 @@ Có phải trí về giải thoát của người đang tiến hành để tác 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-419c]]
 
-Không nên nói như vậy… có phải trí về giải thoát của người có được quả nhất lai được giải thoát không? Đúng vậy. ^5-419c
+Không nên nói như vậy… có phải trí về giải thoát của người có được quả nhất lai được giải thoát không? ^5-419c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-419d]]
 
-Có phải trí về giải thoát của người đang tiến hành để tác chứng quả nhất lai được giải thoát không? ^5-419d
+Đúng vậy. Có phải trí về giải thoát của người đang tiến hành để tác chứng quả nhất lai được giải thoát không? ^5-419d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-419e]]
 
@@ -14511,16 +14492,15 @@ chưa biết, chưa tác chứng, không chạm đến bằng thân rồi an tr�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-422c]]
 
-người vô học không biết, không thấy pháp vô học, không chứng nhập và an trú điều chưa thấy, chưa biết, chưa tác chứng, không chạm đến bằng thân rồi an trú không? ^5-422c
+người vô học không biết, không thấy pháp vô học, không chứng nhập và an trú điều chưa thấy, chưa biết, chưa tác chứng, không chạm đến bằng thân rồi an trú không? Không nên nói như vậy… ^5-422c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-422d]]
 
-Không nên nói như vậy…
-Có phải người hữu học có trí vô học không? Đúng vậy. ^5-422d
+Có phải người hữu học có trí vô học không? Đúng vậy. Có phải người chuyển tộc có trí về đạo dự lưu không? ^5-422d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-422e]]
 
-Có phải người chuyển tộc có trí về đạo dự lưu không? Không nên nói như vậy… có phải người đang tiến hành để tác chứng quả dự lưu có trí về quả dự lưu không? Không nên nói như vậy… ^5-422e
+Không nên nói như vậy… có phải người đang tiến hành để tác chứng quả dự lưu có trí về quả dự lưu không? Không nên nói như vậy… ^5-422e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-422f]]
 
@@ -14585,11 +14565,11 @@ Có phải việc xem khổ là lạc… việc xem cái vô ngã là tự ngã�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-426a]]
 
-Có phải người đang nhập thiền với địa biến xứ có trí huyễn biến không? Đúng vậy. Có phải bậc A-la-hán có thể nhập thiền với địa biến xứ không? ^5-426a
+Có phải người đang nhập thiền với địa biến xứ có trí huyễn biến không? Đúng vậy. Có phải bậc A-la-hán có thể nhập thiền với địa biến xứ không? Đúng vậy. ^5-426a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-426b]]
 
-Đúng vậy. Nếu bậc A-la-hán có thể nhập thiền với địa biến xứ, thì này bạn, chắc chắn không nên nói – “người đang nhập thiền với địa biến xứ có trí huyễn biến”. ^5-426b
+Nếu bậc A-la-hán có thể nhập thiền với địa biến xứ, thì này bạn, chắc chắn không nên nói – “người đang nhập thiền với địa biến xứ có trí huyễn biến”. ^5-426b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-426c]]
 
@@ -14598,49 +14578,49 @@ Có phải người đang nhập thiền với địa biến xứ có trí huy�
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-426d]]
 
 Đúng vậy. Có phải bậc A-la-hán có sự đảo ngược không? Không nên nói như vậy…
-Có phải bậc A-la-hán có sự đảo ngược không? ^5-426d
+Có phải bậc A-la-hán có sự đảo ngược không? Đúng vậy. ^5-426d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-426e]]
 
-Đúng vậy. Có phải bậc A-la-hán có sự đảo ngược của tưởng, sự đảo ngược của tâm, sự đảo ngược của kiến không? Không nên nói như vậy… ^5-426e
+Có phải bậc A-la-hán có sự đảo ngược của tưởng, sự đảo ngược của tâm, sự đảo ngược của kiến không? Không nên nói như vậy… ^5-426e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-426f]]
 
-Có phải bậc A-la-hán không có sự đảo ngược của tưởng, sự đảo ngược của tâm, sự đảo ngược của kiến không? ^5-426f
+Có phải bậc A-la-hán không có sự đảo ngược của tưởng, sự đảo ngược của tâm, sự đảo ngược của kiến không? Đúng vậy. ^5-426f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-426g]]
 
-Đúng vậy. Nếu bậc A-la-hán không có sự đảo ngược của tưởng, sự đảo ngược của tâm, sự đảo ngược của kiến, thì này bạn, chắc chắn không nên nói – “bậc A-la-hán có sự đảo ngược”. ^5-426g
+Nếu bậc A-la-hán không có sự đảo ngược của tưởng, sự đảo ngược của tâm, sự đảo ngược của kiến, thì này bạn, chắc chắn không nên nói – “bậc A-la-hán có sự đảo ngược”. ^5-426g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-427a]]
 
-Có phải không nên nói – “người đang nhập thiền với địa biến xứ có trí huyễn biến” không? ^5-427a
+Có phải không nên nói – “người đang nhập thiền với địa biến xứ có trí huyễn biến” không? Đúng vậy. ^5-427a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-427b]]
 
-Đúng vậy. Có phải đối với người nhập thiền với địa biến xứ, tất cả đều là đất không? ^5-427b
+Có phải đối với người nhập thiền với địa biến xứ, tất cả đều là đất không? Không nên nói như vậy. ^5-427b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-427c]]
 
-Không nên nói như vậy. Vậy thì người đang nhập thiền với địa biến xứ có trí huyễn biến.
+Vậy thì người đang nhập thiền với địa biến xứ có trí huyễn biến.
 Có phải người đang nhập thiền với địa biến xứ có trí huyễn biến không? ^5-427c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-427d]]
 
-Đúng vậy. Chẳng phải đất tồn tại, và có ai đó nhập vào đất như là đất sao? ^5-427d
+Đúng vậy. Chẳng phải đất tồn tại, và có ai đó nhập vào đất như là đất sao? Đúng vậy. ^5-427d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-427e]]
 
-Đúng vậy. Nếu đất tồn tại, và có ai đó nhập vào đất như là đất, thì này bạn, chắc chắn không nên nói – ^5-427e
+Nếu đất tồn tại, và có ai đó nhập vào đất như là đất, thì này bạn, chắc chắn không nên nói – ^5-427e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-427f]]
 
 “người đang nhập thiền với địa biến xứ có trí huyễn biến”.
-Có phải đất tồn tại, đối với người nhập vào đất như là đất thì điều đó là huyễn biến không? Đúng vậy. ^5-427f
+Có phải đất tồn tại, đối với người nhập vào đất như là đất thì điều đó là huyễn biến không? ^5-427f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-427g]]
 
-Có phải Niết-bàn tồn tại, đối với người nhập vào Niết-bàn như là Niết-bàn thì điều đó là huyễn biến không? Không nên nói như vậy… ^5-427g
+Đúng vậy. Có phải Niết-bàn tồn tại, đối với người nhập vào Niết-bàn như là Niết-bàn thì điều đó là huyễn biến không? Không nên nói như vậy… ^5-427g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-427h]]
 
@@ -14677,30 +14657,28 @@ Có phải người bất định không có trí để đi đến sự bất đ
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-429a]]
 
-Có phải người bất định có trí để đi đến quyết định không? Đúng vậy. Có phải người bất định có quyết định để đi đến quyết định không? ^5-429a
+Có phải người bất định có trí để đi đến quyết định không? Đúng vậy. Có phải người bất định có quyết định để đi đến quyết định không? Không nên nói như vậy… ^5-429a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-429b]]
 
-Không nên nói như vậy…
 Có phải người bất định có trí để đi đến quyết định không? Đúng vậy. Có phải người bất định có các niệm xứ… các chánh cần… ^5-429b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-429c]]
 
-các như ý túc… các quyền… các lực… các giác chi để đi đến quyết định không? ^5-429c
+các như ý túc… các quyền… các lực… các giác chi để đi đến quyết định không? Không nên nói như vậy… ^5-429c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-429d]]
 
-Không nên nói như vậy…
 Có phải người bất định không có quyết định để đi đến quyết định không? Đúng vậy. Nếu người bất định không có quyết định để đi đến quyết định, thì này bạn, chắc chắn không nên nói – ^5-429d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-429e]]
 
 “người bất định có trí để đi đến quyết định”.
-Có phải người bất định không có các niệm xứ… các giác chi để đi đến quyết định không? ^5-429e
+Có phải người bất định không có các niệm xứ… các giác chi để đi đến quyết định không? Đúng vậy. ^5-429e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-429f]]
 
-Đúng vậy. Nếu người bất định không có các giác chi để đi đến quyết định, thì này bạn, chắc chắn không nên nói – “người bất định có trí để đi đến quyết định”. ^5-429f
+Nếu người bất định không có các giác chi để đi đến quyết định, thì này bạn, chắc chắn không nên nói – “người bất định có trí để đi đến quyết định”. ^5-429f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-430a]]
 
@@ -14733,15 +14711,15 @@ Phần bàn về quyết định đã hoàn tất. ^5-431c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-432a]]
 
-Có phải tất cả trí là vô ngại giải[^f235] không? Đúng vậy. Có phải tục trí[^f236] là vô ngại giải không? Không nên nói như vậy… có phải tục trí là vô ngại giải không? ^5-432a
+Có phải tất cả trí là vô ngại giải[^f235] không? Đúng vậy. Có phải tục trí[^f236] là vô ngại giải không? Không nên nói như vậy… có phải tục trí là vô ngại giải không? Đúng vậy. ^5-432a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-432b]]
 
-Đúng vậy. Có phải bất cứ ai biết quy ước, tất cả những người ấy đều đã đạt đến vô ngại giải không? Không nên nói như vậy… có phải tất cả trí là vô ngại giải không? ^5-432b
+Có phải bất cứ ai biết quy ước, tất cả những người ấy đều đã đạt đến vô ngại giải không? Không nên nói như vậy… có phải tất cả trí là vô ngại giải không? Đúng vậy. ^5-432b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-432c]]
 
-Đúng vậy. Có phải tha tâm thông là vô ngại giải không? Không nên nói như vậy… có phải tha tâm thông là vô ngại giải không? Đúng vậy. Có phải bất cứ ai biết tâm của người khác, ^5-432c
+Có phải tha tâm thông là vô ngại giải không? Không nên nói như vậy… có phải tha tâm thông là vô ngại giải không? Đúng vậy. Có phải bất cứ ai biết tâm của người khác, ^5-432c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-432d]]
 
@@ -14783,27 +14761,28 @@ Phần bàn về vô ngại giải đã hoàn tất. ^5-433b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-434a]]
 
-Có phải không nên nói – “tục trí chỉ có đế làm cảnh, không có điều khác làm cảnh” không? ^5-434a
+Có phải không nên nói – “tục trí chỉ có đế làm cảnh, không có điều khác làm cảnh” không? Đúng vậy. ^5-434a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-434b]]
 
-Đúng vậy. Chẳng phải người đang nhập thiền với địa biến xứ có trí, và địa biến xứ thuộc về tục đế sao? ^5-434b
+Chẳng phải người đang nhập thiền với địa biến xứ có trí, và địa biến xứ thuộc về tục đế sao? Đúng vậy. ^5-434b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-434c]]
 
-Đúng vậy. Nếu người đang nhập thiền với địa biến xứ có trí, và địa biến xứ thuộc về tục đế, thì này bạn, chắc chắn nên nói – ^5-434c
+Nếu người đang nhập thiền với địa biến xứ có trí, và địa biến xứ thuộc về tục đế, thì này bạn, chắc chắn nên nói – ^5-434c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-434d]]
 
-“tục trí chỉ có đế làm cảnh, không có điều khác làm cảnh”. ^5-434d
+“tục trí chỉ có đế làm cảnh, không có điều khác làm cảnh”.
+Có phải không nên nói – “tục trí chỉ có đế làm cảnh, không có điều khác làm cảnh” không? ^5-434d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-434e]]
 
-Có phải không nên nói – “tục trí chỉ có đế làm cảnh, không có điều khác làm cảnh” không? Đúng vậy… chẳng phải với thủy biến xứ… với hỏa biến xứ… ^5-434e
+Đúng vậy… chẳng phải với thủy biến xứ… với hỏa biến xứ… người đang cho y dược có trí, ^5-434e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-434f]]
 
-người đang cho y dược có trí, và y dược thuộc về tục đế sao? Đúng vậy. Nếu người đang cho y dược có trí, ^5-434f
+và y dược thuộc về tục đế sao? Đúng vậy. Nếu người đang cho y dược có trí, ^5-434f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-434g]]
 
@@ -14845,19 +14824,19 @@ tâm hữu thượng… tâm vô thượng… tâm được định tâm… tâm
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-436f]]
 
-tâm không được giải thoát là “tâm không được giải thoát” sao? Đúng vậy. Nếu có ai đó hiểu rõ “tâm không được giải thoát là tâm không được giải thoát”, thì này bạn, ^5-436f
+tâm không được giải thoát là “tâm không được giải thoát” sao? Đúng vậy. Nếu có ai đó hiểu rõ “tâm không được giải thoát là tâm không được giải thoát”, ^5-436f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-436g]]
 
-chắc chắn không nên nói – “tha tâm thông chỉ có tâm làm cảnh, không có điều khác làm cảnh”. ^5-436g
+thì này bạn, chắc chắn không nên nói – “tha tâm thông chỉ có tâm làm cảnh, không có điều khác làm cảnh”. ^5-436g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-437a]]
 
-Có phải trí về cảnh là xúc nên được gọi là – “tha tâm thông” không? Đúng vậy. Nếu trí về cảnh là xúc nên được gọi là tha tâm thông, thì này bạn, ^5-437a
+Có phải trí về cảnh là xúc nên được gọi là – “tha tâm thông” không? Đúng vậy. Nếu trí về cảnh là xúc nên được gọi là tha tâm thông, ^5-437a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-437b]]
 
-chắc chắn không nên nói – “tha tâm thông chỉ có tâm làm cảnh, không có điều khác làm cảnh”. Có phải trí về cảnh là thọ… trí về cảnh là tưởng… trí về cảnh là tư… ^5-437b
+thì này bạn, chắc chắn không nên nói – “tha tâm thông chỉ có tâm làm cảnh, không có điều khác làm cảnh”. Có phải trí về cảnh là thọ… trí về cảnh là tưởng… trí về cảnh là tư… ^5-437b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-437c]]
 
@@ -14874,11 +14853,11 @@ trí về cảnh là tuệ… trí về cảnh là ái… trí về cảnh là s
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-437f]]
 
 “tha tâm thông chỉ có tâm làm cảnh, không có điều khác làm cảnh”.
-Có phải trí về cảnh là xúc không nên được gọi là – “tha tâm thông” không? Đúng vậy. ^5-437f
+Có phải trí về cảnh là xúc không nên được gọi là – “tha tâm thông” không? ^5-437f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-437g]]
 
-Có phải đó là trí bao quát xúc không? Không nên nói như vậy… có phải trí về cảnh là thọ… trí về cảnh là tưởng… ^5-437g
+Đúng vậy. Có phải đó là trí bao quát xúc không? Không nên nói như vậy… có phải trí về cảnh là thọ… trí về cảnh là tưởng… ^5-437g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-437h]]
 
@@ -14886,11 +14865,11 @@ trí về cảnh là vô quý không nên được gọi là – “tha tâm th�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-438a]]
 
-Có phải không nên nói – “tha tâm thông chỉ có tâm làm cảnh, không có điều khác làm cảnh” không? ^5-438a
+Có phải không nên nói – “tha tâm thông chỉ có tâm làm cảnh, không có điều khác làm cảnh” không? Đúng vậy. ^5-438a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-438b]]
 
-Đúng vậy. Chẳng phải đó là tha tâm thông sao? Đúng vậy. Nếu đó là tha tâm thông, thì này bạn, chắc chắn nên nói – ^5-438b
+Chẳng phải đó là tha tâm thông sao? Đúng vậy. Nếu đó là tha tâm thông, thì này bạn, chắc chắn nên nói – ^5-438b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-438c]]
 
@@ -14990,15 +14969,15 @@ bằng nước bọt ấy mà rửa nước bọt ấy, bằng mủ ấy mà r�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-442a]]
 
-Có phải không nên nói – “trí về hiện tại tồn tại” không? Đúng vậy. Chẳng phải khi tất cả các hành được thấy là vô thường, trí ấy cũng được thấy là vô thường sao? Đúng vậy. ^5-442a
+Có phải không nên nói – “trí về hiện tại tồn tại” không? Đúng vậy. Chẳng phải khi tất cả các hành được thấy là vô thường, trí ấy cũng được thấy là vô thường sao? ^5-442a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-442b]]
 
-Nếu khi tất cả các hành được thấy là vô thường, trí ấy cũng được thấy là vô thường, thì này bạn, ^5-442b
+Đúng vậy. Nếu khi tất cả các hành được thấy là vô thường, trí ấy cũng được thấy là vô thường, ^5-442b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-442c]]
 
-chắc chắn nên nói – “trí về hiện tại tồn tại”.
+thì này bạn, chắc chắn nên nói – “trí về hiện tại tồn tại”.
 Phần bàn về trí về hiện tại[^d37] đã hoàn tất. ^5-442c
 
 #### Chương thứ năm ^5-13-10-0
@@ -15012,21 +14991,20 @@ Có phải vị thanh văn có trí về quả không? Đúng vậy. ^5-443a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-443b]]
 
-Có phải vị thanh văn có sự biết rõ mức độ cao thấp của các quả, sự biết rõ mức độ cao thấp của các quyền, sự biết rõ mức độ cao thấp của các hạng người không? Không nên nói như vậy…
-Có phải vị thanh văn có trí về quả không? ^5-443b
+Có phải vị thanh văn có sự biết rõ mức độ cao thấp của các quả, sự biết rõ mức độ cao thấp của các quyền, sự biết rõ mức độ cao thấp của các hạng người không? Không nên nói như vậy… ^5-443b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-443c]]
 
-Đúng vậy. Có phải vị thanh văn có uẩn chế định, xứ chế định, giới chế định, ^5-443c
+Có phải vị thanh văn có trí về quả không? Đúng vậy. Có phải vị thanh văn có uẩn chế định, xứ chế định, giới chế định, ^5-443c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-443d]]
 
 đế chế định, quyền chế định, nhân[^f244] chế định không? Không nên nói như vậy…
-Có phải vị thanh văn có trí về quả không? Đúng vậy. ^5-443d
+Có phải vị thanh văn có trí về quả không? ^5-443d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-443e]]
 
-Có phải vị thanh văn là bậc chiến thắng, bậc giáo chủ, bậc Chánh Đẳng Chánh Giác, bậc toàn tri, bậc thấy tất cả, bậc làm chủ Giáo Pháp, chỗ nương tựa về Giáo Pháp không? ^5-443e
+Đúng vậy. Có phải vị thanh văn là bậc chiến thắng, bậc giáo chủ, bậc Chánh Đẳng Chánh Giác, bậc toàn tri, bậc thấy tất cả, bậc làm chủ Giáo Pháp, chỗ nương tựa về Giáo Pháp không? ^5-443e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-443f]]
 
@@ -15039,10 +15017,11 @@ người tuyên thuyết đạo chưa được tuyên thuyết, người biết 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-444a]]
 
-Có phải không nên nói – “vị thanh văn có trí về quả” không? Đúng vậy. Có phải vị thanh văn là người không biết không? Không nên nói như vậy… vậy thì vị thanh văn có trí về quả… ^5-444a
+Có phải không nên nói – “vị thanh văn có trí về quả” không? Đúng vậy. Có phải vị thanh văn là người không biết không? Không nên nói như vậy… ^5-444a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-444b]]
 
+vậy thì vị thanh văn có trí về quả…
 Phần bàn về trí về quả đã hoàn tất.
 Chương thứ năm.
 Tóm tắt của chương này – ^5-444b
@@ -15053,11 +15032,11 @@ Trí về giải thoát được giải thoát, người hữu học có trí v�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-444d]]
 
-tất cả trí là vô ngại giải, tục trí, tha tâm thông, trí về vị lai, trí về hiện tại, vị thanh văn có trí về quả.
-Nhóm năm mươi lớn. ^5-444d
+tất cả trí là vô ngại giải, tục trí, tha tâm thông, trí về vị lai, trí về hiện tại, vị thanh văn có trí về quả. ^5-444d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-444e]]
 
+Nhóm năm mươi lớn.
 Tóm tắt của nhóm này nữa –
 Sự được tìm thấy của chúng sinh, người đưa đến, lực, và cư sĩ có thể là bậc A-la-hán, với giải thoát là thứ năm. ^5-444e
 
@@ -15098,11 +15077,11 @@ làm khởi lên, làm dấy lên, làm hình thành, làm hình thành trọn v
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-446a]]
 
 Có phải quyết định vô vi không? Đúng vậy. Có phải đạo vô vi không? Không nên nói như vậy…
-Có phải đạo hữu vi không? ^5-446a
+Có phải đạo hữu vi không? Đúng vậy. ^5-446a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-446b]]
 
-Đúng vậy. Có phải quyết định hữu vi không? Không nên nói như vậy…
+Có phải quyết định hữu vi không? Không nên nói như vậy…
 Có phải quyết định dự lưu vô vi không? Đúng vậy. Có phải đạo dự lưu vô vi không? ^5-446b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-446c]]
@@ -15167,11 +15146,11 @@ Có phải duyên khởi vô vi không? Đúng vậy. Có phải vô minh vô vi
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-449b]]
 
-Đúng vậy. Có phải duyên khởi hữu vi không? Không nên nói như vậy… có phải duyên khởi vô vi không? ^5-449b
+Đúng vậy. Có phải duyên khởi hữu vi không? Không nên nói như vậy… có phải duyên khởi vô vi không? Đúng vậy. ^5-449b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-449c]]
 
-Đúng vậy. Có phải các hành do vô minh làm duyên vô vi không? Không nên nói như vậy… có phải các hành do vô minh làm duyên hữu vi không? Đúng vậy. Có phải duyên khởi hữu vi không? ^5-449c
+Có phải các hành do vô minh làm duyên vô vi không? Không nên nói như vậy… có phải các hành do vô minh làm duyên hữu vi không? Đúng vậy. Có phải duyên khởi hữu vi không? ^5-449c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-449d]]
 
@@ -15203,11 +15182,11 @@ Có phải không nên nói – “duyên khởi vô vi” không? Đúng vậy.
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-450b]]
 
-Dù có sinh khởi của các Như Lai hay không có sinh khởi của các Như Lai, giới tánh ấy vẫn đã đứng vững, pháp trụ, tính cố định của các pháp, quy luật tùy thuộc vào duyên. ^5-450b
+Dù có sinh khởi của các Như Lai hay không có sinh khởi của các Như Lai, giới tánh ấy vẫn đã đứng vững, pháp trụ, tính cố định của các pháp, quy luật tùy thuộc vào duyên. Như Lai giác ngộ, ^5-450b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-450c]]
 
-Như Lai giác ngộ, thấu hiểu điều ấy. Sau khi giác ngộ, sau khi thấu hiểu, Ngài nói ra, thuyết giảng, đề ra, thiết lập, mở bày, phân tích, làm cho rõ ràng. ^5-450c
+thấu hiểu điều ấy. Sau khi giác ngộ, sau khi thấu hiểu, Ngài nói ra, thuyết giảng, đề ra, thiết lập, mở bày, phân tích, làm cho rõ ràng. ^5-450c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-450d]]
 
@@ -15219,11 +15198,11 @@ Dù có sinh khởi của các Như Lai hay không có sinh khởi của các Nh
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-450f]]
 
-Như vậy, này các tỳ-khưu, chân như, tính không sai lệch, tính không khác đi, quy luật tùy thuộc vào duyên ở đây – này các tỳ-khưu, điều này được gọi là duyên khởi”[^f246]. ^5-450f
+Như vậy, này các tỳ-khưu, chân như, tính không sai lệch, tính không khác đi, quy luật tùy thuộc vào duyên ở đây – ^5-450f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-450g]]
 
-Có bài kinh như vậy thật không? Đúng vậy. Vậy thì duyên khởi vô vi. ^5-450g
+này các tỳ-khưu, điều này được gọi là duyên khởi”[^f246]. Có bài kinh như vậy thật không? Đúng vậy. Vậy thì duyên khởi vô vi. ^5-450g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-451a]]
 
@@ -15240,11 +15219,11 @@ Có phải trong việc vô minh làm duyên cho các hành, pháp trụ, tính 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-451d]]
 
-trong việc các hành làm duyên cho thức, pháp trụ, tính cố định của các pháp ở đó vô vi, Niết-bàn vô vi không? ^5-451d
+trong việc các hành làm duyên cho thức, pháp trụ, tính cố định của các pháp ở đó vô vi, Niết-bàn vô vi không? Đúng vậy. ^5-451d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-451e]]
 
-Đúng vậy. Có phải có ba điều vô vi không? Không nên nói như vậy… Có phải có ba điều vô vi không? Đúng vậy. Có phải có ba nơi che chở… hoặc khoảng cách không? ^5-451e
+Có phải có ba điều vô vi không? Không nên nói như vậy… Có phải có ba điều vô vi không? Đúng vậy. Có phải có ba nơi che chở… hoặc khoảng cách không? ^5-451e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-451f]]
 
@@ -15261,11 +15240,11 @@ trong việc sinh làm duyên cho lão tử, pháp trụ, tính cố định c�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-451i]]
 
-Đúng vậy. Có phải có mười hai điều vô vi không? Không nên nói như vậy… có phải có mười hai điều vô vi không? ^5-451i
+Đúng vậy. Có phải có mười hai điều vô vi không? Không nên nói như vậy… có phải có mười hai điều vô vi không? Đúng vậy. ^5-451i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-451j]]
 
-Đúng vậy. Có phải có mười hai nơi che chở, mười hai nơi ẩn náu… hoặc khoảng cách không? Không nên nói như vậy…
+Có phải có mười hai nơi che chở, mười hai nơi ẩn náu… hoặc khoảng cách không? Không nên nói như vậy…
 Phần bàn về duyên khởi đã hoàn tất. ^5-451j
 
 #### Chương thứ sáu ^5-14-3-0
@@ -15311,11 +15290,11 @@ Có phải khổ hữu vi không? Đúng vậy. Có phải khổ đế hữu vi 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-452j]]
 
-Không nên nói như vậy… có phải khổ nơi thân, khổ trong tâm, sầu, bi, khổ, ưu và não hữu vi không? Đúng vậy. ^5-452j
+Không nên nói như vậy… có phải khổ nơi thân, khổ trong tâm, sầu, bi, khổ, ưu và não hữu vi không? ^5-452j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-452k]]
 
-Có phải khổ đế hữu vi không? Không nên nói như vậy… có phải tập hữu vi không? Đúng vậy. ^5-452k
+Đúng vậy. Có phải khổ đế hữu vi không? Không nên nói như vậy… có phải tập hữu vi không? Đúng vậy. ^5-452k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-452l]]
 
@@ -15335,28 +15314,28 @@ Có phải diệt đế vô vi, diệt vô vi không? Đúng vậy. Có phải k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-453b]]
 
-Không nên nói như vậy… có phải diệt đế vô vi, diệt vô vi không? Đúng vậy. ^5-453b
+Không nên nói như vậy… có phải diệt đế vô vi, diệt vô vi không? Đúng vậy. Có phải tập đế vô vi, ^5-453b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-453c]]
 
-Có phải tập đế vô vi, tập vô vi không? Không nên nói như vậy… có phải diệt đế vô vi, diệt vô vi không? ^5-453c
+tập vô vi không? Không nên nói như vậy… có phải diệt đế vô vi, diệt vô vi không? Đúng vậy. ^5-453c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-453d]]
 
-Đúng vậy. Có phải đạo đế vô vi, đạo vô vi không? Không nên nói như vậy…
-Có phải khổ đế vô vi, khổ hữu vi không? ^5-453d
+Có phải đạo đế vô vi, đạo vô vi không? Không nên nói như vậy…
+Có phải khổ đế vô vi, khổ hữu vi không? Đúng vậy. ^5-453d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-453e]]
 
-Đúng vậy. Có phải diệt đế vô vi, diệt hữu vi không? Không nên nói như vậy… có phải tập đế vô vi, tập hữu vi không? ^5-453e
+Có phải diệt đế vô vi, diệt hữu vi không? Không nên nói như vậy… có phải tập đế vô vi, tập hữu vi không? ^5-453e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-453f]]
 
-Đúng vậy. Có phải diệt đế vô vi, diệt hữu vi không? Không nên nói như vậy… có phải đạo đế vô vi, đạo hữu vi không? ^5-453f
+Đúng vậy. Có phải diệt đế vô vi, diệt hữu vi không? Không nên nói như vậy… có phải đạo đế vô vi, ^5-453f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-453g]]
 
-Đúng vậy. Có phải diệt đế vô vi, diệt hữu vi không? Không nên nói như vậy… ^5-453g
+đạo hữu vi không? Đúng vậy. Có phải diệt đế vô vi, diệt hữu vi không? Không nên nói như vậy… ^5-453g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-454a]]
 
@@ -15494,11 +15473,11 @@ Có phải đối với người đang xuất khỏi điều vô vi, trước ti
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-458f]]
 
 Không nên nói như vậy…
-Có phải ba xúc chạm đến người đã xuất khỏi diệt – không xúc, vô tướng xúc, vô nguyện xúc không? Đúng vậy. ^5-458f
+Có phải ba xúc chạm đến người đã xuất khỏi diệt – không xúc, vô tướng xúc, vô nguyện xúc không? ^5-458f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-458g]]
 
-Có phải ba xúc chạm đến người đã xuất khỏi điều vô vi – không xúc, vô tướng xúc, vô nguyện xúc không? ^5-458g
+Đúng vậy. Có phải ba xúc chạm đến người đã xuất khỏi điều vô vi – không xúc, vô tướng xúc, vô nguyện xúc không? ^5-458g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-458h]]
 
@@ -15511,11 +15490,11 @@ Có phải đối với người đã xuất khỏi điều vô vi, tâm nghiên
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-459a]]
 
-Có phải không nên nói – “nhập thiền diệt vô vi” không? Đúng vậy. ^5-459a
+Có phải không nên nói – “nhập thiền diệt vô vi” không? Đúng vậy. Có phải hữu vi không? ^5-459a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-459b]]
 
-Có phải hữu vi không? Không nên nói như vậy… vậy thì nhập thiền diệt vô vi.
+Không nên nói như vậy… vậy thì nhập thiền diệt vô vi.
 Phần bàn về nhập thiền diệt đã hoàn tất. ^5-459b
 
 #### Chương thứ sáu ^5-14-6-0
@@ -15533,11 +15512,11 @@ Không nên nói như vậy… có phải không gian vô vi, Niết-bàn vô vi
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-460c]]
 
 Có phải có hai điều vô vi không? Đúng vậy. Có phải có hai nơi che chở… hoặc khoảng cách không? Không nên nói như vậy…
-Có phải không gian vô vi không? Đúng vậy. ^5-460c
+Có phải không gian vô vi không? ^5-460c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-460d]]
 
-Có phải có ai đó làm cho điều không phải là không gian trở thành không gian không? Đúng vậy. Có phải có ai đó làm cho điều hữu vi trở thành điều vô vi không? ^5-460d
+Đúng vậy. Có phải có ai đó làm cho điều không phải là không gian trở thành không gian không? Đúng vậy. Có phải có ai đó làm cho điều hữu vi trở thành điều vô vi không? ^5-460d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-460e]]
 
@@ -15594,11 +15573,11 @@ Có phải không gian hữu kiến không? Đúng vậy. Có phải đó là s�
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-463b]]
 
 màu đỏ, màu trắng, được nhận biết bằng nhãn, va chạm vào nhãn, đi vào tầm của nhãn không? Không nên nói như vậy…
-Có phải không gian hữu kiến không? ^5-463b
+Có phải không gian hữu kiến không? Đúng vậy. ^5-463b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-463c]]
 
-Đúng vậy. Có phải tùy thuộc vào nhãn và không gian, sinh khởi nhãn thức không? Không nên nói như vậy…
+Có phải tùy thuộc vào nhãn và không gian, sinh khởi nhãn thức không? Không nên nói như vậy…
 Có phải tùy thuộc vào nhãn và không gian, sinh khởi nhãn thức không? ^5-463c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-463d]]
@@ -15607,11 +15586,11 @@ Có phải tùy thuộc vào nhãn và không gian, sinh khởi nhãn thức kh�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-463e]]
 
-Không có. “Tùy thuộc vào nhãn và các sắc, sinh khởi nhãn thức”[^f249] – có bài kinh như vậy thật không? ^5-463e
+Không có. “Tùy thuộc vào nhãn và các sắc, ^5-463e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-463f]]
 
-Đúng vậy. Nếu “tùy thuộc vào nhãn và các sắc, sinh khởi nhãn thức” – ^5-463f
+sinh khởi nhãn thức”[^f249] – có bài kinh như vậy thật không? Đúng vậy. Nếu “tùy thuộc vào nhãn và các sắc, sinh khởi nhãn thức” – ^5-463f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-463g]]
 
@@ -15649,15 +15628,15 @@ Có phải địa giới hữu kiến không? Đúng vậy. Có phải tùy thu�
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-465d]]
 
 Không nên nói như vậy…
-Có phải tùy thuộc vào nhãn và địa giới, sinh khởi nhãn thức không? ^5-465d
+Có phải tùy thuộc vào nhãn và địa giới, sinh khởi nhãn thức không? Đúng vậy. ^5-465d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-465e]]
 
-Đúng vậy. “Tùy thuộc vào nhãn và địa giới, sinh khởi nhãn thức” – có bài kinh như vậy thật không? Không có. ^5-465e
+“Tùy thuộc vào nhãn và địa giới, sinh khởi nhãn thức” – có bài kinh như vậy thật không? Không có. “Tùy thuộc vào nhãn và các sắc, ^5-465e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-465f]]
 
-“Tùy thuộc vào nhãn và các sắc, sinh khởi nhãn thức” – có bài kinh như vậy thật không? Đúng vậy. Nếu “tùy thuộc vào nhãn và các sắc, sinh khởi nhãn thức” – ^5-465f
+sinh khởi nhãn thức” – có bài kinh như vậy thật không? Đúng vậy. Nếu “tùy thuộc vào nhãn và các sắc, sinh khởi nhãn thức” – ^5-465f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-465g]]
 
@@ -15669,21 +15648,20 @@ Có phải không nên nói – “địa giới hữu kiến” không? Đúng 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-466b]]
 
-Nếu người ta thấy mặt đất, tảng đá, ngọn núi, thì này bạn, chắc chắn nên nói – “địa giới hữu kiến”…
-Có phải không nên nói – “thủy giới hữu kiến” không? ^5-466b
+Nếu người ta thấy mặt đất, tảng đá, ngọn núi, thì này bạn, chắc chắn nên nói – “địa giới hữu kiến”… ^5-466b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-466c]]
 
-Đúng vậy. Chẳng phải người ta thấy nước sao? Đúng vậy. Nếu người ta thấy nước, thì này bạn, chắc chắn nên nói – ^5-466c
+Có phải không nên nói – “thủy giới hữu kiến” không? Đúng vậy. Chẳng phải người ta thấy nước sao? Đúng vậy. Nếu người ta thấy nước, thì này bạn, chắc chắn nên nói – ^5-466c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-466d]]
 
 “thủy giới hữu kiến”…
-Có phải không nên nói – “hỏa giới hữu kiến” không? Đúng vậy. Chẳng phải người ta thấy lửa đang cháy sao? ^5-466d
+Có phải không nên nói – “hỏa giới hữu kiến” không? Đúng vậy. Chẳng phải người ta thấy lửa đang cháy sao? Đúng vậy. ^5-466d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-466e]]
 
-Đúng vậy. Nếu người ta thấy lửa đang cháy, thì này bạn, chắc chắn nên nói – “hỏa giới hữu kiến”…
+Nếu người ta thấy lửa đang cháy, thì này bạn, chắc chắn nên nói – “hỏa giới hữu kiến”…
 Có phải không nên nói – “phong giới hữu kiến” không? ^5-466e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-466f]]
@@ -15710,15 +15688,15 @@ Có phải nhãn quyền hữu kiến không? Đúng vậy. Có phải tùy thu�
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-467c]]
 
 Không nên nói như vậy…
-Có phải tùy thuộc vào nhãn và nhãn quyền, sinh khởi nhãn thức không? ^5-467c
+Có phải tùy thuộc vào nhãn và nhãn quyền, sinh khởi nhãn thức không? Đúng vậy. ^5-467c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-467d]]
 
-Đúng vậy. “Tùy thuộc vào nhãn và nhãn quyền, sinh khởi nhãn thức” – có bài kinh như vậy thật không? Không có. ^5-467d
+“Tùy thuộc vào nhãn và nhãn quyền, sinh khởi nhãn thức” – có bài kinh như vậy thật không? Không có. “Tùy thuộc vào nhãn và các sắc, ^5-467d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-467e]]
 
-“Tùy thuộc vào nhãn và các sắc, sinh khởi nhãn thức” – có bài kinh như vậy thật không? Đúng vậy. Nếu “tùy thuộc vào nhãn và các sắc, sinh khởi nhãn thức” – ^5-467e
+sinh khởi nhãn thức” – có bài kinh như vậy thật không? Đúng vậy. Nếu “tùy thuộc vào nhãn và các sắc, sinh khởi nhãn thức” – ^5-467e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-467f]]
 
@@ -15771,11 +15749,11 @@ có bài kinh như vậy thật, thì này bạn, chắc chắn không nên nói
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-470a]]
 
-Có phải không nên nói – “thân nghiệp hữu kiến” không? Đúng vậy. Chẳng phải người ta thấy ai đó đang đi tới, đang đi lui, đang nhìn thẳng, đang nhìn quanh, đang co lại, đang duỗi ra sao? ^5-470a
+Có phải không nên nói – “thân nghiệp hữu kiến” không? Đúng vậy. Chẳng phải người ta thấy ai đó đang đi tới, đang đi lui, đang nhìn thẳng, đang nhìn quanh, đang co lại, ^5-470a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-470b]]
 
-Đúng vậy. Nếu người ta thấy ai đó đang đi tới, đang đi lui, đang nhìn thẳng, đang nhìn quanh, đang co lại, đang duỗi ra, thì này bạn, chắc chắn nên nói – ^5-470b
+đang duỗi ra sao? Đúng vậy. Nếu người ta thấy ai đó đang đi tới, đang đi lui, đang nhìn thẳng, đang nhìn quanh, đang co lại, đang duỗi ra, thì này bạn, chắc chắn nên nói – ^5-470b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-470c]]
 
@@ -15853,11 +15831,11 @@ Tưởng sinh từ nhãn xúc được tính vào uẩn nào? ^5-471m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-471n]]
 
-Được tính vào tưởng uẩn. Nếu tưởng sinh từ nhãn xúc được tính vào tưởng uẩn, thì này bạn, ^5-471n
+Được tính vào tưởng uẩn. Nếu tưởng sinh từ nhãn xúc được tính vào tưởng uẩn, ^5-471n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-471o]]
 
-chắc chắn nên nói – “tưởng sinh từ nhãn xúc được yếu hiệp với tưởng uẩn”. Tưởng sinh từ nhĩ xúc… ^5-471o
+thì này bạn, chắc chắn nên nói – “tưởng sinh từ nhãn xúc được yếu hiệp với tưởng uẩn”. Tưởng sinh từ nhĩ xúc… ^5-471o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-471p]]
 
@@ -15865,27 +15843,28 @@ tưởng sinh từ ý xúc được tính vào uẩn nào? Được tính vào t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-471q]]
 
-Nếu tưởng sinh từ ý xúc được tính vào tưởng uẩn, thì này bạn, chắc chắn nên nói – “tưởng sinh từ ý xúc được yếu hiệp với tưởng uẩn”. ^5-471q
+Nếu tưởng sinh từ ý xúc được tính vào tưởng uẩn, thì này bạn, chắc chắn nên nói – ^5-471q
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-471r]]
 
+“tưởng sinh từ ý xúc được yếu hiệp với tưởng uẩn”.
 Tư sinh từ nhãn xúc… tư sinh từ ý xúc được tính vào uẩn nào? ^5-471r
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-471s]]
 
-Được tính vào hành uẩn. Nếu tư sinh từ ý xúc được tính vào hành uẩn, thì này bạn, ^5-471s
+Được tính vào hành uẩn. Nếu tư sinh từ ý xúc được tính vào hành uẩn, ^5-471s
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-471t]]
 
-chắc chắn nên nói – “tư sinh từ ý xúc được yếu hiệp với hành uẩn”. ^5-471t
+thì này bạn, chắc chắn nên nói – “tư sinh từ ý xúc được yếu hiệp với hành uẩn”. ^5-471t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-471u]]
 
-Nhãn thức… ý thức được tính vào uẩn nào? ^5-471u
+Nhãn thức… ý thức được tính vào uẩn nào? Được tính vào thức uẩn. ^5-471u
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-471v]]
 
-Được tính vào thức uẩn. Nếu ý thức được tính vào thức uẩn, thì này bạn, chắc chắn nên nói – “ý thức được yếu hiệp với thức uẩn”. ^5-471v
+Nếu ý thức được tính vào thức uẩn, thì này bạn, chắc chắn nên nói – “ý thức được yếu hiệp với thức uẩn”. ^5-471v
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-472a]]
 
@@ -15910,19 +15889,19 @@ Phần bàn về những gì được yếu hiệp đã hoàn tất. ^5-472d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-473a]]
 
-Có phải không có pháp nào tương ưng với bất kỳ pháp nào không? ^5-473a
+Có phải không có pháp nào tương ưng với bất kỳ pháp nào không? Đúng vậy. ^5-473a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-473b]]
 
-Đúng vậy. Chẳng phải có những pháp câu hành, cùng sinh, hòa, có cùng một sự sinh khởi, có cùng một sự chấm dứt, có cùng một vật, có cùng một cảnh với những pháp nào đó sao? Đúng vậy. ^5-473b
+Chẳng phải có những pháp câu hành, cùng sinh, hòa, có cùng một sự sinh khởi, có cùng một sự chấm dứt, có cùng một vật, có cùng một cảnh với những pháp nào đó sao? Đúng vậy. ^5-473b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-473c]]
 
-Nếu có những pháp câu hành, cùng sinh, hòa, có cùng một sự sinh khởi, có cùng một sự chấm dứt, có cùng một vật, có cùng một cảnh với những pháp nào đó, thì này bạn, ^5-473c
+Nếu có những pháp câu hành, cùng sinh, hòa, có cùng một sự sinh khởi, có cùng một sự chấm dứt, có cùng một vật, có cùng một cảnh với những pháp nào đó, thì này bạn, chắc chắn không nên nói – ^5-473c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-473d]]
 
-chắc chắn không nên nói – “không có pháp nào tương ưng với bất kỳ pháp nào”.
+“không có pháp nào tương ưng với bất kỳ pháp nào”.
 Có phải thọ uẩn cùng sinh với tưởng uẩn không? Đúng vậy. ^5-473d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-473e]]
@@ -15939,11 +15918,11 @@ Nếu thọ uẩn cùng sinh với thức uẩn, thì này bạn, chắc chắn 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-473h]]
 
-Có phải tưởng uẩn… hành uẩn… thức uẩn cùng sinh với thọ uẩn… với tưởng uẩn… với hành uẩn không? ^5-473h
+Có phải tưởng uẩn… hành uẩn… thức uẩn cùng sinh với thọ uẩn… với tưởng uẩn… với hành uẩn không? Đúng vậy. ^5-473h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-473i]]
 
-Đúng vậy. Nếu thức uẩn cùng sinh với hành uẩn, thì này bạn, chắc chắn nên nói – “thức uẩn tương ưng với hành uẩn”. ^5-473i
+Nếu thức uẩn cùng sinh với hành uẩn, thì này bạn, chắc chắn nên nói – “thức uẩn tương ưng với hành uẩn”. ^5-473i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-474a]]
 
@@ -15976,19 +15955,19 @@ Có phải xúc cùng sinh với tâm không? Đúng vậy. Nếu xúc cùng sin
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-475e]]
 
-Có phải thọ… tưởng… tư… tín… tinh tấn… niệm… định… tuệ… ái… sân… si… vô quý cùng sinh với tâm không? Đúng vậy. ^5-475e
+Có phải thọ… tưởng… tư… tín… tinh tấn… niệm… định… tuệ… ái… sân… si… vô quý cùng sinh với tâm không? ^5-475e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-475f]]
 
-Nếu vô quý cùng sinh với tâm, thì này bạn, chắc chắn nên nói – “vô quý là tâm sở”. ^5-475f
+Đúng vậy. Nếu vô quý cùng sinh với tâm, thì này bạn, chắc chắn nên nói – “vô quý là tâm sở”. ^5-475f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-476a]]
 
-Có phải vì cho rằng cùng sinh với tâm, nên là tâm sở không? Đúng vậy. Có phải vì cho rằng cùng sinh với xúc, nên là tương ưng với xúc không? ^5-476a
+Có phải vì cho rằng cùng sinh với tâm, nên là tâm sở không? Đúng vậy. Có phải vì cho rằng cùng sinh với xúc, nên là tương ưng với xúc không? Đúng vậy. ^5-476a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-476b]]
 
-Đúng vậy. Có phải vì cho rằng cùng sinh với tâm, nên là tâm sở không? Đúng vậy. Có phải vì cho rằng cùng sinh với thọ… với tưởng… với tư… với tín… với tinh tấn… ^5-476b
+Có phải vì cho rằng cùng sinh với tâm, nên là tâm sở không? Đúng vậy. Có phải vì cho rằng cùng sinh với thọ… với tưởng… với tư… với tín… với tinh tấn… ^5-476b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-476c]]
 
@@ -16037,11 +16016,11 @@ có phải có thể cho người khác thọ… tưởng… tư… tín… tinh
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-479a]]
 
-Có phải không nên nói – “pháp tâm sở là sự bố thí” không? Đúng vậy. Có phải sự bố thí có kết quả không đáng mong muốn, có kết quả không đáng yêu mến, có kết quả không đáng ưa thích, có kết quả pha tạp, đưa đến khổ, có quả trổ là khổ không? ^5-479a
+Có phải không nên nói – “pháp tâm sở là sự bố thí” không? Đúng vậy. Có phải sự bố thí có kết quả không đáng mong muốn, có kết quả không đáng yêu mến, có kết quả không đáng ưa thích, có kết quả pha tạp, đưa đến khổ, ^5-479a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-479b]]
 
-Không nên nói như vậy… chẳng phải sự bố thí có kết quả đáng mong muốn, có kết quả đáng yêu mến, có kết quả đáng ưa thích, có kết quả không pha tạp, đưa đến lạc, có quả trổ là lạc sao? ^5-479b
+có quả trổ là khổ không? Không nên nói như vậy… chẳng phải sự bố thí có kết quả đáng mong muốn, có kết quả đáng yêu mến, có kết quả đáng ưa thích, có kết quả không pha tạp, đưa đến lạc, có quả trổ là lạc sao? ^5-479b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-479c]]
 
@@ -16062,11 +16041,11 @@ Không nên nói như vậy… có phải Đức Thế Tôn đã nói rằng s�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-479g]]
 
-Đúng vậy. Có phải y dược có kết quả đáng mong muốn, có kết quả đáng yêu mến, có kết quả đáng ưa thích, có kết quả không pha tạp, đưa đến lạc, có quả trổ là lạc không? ^5-479g
+Đúng vậy. Có phải y dược có kết quả đáng mong muốn, có kết quả đáng yêu mến, có kết quả đáng ưa thích, ^5-479g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-479h]]
 
-Không nên nói như vậy… ^5-479h
+có kết quả không pha tạp, đưa đến lạc, có quả trổ là lạc không? Không nên nói như vậy… ^5-479h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-480a]]
 
@@ -16078,11 +16057,11 @@ Những pháp này được chân nhân noi theo; ^5-480a
 
 Vì người ta nói đây là con đường thuộc cõi trời,
 Vì nhờ con đường này mà đi đến thế giới chư thiên”[^f257].
-Có bài kinh như vậy thật không? ^5-480b
+Có bài kinh như vậy thật không? Đúng vậy. ^5-480b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-480c]]
 
-Đúng vậy. Vậy thì pháp tâm sở là sự bố thí.
+Vậy thì pháp tâm sở là sự bố thí.
 Có phải không nên nói – “pháp tâm sở là sự bố thí” không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – ^5-480c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-480d]]
@@ -16095,11 +16074,11 @@ trước đây chưa từng lẫn lộn, hiện không bị lẫn lộn, sẽ kh
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-480f]]
 
-Ở đây, này các tỳ-khưu, vị đệ tử của bậc thánh, sau khi đoạn trừ sát sinh, kiêng tránh sát sinh. ^5-480f
+Ở đây, này các tỳ-khưu, vị đệ tử của bậc thánh, sau khi đoạn trừ sát sinh, kiêng tránh sát sinh. Này các tỳ-khưu, khi kiêng tránh sát sinh, ^5-480f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-480g]]
 
-Này các tỳ-khưu, khi kiêng tránh sát sinh, vị đệ tử của bậc thánh cho vô lượng chúng sinh sự không sợ hãi, cho sự không thù địch, cho sự không gây hại. ^5-480g
+vị đệ tử của bậc thánh cho vô lượng chúng sinh sự không sợ hãi, cho sự không thù địch, cho sự không gây hại. ^5-480g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-480h]]
 
@@ -16107,11 +16086,11 @@ Sau khi cho vô lượng chúng sinh sự không sợ hãi, sau khi cho sự kh�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-480i]]
 
-Này các tỳ-khưu, đây là sự bố thí thứ nhất, là sự bố thí lớn, được biết là bậc nhất, được biết là lâu đời, được biết là thuộc dòng truyền thống, cổ xưa, không lẫn lộn, trước đây chưa từng lẫn lộn, hiện không bị lẫn lộn, sẽ không bị lẫn lộn, không bị các sa-môn, bà-la-môn có trí phản đối. ^5-480i
+Này các tỳ-khưu, đây là sự bố thí thứ nhất, là sự bố thí lớn, được biết là bậc nhất, được biết là lâu đời, được biết là thuộc dòng truyền thống, cổ xưa, không lẫn lộn, trước đây chưa từng lẫn lộn, hiện không bị lẫn lộn, ^5-480i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-480j]]
 
-Lại nữa, này các tỳ-khưu, vị đệ tử của bậc thánh, sau khi đoạn trừ trộm cắp… sau khi đoạn trừ tà dâm… ^5-480j
+sẽ không bị lẫn lộn, không bị các sa-môn, bà-la-môn có trí phản đối. Lại nữa, này các tỳ-khưu, vị đệ tử của bậc thánh, sau khi đoạn trừ trộm cắp… sau khi đoạn trừ tà dâm… ^5-480j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-480k]]
 
@@ -16131,15 +16110,15 @@ Này các tỳ-khưu, đây là sự bố thí thứ năm, là sự bố thí l�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-480o]]
 
-cổ xưa, không lẫn lộn, trước đây chưa từng lẫn lộn, hiện không bị lẫn lộn, sẽ không bị lẫn lộn, không bị các sa-môn, bà-la-môn có trí phản đối. ^5-480o
+cổ xưa, không lẫn lộn, trước đây chưa từng lẫn lộn, hiện không bị lẫn lộn, sẽ không bị lẫn lộn, không bị các sa-môn, bà-la-môn có trí phản đối. Này các tỳ-khưu, đây chính là năm sự bố thí, ^5-480o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-480p]]
 
-Này các tỳ-khưu, đây chính là năm sự bố thí, là những sự bố thí lớn, được biết là bậc nhất, được biết là lâu đời, được biết là thuộc dòng truyền thống, cổ xưa, không lẫn lộn, trước đây chưa từng lẫn lộn, hiện không bị lẫn lộn, sẽ không bị lẫn lộn, không bị các sa-môn, bà-la-môn có trí phản đối”[^f258]. ^5-480p
+là những sự bố thí lớn, được biết là bậc nhất, được biết là lâu đời, được biết là thuộc dòng truyền thống, cổ xưa, không lẫn lộn, trước đây chưa từng lẫn lộn, hiện không bị lẫn lộn, ^5-480p
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-480q]]
 
-Có bài kinh như vậy thật không? Đúng vậy. Vậy thì pháp tâm sở là sự bố thí. ^5-480q
+sẽ không bị lẫn lộn, không bị các sa-môn, bà-la-môn có trí phản đối”[^f258]. Có bài kinh như vậy thật không? Đúng vậy. Vậy thì pháp tâm sở là sự bố thí. ^5-480q
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-481a]]
 
@@ -16159,11 +16138,11 @@ Có phải vật để bố thí là sự bố thí không? Đúng vậy. Có ph
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-482b]]
 
-Không nên nói như vậy… có phải Đức Thế Tôn đã nói rằng sự bố thí có kết quả đáng mong muốn, y là sự bố thí không? ^5-482b
+Không nên nói như vậy… có phải Đức Thế Tôn đã nói rằng sự bố thí có kết quả đáng mong muốn, y là sự bố thí không? Đúng vậy. ^5-482b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-482c]]
 
-Đúng vậy. Có phải y có kết quả đáng mong muốn, có kết quả đáng yêu mến, có kết quả đáng ưa thích, có kết quả không pha tạp, đưa đến lạc, có quả trổ là lạc không? ^5-482c
+Có phải y có kết quả đáng mong muốn, có kết quả đáng yêu mến, có kết quả đáng ưa thích, có kết quả không pha tạp, đưa đến lạc, có quả trổ là lạc không? ^5-482c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-482d]]
 
@@ -16253,11 +16232,11 @@ Này các tỳ-khưu, bầu trời và mặt đất – đây là điều rất 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-485h]]
 
-đây là điều rất xa cách nhau thứ hai. Này các tỳ-khưu, nơi mặt trời mọc lên và nơi nó lặn xuống – đây là điều rất xa cách nhau thứ ba. Này các tỳ-khưu, ^5-485h
+đây là điều rất xa cách nhau thứ hai. Này các tỳ-khưu, nơi mặt trời mọc lên và nơi nó lặn xuống – đây là điều rất xa cách nhau thứ ba. ^5-485h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-485i]]
 
-giáo pháp của người hiền thiện và giáo pháp của kẻ không hiền thiện – đây là điều rất xa cách nhau thứ tư. Này các tỳ-khưu, đây chính là bốn điều rất xa cách nhau. ^5-485i
+Này các tỳ-khưu, giáo pháp của người hiền thiện và giáo pháp của kẻ không hiền thiện – đây là điều rất xa cách nhau thứ tư. Này các tỳ-khưu, đây chính là bốn điều rất xa cách nhau. ^5-485i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-485j]]
 
@@ -16300,15 +16279,15 @@ Có bài kinh như vậy thật không? Đúng vậy. Vậy thì phước phát 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-486d]]
 
-Có phải không nên nói – “phước phát sinh từ sự thọ hưởng tăng trưởng” không? Đúng vậy. ^5-486d
+Có phải không nên nói – “phước phát sinh từ sự thọ hưởng tăng trưởng” không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, bốn dòng chảy của phước này, dòng chảy của điều thiện, ^5-486d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-486e]]
 
-Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, bốn dòng chảy của phước này, dòng chảy của điều thiện, thực của lạc, thuộc về cõi trời, có quả trổ là lạc, dẫn đến cõi trời, đưa đến điều đáng mong muốn, đáng yêu mến, đáng ưa thích, đến lợi ích, đến lạc! ^5-486e
+thực của lạc, thuộc về cõi trời, có quả trổ là lạc, dẫn đến cõi trời, đưa đến điều đáng mong muốn, đáng yêu mến, đáng ưa thích, đến lợi ích, đến lạc! Bốn dòng chảy nào? ^5-486e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-486f]]
 
-Bốn dòng chảy nào? Này các tỳ-khưu, khi vị tỳ-khưu thọ hưởng y của người nào mà chứng nhập và an trú định vô lượng, thì dòng chảy của phước nơi người ấy là vô lượng, ^5-486f
+Này các tỳ-khưu, khi vị tỳ-khưu thọ hưởng y của người nào mà chứng nhập và an trú định vô lượng, thì dòng chảy của phước nơi người ấy là vô lượng, ^5-486f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-486g]]
 
@@ -16328,19 +16307,19 @@ thực của lạc, thuộc về cõi trời, có quả trổ là lạc, dẫn �
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-486k]]
 
-Này các tỳ-khưu, đây chính là bốn dòng chảy của phước, dòng chảy của điều thiện, thực của lạc, thuộc về cõi trời, có quả trổ là lạc, dẫn đến cõi trời, đưa đến điều đáng mong muốn, đáng yêu mến, đáng ưa thích, đến lợi ích, đến lạc”[^f262]. ^5-486k
+Này các tỳ-khưu, đây chính là bốn dòng chảy của phước, dòng chảy của điều thiện, thực của lạc, thuộc về cõi trời, có quả trổ là lạc, dẫn đến cõi trời, đưa đến điều đáng mong muốn, ^5-486k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-486l]]
 
-Có bài kinh như vậy thật không? Đúng vậy. Vậy thì phước phát sinh từ sự thọ hưởng tăng trưởng. ^5-486l
+đáng yêu mến, đáng ưa thích, đến lợi ích, đến lạc”[^f262]. Có bài kinh như vậy thật không? Đúng vậy. Vậy thì phước phát sinh từ sự thọ hưởng tăng trưởng. ^5-486l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-487a]]
 
-Có phải phước phát sinh từ sự thọ hưởng tăng trưởng không? Đúng vậy. Có phải người bố thí thực hiện sự bố thí, người nhận, sau khi nhận, không thọ hưởng, vứt bỏ, cho đi, mà có phước không? ^5-487a
+Có phải phước phát sinh từ sự thọ hưởng tăng trưởng không? Đúng vậy. Có phải người bố thí thực hiện sự bố thí, người nhận, sau khi nhận, không thọ hưởng, vứt bỏ, cho đi, ^5-487a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-487b]]
 
-Đúng vậy. Nếu người bố thí thực hiện sự bố thí, người nhận, sau khi nhận, không thọ hưởng, vứt bỏ, cho đi, mà có phước; ^5-487b
+mà có phước không? Đúng vậy. Nếu người bố thí thực hiện sự bố thí, người nhận, sau khi nhận, không thọ hưởng, vứt bỏ, cho đi, mà có phước; ^5-487b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-487c]]
 
@@ -16349,11 +16328,11 @@ Có phải phước phát sinh từ sự thọ hưởng tăng trưởng không? 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-487d]]
 
-khi người nhận đã nhận, hoặc vua chúa lấy đi, hoặc kẻ trộm lấy đi, hoặc lửa thiêu đốt, hoặc nước cuốn trôi, hoặc những người thừa kế không ưa thích lấy đi, mà có phước không? Đúng vậy. ^5-487d
+khi người nhận đã nhận, hoặc vua chúa lấy đi, hoặc kẻ trộm lấy đi, hoặc lửa thiêu đốt, hoặc nước cuốn trôi, hoặc những người thừa kế không ưa thích lấy đi, mà có phước không? ^5-487d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-487e]]
 
-Nếu người bố thí thực hiện sự bố thí, khi người nhận đã nhận, hoặc vua chúa lấy đi, hoặc kẻ trộm lấy đi, hoặc lửa thiêu đốt, hoặc nước cuốn trôi, ^5-487e
+Đúng vậy. Nếu người bố thí thực hiện sự bố thí, khi người nhận đã nhận, hoặc vua chúa lấy đi, hoặc kẻ trộm lấy đi, hoặc lửa thiêu đốt, hoặc nước cuốn trôi, ^5-487e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-487f]]
 
@@ -16416,11 +16395,11 @@ Có bài kinh như vậy thật không? Đúng vậy. Vậy thì nhờ những g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-491a]]
 
-Có phải không nên nói – “nhờ những gì được cho từ đây mà ở đó họ duy trì sự sống” không? Đúng vậy. ^5-491a
+Có phải không nên nói – “nhờ những gì được cho từ đây mà ở đó họ duy trì sự sống” không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, thấy rõ năm lý do này, ^5-491a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-491b]]
 
-Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, thấy rõ năm lý do này, cha mẹ mong muốn người con trai sinh ra trong gia đình! Năm lý do nào? Hoặc, được nuôi dưỡng, nó sẽ nuôi dưỡng chúng ta, hoặc nó sẽ làm công việc cho chúng ta, ^5-491b
+cha mẹ mong muốn người con trai sinh ra trong gia đình! Năm lý do nào? Hoặc, được nuôi dưỡng, nó sẽ nuôi dưỡng chúng ta, hoặc nó sẽ làm công việc cho chúng ta, ^5-491b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-491c]]
 
@@ -16531,20 +16510,20 @@ nó không có sự hướng đến… sự mong cầu không? Đúng vậy. Có
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-492q]]
 
 nó không có sự hướng đến… sự mong cầu không? Không nên nói như vậy…
-Có phải đất là dị thục quả không? ^5-492q
+Có phải đất là dị thục quả không? Đúng vậy. ^5-492q
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-492r]]
 
-Đúng vậy. Có phải đất có thể bị nhấc lên và bị đè xuống, có thể bị cắt và bị đập vỡ không? Đúng vậy. Có phải dị thục quả có thể bị nhấc lên và bị đè xuống, có thể bị cắt và bị đập vỡ không? ^5-492r
+Có phải đất có thể bị nhấc lên và bị đè xuống, có thể bị cắt và bị đập vỡ không? Đúng vậy. Có phải dị thục quả có thể bị nhấc lên và bị đè xuống, có thể bị cắt và bị đập vỡ không? ^5-492r
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-492s]]
 
 Không nên nói như vậy…
-Có phải có thể mua, bán, cầm cố, thu gom, chọn lựa đất không? ^5-492s
+Có phải có thể mua, bán, cầm cố, thu gom, chọn lựa đất không? Đúng vậy. ^5-492s
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-492t]]
 
-Đúng vậy. Có phải có thể mua, bán, cầm cố, thu gom, chọn lựa dị thục quả không? Không nên nói như vậy… ^5-492t
+Có phải có thể mua, bán, cầm cố, thu gom, chọn lựa dị thục quả không? Không nên nói như vậy… ^5-492t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-493a]]
 
@@ -16563,11 +16542,11 @@ Có bài kinh như vậy thật không? ^5-493c
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-493d]]
 
 Đúng vậy. Vậy thì không nên nói – “dị thục quả là thứ chung cho người khác”.
-Có phải đất là dị thục quả không? ^5-493d
+Có phải đất là dị thục quả không? Đúng vậy. ^5-493d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-493e]]
 
-Đúng vậy. Có phải trước tiên đất hình thành, sau đó chúng sinh sinh khởi không? Đúng vậy. Có phải trước tiên quả sinh khởi, sau đó người ta tạo nghiệp để có được quả không? ^5-493e
+Có phải trước tiên đất hình thành, sau đó chúng sinh sinh khởi không? Đúng vậy. Có phải trước tiên quả sinh khởi, sau đó người ta tạo nghiệp để có được quả không? ^5-493e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-493f]]
 
@@ -16601,11 +16580,11 @@ Có phải không nên nói – “đất là dị thục quả” không? Đún
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-494b]]
 
-Đúng vậy. Nếu có nghiệp dẫn đến quyền uy, nghiệp dẫn đến quyền thống trị, thì này bạn, ^5-494b
+Đúng vậy. Nếu có nghiệp dẫn đến quyền uy, nghiệp dẫn đến quyền thống trị, ^5-494b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-494c]]
 
-chắc chắn nên nói – “đất là dị thục quả”.
+thì này bạn, chắc chắn nên nói – “đất là dị thục quả”.
 Phần bàn về việc đất là dị thục quả đã hoàn tất. ^5-494c
 
 #### Chương thứ bảy ^5-15-8-0
@@ -16687,19 +16666,19 @@ Có phải đối với lão tử của các pháp bất thiện, không nên n�
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-496g]]
 
 Không nên nói như vậy…
-Có phải lão tử của các pháp thiện và bất thiện là quả của các pháp bất thiện không? ^5-496g
+Có phải lão tử của các pháp thiện và bất thiện là quả của các pháp bất thiện không? Đúng vậy. ^5-496g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-496h]]
 
-Đúng vậy. Có phải lão tử của các pháp thiện và bất thiện là quả của các pháp thiện không? Không nên nói như vậy… ^5-496h
+Có phải lão tử của các pháp thiện và bất thiện là quả của các pháp thiện không? Không nên nói như vậy… ^5-496h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-496i]]
 
-Có phải đối với lão tử của các pháp thiện và bất thiện, không nên nói – “quả của các pháp thiện” không? ^5-496i
+Có phải đối với lão tử của các pháp thiện và bất thiện, không nên nói – “quả của các pháp thiện” không? Đúng vậy. ^5-496i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-496j]]
 
-Đúng vậy. Có phải đối với lão tử của các pháp thiện và bất thiện, không nên nói – “quả của các pháp bất thiện” không? Không nên nói như vậy… ^5-496j
+Có phải đối với lão tử của các pháp thiện và bất thiện, không nên nói – “quả của các pháp bất thiện” không? Không nên nói như vậy… ^5-496j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-497a]]
 
@@ -16707,11 +16686,11 @@ Có phải không nên nói – “lão tử là quả” không? Đúng vậy. 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-497b]]
 
-Đúng vậy. Nếu có nghiệp dẫn đến sự xấu xí, nghiệp dẫn đến tuổi thọ ngắn, thì này bạn, ^5-497b
+Đúng vậy. Nếu có nghiệp dẫn đến sự xấu xí, nghiệp dẫn đến tuổi thọ ngắn, ^5-497b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-497c]]
 
-chắc chắn nên nói – “lão tử là quả”.
+thì này bạn, chắc chắn nên nói – “lão tử là quả”.
 Phần bàn về việc lão tử là quả đã hoàn tất. ^5-497c
 
 #### Chương thứ bảy ^5-15-9-0
@@ -16720,11 +16699,11 @@ Phần bàn về việc lão tử là quả đã hoàn tất. ^5-497c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-498a]]
 
-Có phải không có quả của các pháp thánh không? Đúng vậy. Chẳng phải đời sống sa-môn có quả lớn, đời sống bà-la-môn có quả lớn sao? ^5-498a
+Có phải không có quả của các pháp thánh không? Đúng vậy. Chẳng phải đời sống sa-môn có quả lớn, đời sống bà-la-môn có quả lớn sao? Đúng vậy. ^5-498a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-498b]]
 
-Đúng vậy. Nếu đời sống sa-môn có quả lớn, đời sống bà-la-môn có quả lớn, thì này bạn, chắc chắn không nên nói – “không có quả của các pháp thánh”. ^5-498b
+Nếu đời sống sa-môn có quả lớn, đời sống bà-la-môn có quả lớn, thì này bạn, chắc chắn không nên nói – “không có quả của các pháp thánh”. ^5-498b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-498c]]
 
@@ -16755,19 +16734,19 @@ Không nên nói như vậy… có phải quả A-la-hán không phải là qu�
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-498i]]
 
 Không nên nói như vậy… có phải quả của sự bố thí là quả không? Đúng vậy. Có phải quả dự lưu là quả không? Không nên nói như vậy…
-Có phải quả của sự bố thí là quả không? ^5-498i
+Có phải quả của sự bố thí là quả không? Đúng vậy. ^5-498i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-498j]]
 
-Đúng vậy. Có phải quả nhất lai… quả bất lai… quả A-la-hán là quả không? Không nên nói như vậy… có phải quả của giới… quả của sự tu tập là quả không? ^5-498j
+Có phải quả nhất lai… quả bất lai… quả A-la-hán là quả không? Không nên nói như vậy… có phải quả của giới… quả của sự tu tập là quả không? ^5-498j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-498k]]
 
-Đúng vậy. Có phải quả dự lưu là quả không? Không nên nói như vậy… có phải quả của sự tu tập là quả không? ^5-498k
+Đúng vậy. Có phải quả dự lưu là quả không? Không nên nói như vậy… có phải quả của sự tu tập là quả không? Đúng vậy. ^5-498k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-498l]]
 
-Đúng vậy. Có phải quả nhất lai… quả bất lai… quả A-la-hán là quả không? Không nên nói như vậy… ^5-498l
+Có phải quả nhất lai… quả bất lai… quả A-la-hán là quả không? Không nên nói như vậy… ^5-498l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-499a]]
 
@@ -16792,16 +16771,16 @@ Có phải điều thiện dục giới có quả trổ nhân sinh tử không? 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-500b]]
 
-Không nên nói như vậy… có phải điều thiện sắc giới… vô sắc giới có quả trổ nhân sinh tử không? ^5-500b
+Không nên nói như vậy… có phải điều thiện sắc giới… vô sắc giới có quả trổ nhân sinh tử không? Đúng vậy. ^5-500b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-500c]]
 
-Đúng vậy. Có phải điều thiện siêu thế có quả trổ nhân sinh tử không? Không nên nói như vậy…
-Có phải điều thiện siêu thế có quả trổ nhân đến Niết-bàn không? ^5-500c
+Có phải điều thiện siêu thế có quả trổ nhân sinh tử không? Không nên nói như vậy…
+Có phải điều thiện siêu thế có quả trổ nhân đến Niết-bàn không? Đúng vậy. ^5-500c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-500d]]
 
-Đúng vậy. Có phải điều thiện dục giới có quả trổ nhân đến Niết-bàn không? Không nên nói như vậy… Có phải điều thiện siêu thế có quả trổ nhân đến Niết-bàn không? Đúng vậy. ^5-500d
+Có phải điều thiện dục giới có quả trổ nhân đến Niết-bàn không? Không nên nói như vậy… Có phải điều thiện siêu thế có quả trổ nhân đến Niết-bàn không? Đúng vậy. ^5-500d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-500e]]
 
@@ -16876,14 +16855,15 @@ sự bố thí là tâm sở, phước phát sinh từ sự thọ hưởng tăng
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-503a]]
 
-Có phải có sáu thú hướng không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói rằng có năm thú hướng – địa ngục, cõi bàng sinh, cõi ngạ quỷ, nhân loại, chư thiên[^f268] sao? ^5-503a
+Có phải có sáu thú hướng không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói rằng có năm thú hướng – địa ngục, cõi bàng sinh, cõi ngạ quỷ, ^5-503a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-503b]]
 
-Đúng vậy. Nếu Đức Thế Tôn đã nói rằng có năm thú hướng – địa ngục, cõi bàng sinh, cõi ngạ quỷ, nhân loại, chư thiên; thì này bạn, chắc chắn không nên nói – “có sáu thú hướng”. ^5-503b
+nhân loại, chư thiên[^f268] sao? Đúng vậy. Nếu Đức Thế Tôn đã nói rằng có năm thú hướng – địa ngục, cõi bàng sinh, ^5-503b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-503c]]
 
+cõi ngạ quỷ, nhân loại, chư thiên; thì này bạn, chắc chắn không nên nói – “có sáu thú hướng”.
 Có phải có sáu thú hướng không? Đúng vậy. ^5-503c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-503d]]
@@ -16897,18 +16877,19 @@ Chẳng phải các a-tu-la Ka-la-kan-chi-ka có dung sắc tương đồng, có
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-503f]]
 
 có tuổi thọ tương đồng với các ngạ quỷ, cưới gả cùng với các ngạ quỷ, thì này bạn, chắc chắn không nên nói – “có sáu thú hướng”.
-Có phải có sáu thú hướng không? ^5-503f
+Có phải có sáu thú hướng không? Đúng vậy. ^5-503f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-503g]]
 
-Đúng vậy. Chẳng phải hội chúng của Vê-pa-chít-ti có dung sắc tương đồng, có sự hưởng thụ tương đồng, có thức ăn tương đồng, có tuổi thọ tương đồng với chư thiên, cưới gả cùng với chư thiên sao? Đúng vậy. ^5-503g
+Chẳng phải hội chúng của Vê-pa-chít-ti có dung sắc tương đồng, có sự hưởng thụ tương đồng, có thức ăn tương đồng, có tuổi thọ tương đồng với chư thiên, cưới gả cùng với chư thiên sao? Đúng vậy. ^5-503g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-503h]]
 
-Nếu hội chúng của Vê-pa-chít-ti có dung sắc tương đồng, có sự hưởng thụ tương đồng, có thức ăn tương đồng, có tuổi thọ tương đồng với chư thiên, cưới gả cùng với chư thiên, thì này bạn, chắc chắn không nên nói – “có sáu thú hướng”. ^5-503h
+Nếu hội chúng của Vê-pa-chít-ti có dung sắc tương đồng, có sự hưởng thụ tương đồng, có thức ăn tương đồng, có tuổi thọ tương đồng với chư thiên, cưới gả cùng với chư thiên, ^5-503h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-503i]]
 
+thì này bạn, chắc chắn không nên nói – “có sáu thú hướng”.
 Có phải có sáu thú hướng không? Đúng vậy. Chẳng phải hội chúng của Vê-pa-chít-ti là chư thiên trước đây sao? ^5-503i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-503j]]
@@ -16934,11 +16915,11 @@ Có phải trung hữu[^f269] tồn tại không? Đúng vậy. Có phải đó 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-505b]]
 
-Không nên nói như vậy… có phải trung hữu tồn tại không? Đúng vậy. Có phải đó là vô sắc hữu không? Không nên nói như vậy… có phải trung hữu tồn tại không? ^5-505b
+Không nên nói như vậy… có phải trung hữu tồn tại không? Đúng vậy. Có phải đó là vô sắc hữu không? Không nên nói như vậy… có phải trung hữu tồn tại không? Đúng vậy. ^5-505b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-505c]]
 
-Đúng vậy. Có phải giữa dục hữu và sắc hữu, trung hữu tồn tại không? Không nên nói như vậy… có phải trung hữu tồn tại không? ^5-505c
+Có phải giữa dục hữu và sắc hữu, trung hữu tồn tại không? Không nên nói như vậy… có phải trung hữu tồn tại không? ^5-505c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-505d]]
 
@@ -16950,11 +16931,11 @@ Có phải giữa dục hữu và sắc hữu, trung hữu không tồn tại kh
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-505f]]
 
-thì này bạn, chắc chắn không nên nói – “trung hữu tồn tại”. Có phải giữa sắc hữu và vô sắc hữu, trung hữu không tồn tại không? ^5-505f
+thì này bạn, chắc chắn không nên nói – “trung hữu tồn tại”. Có phải giữa sắc hữu và vô sắc hữu, trung hữu không tồn tại không? Đúng vậy. ^5-505f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-505g]]
 
-Đúng vậy. Nếu giữa sắc hữu và vô sắc hữu, trung hữu không tồn tại, thì này bạn, chắc chắn không nên nói – “trung hữu tồn tại”. ^5-505g
+Nếu giữa sắc hữu và vô sắc hữu, trung hữu không tồn tại, thì này bạn, chắc chắn không nên nói – “trung hữu tồn tại”. ^5-505g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-506a]]
 
@@ -16978,19 +16959,19 @@ có phải trong trung hữu có sắc, thọ, tưởng, các hành, thức khô
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-507a]]
 
-Có phải dục hữu tồn tại, dục hữu là hữu, thú hướng, nơi cư trú của chúng sinh, luân hồi, cách sinh, chỗ trú của thức, sự có được sự tồn tại cá nhân không? ^5-507a
+Có phải dục hữu tồn tại, dục hữu là hữu, thú hướng, nơi cư trú của chúng sinh, luân hồi, cách sinh, chỗ trú của thức, sự có được sự tồn tại cá nhân không? Đúng vậy. ^5-507a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-507b]]
 
-Đúng vậy. Có phải trung hữu tồn tại, trung hữu là hữu, thú hướng, nơi cư trú của chúng sinh, luân hồi, cách sinh, chỗ trú của thức, sự có được sự tồn tại cá nhân không? Không nên nói như vậy… ^5-507b
+Có phải trung hữu tồn tại, trung hữu là hữu, thú hướng, nơi cư trú của chúng sinh, luân hồi, cách sinh, chỗ trú của thức, sự có được sự tồn tại cá nhân không? Không nên nói như vậy… ^5-507b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-507c]]
 
-có phải có nghiệp đi đến dục hữu không? Đúng vậy. Có phải có nghiệp đi đến trung hữu không? Không nên nói như vậy… có phải có chúng sinh đi đến dục hữu không? ^5-507c
+có phải có nghiệp đi đến dục hữu không? Đúng vậy. Có phải có nghiệp đi đến trung hữu không? Không nên nói như vậy… có phải có chúng sinh đi đến dục hữu không? Đúng vậy. ^5-507c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-507d]]
 
-Đúng vậy. Có phải có chúng sinh đi đến trung hữu không? Không nên nói như vậy… có phải trong dục hữu, chúng sinh sinh ra, già đi, qua đời, chết đi, tái sinh không? ^5-507d
+Có phải có chúng sinh đi đến trung hữu không? Không nên nói như vậy… có phải trong dục hữu, chúng sinh sinh ra, già đi, qua đời, chết đi, tái sinh không? ^5-507d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-507e]]
 
@@ -17006,19 +16987,19 @@ Không nên nói như vậy… có phải dục hữu là ngũ uẩn hữu khôn
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-507h]]
 
-Có phải sắc hữu tồn tại, sắc hữu là hữu, thú hướng, nơi cư trú của chúng sinh, luân hồi, cách sinh, chỗ trú của thức, sự có được sự tồn tại cá nhân không? ^5-507h
+Có phải sắc hữu tồn tại, sắc hữu là hữu, thú hướng, nơi cư trú của chúng sinh, luân hồi, cách sinh, chỗ trú của thức, sự có được sự tồn tại cá nhân không? Đúng vậy. ^5-507h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-507i]]
 
-Đúng vậy. Có phải trung hữu tồn tại, trung hữu là hữu, thú hướng, nơi cư trú của chúng sinh, luân hồi, cách sinh, chỗ trú của thức, sự có được sự tồn tại cá nhân không? Không nên nói như vậy… ^5-507i
+Có phải trung hữu tồn tại, trung hữu là hữu, thú hướng, nơi cư trú của chúng sinh, luân hồi, cách sinh, chỗ trú của thức, sự có được sự tồn tại cá nhân không? Không nên nói như vậy… ^5-507i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-507j]]
 
-có phải có nghiệp đi đến sắc hữu không? Đúng vậy. Có phải có nghiệp đi đến trung hữu không? Không nên nói như vậy… có phải có chúng sinh đi đến sắc hữu không? ^5-507j
+có phải có nghiệp đi đến sắc hữu không? Đúng vậy. Có phải có nghiệp đi đến trung hữu không? Không nên nói như vậy… có phải có chúng sinh đi đến sắc hữu không? Đúng vậy. ^5-507j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-507k]]
 
-Đúng vậy. Có phải có chúng sinh đi đến trung hữu không? Không nên nói như vậy… có phải trong sắc hữu, chúng sinh sinh ra, già đi, qua đời, chết đi, tái sinh không? ^5-507k
+Có phải có chúng sinh đi đến trung hữu không? Không nên nói như vậy… có phải trong sắc hữu, chúng sinh sinh ra, già đi, qua đời, chết đi, tái sinh không? ^5-507k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-507l]]
 
@@ -17034,19 +17015,19 @@ Không nên nói như vậy… có phải sắc hữu là ngũ uẩn hữu khôn
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-507o]]
 
-Có phải vô sắc hữu tồn tại, vô sắc hữu là hữu, thú hướng, nơi cư trú của chúng sinh, luân hồi, cách sinh, chỗ trú của thức, sự có được sự tồn tại cá nhân không? ^5-507o
+Có phải vô sắc hữu tồn tại, vô sắc hữu là hữu, thú hướng, nơi cư trú của chúng sinh, luân hồi, cách sinh, chỗ trú của thức, sự có được sự tồn tại cá nhân không? Đúng vậy. ^5-507o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-507p]]
 
-Đúng vậy. Có phải trung hữu tồn tại, trung hữu là hữu, thú hướng, nơi cư trú của chúng sinh, luân hồi, cách sinh, chỗ trú của thức, sự có được sự tồn tại cá nhân không? Không nên nói như vậy… ^5-507p
+Có phải trung hữu tồn tại, trung hữu là hữu, thú hướng, nơi cư trú của chúng sinh, luân hồi, cách sinh, chỗ trú của thức, sự có được sự tồn tại cá nhân không? Không nên nói như vậy… ^5-507p
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-507q]]
 
-có phải có nghiệp đi đến vô sắc hữu không? Đúng vậy. Có phải có nghiệp đi đến trung hữu không? Không nên nói như vậy… có phải có chúng sinh đi đến vô sắc hữu không? ^5-507q
+có phải có nghiệp đi đến vô sắc hữu không? Đúng vậy. Có phải có nghiệp đi đến trung hữu không? Không nên nói như vậy… có phải có chúng sinh đi đến vô sắc hữu không? Đúng vậy. ^5-507q
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-507r]]
 
-Đúng vậy. Có phải có chúng sinh đi đến trung hữu không? Không nên nói như vậy… có phải trong vô sắc hữu, chúng sinh sinh ra, già đi, qua đời, chết đi, tái sinh không? ^5-507r
+Có phải có chúng sinh đi đến trung hữu không? Không nên nói như vậy… có phải trong vô sắc hữu, chúng sinh sinh ra, già đi, qua đời, chết đi, tái sinh không? ^5-507r
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-507s]]
 
@@ -17084,11 +17065,11 @@ Có phải đối với người không tạo nghiệp vô gián, trung hữu t�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-508f]]
 
-Không nên nói như vậy… có phải đối với người tạo nghiệp vô gián, trung hữu không tồn tại không? Đúng vậy. ^5-508f
+Không nên nói như vậy… có phải đối với người tạo nghiệp vô gián, trung hữu không tồn tại không? Đúng vậy. Có phải đối với người không tạo nghiệp vô gián, trung hữu không tồn tại không? ^5-508f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-508g]]
 
-Có phải đối với người không tạo nghiệp vô gián, trung hữu không tồn tại không? Không nên nói như vậy… có phải đối với người đi đến địa ngục… người đi đến cõi chúng sinh Vô Tưởng… ^5-508g
+Không nên nói như vậy… có phải đối với người đi đến địa ngục… người đi đến cõi chúng sinh Vô Tưởng… ^5-508g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-508h]]
 
@@ -17151,11 +17132,11 @@ Chẳng phải có ái liên quan đến chúng, dục liên quan đến chúng,
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-510e]]
 
 Nếu có hỷ và hỷ thọ liên quan đến chúng, thì này bạn, chắc chắn không nên nói – “chỉ năm loại dục lạc là dục giới”.
-Có phải chỉ năm loại dục lạc là dục giới không? Đúng vậy. ^5-510e
+Có phải chỉ năm loại dục lạc là dục giới không? ^5-510e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-510f]]
 
-Có phải nhãn của nhân loại không phải là dục giới không? Không nên nói như vậy… có phải nhĩ của nhân loại… tỷ của nhân loại… thiệt của nhân loại… ^5-510f
+Đúng vậy. Có phải nhãn của nhân loại không phải là dục giới không? Không nên nói như vậy… có phải nhĩ của nhân loại… tỷ của nhân loại… thiệt của nhân loại… ^5-510f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-510g]]
 
@@ -17195,11 +17176,11 @@ Không nên nói như vậy… có phải trong các loại dục lạc, các b�
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-511f]]
 
 Không nên nói như vậy…
-Có phải dục giới là hữu, thú hướng, nơi cư trú của chúng sinh, luân hồi, cách sinh, chỗ trú của thức, sự có được sự tồn tại cá nhân không? ^5-511f
+Có phải dục giới là hữu, thú hướng, nơi cư trú của chúng sinh, luân hồi, cách sinh, chỗ trú của thức, sự có được sự tồn tại cá nhân không? Đúng vậy. ^5-511f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-511g]]
 
-Đúng vậy. Có phải các loại dục lạc là hữu, thú hướng, nơi cư trú của chúng sinh, luân hồi, cách sinh, chỗ trú của thức, sự có được sự tồn tại cá nhân không? Không nên nói như vậy… có phải có nghiệp đi đến dục giới không? ^5-511g
+Có phải các loại dục lạc là hữu, thú hướng, nơi cư trú của chúng sinh, luân hồi, cách sinh, chỗ trú của thức, sự có được sự tồn tại cá nhân không? Không nên nói như vậy… có phải có nghiệp đi đến dục giới không? ^5-511g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-511h]]
 
@@ -17224,11 +17205,11 @@ Không nên nói như vậy… có phải dục giới là ngũ uẩn hữu khô
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-511m]]
 
-Không nên nói như vậy… có phải trong dục giới, các bậc Chánh Đẳng Chánh Giác xuất hiện, các bậc Độc Giác xuất hiện, cặp thanh văn chính xuất hiện không? ^5-511m
+Không nên nói như vậy… có phải trong dục giới, các bậc Chánh Đẳng Chánh Giác xuất hiện, các bậc Độc Giác xuất hiện, cặp thanh văn chính xuất hiện không? Đúng vậy. ^5-511m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-511n]]
 
-Đúng vậy. Có phải trong các loại dục lạc, các bậc Chánh Đẳng Chánh Giác xuất hiện, các bậc Độc Giác xuất hiện, cặp thanh văn chính xuất hiện không? Không nên nói như vậy… ^5-511n
+Có phải trong các loại dục lạc, các bậc Chánh Đẳng Chánh Giác xuất hiện, các bậc Độc Giác xuất hiện, cặp thanh văn chính xuất hiện không? Không nên nói như vậy… ^5-511n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-512a]]
 
@@ -17253,11 +17234,11 @@ Phần bàn về các loại dục lạc đã hoàn tất. ^5-512d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-513a]]
 
-Có phải chỉ năm xứ là các dục lạc không? Đúng vậy. Chẳng phải có dục liên quan đến chúng sao? ^5-513a
+Có phải chỉ năm xứ là các dục lạc không? Đúng vậy. Chẳng phải có dục liên quan đến chúng sao? Đúng vậy. ^5-513a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-513b]]
 
-Đúng vậy. Nếu có dục liên quan đến chúng, thì này bạn, chắc chắn không nên nói – “chỉ năm xứ là các dục lạc”. ^5-513b
+Nếu có dục liên quan đến chúng, thì này bạn, chắc chắn không nên nói – “chỉ năm xứ là các dục lạc”. ^5-513b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-513c]]
 
@@ -17335,11 +17316,11 @@ Có phải sắc giới là hữu, thú hướng… sự có được sự tồn
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-515f]]
 
-Đúng vậy. Có phải có nghiệp đi đến sắc không? Không nên nói như vậy… có phải có chúng sinh đi đến sắc giới không? ^5-515f
+Đúng vậy. Có phải có nghiệp đi đến sắc không? Không nên nói như vậy… có phải có chúng sinh đi đến sắc giới không? Đúng vậy. ^5-515f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-515g]]
 
-Đúng vậy. Có phải có chúng sinh đi đến sắc không? Không nên nói như vậy…
+Có phải có chúng sinh đi đến sắc không? Không nên nói như vậy…
 Có phải trong sắc giới, chúng sinh sinh ra, già đi, qua đời, chết đi, tái sinh không? ^5-515g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-515h]]
@@ -17394,11 +17375,11 @@ Có phải vô sắc giới là hữu, thú hướng… sự có được sự t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-517f]]
 
-Đúng vậy. Có phải có nghiệp đi đến thọ không? Không nên nói như vậy… có phải có chúng sinh đi đến vô sắc giới không? ^5-517f
+Đúng vậy. Có phải có nghiệp đi đến thọ không? Không nên nói như vậy… có phải có chúng sinh đi đến vô sắc giới không? Đúng vậy. ^5-517f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-517g]]
 
-Đúng vậy. Có phải có chúng sinh đi đến thọ không? Không nên nói như vậy…
+Có phải có chúng sinh đi đến thọ không? Không nên nói như vậy…
 Có phải trong vô sắc giới, chúng sinh sinh ra, già đi, qua đời, chết đi, tái sinh không? ^5-517g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-517h]]
@@ -17487,15 +17468,15 @@ Không nên nói như vậy… có phải ở đó có ý xứ, có pháp xứ k
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-520f]]
 
 ở đó có thân xứ, có xúc xứ không? Không nên nói như vậy…
-Có phải ở đó có tỷ xứ, không có hương xứ không? Đúng vậy. ^5-520f
+Có phải ở đó có tỷ xứ, không có hương xứ không? ^5-520f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-520g]]
 
-Có phải ở đó có nhãn xứ, không có sắc xứ không? Không nên nói như vậy… có phải ở đó có tỷ xứ, không có hương xứ không? Đúng vậy. ^5-520g
+Đúng vậy. Có phải ở đó có nhãn xứ, không có sắc xứ không? Không nên nói như vậy… có phải ở đó có tỷ xứ, không có hương xứ không? ^5-520g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-520h]]
 
-Có phải ở đó có nhĩ xứ, không có thanh xứ… ở đó có ý xứ, không có pháp xứ không? ^5-520h
+Đúng vậy. Có phải ở đó có nhĩ xứ, không có thanh xứ… ở đó có ý xứ, không có pháp xứ không? ^5-520h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-520i]]
 
@@ -17527,19 +17508,19 @@ bằng nhãn ấy mà thấy sắc ấy không? Đúng vậy. Có phải ở đ�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-521e]]
 
-Có phải ở đó có nhĩ xứ, có thanh xứ… ở đó có ý xứ, có pháp xứ, bằng ý ấy mà nhận biết pháp ấy không? Đúng vậy. ^5-521e
+Có phải ở đó có nhĩ xứ, có thanh xứ… ở đó có ý xứ, có pháp xứ, bằng ý ấy mà nhận biết pháp ấy không? ^5-521e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-521f]]
 
-Có phải ở đó có tỷ xứ, có hương xứ, bằng tỷ ấy mà ngửi hương ấy không? ^5-521f
+Đúng vậy. Có phải ở đó có tỷ xứ, có hương xứ, bằng tỷ ấy mà ngửi hương ấy không? ^5-521f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-521g]]
 
-Không nên nói như vậy… có phải ở đó có ý xứ, có pháp xứ, bằng ý ấy mà nhận biết pháp ấy không? Đúng vậy. ^5-521g
+Không nên nói như vậy… có phải ở đó có ý xứ, có pháp xứ, bằng ý ấy mà nhận biết pháp ấy không? ^5-521g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-521h]]
 
-Có phải ở đó có thiệt xứ, có vị xứ… ở đó có thân xứ, có xúc xứ, ^5-521h
+Đúng vậy. Có phải ở đó có thiệt xứ, có vị xứ… ở đó có thân xứ, có xúc xứ, ^5-521h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-521i]]
 
@@ -17620,11 +17601,11 @@ Có phải trong các vô sắc giới có sắc không? Đúng vậy. Có phả
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-524b]]
 
-Không nên nói như vậy… chẳng phải đó là vô sắc hữu, thú hướng ở vô sắc giới, nơi cư trú của chúng sinh ở vô sắc giới, luân hồi ở vô sắc giới, cách sinh ở vô sắc giới, sự có được sự tồn tại cá nhân ở vô sắc giới sao? ^5-524b
+Không nên nói như vậy… chẳng phải đó là vô sắc hữu, thú hướng ở vô sắc giới, nơi cư trú của chúng sinh ở vô sắc giới, luân hồi ở vô sắc giới, cách sinh ở vô sắc giới, sự có được sự tồn tại cá nhân ở vô sắc giới sao? Đúng vậy. ^5-524b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-524c]]
 
-Đúng vậy. Nếu đó là vô sắc hữu… sự có được sự tồn tại cá nhân ở vô sắc giới, thì này bạn, chắc chắn không nên nói – “trong các vô sắc giới có sắc”.
+Nếu đó là vô sắc hữu… sự có được sự tồn tại cá nhân ở vô sắc giới, thì này bạn, chắc chắn không nên nói – “trong các vô sắc giới có sắc”.
 Có phải trong các vô sắc giới có sắc không? Đúng vậy. ^5-524c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-524d]]
@@ -17645,11 +17626,11 @@ Có phải trong sắc giới có sắc, và đó là sắc hữu, thú hướng
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-525c]]
 
-Không nên nói như vậy… có phải trong sắc giới có sắc, và đó là ngũ uẩn hữu, thú hướng… sự có được sự tồn tại cá nhân không? Đúng vậy. ^5-525c
+Không nên nói như vậy… có phải trong sắc giới có sắc, và đó là ngũ uẩn hữu, thú hướng… sự có được sự tồn tại cá nhân không? ^5-525c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-525d]]
 
-Có phải trong các vô sắc giới có sắc, và đó là ngũ uẩn hữu, thú hướng… sự có được sự tồn tại cá nhân không? Không nên nói như vậy… ^5-525d
+Đúng vậy. Có phải trong các vô sắc giới có sắc, và đó là ngũ uẩn hữu, thú hướng… sự có được sự tồn tại cá nhân không? Không nên nói như vậy… ^5-525d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-525e]]
 
@@ -17661,11 +17642,11 @@ Có phải trong các vô sắc giới có sắc, và đó là vô sắc hữu, 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-525g]]
 
-Không nên nói như vậy… có phải trong các vô sắc giới có sắc, và đó là tứ uẩn hữu, thú hướng… sự có được sự tồn tại cá nhân không? ^5-525g
+Không nên nói như vậy… có phải trong các vô sắc giới có sắc, và đó là tứ uẩn hữu, thú hướng… sự có được sự tồn tại cá nhân không? Đúng vậy. ^5-525g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-525h]]
 
-Đúng vậy. Có phải trong sắc giới[^d41] có sắc, và đó là tứ uẩn hữu, thú hướng… sự có được sự tồn tại cá nhân không? Không nên nói như vậy… ^5-525h
+Có phải trong sắc giới[^d41] có sắc, và đó là tứ uẩn hữu, thú hướng… sự có được sự tồn tại cá nhân không? Không nên nói như vậy… ^5-525h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-526a]]
 
@@ -17690,27 +17671,27 @@ Phần bàn về sắc trong vô sắc giới đã hoàn tất. ^5-526d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-527a]]
 
-Có phải thân nghiệp, là sắc do tâm thiện sinh ra, là thiện không? Đúng vậy. ^5-527a
+Có phải thân nghiệp, là sắc do tâm thiện sinh ra, là thiện không? Đúng vậy. Có phải nó hữu cảnh, ^5-527a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-527b]]
 
-Có phải nó hữu cảnh, nó có sự hướng đến, sự chú hướng, sự lưu ý, sự tác ý, sự tư, sự mong ước, sự mong cầu không? Không nên nói như vậy… ^5-527b
+nó có sự hướng đến, sự chú hướng, sự lưu ý, sự tác ý, sự tư, sự mong ước, sự mong cầu không? Không nên nói như vậy… ^5-527b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-527c]]
 
-chẳng phải nó vô cảnh, nó không có sự hướng đến, sự chú hướng, sự lưu ý, sự tác ý, sự tư, sự mong ước, sự mong cầu sao? Đúng vậy. ^5-527c
+chẳng phải nó vô cảnh, nó không có sự hướng đến, sự chú hướng, sự lưu ý, sự tác ý, sự tư, sự mong ước, sự mong cầu sao? Đúng vậy. Nếu nó vô cảnh, ^5-527c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-527d]]
 
-Nếu nó vô cảnh, nó không có sự hướng đến… sự mong cầu, thì này bạn, chắc chắn không nên nói – “thân nghiệp, là sắc do tâm thiện sinh ra, là thiện”. ^5-527d
+nó không có sự hướng đến… sự mong cầu, thì này bạn, chắc chắn không nên nói – “thân nghiệp, là sắc do tâm thiện sinh ra, là thiện”. ^5-527d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-527e]]
 
-Có phải xúc do tâm thiện sinh ra là thiện, hữu cảnh, nó có sự hướng đến… sự mong cầu không? ^5-527e
+Có phải xúc do tâm thiện sinh ra là thiện, hữu cảnh, nó có sự hướng đến… sự mong cầu không? Đúng vậy. ^5-527e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-527f]]
 
-Đúng vậy. Có phải thân nghiệp, là sắc do tâm thiện sinh ra, là thiện, hữu cảnh, nó có sự hướng đến… sự mong cầu không? ^5-527f
+Có phải thân nghiệp, là sắc do tâm thiện sinh ra, là thiện, hữu cảnh, nó có sự hướng đến… sự mong cầu không? ^5-527f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-527g]]
 
@@ -17722,11 +17703,10 @@ niệm… định… tuệ là thiện, hữu cảnh, nó có sự hướng đ�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-527i]]
 
-Có phải thân nghiệp, là sắc do tâm thiện sinh ra, là thiện, hữu cảnh, nó có sự hướng đến… sự mong cầu không? ^5-527i
+Có phải thân nghiệp, là sắc do tâm thiện sinh ra, là thiện, hữu cảnh, nó có sự hướng đến… sự mong cầu không? Không nên nói như vậy… ^5-527i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-527j]]
 
-Không nên nói như vậy…
 Có phải thân nghiệp, là sắc do tâm thiện sinh ra, là thiện, vô cảnh, nó không có sự hướng đến… sự mong cầu không? ^5-527j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-527k]]
@@ -17773,19 +17753,19 @@ Có phải thân nghiệp, là sắc do tâm thiện sinh ra, là vô ký không
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-528g]]
 
-vị xứ… xúc xứ… địa giới… thủy giới… hỏa giới… phong giới là vô ký không? Đúng vậy. ^5-528g
+vị xứ… xúc xứ… địa giới… thủy giới… hỏa giới… phong giới là vô ký không? ^5-528g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-528h]]
 
-Có phải thân nghiệp, là sắc do tâm thiện sinh ra, là vô ký không? Không nên nói như vậy… ^5-528h
+Đúng vậy. Có phải thân nghiệp, là sắc do tâm thiện sinh ra, là vô ký không? Không nên nói như vậy… ^5-528h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-529a]]
 
-Có phải thân nghiệp, là sắc do tâm thiện sinh ra, vô cảnh, là thiện không? ^5-529a
+Có phải thân nghiệp, là sắc do tâm thiện sinh ra, vô cảnh, là thiện không? Đúng vậy. ^5-529a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-529b]]
 
-Đúng vậy. Có phải sắc xứ do tâm thiện sinh ra, vô cảnh, là thiện không? Không nên nói như vậy… ^5-529b
+Có phải sắc xứ do tâm thiện sinh ra, vô cảnh, là thiện không? Không nên nói như vậy… ^5-529b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-529c]]
 
@@ -17798,11 +17778,11 @@ hương xứ… vị xứ… xúc xứ… địa giới… thủy giới… hỏ
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-529e]]
 
 Không nên nói như vậy…
-Có phải sắc xứ do tâm thiện sinh ra, vô cảnh, là vô ký không? Đúng vậy. ^5-529e
+Có phải sắc xứ do tâm thiện sinh ra, vô cảnh, là vô ký không? ^5-529e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-529f]]
 
-Có phải thân nghiệp, là sắc do tâm thiện sinh ra, vô cảnh, là vô ký không? ^5-529f
+Đúng vậy. Có phải thân nghiệp, là sắc do tâm thiện sinh ra, vô cảnh, là vô ký không? ^5-529f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-529g]]
 
@@ -17810,19 +17790,19 @@ Không nên nói như vậy… có phải thanh xứ do tâm thiện sinh ra… 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-529h]]
 
-địa giới… thủy giới… hỏa giới… phong giới, vô cảnh, là vô ký không? Đúng vậy. ^5-529h
+địa giới… thủy giới… hỏa giới… phong giới, vô cảnh, là vô ký không? ^5-529h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-529i]]
 
-Có phải thân nghiệp, là sắc do tâm thiện sinh ra, vô cảnh, là vô ký không? Không nên nói như vậy… ^5-529i
+Đúng vậy. Có phải thân nghiệp, là sắc do tâm thiện sinh ra, vô cảnh, là vô ký không? Không nên nói như vậy… ^5-529i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-530a]]
 
-Có phải thân nghiệp, là sắc do tâm thiện sinh ra, bất tương ưng với xúc, là thiện không? ^5-530a
+Có phải thân nghiệp, là sắc do tâm thiện sinh ra, bất tương ưng với xúc, là thiện không? Đúng vậy. ^5-530a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-530b]]
 
-Đúng vậy. Có phải sắc xứ do tâm thiện sinh ra, bất tương ưng với xúc, là thiện không? Không nên nói như vậy… ^5-530b
+Có phải sắc xứ do tâm thiện sinh ra, bất tương ưng với xúc, là thiện không? Không nên nói như vậy… ^5-530b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-530c]]
 
@@ -17835,11 +17815,11 @@ hương xứ… vị xứ… xúc xứ… địa giới… thủy giới… hỏ
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-530e]]
 
 Không nên nói như vậy…
-Có phải sắc xứ do tâm thiện sinh ra, bất tương ưng với xúc, là vô ký không? Đúng vậy. ^5-530e
+Có phải sắc xứ do tâm thiện sinh ra, bất tương ưng với xúc, là vô ký không? ^5-530e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-530f]]
 
-Có phải thân nghiệp, là sắc do tâm thiện sinh ra, bất tương ưng với xúc, là vô ký không? ^5-530f
+Đúng vậy. Có phải thân nghiệp, là sắc do tâm thiện sinh ra, bất tương ưng với xúc, là vô ký không? ^5-530f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-530g]]
 
@@ -17871,11 +17851,10 @@ Không nên nói như vậy… có phải thân nghiệp, là sắc do tâm thi�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-531e]]
 
-hỏa giới… phong giới, vô cảnh, bất tương ưng với xúc, là thiện không? ^5-531e
+hỏa giới… phong giới, vô cảnh, bất tương ưng với xúc, là thiện không? Không nên nói như vậy… ^5-531e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-531f]]
 
-Không nên nói như vậy…
 Có phải sắc xứ do tâm thiện sinh ra, vô cảnh, bất tương ưng với xúc, là vô ký không? Đúng vậy. ^5-531f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-531g]]
@@ -17884,11 +17863,11 @@ Có phải thân nghiệp, là sắc do tâm thiện sinh ra, vô cảnh, bất 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-531h]]
 
-Không nên nói như vậy… có phải thanh xứ do tâm thiện sinh ra… hương xứ… vị xứ… xúc xứ… địa giới… thủy giới… hỏa giới… ^5-531h
+Không nên nói như vậy… có phải thanh xứ do tâm thiện sinh ra… hương xứ… vị xứ… xúc xứ… ^5-531h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-531i]]
 
-phong giới, vô cảnh, bất tương ưng với xúc, là vô ký không? Đúng vậy. ^5-531i
+địa giới… thủy giới… hỏa giới… phong giới, vô cảnh, bất tương ưng với xúc, là vô ký không? Đúng vậy. ^5-531i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-531j]]
 
@@ -17900,11 +17879,11 @@ Có phải khẩu nghiệp, là sắc do tâm thiện sinh ra, là thiện khôn
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-532b]]
 
-Không nên nói như vậy… chẳng phải nó vô cảnh, nó không có sự hướng đến… sự mong cầu sao? ^5-532b
+Không nên nói như vậy… chẳng phải nó vô cảnh, nó không có sự hướng đến… sự mong cầu sao? Đúng vậy. ^5-532b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-532c]]
 
-Đúng vậy. Nếu nó vô cảnh, nó không có sự hướng đến… sự mong cầu; thì này bạn, chắc chắn không nên nói – “khẩu nghiệp, là sắc do tâm thiện sinh ra, là thiện”. ^5-532c
+Nếu nó vô cảnh, nó không có sự hướng đến… sự mong cầu; thì này bạn, chắc chắn không nên nói – “khẩu nghiệp, là sắc do tâm thiện sinh ra, là thiện”. ^5-532c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-532d]]
 
@@ -17924,16 +17903,15 @@ Không nên nói như vậy… có phải thọ do tâm thiện sinh ra… tư�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-532h]]
 
-Có phải khẩu nghiệp, là sắc do tâm thiện sinh ra, là thiện, hữu cảnh, nó có sự hướng đến… sự mong cầu không? ^5-532h
+Có phải khẩu nghiệp, là sắc do tâm thiện sinh ra, là thiện, hữu cảnh, nó có sự hướng đến… sự mong cầu không? Không nên nói như vậy… ^5-532h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-532i]]
 
-Không nên nói như vậy…
-Có phải khẩu nghiệp, là sắc do tâm thiện sinh ra, là thiện, vô cảnh, nó không có sự hướng đến… sự mong cầu không? Đúng vậy. ^5-532i
+Có phải khẩu nghiệp, là sắc do tâm thiện sinh ra, là thiện, vô cảnh, nó không có sự hướng đến… sự mong cầu không? ^5-532i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-532j]]
 
-Có phải xúc do tâm thiện sinh ra là thiện, vô cảnh, nó không có sự hướng đến… sự mong cầu không? ^5-532j
+Đúng vậy. Có phải xúc do tâm thiện sinh ra là thiện, vô cảnh, nó không có sự hướng đến… sự mong cầu không? ^5-532j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-532k]]
 
@@ -17941,11 +17919,11 @@ Không nên nói như vậy… có phải khẩu nghiệp, là sắc do tâm thi
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-532l]]
 
-Có phải thọ do tâm thiện sinh ra… tưởng… tư… tín… tinh tấn… niệm… định… tuệ là thiện, vô cảnh, nó không có sự hướng đến… sự mong cầu không? ^5-532l
+Có phải thọ do tâm thiện sinh ra… tưởng… tư… tín… tinh tấn… niệm… định… tuệ là thiện, vô cảnh, ^5-532l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-532m]]
 
-Không nên nói như vậy…
+nó không có sự hướng đến… sự mong cầu không? Không nên nói như vậy…
 Có phải khẩu nghiệp, là sắc do tâm thiện sinh ra, là thiện không? Đúng vậy. ^5-532m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-532n]]
@@ -17954,11 +17932,11 @@ Có phải bất cứ sắc nào do tâm thiện sinh ra, tất cả đều là 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-533a]]
 
-Có phải thân nghiệp, là sắc do tâm bất thiện sinh ra, là bất thiện không? Đúng vậy. ^5-533a
+Có phải thân nghiệp, là sắc do tâm bất thiện sinh ra, là bất thiện không? Đúng vậy. Có phải nó hữu cảnh, ^5-533a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-533b]]
 
-Có phải nó hữu cảnh, nó có sự hướng đến, sự chú hướng, sự lưu ý, sự tác ý, sự tư, sự mong ước, sự mong cầu không? Không nên nói như vậy… ^5-533b
+nó có sự hướng đến, sự chú hướng, sự lưu ý, sự tác ý, sự tư, sự mong ước, sự mong cầu không? Không nên nói như vậy… ^5-533b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-533c]]
 
@@ -17990,24 +17968,23 @@ vô tàm… vô quý là bất thiện, hữu cảnh, nó có sự hướng đ�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-533j]]
 
-Có phải thân nghiệp, là sắc do tâm bất thiện sinh ra, là bất thiện, hữu cảnh, nó có sự hướng đến… sự mong cầu không? ^5-533j
+Có phải thân nghiệp, là sắc do tâm bất thiện sinh ra, là bất thiện, hữu cảnh, nó có sự hướng đến… sự mong cầu không? Không nên nói như vậy… ^5-533j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-533k]]
 
-Không nên nói như vậy…
-Có phải thân nghiệp, là sắc do tâm bất thiện sinh ra, là bất thiện, vô cảnh, nó không có sự hướng đến… sự mong cầu không? Đúng vậy. ^5-533k
+Có phải thân nghiệp, là sắc do tâm bất thiện sinh ra, là bất thiện, vô cảnh, nó không có sự hướng đến… sự mong cầu không? ^5-533k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-533l]]
 
-Có phải xúc do tâm bất thiện sinh ra là bất thiện, vô cảnh, nó không có sự hướng đến… sự mong cầu không? ^5-533l
+Đúng vậy. Có phải xúc do tâm bất thiện sinh ra là bất thiện, vô cảnh, nó không có sự hướng đến… sự mong cầu không? ^5-533l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-533m]]
 
-Không nên nói như vậy… có phải thân nghiệp, là sắc do tâm bất thiện sinh ra, là bất thiện, vô cảnh, nó không có sự hướng đến… sự mong cầu không? Đúng vậy. ^5-533m
+Không nên nói như vậy… có phải thân nghiệp, là sắc do tâm bất thiện sinh ra, là bất thiện, vô cảnh, nó không có sự hướng đến… sự mong cầu không? ^5-533m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-533n]]
 
-Có phải thọ do tâm bất thiện sinh ra… tưởng… tư… ái… sân… si… mạn… kiến… hoài nghi… hôn trầm… ^5-533n
+Đúng vậy. Có phải thọ do tâm bất thiện sinh ra… tưởng… tư… ái… sân… si… mạn… kiến… hoài nghi… hôn trầm… ^5-533n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-533o]]
 
@@ -18016,11 +17993,11 @@ trạo cử… vô tàm… vô quý là bất thiện, vô cảnh, nó không c�
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-533p]]
 
 Không nên nói như vậy…
-Có phải thân nghiệp, là sắc do tâm bất thiện sinh ra, là bất thiện không? ^5-533p
+Có phải thân nghiệp, là sắc do tâm bất thiện sinh ra, là bất thiện không? Đúng vậy. ^5-533p
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-533q]]
 
-Đúng vậy. Có phải bất cứ sắc nào do tâm bất thiện sinh ra, tất cả đều là bất thiện không? Không nên nói như vậy… ^5-533q
+Có phải bất cứ sắc nào do tâm bất thiện sinh ra, tất cả đều là bất thiện không? Không nên nói như vậy… ^5-533q
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-534a]]
 
@@ -18052,24 +18029,23 @@ vô tàm… vô quý là bất thiện, hữu cảnh, nó có sự hướng đ�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-534h]]
 
-Có phải khẩu nghiệp, là sắc do tâm bất thiện sinh ra, là bất thiện, hữu cảnh, nó có sự hướng đến… sự mong cầu không? ^5-534h
+Có phải khẩu nghiệp, là sắc do tâm bất thiện sinh ra, là bất thiện, hữu cảnh, nó có sự hướng đến… sự mong cầu không? Không nên nói như vậy… ^5-534h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-534i]]
 
-Không nên nói như vậy…
-Có phải khẩu nghiệp, là sắc do tâm bất thiện sinh ra, là bất thiện, vô cảnh, nó không có sự hướng đến… sự mong cầu không? Đúng vậy. ^5-534i
+Có phải khẩu nghiệp, là sắc do tâm bất thiện sinh ra, là bất thiện, vô cảnh, nó không có sự hướng đến… sự mong cầu không? ^5-534i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-534j]]
 
-Có phải xúc do tâm bất thiện sinh ra là bất thiện, vô cảnh, nó không có sự hướng đến… sự mong cầu không? ^5-534j
+Đúng vậy. Có phải xúc do tâm bất thiện sinh ra là bất thiện, vô cảnh, nó không có sự hướng đến… sự mong cầu không? ^5-534j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-534k]]
 
-Không nên nói như vậy… có phải khẩu nghiệp, là sắc do tâm bất thiện sinh ra, là bất thiện, vô cảnh, nó không có sự hướng đến… sự mong cầu không? Đúng vậy. ^5-534k
+Không nên nói như vậy… có phải khẩu nghiệp, là sắc do tâm bất thiện sinh ra, là bất thiện, vô cảnh, nó không có sự hướng đến… sự mong cầu không? ^5-534k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-534l]]
 
-Có phải thọ do tâm bất thiện sinh ra… tưởng… tư… ái… sân… si… mạn… kiến… hoài nghi… hôn trầm… ^5-534l
+Đúng vậy. Có phải thọ do tâm bất thiện sinh ra… tưởng… tư… ái… sân… si… mạn… kiến… hoài nghi… hôn trầm… ^5-534l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-534m]]
 
@@ -18078,11 +18054,11 @@ trạo cử… vô tàm… vô quý là bất thiện, vô cảnh, nó không c�
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-534n]]
 
 Không nên nói như vậy…
-Có phải khẩu nghiệp, là sắc do tâm bất thiện sinh ra, là bất thiện không? ^5-534n
+Có phải khẩu nghiệp, là sắc do tâm bất thiện sinh ra, là bất thiện không? Đúng vậy. ^5-534n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-534o]]
 
-Đúng vậy. Có phải bất cứ sắc nào do tâm bất thiện sinh ra, tất cả đều là bất thiện không? Không nên nói như vậy… ^5-534o
+Có phải bất cứ sắc nào do tâm bất thiện sinh ra, tất cả đều là bất thiện không? Không nên nói như vậy… ^5-534o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-535a]]
 
@@ -18090,20 +18066,19 @@ Có phải khẩu nghiệp, là sắc do tâm bất thiện sinh ra, là bất t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-535b]]
 
-Không nên nói như vậy… có phải khẩu nghiệp, là sắc do tâm bất thiện sinh ra, là bất thiện không? ^5-535b
+Không nên nói như vậy… có phải khẩu nghiệp, là sắc do tâm bất thiện sinh ra, là bất thiện không? Đúng vậy. ^5-535b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-535c]]
 
-Đúng vậy. Có phải thanh xứ do tâm bất thiện sinh ra… hương xứ… vị xứ… xúc xứ… địa giới… thủy giới… ^5-535c
+Có phải thanh xứ do tâm bất thiện sinh ra… hương xứ… vị xứ… xúc xứ… địa giới… thủy giới… ^5-535c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-535d]]
 
-hỏa giới… phong giới, chất bất tịnh, nước mắt, máu, mồ hôi là bất thiện không? Không nên nói như vậy…
-Có phải sắc xứ do tâm bất thiện sinh ra là vô ký không? ^5-535d
+hỏa giới… phong giới, chất bất tịnh, nước mắt, máu, mồ hôi là bất thiện không? Không nên nói như vậy… ^5-535d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-535e]]
 
-Đúng vậy. Có phải khẩu nghiệp, là sắc do tâm bất thiện sinh ra, là vô ký không? ^5-535e
+Có phải sắc xứ do tâm bất thiện sinh ra là vô ký không? Đúng vậy. Có phải khẩu nghiệp, là sắc do tâm bất thiện sinh ra, là vô ký không? ^5-535e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-535f]]
 
@@ -18111,27 +18086,27 @@ Không nên nói như vậy… có phải thanh xứ do tâm bất thiện sinh 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-535g]]
 
-địa giới… thủy giới… hỏa giới… phong giới, chất bất tịnh, nước mắt, máu, mồ hôi là vô ký không? Đúng vậy. ^5-535g
+địa giới… thủy giới… hỏa giới… phong giới, chất bất tịnh, nước mắt, máu, mồ hôi là vô ký không? ^5-535g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-535h]]
 
-Có phải khẩu nghiệp, là sắc do tâm bất thiện sinh ra, là vô ký không? Không nên nói như vậy… ^5-535h
+Đúng vậy. Có phải khẩu nghiệp, là sắc do tâm bất thiện sinh ra, là vô ký không? Không nên nói như vậy… ^5-535h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-536a]]
 
-Có phải khẩu nghiệp, là sắc do tâm bất thiện sinh ra, vô cảnh, là bất thiện không? ^5-536a
+Có phải khẩu nghiệp, là sắc do tâm bất thiện sinh ra, vô cảnh, là bất thiện không? Đúng vậy. ^5-536a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-536b]]
 
-Đúng vậy. Có phải sắc xứ do tâm bất thiện sinh ra, vô cảnh, là bất thiện không? Không nên nói như vậy… ^5-536b
+Có phải sắc xứ do tâm bất thiện sinh ra, vô cảnh, là bất thiện không? Không nên nói như vậy… ^5-536b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-536c]]
 
-có phải khẩu nghiệp, là sắc do tâm bất thiện sinh ra, vô cảnh, là bất thiện không? ^5-536c
+có phải khẩu nghiệp, là sắc do tâm bất thiện sinh ra, vô cảnh, là bất thiện không? Đúng vậy. ^5-536c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-536d]]
 
-Đúng vậy. Có phải thanh xứ do tâm bất thiện sinh ra… hương xứ… vị xứ… xúc xứ… địa giới… thủy giới… ^5-536d
+Có phải thanh xứ do tâm bất thiện sinh ra… hương xứ… vị xứ… xúc xứ… địa giới… thủy giới… ^5-536d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-536e]]
 
@@ -18148,11 +18123,11 @@ Có phải khẩu nghiệp, là sắc do tâm bất thiện sinh ra, vô cảnh,
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-536h]]
 
-có phải thanh xứ do tâm bất thiện sinh ra… hương xứ… vị xứ… xúc xứ… địa giới… thủy giới… hỏa giới… ^5-536h
+có phải thanh xứ do tâm bất thiện sinh ra… hương xứ… vị xứ… xúc xứ… ^5-536h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-536i]]
 
-phong giới, chất bất tịnh, nước mắt, máu, mồ hôi, vô cảnh, là vô ký không? Đúng vậy. ^5-536i
+địa giới… thủy giới… hỏa giới… phong giới, chất bất tịnh, nước mắt, máu, mồ hôi, vô cảnh, là vô ký không? Đúng vậy. ^5-536i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-536j]]
 
@@ -18160,44 +18135,44 @@ Có phải khẩu nghiệp, là sắc do tâm bất thiện sinh ra, vô cảnh,
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-537a]]
 
-Có phải khẩu nghiệp, là sắc do tâm bất thiện sinh ra, bất tương ưng với xúc, là bất thiện không? ^5-537a
+Có phải khẩu nghiệp, là sắc do tâm bất thiện sinh ra, bất tương ưng với xúc, là bất thiện không? Đúng vậy. ^5-537a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-537b]]
 
-Đúng vậy. Có phải sắc xứ do tâm bất thiện sinh ra, bất tương ưng với xúc, là bất thiện không? Không nên nói như vậy… ^5-537b
+Có phải sắc xứ do tâm bất thiện sinh ra, bất tương ưng với xúc, là bất thiện không? Không nên nói như vậy… ^5-537b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-537c]]
 
-có phải khẩu nghiệp, là sắc do tâm bất thiện sinh ra, bất tương ưng với xúc, là bất thiện không? ^5-537c
+có phải khẩu nghiệp, là sắc do tâm bất thiện sinh ra, bất tương ưng với xúc, là bất thiện không? Đúng vậy. ^5-537c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-537d]]
 
-Đúng vậy. Có phải thanh xứ do tâm bất thiện sinh ra… hương xứ… vị xứ… xúc xứ… địa giới… thủy giới… hỏa giới… ^5-537d
+Có phải thanh xứ do tâm bất thiện sinh ra… hương xứ… vị xứ… xúc xứ… ^5-537d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-537e]]
 
-phong giới, chất bất tịnh, nước mắt, máu, mồ hôi, bất tương ưng với xúc, là bất thiện không? ^5-537e
+địa giới… thủy giới… hỏa giới… phong giới, chất bất tịnh, nước mắt, máu, mồ hôi, bất tương ưng với xúc, là bất thiện không? ^5-537e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-537f]]
 
 Không nên nói như vậy…
-Có phải sắc xứ do tâm bất thiện sinh ra, bất tương ưng với xúc, là vô ký không? Đúng vậy. ^5-537f
+Có phải sắc xứ do tâm bất thiện sinh ra, bất tương ưng với xúc, là vô ký không? ^5-537f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-537g]]
 
-Có phải khẩu nghiệp, là sắc do tâm bất thiện sinh ra, vô cảnh, bất tương ưng với xúc, là vô ký không? ^5-537g
+Đúng vậy. Có phải khẩu nghiệp, là sắc do tâm bất thiện sinh ra, vô cảnh, bất tương ưng với xúc, là vô ký không? ^5-537g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-537h]]
 
-Không nên nói như vậy… có phải thanh xứ do tâm bất thiện sinh ra… hương xứ… vị xứ… xúc xứ… địa giới… thủy giới… hỏa giới… ^5-537h
+Không nên nói như vậy… có phải thanh xứ do tâm bất thiện sinh ra… hương xứ… vị xứ… xúc xứ… ^5-537h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-537i]]
 
-phong giới, chất bất tịnh, nước mắt, máu, mồ hôi, vô cảnh, bất tương ưng với xúc, là vô ký không? Đúng vậy. ^5-537i
+địa giới… thủy giới… hỏa giới… phong giới, chất bất tịnh, nước mắt, máu, mồ hôi, vô cảnh, bất tương ưng với xúc, là vô ký không? ^5-537i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-537j]]
 
-Có phải khẩu nghiệp, là sắc do tâm bất thiện sinh ra, vô cảnh, bất tương ưng với xúc, là vô ký không? ^5-537j
+Đúng vậy. Có phải khẩu nghiệp, là sắc do tâm bất thiện sinh ra, vô cảnh, bất tương ưng với xúc, là vô ký không? ^5-537j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-537k]]
 
@@ -18214,20 +18189,20 @@ Không nên nói như vậy… có phải khẩu nghiệp, là sắc do tâm b�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-537n]]
 
-Đúng vậy. Có phải thanh xứ do tâm bất thiện sinh ra… hương xứ… vị xứ… xúc xứ… địa giới… thủy giới… hỏa giới… ^5-537n
+Đúng vậy. Có phải thanh xứ do tâm bất thiện sinh ra… hương xứ… vị xứ… xúc xứ… ^5-537n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-537o]]
 
-phong giới, chất bất tịnh, nước mắt, máu, mồ hôi, vô cảnh, bất tương ưng với xúc, là bất thiện không? ^5-537o
+địa giới… thủy giới… hỏa giới… phong giới, chất bất tịnh, nước mắt, máu, mồ hôi, vô cảnh, bất tương ưng với xúc, là bất thiện không? ^5-537o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-537p]]
 
 Không nên nói như vậy…
-Có phải sắc xứ do tâm bất thiện sinh ra, vô cảnh, bất tương ưng với xúc, là vô ký không? Đúng vậy. ^5-537p
+Có phải sắc xứ do tâm bất thiện sinh ra, vô cảnh, bất tương ưng với xúc, là vô ký không? ^5-537p
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-537q]]
 
-Có phải khẩu nghiệp, là sắc do tâm bất thiện sinh ra, vô cảnh, bất tương ưng với xúc, là vô ký không? ^5-537q
+Đúng vậy. Có phải khẩu nghiệp, là sắc do tâm bất thiện sinh ra, vô cảnh, bất tương ưng với xúc, là vô ký không? ^5-537q
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-537r]]
 
@@ -18243,20 +18218,20 @@ Có phải khẩu nghiệp, là sắc do tâm bất thiện sinh ra, vô cảnh,
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-538a]]
 
-Có phải không nên nói – “sắc vừa là thiện vừa là bất thiện” không? Đúng vậy. Chẳng phải thân nghiệp, khẩu nghiệp vừa là thiện vừa là bất thiện sao? ^5-538a
+Có phải không nên nói – “sắc vừa là thiện vừa là bất thiện” không? Đúng vậy. Chẳng phải thân nghiệp, khẩu nghiệp vừa là thiện vừa là bất thiện sao? Đúng vậy. ^5-538a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-538b]]
 
-Đúng vậy. Nếu thân nghiệp, khẩu nghiệp vừa là thiện vừa là bất thiện, thì này bạn, chắc chắn nên nói – “sắc vừa là thiện vừa là bất thiện”.
+Nếu thân nghiệp, khẩu nghiệp vừa là thiện vừa là bất thiện, thì này bạn, chắc chắn nên nói – “sắc vừa là thiện vừa là bất thiện”.
 Có phải sắc vừa là thiện vừa là bất thiện không? ^5-538b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-538c]]
 
-Đúng vậy. Có phải nhãn xứ vừa là thiện vừa là bất thiện không? Không nên nói như vậy… có phải sắc vừa là thiện vừa là bất thiện không? ^5-538c
+Đúng vậy. Có phải nhãn xứ vừa là thiện vừa là bất thiện không? Không nên nói như vậy… có phải sắc vừa là thiện vừa là bất thiện không? Đúng vậy. ^5-538c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-538d]]
 
-Đúng vậy. Có phải nhĩ xứ… tỷ xứ… thiệt xứ… thân xứ… sắc xứ… thanh xứ… hương xứ… vị xứ… xúc xứ… ^5-538d
+Có phải nhĩ xứ… tỷ xứ… thiệt xứ… thân xứ… sắc xứ… thanh xứ… hương xứ… vị xứ… xúc xứ… ^5-538d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-538e]]
 
@@ -18382,11 +18357,11 @@ Có phải mạng quyền sắc không tồn tại không? Đúng vậy. Có ph�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-540b]]
 
-Không nên nói như vậy… có phải các pháp sắc có tuổi thọ, sự tồn tại, sự tiếp diễn, sự kéo dài, sự vận động, sự tiến triển, sự gìn giữ không? ^5-540b
+Không nên nói như vậy… có phải các pháp sắc có tuổi thọ, sự tồn tại, sự tiếp diễn, sự kéo dài, sự vận động, sự tiến triển, sự gìn giữ không? Đúng vậy. ^5-540b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-540c]]
 
-Đúng vậy. Nếu các pháp sắc có tuổi thọ, sự tồn tại, sự tiếp diễn, sự kéo dài, sự vận động, sự tiến triển, sự gìn giữ, thì này bạn, chắc chắn không nên nói – “mạng quyền sắc không tồn tại”. ^5-540c
+Nếu các pháp sắc có tuổi thọ, sự tồn tại, sự tiếp diễn, sự kéo dài, sự vận động, sự tiến triển, sự gìn giữ, thì này bạn, chắc chắn không nên nói – “mạng quyền sắc không tồn tại”. ^5-540c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-540d]]
 
@@ -18398,11 +18373,11 @@ Có phải các pháp phi sắc có tuổi thọ, sự tồn tại, sự tiếp 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-540f]]
 
-Không nên nói như vậy… có phải các pháp sắc có tuổi thọ, sự tồn tại, sự tiếp diễn, sự kéo dài, sự vận động, sự tiến triển, sự gìn giữ, mạng quyền sắc không tồn tại không? ^5-540f
+Không nên nói như vậy… có phải các pháp sắc có tuổi thọ, sự tồn tại, sự tiếp diễn, sự kéo dài, sự vận động, sự tiến triển, sự gìn giữ, mạng quyền sắc không tồn tại không? Đúng vậy. ^5-540f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-540g]]
 
-Đúng vậy. Có phải các pháp phi sắc có tuổi thọ, sự tồn tại, sự tiếp diễn, sự kéo dài, sự vận động, sự tiến triển, sự gìn giữ, mạng quyền phi sắc không tồn tại không? ^5-540g
+Có phải các pháp phi sắc có tuổi thọ, sự tồn tại, sự tiếp diễn, sự kéo dài, sự vận động, sự tiến triển, sự gìn giữ, mạng quyền phi sắc không tồn tại không? ^5-540g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-540h]]
 
@@ -18411,11 +18386,11 @@ Có phải tuổi thọ của các pháp phi sắc là mạng quyền phi sắc 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-540i]]
 
-Không nên nói như vậy… có phải tuổi thọ của các pháp sắc không nên được gọi là – “mạng quyền sắc” không? ^5-540i
+Không nên nói như vậy… có phải tuổi thọ của các pháp sắc không nên được gọi là – “mạng quyền sắc” không? Đúng vậy. ^5-540i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-540j]]
 
-Đúng vậy. Có phải tuổi thọ của các pháp phi sắc không nên được gọi là – “mạng quyền phi sắc” không? Không nên nói như vậy… ^5-540j
+Có phải tuổi thọ của các pháp phi sắc không nên được gọi là – “mạng quyền phi sắc” không? Không nên nói như vậy… ^5-540j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-541a]]
 
@@ -18428,11 +18403,11 @@ Có phải tuổi thọ của các pháp phi sắc không nên được gọi l�
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-541c]]
 
 “mạng quyền phi sắc” không? Không nên nói như vậy…
-Có phải tuổi thọ của các pháp sắc và phi sắc là mạng quyền phi sắc không? ^5-541c
+Có phải tuổi thọ của các pháp sắc và phi sắc là mạng quyền phi sắc không? Đúng vậy. ^5-541c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-541d]]
 
-Đúng vậy. Có phải tuổi thọ của các pháp sắc và phi sắc là mạng quyền sắc không? Không nên nói như vậy…
+Có phải tuổi thọ của các pháp sắc và phi sắc là mạng quyền sắc không? Không nên nói như vậy…
 Có phải tuổi thọ của các pháp sắc và phi sắc không nên được gọi là – ^5-541d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-541e]]
@@ -18543,11 +18518,11 @@ Không nên nói như vậy… có phải do nghiệp làm nhân, bậc nhất l
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-546e]]
 
 Không nên nói như vậy…
-Có phải do nghiệp làm nhân, bậc A-la-hán thối thất khỏi trạng thái A-la-hán không? Đúng vậy. ^5-546e
+Có phải do nghiệp làm nhân, bậc A-la-hán thối thất khỏi trạng thái A-la-hán không? Đúng vậy. Có phải do nghiệp sát sinh làm nhân không? ^5-546e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-546f]]
 
-Có phải do nghiệp sát sinh làm nhân không? Không nên nói như vậy… có phải do nghiệp trộm cắp làm nhân… do nghiệp tà dâm làm nhân… ^5-546f
+Không nên nói như vậy… có phải do nghiệp trộm cắp làm nhân… do nghiệp tà dâm làm nhân… ^5-546f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-546g]]
 
@@ -18560,15 +18535,15 @@ do nghiệp giết mẹ làm nhân… do nghiệp giết cha làm nhân… do ng
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-546i]]
 
 Không nên nói như vậy…
-Do nghiệp nào làm nhân? ^5-546i
+Do nghiệp nào làm nhân? Bởi vì người ấy vu khống các bậc A-la-hán. ^5-546i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-546j]]
 
-Bởi vì người ấy vu khống các bậc A-la-hán. Có phải do nghiệp vu khống các bậc A-la-hán làm nhân, bậc A-la-hán thối thất khỏi trạng thái A-la-hán không? Đúng vậy. ^5-546j
+Có phải do nghiệp vu khống các bậc A-la-hán làm nhân, bậc A-la-hán thối thất khỏi trạng thái A-la-hán không? Đúng vậy. Có phải bất cứ ai vu khống các bậc A-la-hán, ^5-546j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-546k]]
 
-Có phải bất cứ ai vu khống các bậc A-la-hán, tất cả những người ấy đều tác chứng trạng thái A-la-hán không? Không nên nói như vậy…
+tất cả những người ấy đều tác chứng trạng thái A-la-hán không? Không nên nói như vậy…
 Phần bàn về nghiệp làm nhân đã hoàn tất.
 Chương thứ tám.
 Tóm tắt của chương này – ^5-546k
@@ -18587,11 +18562,11 @@ sự tồn tại cá nhân gồm lục nhập ở sắc giới, trong các vô s
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-547a]]
 
-Có phải đối với người thấy lợi ích, có sự đoạn trừ các kiết sử không? Đúng vậy. Chẳng phải đối với người chú tâm đến các hành là vô thường, các kiết sử được đoạn trừ sao? ^5-547a
+Có phải đối với người thấy lợi ích, có sự đoạn trừ các kiết sử không? Đúng vậy. Chẳng phải đối với người chú tâm đến các hành là vô thường, các kiết sử được đoạn trừ sao? Đúng vậy. ^5-547a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-547b]]
 
-Đúng vậy. Nếu đối với người chú tâm đến các hành là vô thường, các kiết sử được đoạn trừ, thì này bạn, chắc chắn không nên nói – “đối với người thấy lợi ích, có sự đoạn trừ các kiết sử”. ^5-547b
+Nếu đối với người chú tâm đến các hành là vô thường, các kiết sử được đoạn trừ, thì này bạn, chắc chắn không nên nói – “đối với người thấy lợi ích, có sự đoạn trừ các kiết sử”. ^5-547b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-547c]]
 
@@ -18599,11 +18574,11 @@ Chẳng phải đối với người chú tâm đến các hành là khổ… l�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-547d]]
 
-là điều đáng sợ… là tai nạn… là cái dao động… là cái dễ vỡ… là cái không bền vững… là cái không phải nơi che chở… là cái không phải nơi ẩn náu… là cái không phải nơi nương tựa… ^5-547d
+là điều đáng sợ… là tai nạn… là cái dao động… là cái dễ vỡ… là cái không bền vững… là cái không phải nơi che chở… là cái không phải nơi ẩn náu… là cái không phải nơi nương tựa… là cái không trở thành nơi nương tựa… là cái rỗng không… ^5-547d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-547e]]
 
-là cái không trở thành nơi nương tựa… là cái rỗng không… là cái hư rỗng… là cái trống rỗng… là cái vô ngã… là sự nguy hại… là có bản chất biến đổi, các kiết sử được đoạn trừ sao? ^5-547e
+là cái hư rỗng… là cái trống rỗng… là cái vô ngã… là sự nguy hại… là có bản chất biến đổi, các kiết sử được đoạn trừ sao? ^5-547e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-547f]]
 
@@ -18661,11 +18636,11 @@ Có phải kiết sử có điều bất tử làm cảnh không? Đúng vậy. 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-549b]]
 
-là cảnh thủ, là cảnh phiền não không? Không nên nói như vậy… chẳng phải điều bất tử phi cảnh kiết sử, phi cảnh phược… phi cảnh phiền não sao? Đúng vậy. ^5-549b
+là cảnh thủ, là cảnh phiền não không? Không nên nói như vậy… chẳng phải điều bất tử phi cảnh kiết sử, phi cảnh phược… phi cảnh phiền não sao? ^5-549b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-549c]]
 
-Nếu điều bất tử phi cảnh kiết sử… phi cảnh phiền não, thì này bạn, chắc chắn không nên nói – “kiết sử có điều bất tử làm cảnh”. ^5-549c
+Đúng vậy. Nếu điều bất tử phi cảnh kiết sử… phi cảnh phiền não, thì này bạn, chắc chắn không nên nói – “kiết sử có điều bất tử làm cảnh”. ^5-549c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-549d]]
 
@@ -18703,19 +18678,19 @@ Có phải điều bất tử khơi dậy si, tạo ra vô tri, làm cho không 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-549l]]
 
-chẳng phải điều bất tử không khơi dậy si, không tạo ra vô tri, không làm cho không có mắt, làm tăng trưởng tuệ, không thuộc về phía gây phiền não, dẫn đến Niết-bàn sao? ^5-549l
+chẳng phải điều bất tử không khơi dậy si, không tạo ra vô tri, không làm cho không có mắt, làm tăng trưởng tuệ, không thuộc về phía gây phiền não, dẫn đến Niết-bàn sao? Đúng vậy. ^5-549l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-549m]]
 
-Đúng vậy. Nếu điều bất tử không khơi dậy si, không tạo ra vô tri… dẫn đến Niết-bàn, thì này bạn, chắc chắn không nên nói – “khi lấy điều bất tử làm cảnh, si sinh khởi”. ^5-549m
+Nếu điều bất tử không khơi dậy si, không tạo ra vô tri… dẫn đến Niết-bàn, thì này bạn, chắc chắn không nên nói – “khi lấy điều bất tử làm cảnh, si sinh khởi”. ^5-549m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-550a]]
 
-Có phải khi lấy sắc làm cảnh, các kiết sử sinh khởi, sắc là cảnh kiết sử, là cảnh phược… là cảnh phiền não không? ^5-550a
+Có phải khi lấy sắc làm cảnh, các kiết sử sinh khởi, sắc là cảnh kiết sử, là cảnh phược… là cảnh phiền não không? Đúng vậy. ^5-550a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-550b]]
 
-Đúng vậy. Có phải khi lấy điều bất tử làm cảnh, các kiết sử sinh khởi, điều bất tử là cảnh kiết sử… là cảnh phiền não không? Không nên nói như vậy… ^5-550b
+Có phải khi lấy điều bất tử làm cảnh, các kiết sử sinh khởi, điều bất tử là cảnh kiết sử… là cảnh phiền não không? Không nên nói như vậy… ^5-550b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-550c]]
 
@@ -18744,11 +18719,11 @@ Có phải khi lấy điều bất tử làm cảnh, các kiết sử sinh khở
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-550i]]
 
-điều bất tử phi cảnh kiết sử, phi cảnh phược, phi cảnh bộc lưu, phi cảnh ách, phi cảnh cái, phi cảnh khinh thị, phi cảnh thủ, phi cảnh phiền não không? ^5-550i
+điều bất tử phi cảnh kiết sử, phi cảnh phược, phi cảnh bộc lưu, phi cảnh ách, phi cảnh cái, phi cảnh khinh thị, phi cảnh thủ, phi cảnh phiền não không? Đúng vậy. ^5-550i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-550j]]
 
-Đúng vậy. Có phải khi lấy sắc làm cảnh, các kiết sử sinh khởi, sắc phi cảnh kiết sử, phi cảnh phược… phi cảnh phiền não không? Không nên nói như vậy… ^5-550j
+Có phải khi lấy sắc làm cảnh, các kiết sử sinh khởi, sắc phi cảnh kiết sử, phi cảnh phược… phi cảnh phiền não không? Không nên nói như vậy… ^5-550j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-550k]]
 
@@ -18760,19 +18735,19 @@ Có phải khi lấy điều bất tử làm cảnh, ái sinh khởi, điều b�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-550m]]
 
-Có phải khi lấy điều bất tử làm cảnh, sân sinh khởi, điều bất tử không khơi dậy sân, không khơi dậy sự phẫn nộ, không khơi dậy phẫn nhuế không? ^5-550m
+Có phải khi lấy điều bất tử làm cảnh, sân sinh khởi, điều bất tử không khơi dậy sân, không khơi dậy sự phẫn nộ, không khơi dậy phẫn nhuế không? Đúng vậy. ^5-550m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-550n]]
 
-Đúng vậy. Có phải khi lấy sắc làm cảnh, sân sinh khởi, sắc không khơi dậy sân, không khơi dậy sự phẫn nộ, không khơi dậy phẫn nhuế không? Không nên nói như vậy… ^5-550n
+Có phải khi lấy sắc làm cảnh, sân sinh khởi, sắc không khơi dậy sân, không khơi dậy sự phẫn nộ, không khơi dậy phẫn nhuế không? Không nên nói như vậy… ^5-550n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-550o]]
 
-Có phải khi lấy điều bất tử làm cảnh, si sinh khởi, điều bất tử không khơi dậy si, không tạo ra vô tri… dẫn đến Niết-bàn không? ^5-550o
+Có phải khi lấy điều bất tử làm cảnh, si sinh khởi, điều bất tử không khơi dậy si, không tạo ra vô tri… dẫn đến Niết-bàn không? Đúng vậy. ^5-550o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-550p]]
 
-Đúng vậy. Có phải khi lấy sắc làm cảnh, si sinh khởi, sắc không khơi dậy si, không tạo ra vô tri… dẫn đến Niết-bàn không? Không nên nói như vậy… ^5-550p
+Có phải khi lấy sắc làm cảnh, si sinh khởi, sắc không khơi dậy si, không tạo ra vô tri… dẫn đến Niết-bàn không? Không nên nói như vậy… ^5-550p
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-551a]]
 
@@ -18802,11 +18777,11 @@ Không nên nói như vậy… chẳng phải nó không có sự hướng đế
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-552c]]
 
 sự mong cầu, thì này bạn, chắc chắn không nên nói – “sắc hữu cảnh”.
-Có phải xúc hữu cảnh, nó có sự hướng đến, sự chú hướng… sự mong cầu không? Đúng vậy. ^5-552c
+Có phải xúc hữu cảnh, nó có sự hướng đến, sự chú hướng… sự mong cầu không? ^5-552c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-552d]]
 
-Có phải sắc hữu cảnh, nó có sự hướng đến, sự chú hướng… sự mong cầu không? Không nên nói như vậy… ^5-552d
+Đúng vậy. Có phải sắc hữu cảnh, nó có sự hướng đến, sự chú hướng… sự mong cầu không? Không nên nói như vậy… ^5-552d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-552e]]
 
@@ -18832,11 +18807,11 @@ sự mong cầu không? Đúng vậy. Có phải thọ… vô quý hữu cảnh,
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-553a]]
 
-Có phải không nên nói – “sắc hữu cảnh” không? Đúng vậy. Chẳng phải sắc hữu duyên sao? ^5-553a
+Có phải không nên nói – “sắc hữu cảnh” không? Đúng vậy. Chẳng phải sắc hữu duyên sao? Đúng vậy. ^5-553a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-553b]]
 
-Đúng vậy. Nếu sắc hữu duyên, thì này bạn, chắc chắn nên nói – “sắc hữu cảnh”.
+Nếu sắc hữu duyên, thì này bạn, chắc chắn nên nói – “sắc hữu cảnh”.
 Phần bàn về việc sắc hữu cảnh đã hoàn tất. ^5-553b
 
 #### Chương thứ chín ^5-17-4-0
@@ -18879,11 +18854,10 @@ Có phải dục ái nằm trong hành uẩn thì vô cảnh không? Không nên
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-554i]]
 
-Đúng vậy. ^5-554i
+Đúng vậy. Có phải tùy miên dục ái nằm trong hành uẩn thì hữu cảnh không? Không nên nói như vậy… ^5-554i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-554j]]
 
-Có phải tùy miên dục ái nằm trong hành uẩn thì hữu cảnh không? Không nên nói như vậy…
 Có phải tùy miên dục ái nằm trong hành uẩn thì vô cảnh, dục ái nằm trong hành uẩn thì hữu cảnh không? ^5-554j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-554k]]
@@ -18941,11 +18915,11 @@ Có phải vô minh tùy miên nằm trong hành uẩn thì vô cảnh, vô minh
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-555k]]
 
-Không nên nói như vậy… có phải hành uẩn một phần hữu cảnh, một phần vô cảnh không? ^5-555k
+Không nên nói như vậy… có phải hành uẩn một phần hữu cảnh, một phần vô cảnh không? Đúng vậy. ^5-555k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-555l]]
 
-Đúng vậy. Có phải thọ uẩn, tưởng uẩn, thức uẩn một phần hữu cảnh, một phần vô cảnh không? Không nên nói như vậy… ^5-555l
+Có phải thọ uẩn, tưởng uẩn, thức uẩn một phần hữu cảnh, một phần vô cảnh không? Không nên nói như vậy… ^5-555l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-556a]]
 
@@ -18990,15 +18964,15 @@ Không nên nói như vậy… có phải hành uẩn vô cảnh không? Đúng 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-557f]]
 
-Không nên nói như vậy… có phải trí nằm trong hành uẩn thì vô cảnh không? ^5-557f
+Không nên nói như vậy… có phải trí nằm trong hành uẩn thì vô cảnh không? Đúng vậy. ^5-557f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-557g]]
 
-Đúng vậy. Có phải tuệ nằm trong hành uẩn thì vô cảnh không? Không nên nói như vậy… có phải tuệ nằm trong hành uẩn thì hữu cảnh không? ^5-557g
+Có phải tuệ nằm trong hành uẩn thì vô cảnh không? Không nên nói như vậy… có phải tuệ nằm trong hành uẩn thì hữu cảnh không? Đúng vậy. ^5-557g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-557h]]
 
-Đúng vậy. Có phải trí nằm trong hành uẩn thì hữu cảnh không? Không nên nói như vậy…
+Có phải trí nằm trong hành uẩn thì hữu cảnh không? Không nên nói như vậy…
 Có phải trí nằm trong hành uẩn thì vô cảnh, ^5-557h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-557i]]
@@ -19007,11 +18981,11 @@ tuệ nằm trong hành uẩn thì hữu cảnh không? Đúng vậy. Có phải
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-557j]]
 
-Không nên nói như vậy… có phải hành uẩn một phần hữu cảnh, một phần vô cảnh không? ^5-557j
+Không nên nói như vậy… có phải hành uẩn một phần hữu cảnh, một phần vô cảnh không? Đúng vậy. ^5-557j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-557k]]
 
-Đúng vậy. Có phải thọ uẩn, tưởng uẩn, thức uẩn một phần hữu cảnh, một phần vô cảnh không? Không nên nói như vậy… ^5-557k
+Có phải thọ uẩn, tưởng uẩn, thức uẩn một phần hữu cảnh, một phần vô cảnh không? Không nên nói như vậy… ^5-557k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-558a]]
 
@@ -19019,11 +18993,11 @@ Có phải không nên nói – “trí vô cảnh” không? Đúng vậy. Có 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-558b]]
 
-Không nên nói như vậy… vậy thì trí vô cảnh. Có phải bậc A-la-hán, người có được nhãn thức, nên gọi là người có tuệ không? ^5-558b
+Không nên nói như vậy… vậy thì trí vô cảnh. Có phải bậc A-la-hán, người có được nhãn thức, nên gọi là người có tuệ không? Đúng vậy. ^5-558b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-558c]]
 
-Đúng vậy. Có phải tuệ ấy có cảnh không? Không nên nói như vậy… Vậy thì tuệ vô cảnh.
+Có phải tuệ ấy có cảnh không? Không nên nói như vậy… Vậy thì tuệ vô cảnh.
 Phần bàn về việc trí vô cảnh đã hoàn tất. ^5-558c
 
 #### Chương thứ chín ^5-17-6-0
@@ -19032,11 +19006,11 @@ Phần bàn về việc trí vô cảnh đã hoàn tất. ^5-558c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-559a]]
 
-Có phải tâm có cảnh quá khứ thì vô cảnh không? Đúng vậy. Chẳng phải nó có cảnh quá khứ sao? Đúng vậy. ^5-559a
+Có phải tâm có cảnh quá khứ thì vô cảnh không? Đúng vậy. Chẳng phải nó có cảnh quá khứ sao? Đúng vậy. Nếu nó có cảnh quá khứ, ^5-559a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-559b]]
 
-Nếu nó có cảnh quá khứ, thì này bạn, chắc chắn không nên nói – “tâm có cảnh quá khứ thì vô cảnh”. Sai khi nói rằng tâm có cảnh quá khứ thì vô cảnh. ^5-559b
+thì này bạn, chắc chắn không nên nói – “tâm có cảnh quá khứ thì vô cảnh”. Sai khi nói rằng tâm có cảnh quá khứ thì vô cảnh. ^5-559b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-559c]]
 
@@ -19044,11 +19018,11 @@ Hoặc nếu nó vô cảnh, thì này bạn, chắc chắn không nên nói –
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-559d]]
 
-Có phải tâm có cảnh quá khứ thì vô cảnh không? Đúng vậy. Chẳng phải khi lấy quá khứ làm cảnh, có sự hướng đến… sự mong cầu sao? ^5-559d
+Có phải tâm có cảnh quá khứ thì vô cảnh không? Đúng vậy. Chẳng phải khi lấy quá khứ làm cảnh, có sự hướng đến… sự mong cầu sao? Đúng vậy. ^5-559d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-559e]]
 
-Đúng vậy. Nếu khi lấy quá khứ làm cảnh, có sự hướng đến… sự mong cầu, thì này bạn, chắc chắn không nên nói – “tâm có cảnh quá khứ thì vô cảnh”. ^5-559e
+Nếu khi lấy quá khứ làm cảnh, có sự hướng đến… sự mong cầu, thì này bạn, chắc chắn không nên nói – “tâm có cảnh quá khứ thì vô cảnh”. ^5-559e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-560a]]
 
@@ -19096,19 +19070,19 @@ Có phải khi lấy quá khứ làm cảnh, có sự hướng đến… sự mo
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-560k]]
 
 Không nên nói như vậy…
-Có phải khi lấy vị lai làm cảnh, có sự hướng đến… sự mong cầu, tâm có cảnh vị lai thì vô cảnh không? ^5-560k
+Có phải khi lấy vị lai làm cảnh, có sự hướng đến… sự mong cầu, tâm có cảnh vị lai thì vô cảnh không? Đúng vậy. ^5-560k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-560l]]
 
-Đúng vậy. Có phải khi lấy hiện tại làm cảnh, có sự hướng đến… sự mong cầu, tâm có cảnh hiện tại thì vô cảnh không? Không nên nói như vậy… ^5-560l
+Có phải khi lấy hiện tại làm cảnh, có sự hướng đến… sự mong cầu, tâm có cảnh hiện tại thì vô cảnh không? Không nên nói như vậy… ^5-560l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-561a]]
 
-Có phải không nên nói – “tâm có cảnh quá khứ và tương lai thì vô cảnh” không? Đúng vậy. Chẳng phải quá khứ và tương lai không tồn tại sao? ^5-561a
+Có phải không nên nói – “tâm có cảnh quá khứ và tương lai thì vô cảnh” không? Đúng vậy. Chẳng phải quá khứ và tương lai không tồn tại sao? Đúng vậy. ^5-561a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-561b]]
 
-Đúng vậy. Nếu quá khứ và tương lai không tồn tại, thì này bạn, chắc chắn nên nói – “tâm có cảnh quá khứ và tương lai thì vô cảnh”…
+Nếu quá khứ và tương lai không tồn tại, thì này bạn, chắc chắn nên nói – “tâm có cảnh quá khứ và tương lai thì vô cảnh”…
 Phần bàn về cảnh quá khứ và tương lai đã hoàn tất. ^5-561b
 
 #### Chương thứ chín ^5-17-7-0
@@ -19139,11 +19113,11 @@ Có phải tất cả tâm đều có tầm đi theo không? Đúng vậy. Chẳ
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-562f]]
 
-Nếu có định vô tầm vô tứ, thì này bạn, chắc chắn không nên nói – “tất cả tâm đều có tầm đi theo”. Có phải tất cả tâm đều có tầm đi theo không? Đúng vậy. ^5-562f
+Nếu có định vô tầm vô tứ, thì này bạn, chắc chắn không nên nói – “tất cả tâm đều có tầm đi theo”. Có phải tất cả tâm đều có tầm đi theo không? ^5-562f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-562g]]
 
-Chẳng phải Đức Thế Tôn đã nói đến ba loại định – định hữu tầm hữu tứ, định vô tầm hữu tứ, định vô tầm vô tứ[^f283] sao? ^5-562g
+Đúng vậy. Chẳng phải Đức Thế Tôn đã nói đến ba loại định – định hữu tầm hữu tứ, định vô tầm hữu tứ, định vô tầm vô tứ[^f283] sao? ^5-562g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-562h]]
 
@@ -19173,19 +19147,19 @@ trong mọi trường hợp, khi suy nghĩ, thì có thanh lan tỏa của tâm,
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-563d]]
 
 Không nên nói như vậy…
-Có phải trong mọi trường hợp, khi hướng tâm, duy trì tâm, thì có thanh lan tỏa của tầm không? ^5-563d
+Có phải trong mọi trường hợp, khi hướng tâm, duy trì tâm, thì có thanh lan tỏa của tầm không? Đúng vậy. ^5-563d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-563e]]
 
-Đúng vậy. Có phải thanh lan tỏa của tầm được nhận biết bằng nhĩ, va chạm vào nhĩ, đi vào tầm của nhĩ không? Không nên nói như vậy… ^5-563e
+Có phải thanh lan tỏa của tầm được nhận biết bằng nhĩ, va chạm vào nhĩ, đi vào tầm của nhĩ không? Không nên nói như vậy… ^5-563e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-563f]]
 
-Chẳng phải thanh lan tỏa của tầm không được nhận biết bằng nhĩ, không va chạm vào nhĩ, không đi vào tầm của nhĩ sao? ^5-563f
+Chẳng phải thanh lan tỏa của tầm không được nhận biết bằng nhĩ, không va chạm vào nhĩ, không đi vào tầm của nhĩ sao? Đúng vậy. ^5-563f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-563g]]
 
-Đúng vậy. Nếu thanh lan tỏa của tầm không được nhận biết bằng nhĩ, không va chạm vào nhĩ, không đi vào tầm của nhĩ, thì này bạn, chắc chắn không nên nói – ^5-563g
+Nếu thanh lan tỏa của tầm không được nhận biết bằng nhĩ, không va chạm vào nhĩ, không đi vào tầm của nhĩ, thì này bạn, chắc chắn không nên nói – ^5-563g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-563h]]
 
@@ -19271,11 +19245,11 @@ Có phải thân nghiệp không tùy theo tâm không? Đúng vậy. Có phải
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-566b]]
 
-Không nên nói như vậy… chẳng phải có thân nghiệp của người có xúc… thân nghiệp của người có tâm sao? ^5-566b
+Không nên nói như vậy… chẳng phải có thân nghiệp của người có xúc… thân nghiệp của người có tâm sao? Đúng vậy. ^5-566b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-566c]]
 
-Đúng vậy. Nếu có thân nghiệp của người có xúc… thân nghiệp của người có tâm, thì này bạn, chắc chắn không nên nói – “thân nghiệp không tùy theo tâm”. ^5-566c
+Nếu có thân nghiệp của người có xúc… thân nghiệp của người có tâm, thì này bạn, chắc chắn không nên nói – “thân nghiệp không tùy theo tâm”. ^5-566c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-566d]]
 
@@ -19311,11 +19285,11 @@ Không nên nói như vậy… Chẳng phải người ta muốn đi tới thì 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-566l]]
 
-muốn đi lui thì đi lui, muốn nhìn thẳng thì nhìn thẳng, muốn nhìn quanh thì nhìn quanh, muốn co lại thì co lại, muốn duỗi ra thì duỗi ra sao? ^5-566l
+muốn đi lui thì đi lui, muốn nhìn thẳng thì nhìn thẳng, muốn nhìn quanh thì nhìn quanh, muốn co lại thì co lại, muốn duỗi ra thì duỗi ra sao? Đúng vậy. ^5-566l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-566m]]
 
-Đúng vậy. Nếu người ta muốn đi tới thì đi tới… muốn duỗi ra thì duỗi ra, thì này bạn, chắc chắn không nên nói – “thân nghiệp không tùy theo tâm”. ^5-566m
+Nếu người ta muốn đi tới thì đi tới… muốn duỗi ra thì duỗi ra, thì này bạn, chắc chắn không nên nói – “thân nghiệp không tùy theo tâm”. ^5-566m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-567a]]
 
@@ -19323,11 +19297,11 @@ Có phải không nên nói – “thân nghiệp không tùy theo tâm” khôn
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-567b]]
 
-nghĩ “tôi sẽ duỗi cái này” mà duỗi ra cái khác sao? Đúng vậy. Nếu có ai đó nghĩ “tôi sẽ đi đến chỗ này” mà đi đến nơi khác… nghĩ “tôi sẽ duỗi cái này” mà duỗi ra cái khác, ^5-567b
+nghĩ “tôi sẽ duỗi cái này” mà duỗi ra cái khác sao? Đúng vậy. Nếu có ai đó nghĩ “tôi sẽ đi đến chỗ này” mà đi đến nơi khác… nghĩ “tôi sẽ duỗi cái này” ^5-567b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-567c]]
 
-thì này bạn, chắc chắn nên nói – “thân nghiệp không tùy theo tâm”.
+mà duỗi ra cái khác, thì này bạn, chắc chắn nên nói – “thân nghiệp không tùy theo tâm”.
 Phần bàn về việc thân nghiệp không tùy theo tâm đã hoàn tất. ^5-567c
 
 #### Chương thứ chín ^5-17-11-0
@@ -19410,11 +19384,11 @@ hiệp với hai mươi hai quyền hiện tại không? Đúng vậy. Có phả
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-570a]]
 
-Có phải không nên nói – “người ta hiệp với quá khứ và tương lai” không? Đúng vậy. ^5-570a
+Có phải không nên nói – “người ta hiệp với quá khứ và tương lai” không? Đúng vậy. Chẳng phải có người tu thiền với tám giải thoát, ^5-570a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-570b]]
 
-Chẳng phải có người tu thiền với tám giải thoát, đạt được bốn thiền theo ý muốn, đạt được chín nhập thiền an trú tuần tự sao? Đúng vậy. ^5-570b
+đạt được bốn thiền theo ý muốn, đạt được chín nhập thiền an trú tuần tự sao? Đúng vậy. ^5-570b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-570c]]
 
@@ -19471,11 +19445,11 @@ Không nên nói như vậy… có phải có sự tụ hợp của chín uẩn,
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-571g]]
 
 hai tâm không? Không nên nói như vậy…
-Có phải khi năm uẩn tìm cầu sự tái sinh chưa chấm dứt, trí duy tác sinh khởi không? ^5-571g
+Có phải khi năm uẩn tìm cầu sự tái sinh chưa chấm dứt, trí duy tác sinh khởi không? Đúng vậy. ^5-571g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-571h]]
 
-Đúng vậy. Có phải có sự tụ hợp của sáu uẩn, sáu uẩn đi đến chỗ cùng hiện diện đối mặt nhau không? Không nên nói như vậy… có phải có sự tụ hợp của sáu uẩn, ^5-571h
+Có phải có sự tụ hợp của sáu uẩn, sáu uẩn đi đến chỗ cùng hiện diện đối mặt nhau không? Không nên nói như vậy… có phải có sự tụ hợp của sáu uẩn, ^5-571h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-571i]]
 
@@ -19500,16 +19474,16 @@ Có phải sắc của người có được đạo là đạo không? Đúng v�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-573b]]
 
-Không nên nói như vậy… chẳng phải nó vô cảnh, nó không có sự hướng đến… sự mong cầu sao? Đúng vậy. ^5-573b
+Không nên nói như vậy… chẳng phải nó vô cảnh, nó không có sự hướng đến… sự mong cầu sao? Đúng vậy. Nếu nó vô cảnh, ^5-573b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-573c]]
 
-Nếu nó vô cảnh, nó không có sự hướng đến… sự mong cầu; thì này bạn, chắc chắn không nên nói – “sắc của người có được đạo là đạo”.
-Có phải chánh ngữ là đạo không? ^5-573c
+nó không có sự hướng đến… sự mong cầu; thì này bạn, chắc chắn không nên nói – “sắc của người có được đạo là đạo”.
+Có phải chánh ngữ là đạo không? Đúng vậy. ^5-573c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-573d]]
 
-Đúng vậy. Có phải nó hữu cảnh, nó có sự hướng đến… sự mong cầu không? Không nên nói như vậy… chẳng phải nó vô cảnh, nó không có sự hướng đến… sự mong cầu sao? Đúng vậy. ^5-573d
+Có phải nó hữu cảnh, nó có sự hướng đến… sự mong cầu không? Không nên nói như vậy… chẳng phải nó vô cảnh, nó không có sự hướng đến… sự mong cầu sao? Đúng vậy. ^5-573d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-573e]]
 
@@ -19539,11 +19513,11 @@ sự mong cầu không? Không nên nói như vậy… có phải chánh kiến 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-574d]]
 
 Không nên nói như vậy… chánh tư duy… chánh tinh tấn… chánh niệm…
-Có phải chánh định là đạo, và nó hữu cảnh, nó có sự hướng đến… sự mong cầu không? ^5-574d
+Có phải chánh định là đạo, và nó hữu cảnh, ^5-574d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-574e]]
 
-Đúng vậy. Có phải chánh ngữ là đạo, và nó hữu cảnh, nó có sự hướng đến… sự mong cầu không? ^5-574e
+nó có sự hướng đến… sự mong cầu không? Đúng vậy. Có phải chánh ngữ là đạo, và nó hữu cảnh, nó có sự hướng đến… sự mong cầu không? ^5-574e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-574f]]
 
@@ -19552,11 +19526,11 @@ Không nên nói như vậy… có phải chánh định là đạo, và nó h�
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-574g]]
 
 Có phải chánh nghiệp… chánh mạng là đạo, và nó hữu cảnh, nó có sự hướng đến… sự mong cầu không? Không nên nói như vậy…
-Có phải chánh ngữ là đạo, và nó vô cảnh, nó không có sự hướng đến… sự mong cầu không? ^5-574g
+Có phải chánh ngữ là đạo, ^5-574g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-574h]]
 
-Đúng vậy. Có phải chánh kiến là đạo, và nó vô cảnh, nó không có sự hướng đến… sự mong cầu không? ^5-574h
+và nó vô cảnh, nó không có sự hướng đến… sự mong cầu không? Đúng vậy. Có phải chánh kiến là đạo, và nó vô cảnh, nó không có sự hướng đến… sự mong cầu không? ^5-574h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-574i]]
 
@@ -19564,11 +19538,10 @@ Không nên nói như vậy… có phải chánh ngữ là đạo, và nó vô c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-574j]]
 
-chánh niệm… chánh định là đạo, và nó vô cảnh, nó không có sự hướng đến… sự mong cầu không? ^5-574j
+chánh niệm… chánh định là đạo, và nó vô cảnh, nó không có sự hướng đến… sự mong cầu không? Không nên nói như vậy… ^5-574j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-574k]]
 
-Không nên nói như vậy…
 Có phải chánh nghiệp… chánh mạng là đạo, và nó vô cảnh, nó không có sự hướng đến… sự mong cầu không? Đúng vậy. Có phải chánh kiến… chánh tư duy… ^5-574k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-574l]]
@@ -19577,11 +19550,11 @@ chánh tinh tấn… chánh niệm… chánh định là đạo, và nó vô c�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-575a]]
 
-Có phải không nên nói – “sắc của người có được đạo là đạo” không? Đúng vậy. Chẳng phải chánh ngữ, chánh nghiệp, chánh mạng là đạo sao? ^5-575a
+Có phải không nên nói – “sắc của người có được đạo là đạo” không? Đúng vậy. Chẳng phải chánh ngữ, chánh nghiệp, chánh mạng là đạo sao? Đúng vậy. ^5-575a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-575b]]
 
-Đúng vậy. Nếu chánh ngữ, chánh nghiệp, chánh mạng là đạo, thì này bạn, chắc chắn nên nói – “sắc của người có được đạo là đạo”.
+Nếu chánh ngữ, chánh nghiệp, chánh mạng là đạo, thì này bạn, chắc chắn nên nói – “sắc của người có được đạo là đạo”.
 Phần bàn về việc sắc là đạo đã hoàn tất. ^5-575b
 
 #### Chương thứ mười ^5-18-3-0
@@ -19622,15 +19595,15 @@ Không nên nói như vậy… có phải nhãn thức lấy tánh không làm c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-577c]]
 
-Không nên nói như vậy… có phải tùy thuộc vào nhãn và tánh không, sinh khởi nhãn thức không? ^5-577c
+Không nên nói như vậy… có phải tùy thuộc vào nhãn và tánh không, sinh khởi nhãn thức không? Đúng vậy. ^5-577c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-577d]]
 
-Đúng vậy. “Tùy thuộc vào nhãn và tánh không, sinh khởi nhãn thức” – có bài kinh như vậy thật không? Không có. ^5-577d
+“Tùy thuộc vào nhãn và tánh không, sinh khởi nhãn thức” – có bài kinh như vậy thật không? Không có. “Tùy thuộc vào nhãn và các sắc, ^5-577d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-577e]]
 
-“Tùy thuộc vào nhãn và các sắc, sinh khởi nhãn thức” – có bài kinh như vậy thật không? Đúng vậy. Nếu “tùy thuộc vào nhãn và các sắc, sinh khởi nhãn thức” – ^5-577e
+sinh khởi nhãn thức” – có bài kinh như vậy thật không? Đúng vậy. Nếu “tùy thuộc vào nhãn và các sắc, sinh khởi nhãn thức” – ^5-577e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-577f]]
 
@@ -19700,11 +19673,11 @@ Phần bàn về đạo của người có được năm loại thức đã hoà
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-580a]]
 
-Có phải năm loại thức vừa là thiện vừa là bất thiện không? Đúng vậy. Chẳng phải năm loại thức có vật đã sinh khởi và có cảnh đã sinh khởi sao? ^5-580a
+Có phải năm loại thức vừa là thiện vừa là bất thiện không? Đúng vậy. Chẳng phải năm loại thức có vật đã sinh khởi và có cảnh đã sinh khởi sao? Đúng vậy. ^5-580a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-580b]]
 
-Đúng vậy. Nếu năm loại thức có vật đã sinh khởi và có cảnh đã sinh khởi, thì này bạn, chắc chắn không nên nói – “năm loại thức vừa là thiện vừa là bất thiện”. ^5-580b
+Nếu năm loại thức có vật đã sinh khởi và có cảnh đã sinh khởi, thì này bạn, chắc chắn không nên nói – “năm loại thức vừa là thiện vừa là bất thiện”. ^5-580b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-580c]]
 
@@ -19728,11 +19701,11 @@ Có phải nhãn thức là thiện không? Đúng vậy. Có phải nhãn thứ
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-581b]]
 
-có phải nhãn thức lấy tánh không làm cảnh mà sinh khởi không? Đúng vậy. Có phải tùy thuộc vào nhãn và tánh không, sinh khởi nhãn thức không? ^5-581b
+có phải nhãn thức lấy tánh không làm cảnh mà sinh khởi không? Đúng vậy. Có phải tùy thuộc vào nhãn và tánh không, sinh khởi nhãn thức không? Không nên nói như vậy. ^5-581b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-581c]]
 
-Không nên nói như vậy. Có phải tùy thuộc vào nhãn và tánh không, sinh khởi nhãn thức không? Đúng vậy. “Tùy thuộc vào nhãn và tánh không, sinh khởi nhãn thức” – ^5-581c
+Có phải tùy thuộc vào nhãn và tánh không, sinh khởi nhãn thức không? Đúng vậy. “Tùy thuộc vào nhãn và tánh không, sinh khởi nhãn thức” – ^5-581c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-581d]]
 
@@ -19781,11 +19754,11 @@ Không nên nói như vậy… có phải ý thức vừa là thiện vừa là 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-582i]]
 
-lấy tâm làm cảnh… lấy thân làm cảnh… lấy thanh làm cảnh… lấy xúc xứ làm cảnh mà sinh khởi không? ^5-582i
+lấy tâm làm cảnh… lấy thân làm cảnh… lấy thanh làm cảnh… lấy xúc xứ làm cảnh mà sinh khởi không? Đúng vậy. ^5-582i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-582j]]
 
-Đúng vậy. Có phải nhãn thức vừa là thiện vừa là bất thiện, nhãn thức lấy xúc làm cảnh… lấy xúc xứ làm cảnh mà sinh khởi không? Không nên nói như vậy… ^5-582j
+Có phải nhãn thức vừa là thiện vừa là bất thiện, nhãn thức lấy xúc làm cảnh… lấy xúc xứ làm cảnh mà sinh khởi không? Không nên nói như vậy… ^5-582j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-583a]]
 
@@ -19810,11 +19783,11 @@ Phần bàn về việc năm loại thức vừa là thiện vừa là bất thi
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-584a]]
 
-Có phải năm loại thức có sự chú hướng không? Đúng vậy. Chẳng phải năm loại thức có vật đã sinh khởi và có cảnh đã sinh khởi sao? ^5-584a
+Có phải năm loại thức có sự chú hướng không? Đúng vậy. Chẳng phải năm loại thức có vật đã sinh khởi và có cảnh đã sinh khởi sao? Đúng vậy. ^5-584a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-584b]]
 
-Đúng vậy. Nếu năm loại thức có vật đã sinh khởi và có cảnh đã sinh khởi, thì này bạn, chắc chắn không nên nói – “năm loại thức có sự chú hướng”. ^5-584b
+Nếu năm loại thức có vật đã sinh khởi và có cảnh đã sinh khởi, thì này bạn, chắc chắn không nên nói – “năm loại thức có sự chú hướng”. ^5-584b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-584c]]
 
@@ -19826,11 +19799,11 @@ có vật chưa tan rã và có cảnh chưa tan rã, có vật khác nhau và c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-584e]]
 
-không sinh khởi khi không tác ý, không sinh khởi liền mạch, không sinh khởi cùng một lúc, không trước không sau, chẳng phải năm loại thức không sinh khởi liền sau nhau sao? ^5-584e
+không sinh khởi khi không tác ý, không sinh khởi liền mạch, không sinh khởi cùng một lúc, không trước không sau, chẳng phải năm loại thức không sinh khởi liền sau nhau sao? Đúng vậy. ^5-584e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-584f]]
 
-Đúng vậy. Nếu năm loại thức không sinh khởi liền sau nhau, thì này bạn, chắc chắn không nên nói – “năm loại thức có sự chú hướng”. ^5-584f
+Nếu năm loại thức không sinh khởi liền sau nhau, thì này bạn, chắc chắn không nên nói – “năm loại thức có sự chú hướng”. ^5-584f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-585a]]
 
@@ -19863,11 +19836,11 @@ Có phải nhãn thức lấy quá khứ và tương lai làm cảnh mà sinh kh
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-585h]]
 
-Có phải nhãn thức lấy xúc làm cảnh… lấy xúc xứ làm cảnh mà sinh khởi không? Không nên nói như vậy… có phải ý thức có sự chú hướng, ý thức lấy tánh không làm cảnh mà sinh khởi không? ^5-585h
+Có phải nhãn thức lấy xúc làm cảnh… lấy xúc xứ làm cảnh mà sinh khởi không? Không nên nói như vậy… có phải ý thức có sự chú hướng, ^5-585h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-585i]]
 
-Đúng vậy. Có phải nhãn thức có sự chú hướng, nhãn thức lấy tánh không làm cảnh mà sinh khởi không? ^5-585i
+ý thức lấy tánh không làm cảnh mà sinh khởi không? Đúng vậy. Có phải nhãn thức có sự chú hướng, nhãn thức lấy tánh không làm cảnh mà sinh khởi không? ^5-585i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-585j]]
 
@@ -19908,12 +19881,11 @@ Có phải người có được đạo hiệp với hai giới không? Đúng v
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-587b]]
 
-hai tín, hai tinh tấn, hai niệm, hai định, hai tuệ không? Không nên nói như vậy…
-Có phải người có được đạo hiệp với giới hiệp thế không? ^5-587b
+hai tín, hai tinh tấn, hai niệm, hai định, hai tuệ không? Không nên nói như vậy… ^5-587b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-587c]]
 
-Đúng vậy. Có phải người có được đạo hiệp với xúc hiệp thế, thọ hiệp thế, tuệ hiệp thế, tư hiệp thế, ^5-587c
+Có phải người có được đạo hiệp với giới hiệp thế không? Đúng vậy. Có phải người có được đạo hiệp với xúc hiệp thế, thọ hiệp thế, tuệ hiệp thế, tư hiệp thế, ^5-587c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-587d]]
 
@@ -19946,23 +19918,23 @@ chánh tinh tấn hiệp thế… chánh niệm hiệp thế… chánh định h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-588d]]
 
-Không nên nói như vậy… có phải người có được đạo hiệp với chánh nghiệp hiệp thế… chánh mạng hiệp thế không? ^5-588d
+Không nên nói như vậy… có phải người có được đạo hiệp với chánh nghiệp hiệp thế… chánh mạng hiệp thế không? Đúng vậy. ^5-588d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-588e]]
 
-Đúng vậy. Có phải người có được đạo hiệp với chánh kiến hiệp thế… chánh định hiệp thế không? Không nên nói như vậy… ^5-588e
+Có phải người có được đạo hiệp với chánh kiến hiệp thế… chánh định hiệp thế không? Không nên nói như vậy… ^5-588e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-588f]]
 
-Có phải người có được đạo hiệp với chánh ngữ hiệp thế và siêu thế không? Đúng vậy. ^5-588f
+Có phải người có được đạo hiệp với chánh ngữ hiệp thế và siêu thế không? Đúng vậy. Có phải người có được đạo hiệp với chánh kiến hiệp thế ^5-588f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-588g]]
 
-Có phải người có được đạo hiệp với chánh kiến hiệp thế và siêu thế không? Không nên nói như vậy… có phải người có được đạo hiệp với chánh ngữ hiệp thế và siêu thế không? ^5-588g
+và siêu thế không? Không nên nói như vậy… có phải người có được đạo hiệp với chánh ngữ hiệp thế và siêu thế không? Đúng vậy. ^5-588g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-588h]]
 
-Đúng vậy. Có phải người có được đạo hiệp với chánh tư duy hiệp thế và siêu thế… chánh tinh tấn hiệp thế và siêu thế… ^5-588h
+Có phải người có được đạo hiệp với chánh tư duy hiệp thế và siêu thế… chánh tinh tấn hiệp thế và siêu thế… ^5-588h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-588i]]
 
@@ -19979,11 +19951,11 @@ Có phải người có được đạo hiệp với chánh nghiệp hiệp th�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-588l]]
 
-có phải người có được đạo hiệp với chánh mạng hiệp thế và siêu thế không? Đúng vậy. ^5-588l
+có phải người có được đạo hiệp với chánh mạng hiệp thế và siêu thế không? Đúng vậy. Có phải người có được đạo hiệp với chánh tư duy hiệp thế và siêu thế… ^5-588l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-588m]]
 
-Có phải người có được đạo hiệp với chánh tư duy hiệp thế và siêu thế… chánh định hiệp thế và siêu thế không? Không nên nói như vậy… ^5-588m
+chánh định hiệp thế và siêu thế không? Không nên nói như vậy… ^5-588m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-589a]]
 
@@ -20008,15 +19980,14 @@ Có phải giới không phải là tâm sở không? Đúng vậy. Có phải �
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-590b]]
 
-Không nên nói như vậy… có phải giới không phải là tâm sở không? Đúng vậy. Có phải xúc không phải là tâm sở không? Không nên nói như vậy… có phải giới không phải là tâm sở không? ^5-590b
+Không nên nói như vậy… có phải giới không phải là tâm sở không? Đúng vậy. Có phải xúc không phải là tâm sở không? Không nên nói như vậy… có phải giới không phải là tâm sở không? Đúng vậy. ^5-590b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-590c]]
 
-Đúng vậy. Có phải thọ… tưởng… tư… tín… tinh tấn… niệm… định… tuệ không phải là tâm sở không? ^5-590c
+Có phải thọ… tưởng… tư… tín… tinh tấn… niệm… định… tuệ không phải là tâm sở không? Không nên nói như vậy… ^5-590c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-590d]]
 
-Không nên nói như vậy…
 Có phải xúc là tâm sở không? Đúng vậy. Có phải giới là tâm sở không? Không nên nói như vậy… có phải thọ… tưởng… tư… tín… ^5-590d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-590e]]
@@ -20025,16 +19996,16 @@ tinh tấn… niệm… định… tuệ là tâm sở không? Đúng vậy. Có
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-591a]]
 
-Có phải giới không phải là tâm sở không? Đúng vậy. Có phải nó có kết quả không đáng mong muốn không? Không nên nói như vậy… chẳng phải nó có kết quả đáng mong muốn sao? ^5-591a
+Có phải giới không phải là tâm sở không? Đúng vậy. Có phải nó có kết quả không đáng mong muốn không? Không nên nói như vậy… chẳng phải nó có kết quả đáng mong muốn sao? Đúng vậy. ^5-591a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-591b]]
 
-Đúng vậy. Nếu nó có kết quả đáng mong muốn, thì này bạn, chắc chắn không nên nói – “giới không phải là tâm sở”.
-Có phải tín có kết quả đáng mong muốn, tín là tâm sở không? ^5-591b
+Nếu nó có kết quả đáng mong muốn, thì này bạn, chắc chắn không nên nói – “giới không phải là tâm sở”.
+Có phải tín có kết quả đáng mong muốn, tín là tâm sở không? Đúng vậy. ^5-591b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-591c]]
 
-Đúng vậy. Có phải giới có kết quả đáng mong muốn, giới là tâm sở không? Không nên nói như vậy… có phải tinh tấn… niệm… định… tuệ có kết quả đáng mong muốn, tuệ là tâm sở không? ^5-591c
+Có phải giới có kết quả đáng mong muốn, giới là tâm sở không? Không nên nói như vậy… có phải tinh tấn… niệm… định… tuệ có kết quả đáng mong muốn, tuệ là tâm sở không? ^5-591c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-591d]]
 
@@ -20051,16 +20022,16 @@ Có phải giới có kết quả đáng mong muốn, giới không phải là t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-592a]]
 
-Có phải giới không phải là tâm sở không? Đúng vậy. Có phải nó không có kết quả, không có quả trổ không? Không nên nói như vậy… chẳng phải nó có kết quả, có quả trổ sao? ^5-592a
+Có phải giới không phải là tâm sở không? Đúng vậy. Có phải nó không có kết quả, không có quả trổ không? Không nên nói như vậy… chẳng phải nó có kết quả, có quả trổ sao? Đúng vậy. ^5-592a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-592b]]
 
-Đúng vậy. Nếu nó có kết quả, có quả trổ, thì này bạn, chắc chắn không nên nói – “giới không phải là tâm sở”…
-Có phải nhãn xứ không phải là tâm sở, không có quả trổ không? ^5-592b
+Nếu nó có kết quả, có quả trổ, thì này bạn, chắc chắn không nên nói – “giới không phải là tâm sở”…
+Có phải nhãn xứ không phải là tâm sở, không có quả trổ không? Đúng vậy. ^5-592b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-592c]]
 
-Đúng vậy. Có phải giới không phải là tâm sở, không có quả trổ không? Không nên nói như vậy… có phải nhĩ xứ… thân xứ… sắc xứ… ^5-592c
+Có phải giới không phải là tâm sở, không có quả trổ không? Không nên nói như vậy… có phải nhĩ xứ… thân xứ… sắc xứ… ^5-592c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-592d]]
 
@@ -20069,36 +20040,36 @@ Có phải giới không phải là tâm sở, có quả trổ không? ^5-592d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-592e]]
 
-Đúng vậy. Có phải nhãn xứ không phải là tâm sở, có quả trổ không? Không nên nói như vậy… có phải giới không phải là tâm sở, có quả trổ không? ^5-592e
+Đúng vậy. Có phải nhãn xứ không phải là tâm sở, có quả trổ không? Không nên nói như vậy… có phải giới không phải là tâm sở, có quả trổ không? Đúng vậy. ^5-592e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-592f]]
 
-Đúng vậy. Có phải nhĩ xứ… thân xứ… sắc xứ… xúc xứ không phải là tâm sở, có quả trổ không? Không nên nói như vậy… ^5-592f
+Có phải nhĩ xứ… thân xứ… sắc xứ… xúc xứ không phải là tâm sở, có quả trổ không? Không nên nói như vậy… ^5-592f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-593a]]
 
-Có phải chánh ngữ không phải là tâm sở không? Đúng vậy. Có phải chánh kiến không phải là tâm sở không? Không nên nói như vậy… có phải chánh ngữ không phải là tâm sở không? ^5-593a
+Có phải chánh ngữ không phải là tâm sở không? Đúng vậy. Có phải chánh kiến không phải là tâm sở không? Không nên nói như vậy… có phải chánh ngữ không phải là tâm sở không? Đúng vậy. ^5-593a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-593b]]
 
-Đúng vậy. Có phải chánh tư duy… chánh tinh tấn… chánh niệm… chánh định không phải là tâm sở không? Không nên nói như vậy… có phải chánh nghiệp… ^5-593b
+Có phải chánh tư duy… chánh tinh tấn… chánh niệm… chánh định không phải là tâm sở không? Không nên nói như vậy… có phải chánh nghiệp… ^5-593b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-593c]]
 
-chánh mạng không phải là tâm sở không? Đúng vậy. Có phải chánh kiến không phải là tâm sở không? Không nên nói như vậy… có phải chánh mạng không phải là tâm sở không? ^5-593c
+chánh mạng không phải là tâm sở không? Đúng vậy. Có phải chánh kiến không phải là tâm sở không? Không nên nói như vậy… có phải chánh mạng không phải là tâm sở không? Đúng vậy. ^5-593c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-593d]]
 
-Đúng vậy. Có phải chánh tư duy… chánh tinh tấn… chánh niệm… chánh định không phải là tâm sở không? Không nên nói như vậy…
-Có phải chánh kiến là tâm sở không? ^5-593d
+Có phải chánh tư duy… chánh tinh tấn… chánh niệm… chánh định không phải là tâm sở không? Không nên nói như vậy…
+Có phải chánh kiến là tâm sở không? Đúng vậy. ^5-593d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-593e]]
 
-Đúng vậy. Có phải chánh ngữ là tâm sở không? Không nên nói như vậy… có phải chánh kiến là tâm sở không? Đúng vậy. ^5-593e
+Có phải chánh ngữ là tâm sở không? Không nên nói như vậy… có phải chánh kiến là tâm sở không? Đúng vậy. Có phải chánh nghiệp… chánh mạng là tâm sở không? ^5-593e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-593f]]
 
-Có phải chánh nghiệp… chánh mạng là tâm sở không? Không nên nói như vậy… có phải chánh tư duy… chánh tinh tấn… chánh niệm… chánh định là tâm sở không? Đúng vậy. Có phải chánh ngữ là tâm sở không? ^5-593f
+Không nên nói như vậy… có phải chánh tư duy… chánh tinh tấn… chánh niệm… chánh định là tâm sở không? Đúng vậy. Có phải chánh ngữ là tâm sở không? ^5-593f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-593g]]
 
@@ -20123,15 +20094,14 @@ Có phải giới không tùng tâm thông lưu[^f286] không? Đúng vậy. Có
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-595b]]
 
-có phải giới không tùng tâm thông lưu không? Đúng vậy. Có phải xúc không tùng tâm thông lưu không? Không nên nói như vậy… có phải giới không tùng tâm thông lưu không? ^5-595b
+có phải giới không tùng tâm thông lưu không? Đúng vậy. Có phải xúc không tùng tâm thông lưu không? Không nên nói như vậy… có phải giới không tùng tâm thông lưu không? Đúng vậy. ^5-595b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-595c]]
 
-Đúng vậy. Có phải thọ… tưởng… tư… tín… tinh tấn… niệm… định… tuệ không tùng tâm thông lưu không? ^5-595c
+Có phải thọ… tưởng… tư… tín… tinh tấn… niệm… định… tuệ không tùng tâm thông lưu không? Không nên nói như vậy… ^5-595c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-595d]]
 
-Không nên nói như vậy…
 Có phải xúc tùng tâm thông lưu không? Đúng vậy. Có phải giới tùng tâm thông lưu không? Không nên nói như vậy… có phải thọ… tưởng… tư… tín… ^5-595d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-595e]]
@@ -20144,11 +20114,10 @@ Có phải chánh ngữ không tùng tâm thông lưu không? Đúng vậy. Có 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-596b]]
 
-Đúng vậy. Có phải chánh tư duy… chánh tinh tấn… chánh niệm… chánh định không tùng tâm thông lưu không? ^5-596b
+Đúng vậy. Có phải chánh tư duy… chánh tinh tấn… chánh niệm… chánh định không tùng tâm thông lưu không? Không nên nói như vậy… ^5-596b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-596c]]
 
-Không nên nói như vậy…
 Có phải chánh nghiệp… chánh mạng không tùng tâm thông lưu không? Đúng vậy. Có phải chánh kiến không tùng tâm thông lưu không? ^5-596c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-596d]]
@@ -20423,11 +20392,11 @@ Không nên nói như vậy… có phải hoài nghi, hoài nghi triền, hoài 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-605n]]
 
 Đúng vậy. Có phải tùy miên hoài nghi là bất thiện không? Không nên nói như vậy…
-Có phải tùy miên hữu ái vô ký không? ^5-605n
+Có phải tùy miên hữu ái vô ký không? Đúng vậy. ^5-605n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-605o]]
 
-Đúng vậy. Có phải hữu ái, hữu ái triền, hữu ái kiết sử vô ký không? Không nên nói như vậy… ^5-605o
+Có phải hữu ái, hữu ái triền, hữu ái kiết sử vô ký không? Không nên nói như vậy… ^5-605o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-605p]]
 
@@ -20455,19 +20424,18 @@ Có phải không nên nói – “các tùy miên vô ký” không? Đúng v�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-606c]]
 
-vậy thì các tùy miên vô ký. Có phải phàm phu, khi tâm thiện hoặc vô ký đang diễn ra, nên gọi là “có ái” không? ^5-606c
+vậy thì các tùy miên vô ký. Có phải phàm phu, khi tâm thiện hoặc vô ký đang diễn ra, nên gọi là “có ái” không? Đúng vậy. ^5-606c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-606d]]
 
-Đúng vậy. Có phải các pháp thiện và bất thiện đi đến chỗ cùng hiện diện đối mặt nhau không? Không nên nói như vậy… vậy thì ái vô ký. ^5-606d
+Có phải các pháp thiện và bất thiện đi đến chỗ cùng hiện diện đối mặt nhau không? Không nên nói như vậy… vậy thì ái vô ký. ^5-606d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-607a]]
 
-Có phải các tùy miên vô nhân không? Đúng vậy. Có phải đó là sắc, Niết-bàn, nhãn xứ… xúc xứ không? ^5-607a
+Có phải các tùy miên vô nhân không? Đúng vậy. Có phải đó là sắc, Niết-bàn, nhãn xứ… xúc xứ không? Không nên nói như vậy… ^5-607a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-607b]]
 
-Không nên nói như vậy…
 Có phải tùy miên dục ái vô nhân không? Đúng vậy. Có phải dục ái, dục ái triền, dục ái kiết sử, tham dục cái vô nhân không? ^5-607b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-607c]]
@@ -20488,11 +20456,11 @@ Không nên nói như vậy… có phải vô minh, vô minh bộc lưu… vô m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-608a]]
 
-Có phải không nên nói – “các tùy miên vô nhân” không? Đúng vậy. Có phải phàm phu, khi tâm thiện hoặc vô ký đang diễn ra, nên gọi là “hữu tùy miên” không? ^5-608a
+Có phải không nên nói – “các tùy miên vô nhân” không? Đúng vậy. Có phải phàm phu, khi tâm thiện hoặc vô ký đang diễn ra, nên gọi là “hữu tùy miên” không? Đúng vậy. ^5-608a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-608b]]
 
-Đúng vậy. Có phải các tùy miên có nhân bởi nhân ấy không? Không nên nói như vậy… vậy thì các tùy miên vô nhân. Có phải phàm phu, ^5-608b
+Có phải các tùy miên có nhân bởi nhân ấy không? Không nên nói như vậy… vậy thì các tùy miên vô nhân. Có phải phàm phu, ^5-608b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-608c]]
 
@@ -20532,11 +20500,11 @@ Có phải tùy miên dục ái nằm trong hành uẩn thì bất tương ưng 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-610e]]
 
-Không nên nói như vậy… có phải dục ái nằm trong hành uẩn thì tương ưng với tâm không? ^5-610e
+Không nên nói như vậy… có phải dục ái nằm trong hành uẩn thì tương ưng với tâm không? Đúng vậy. ^5-610e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-610f]]
 
-Đúng vậy. Có phải tùy miên dục ái nằm trong hành uẩn thì tương ưng với tâm không? Không nên nói như vậy… ^5-610f
+Có phải tùy miên dục ái nằm trong hành uẩn thì tương ưng với tâm không? Không nên nói như vậy… ^5-610f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-610g]]
 
@@ -20548,11 +20516,11 @@ Có phải tùy miên dục ái nằm trong hành uẩn thì bất tương ưng 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-610i]]
 
-Có phải hành uẩn một phần tương ưng với tâm, một phần bất tương ưng với tâm không? ^5-610i
+Có phải hành uẩn một phần tương ưng với tâm, một phần bất tương ưng với tâm không? Đúng vậy. ^5-610i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-610j]]
 
-Đúng vậy. Có phải thọ uẩn, tưởng uẩn một phần tương ưng với tâm, một phần bất tương ưng với tâm không? Không nên nói như vậy… ^5-610j
+Có phải thọ uẩn, tưởng uẩn một phần tương ưng với tâm, một phần bất tương ưng với tâm không? Không nên nói như vậy… ^5-610j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-611a]]
 
@@ -20584,11 +20552,11 @@ Có phải vô minh tùy miên nằm trong hành uẩn thì bất tương ưng v
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-612e]]
 
-Không nên nói như vậy… có phải vô minh nằm trong hành uẩn thì tương ưng với tâm không? ^5-612e
+Không nên nói như vậy… có phải vô minh nằm trong hành uẩn thì tương ưng với tâm không? Đúng vậy. ^5-612e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-612f]]
 
-Đúng vậy. Có phải vô minh tùy miên nằm trong hành uẩn thì tương ưng với tâm không? Không nên nói như vậy… ^5-612f
+Có phải vô minh tùy miên nằm trong hành uẩn thì tương ưng với tâm không? Không nên nói như vậy… ^5-612f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-612g]]
 
@@ -20600,11 +20568,11 @@ Có phải vô minh tùy miên nằm trong hành uẩn thì bất tương ưng v
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-612i]]
 
-Có phải hành uẩn một phần tương ưng với tâm, một phần bất tương ưng với tâm không? ^5-612i
+Có phải hành uẩn một phần tương ưng với tâm, một phần bất tương ưng với tâm không? Đúng vậy. ^5-612i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-612j]]
 
-Đúng vậy. Có phải thọ uẩn, tưởng uẩn một phần tương ưng với tâm, một phần bất tương ưng với tâm không? Không nên nói như vậy… ^5-612j
+Có phải thọ uẩn, tưởng uẩn một phần tương ưng với tâm, một phần bất tương ưng với tâm không? Không nên nói như vậy… ^5-612j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-613a]]
 
@@ -20633,15 +20601,14 @@ Có phải khi vô tri đã mất đi, khi tâm bất tương ưng với trí đ
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-614b]]
 
-Không nên nói như vậy… có phải khi vô tri đã mất đi, khi tâm bất tương ưng với trí đang diễn ra, không nên nói – “người có trí” không? ^5-614b
+Không nên nói như vậy… có phải khi vô tri đã mất đi, khi tâm bất tương ưng với trí đang diễn ra, không nên nói – “người có trí” không? Đúng vậy. ^5-614b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-614c]]
 
-Đúng vậy. Có phải khi sân đã mất đi… khi si đã mất đi… khi phiền não đã mất đi, không nên nói – “người không còn phiền não” không? ^5-614c
+Có phải khi sân đã mất đi… khi si đã mất đi… khi phiền não đã mất đi, không nên nói – “người không còn phiền não” không? Không nên nói như vậy… ^5-614c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-614d]]
 
-Không nên nói như vậy…
 Có phải khi ái đã mất đi, nên nói – “người đã lìa ái” không? Đúng vậy. Có phải khi vô tri đã mất đi, khi tâm bất tương ưng với trí đang diễn ra, nên nói – ^5-614d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-614e]]
@@ -20654,11 +20621,11 @@ Có phải khi ái đã mất đi, nên nói – “người đã lìa ái” kh
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-615a]]
 
-Có phải khi vô tri đã mất đi, khi tâm bất tương ưng với trí đang diễn ra, nên nói – “người có trí” không? ^5-615a
+Có phải khi vô tri đã mất đi, khi tâm bất tương ưng với trí đang diễn ra, nên nói – “người có trí” không? Đúng vậy. ^5-615a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-615b]]
 
-Đúng vậy. Có phải là người có trí nhờ trí quá khứ, là người có trí nhờ trí đã chấm dứt, đã mất đi, đã an tịnh không? Không nên nói như vậy…
+Có phải là người có trí nhờ trí quá khứ, là người có trí nhờ trí đã chấm dứt, đã mất đi, đã an tịnh không? Không nên nói như vậy…
 Phần bàn về trí đã hoàn tất. ^5-615b
 
 #### Chương thứ mười một ^5-19-3-0
@@ -20712,11 +20679,11 @@ có phải trí nằm trong hành uẩn thì bất tương ưng với tâm, tu�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-616l]]
 
-Không nên nói như vậy… có phải hành uẩn một phần tương ưng với tâm, một phần bất tương ưng với tâm không? ^5-616l
+Không nên nói như vậy… có phải hành uẩn một phần tương ưng với tâm, một phần bất tương ưng với tâm không? Đúng vậy. ^5-616l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-616m]]
 
-Đúng vậy. Có phải thọ uẩn, tưởng uẩn một phần tương ưng với tâm, một phần bất tương ưng với tâm không? Không nên nói như vậy… ^5-616m
+Có phải thọ uẩn, tưởng uẩn một phần tương ưng với tâm, một phần bất tương ưng với tâm không? Không nên nói như vậy… ^5-616m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-617a]]
 
@@ -20749,11 +20716,11 @@ Có phải khi nói lời “đây là khổ tập”, trí “đây là khổ t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-618c]]
 
-Không nên nói như vậy… có phải khi nói lời “đây là khổ”, trí “đây là khổ” khởi lên không? Đúng vậy. ^5-618c
+Không nên nói như vậy… có phải khi nói lời “đây là khổ”, trí “đây là khổ” khởi lên không? ^5-618c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-618d]]
 
-Có phải khi nói lời “đây là khổ diệt”, trí “đây là khổ diệt” khởi lên không? ^5-618d
+Đúng vậy. Có phải khi nói lời “đây là khổ diệt”, trí “đây là khổ diệt” khởi lên không? ^5-618d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-618e]]
 
@@ -20762,11 +20729,11 @@ Không nên nói như vậy… có phải khi nói lời “đây là khổ”, 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-618f]]
 
 Có phải khi nói lời “đây là đạo”, trí “đây là đạo” khởi lên không? Không nên nói như vậy…
-Có phải khi nói lời “đây là tập”, nhưng trí “đây là tập” không khởi lên không? ^5-618f
+Có phải khi nói lời “đây là tập”, ^5-618f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-618g]]
 
-Đúng vậy. Có phải khi nói lời “đây là khổ”, nhưng trí “đây là khổ” không khởi lên không? ^5-618g
+nhưng trí “đây là tập” không khởi lên không? Đúng vậy. Có phải khi nói lời “đây là khổ”, nhưng trí “đây là khổ” không khởi lên không? ^5-618g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-618h]]
 
@@ -20778,24 +20745,24 @@ Không nên nói như vậy… có phải “đây là diệt”… khi nói l�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-619a]]
 
-Có phải khi nói lời “đây là khổ”, trí “đây là khổ” khởi lên không? Đúng vậy. Có phải khi nói lời “sắc là vô thường”, trí “sắc là vô thường” khởi lên không? ^5-619a
+Có phải khi nói lời “đây là khổ”, trí “đây là khổ” khởi lên không? Đúng vậy. Có phải khi nói lời “sắc là vô thường”, trí “sắc là vô thường” ^5-619a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-619b]]
 
-Không nên nói như vậy… có phải khi nói lời “đây là khổ”, trí “đây là khổ” khởi lên không? Đúng vậy. ^5-619b
+khởi lên không? Không nên nói như vậy… có phải khi nói lời “đây là khổ”, trí “đây là khổ” khởi lên không? ^5-619b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-619c]]
 
-Có phải thọ… tưởng… các hành… khi nói lời “thức là vô thường”, trí “thức là vô thường” khởi lên không? ^5-619c
+Đúng vậy. Có phải thọ… tưởng… các hành… khi nói lời “thức là vô thường”, trí “thức là vô thường” khởi lên không? ^5-619c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-619d]]
 
 Không nên nói như vậy…
-Có phải khi nói lời “đây là khổ”, trí “đây là khổ” khởi lên không? Đúng vậy. ^5-619d
+Có phải khi nói lời “đây là khổ”, trí “đây là khổ” khởi lên không? ^5-619d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-619e]]
 
-Có phải khi nói lời “sắc là vô ngã”, trí “sắc là vô ngã” khởi lên không? ^5-619e
+Đúng vậy. Có phải khi nói lời “sắc là vô ngã”, trí “sắc là vô ngã” khởi lên không? ^5-619e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-619f]]
 
@@ -20821,11 +20788,11 @@ các hành… khi nói lời “thức là vô thường”, nhưng trí “th�
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-619k]]
 
 Có phải khi nói lời “đây là khổ”, nhưng trí “đây là khổ” không khởi lên không? Không nên nói như vậy…
-Có phải khi nói lời “sắc là vô ngã”, nhưng trí “sắc là vô ngã” không khởi lên không? ^5-619k
+Có phải khi nói lời “sắc là vô ngã”, ^5-619k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-619l]]
 
-Đúng vậy. Có phải khi nói lời “đây là khổ”, nhưng trí “đây là khổ” không khởi lên không? ^5-619l
+nhưng trí “sắc là vô ngã” không khởi lên không? Đúng vậy. Có phải khi nói lời “đây là khổ”, nhưng trí “đây là khổ” không khởi lên không? ^5-619l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-619m]]
 
@@ -20887,29 +20854,27 @@ Không nên nói như vậy… có phải có thể nhờ thần thông mà gi�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-622c]]
 
-tinh tấn sinh tồn… niệm sinh tồn… định sinh tồn… tuệ sinh tồn đừng chấm dứt không? ^5-622c
+tinh tấn sinh tồn… niệm sinh tồn… định sinh tồn… tuệ sinh tồn đừng chấm dứt không? Không nên nói như vậy… ^5-622c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-622d]]
 
-Không nên nói như vậy…
 Có phải người hiệp với thần thông lực có thể kéo dài suốt một kiếp không? Đúng vậy. Có phải có thể nhờ thần thông mà giữ cho sắc thường còn không? ^5-622d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-622e]]
 
-Không nên nói như vậy… có phải có thể nhờ thần thông mà giữ cho thọ… tưởng… các hành… thức thường còn không? ^5-622e
+Không nên nói như vậy… có phải có thể nhờ thần thông mà giữ cho thọ… tưởng… các hành… thức thường còn không? Không nên nói như vậy… ^5-622e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-622f]]
 
-Không nên nói như vậy…
 Có phải người hiệp với thần thông lực có thể kéo dài suốt một kiếp không? Đúng vậy. Có phải có thể nhờ thần thông mà giữ cho các chúng sinh có bản chất phải sinh đừng sinh ra không? ^5-622f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-622g]]
 
-Không nên nói như vậy… có phải có thể nhờ thần thông mà giữ cho các chúng sinh có bản chất phải lão hóa đừng lão hóa… ^5-622g
+Không nên nói như vậy… có phải có thể nhờ thần thông mà giữ cho các chúng sinh có bản chất phải lão hóa đừng lão hóa… các chúng sinh có bản chất phải bệnh đừng bệnh… ^5-622g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-622h]]
 
-các chúng sinh có bản chất phải bệnh đừng bệnh… các chúng sinh có bản chất phải chết đừng chết không? Không nên nói như vậy… ^5-622h
+các chúng sinh có bản chất phải chết đừng chết không? Không nên nói như vậy… ^5-622h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-623a]]
 
@@ -20933,23 +20898,23 @@ Có phải người hiệp với thần thông lực có thể kéo dài suốt 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-624b]]
 
-này các tỳ-khưu, không có ai là người bảo đảm, dù là sa-môn hoặc bà-la-môn hoặc vị trời hoặc Ma vương hoặc Phạm thiên hoặc bất kỳ ai trong thế gian! Bốn pháp nào? ^5-624b
+này các tỳ-khưu, không có ai là người bảo đảm, dù là sa-môn hoặc bà-la-môn hoặc vị trời hoặc Ma vương hoặc Phạm thiên hoặc bất kỳ ai trong thế gian! ^5-624b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-624c]]
 
-Đối với điều có bản chất phải lão hóa, rằng ‘đừng lão hóa’, không có ai là người bảo đảm, dù là sa-môn hoặc bà-la-môn hoặc vị trời hoặc Ma vương hoặc Phạm thiên hoặc bất kỳ ai trong thế gian. ^5-624c
+Bốn pháp nào? Đối với điều có bản chất phải lão hóa, rằng ‘đừng lão hóa’, không có ai là người bảo đảm, dù là sa-môn hoặc bà-la-môn hoặc vị trời ^5-624c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-624d]]
 
-Đối với điều có bản chất phải bệnh, rằng ‘đừng bệnh’… đối với điều có bản chất phải chết, rằng ‘đừng chết’… ^5-624d
+hoặc Ma vương hoặc Phạm thiên hoặc bất kỳ ai trong thế gian. Đối với điều có bản chất phải bệnh, rằng ‘đừng bệnh’… đối với điều có bản chất phải chết, rằng ‘đừng chết’… ^5-624d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-624e]]
 
-đối với những nghiệp xấu ác đã làm trước đây, là cảnh phiền não, đưa đến hữu mới, đầy lo âu[^d44], có quả trổ là khổ, dẫn đến sinh, lão tử trong tương lai, ^5-624e
+đối với những nghiệp xấu ác đã làm trước đây, là cảnh phiền não, đưa đến hữu mới, đầy lo âu[^d44], có quả trổ là khổ, dẫn đến sinh, lão tử trong tương lai, rằng quả của chúng ‘đừng phát sinh’, ^5-624e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-624f]]
 
-rằng quả của chúng ‘đừng phát sinh’, không có ai là người bảo đảm, dù là sa-môn hoặc bà-la-môn hoặc vị trời hoặc Ma vương hoặc Phạm thiên hoặc bất kỳ ai trong thế gian. ^5-624f
+không có ai là người bảo đảm, dù là sa-môn hoặc bà-la-môn hoặc vị trời hoặc Ma vương hoặc Phạm thiên hoặc bất kỳ ai trong thế gian. ^5-624f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-624g]]
 
@@ -20966,11 +20931,11 @@ Phần bàn về thần thông lực đã hoàn tất. ^5-624h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-625a]]
 
-Có phải sự tương tục của tâm là định không? Đúng vậy. Có phải sự tương tục của tâm quá khứ là định không? Không nên nói như vậy… có phải sự tương tục của tâm là định không? ^5-625a
+Có phải sự tương tục của tâm là định không? Đúng vậy. Có phải sự tương tục của tâm quá khứ là định không? Không nên nói như vậy… có phải sự tương tục của tâm là định không? Đúng vậy. ^5-625a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-625b]]
 
-Đúng vậy. Có phải sự tương tục của tâm vị lai là định không? Không nên nói như vậy… có phải sự tương tục của tâm là định không? Đúng vậy. Chẳng phải quá khứ đã chấm dứt, vị lai chưa sinh ra sao? ^5-625b
+Có phải sự tương tục của tâm vị lai là định không? Không nên nói như vậy… có phải sự tương tục của tâm là định không? Đúng vậy. Chẳng phải quá khứ đã chấm dứt, vị lai chưa sinh ra sao? ^5-625b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-625c]]
 
@@ -20978,11 +20943,11 @@ Có phải sự tương tục của tâm là định không? Đúng vậy. Có p
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-626a]]
 
-Có phải định kéo dài trong sát-na của một tâm không? Đúng vậy. Có phải người có được nhãn thức là người đang nhập thiền không? Không nên nói như vậy… ^5-626a
+Có phải định kéo dài trong sát-na của một tâm không? Đúng vậy. Có phải người có được nhãn thức là người đang nhập thiền không? Không nên nói như vậy… có phải người có được nhĩ thức… ^5-626a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-626b]]
 
-có phải người có được nhĩ thức… người có được tỷ thức… người có được thiệt thức… người có được thân thức… người có được tâm bất thiện… người có được tâm câu hành với ái… ^5-626b
+người có được tỷ thức… người có được thiệt thức… người có được thân thức… người có được tâm bất thiện… người có được tâm câu hành với ái… ^5-626b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-626c]]
 
@@ -21017,19 +20982,19 @@ Phần bàn về định đã hoàn tất. ^5-626h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-627a]]
 
-Có phải pháp trụ thành tựu[^f293] không? Đúng vậy. Có phải sự ổn định của sự ổn định ấy thành tựu không? Không nên nói như vậy… có phải sự ổn định của sự ổn định ấy thành tựu không? ^5-627a
+Có phải pháp trụ thành tựu[^f293] không? Đúng vậy. Có phải sự ổn định của sự ổn định ấy thành tựu không? Không nên nói như vậy… có phải sự ổn định của sự ổn định ấy thành tựu không? Đúng vậy. ^5-627a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-627b]]
 
-Đúng vậy. Có phải đối với từng cái như vậy, không có sự đi đến tận cùng của khổ, không có sự cắt đứt vòng luân chuyển, không có viên tịch không còn bám víu không? Không nên nói như vậy… ^5-627b
+Có phải đối với từng cái như vậy, không có sự đi đến tận cùng của khổ, không có sự cắt đứt vòng luân chuyển, không có viên tịch không còn bám víu không? Không nên nói như vậy… ^5-627b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-627c]]
 
-Có phải sự ổn định của sắc thành tựu không? Đúng vậy. Có phải sự ổn định của sự ổn định ấy thành tựu không? Không nên nói như vậy… có phải sự ổn định của sự ổn định ấy thành tựu không? ^5-627c
+Có phải sự ổn định của sắc thành tựu không? Đúng vậy. Có phải sự ổn định của sự ổn định ấy thành tựu không? Không nên nói như vậy… có phải sự ổn định của sự ổn định ấy thành tựu không? Đúng vậy. ^5-627c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-627d]]
 
-Đúng vậy. Có phải đối với từng cái như vậy, không có sự đi đến tận cùng của khổ, không có sự cắt đứt vòng luân chuyển, không có viên tịch không còn bám víu không? Không nên nói như vậy… ^5-627d
+Có phải đối với từng cái như vậy, không có sự đi đến tận cùng của khổ, không có sự cắt đứt vòng luân chuyển, không có viên tịch không còn bám víu không? Không nên nói như vậy… ^5-627d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-627e]]
 
@@ -21059,20 +21024,20 @@ có phải tính vô thường của tính vô thường ấy thành tựu khôn
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-628c]]
 
 không có viên tịch không còn bám víu không? Không nên nói như vậy.
-Có phải lão thành tựu không? Đúng vậy. ^5-628c
+Có phải lão thành tựu không? Đúng vậy. Có phải lão của lão ấy thành tựu không? ^5-628c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-628d]]
 
-Có phải lão của lão ấy thành tựu không? Không nên nói như vậy… có phải lão của lão ấy thành tựu không? Đúng vậy. ^5-628d
+Không nên nói như vậy… có phải lão của lão ấy thành tựu không? Đúng vậy. Có phải đối với từng cái như vậy, không có sự đi đến tận cùng của khổ, ^5-628d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-628e]]
 
-Có phải đối với từng cái như vậy, không có sự đi đến tận cùng của khổ, không có sự cắt đứt vòng luân chuyển, không có viên tịch không còn bám víu không? Không nên nói như vậy…
-Có phải sự chết thành tựu không? ^5-628e
+không có sự cắt đứt vòng luân chuyển, không có viên tịch không còn bám víu không? Không nên nói như vậy…
+Có phải sự chết thành tựu không? Đúng vậy. ^5-628e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-628f]]
 
-Đúng vậy. Có phải sự chết của sự chết ấy thành tựu không? Không nên nói như vậy. Có phải sự chết của sự chết ấy thành tựu không? Đúng vậy. ^5-628f
+Có phải sự chết của sự chết ấy thành tựu không? Không nên nói như vậy. Có phải sự chết của sự chết ấy thành tựu không? Đúng vậy. ^5-628f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-628g]]
 
@@ -21089,34 +21054,33 @@ Không nên nói như vậy… có phải sắc thành tựu, lão của sắc t
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-629c]]
 
 Không nên nói như vậy…
-Có phải sắc thành tựu, sự tan rã của sắc tồn tại, sự biến mất tồn tại không? ^5-629c
+Có phải sắc thành tựu, sự tan rã của sắc tồn tại, sự biến mất tồn tại không? Đúng vậy. ^5-629c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-629d]]
 
-Đúng vậy. Có phải sự chết thành tựu, sự tan rã của sự chết tồn tại, sự biến mất tồn tại không? ^5-629d
+Có phải sự chết thành tựu, sự tan rã của sự chết tồn tại, sự biến mất tồn tại không? Không nên nói như vậy… ^5-629d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-629e]]
 
-Không nên nói như vậy…
 Có phải thọ… tưởng… các hành… thức thành tựu, tính vô thường của thức tồn tại không? Đúng vậy. ^5-629e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-629f]]
 
-Có phải tính vô thường thành tựu, tính vô thường của tính vô thường tồn tại không? Không nên nói như vậy… có phải thức thành tựu, lão của thức tồn tại không? Đúng vậy. Có phải lão thành tựu, lão của lão tồn tại không? ^5-629f
+Có phải tính vô thường thành tựu, tính vô thường của tính vô thường tồn tại không? Không nên nói như vậy… có phải thức thành tựu, lão của thức tồn tại không? Đúng vậy. ^5-629f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-629g]]
 
-Không nên nói như vậy…
-Có phải thức thành tựu, sự tan rã của thức tồn tại, sự biến mất tồn tại không? Đúng vậy. Có phải sự chết thành tựu, sự tan rã của sự chết tồn tại, sự biến mất tồn tại không? ^5-629g
+Có phải lão thành tựu, lão của lão tồn tại không? Không nên nói như vậy…
+Có phải thức thành tựu, sự tan rã của thức tồn tại, sự biến mất tồn tại không? ^5-629g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-629h]]
 
-Không nên nói như vậy…
-Phần bàn về tính vô thường đã hoàn tất.
-Chương thứ mười một. ^5-629h
+Đúng vậy. Có phải sự chết thành tựu, sự tan rã của sự chết tồn tại, sự biến mất tồn tại không? Không nên nói như vậy…
+Phần bàn về tính vô thường đã hoàn tất. ^5-629h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-629i]]
 
+Chương thứ mười một.
 Tóm tắt của chương này –
 Các tùy miên vô ký, vô nhân, bất tương ưng với tâm, khi vô tri đã mất đi thì là người có trí, trí bất tương ưng với tâm, ^5-629i
 
@@ -21148,15 +21112,15 @@ Có phải sự thu thúc thân quyền là thân nghiệp không? ^5-630b
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-630e]]
 
 Không nên nói như vậy… có phải sự thu thúc ý quyền là ý nghiệp không? Không nên nói như vậy…
-Có phải sự thu thúc ý quyền là ý nghiệp không? ^5-630e
+Có phải sự thu thúc ý quyền là ý nghiệp không? Đúng vậy. ^5-630e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-630f]]
 
-Đúng vậy. Có phải sự thu thúc nhãn quyền là nhãn nghiệp không? Không nên nói như vậy… có phải sự thu thúc ý quyền là ý nghiệp không? ^5-630f
+Có phải sự thu thúc nhãn quyền là nhãn nghiệp không? Không nên nói như vậy… có phải sự thu thúc ý quyền là ý nghiệp không? Đúng vậy. ^5-630f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-630g]]
 
-Đúng vậy. Có phải sự thu thúc nhĩ quyền… sự thu thúc tỷ quyền… sự thu thúc thiệt quyền… sự thu thúc thân quyền là thân nghiệp không? Không nên nói như vậy… ^5-630g
+Có phải sự thu thúc nhĩ quyền… sự thu thúc tỷ quyền… sự thu thúc thiệt quyền… sự thu thúc thân quyền là thân nghiệp không? Không nên nói như vậy… ^5-630g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-631a]]
 
@@ -21164,11 +21128,10 @@ Có phải sự không thu thúc là nghiệp không? Đúng vậy. Có phải s
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-631b]]
 
-sự không thu thúc tỷ quyền… sự không thu thúc thiệt quyền… sự không thu thúc thân quyền là thân nghiệp không? ^5-631b
+sự không thu thúc tỷ quyền… sự không thu thúc thiệt quyền… sự không thu thúc thân quyền là thân nghiệp không? Không nên nói như vậy… ^5-631b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-631c]]
 
-Không nên nói như vậy…
 Có phải sự không thu thúc thân quyền là thân nghiệp không? Đúng vậy. Có phải sự không thu thúc nhãn quyền là nhãn nghiệp không? Không nên nói như vậy… ^5-631c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-631d]]
@@ -21178,15 +21141,15 @@ có phải sự không thu thúc thân quyền là thân nghiệp không? Đúng
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-631e]]
 
 Không nên nói như vậy… có phải sự không thu thúc ý quyền là ý nghiệp không? Không nên nói như vậy…
-Có phải sự không thu thúc ý quyền là ý nghiệp không? ^5-631e
+Có phải sự không thu thúc ý quyền là ý nghiệp không? Đúng vậy. ^5-631e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-631f]]
 
-Đúng vậy. Có phải sự không thu thúc nhãn quyền là nhãn nghiệp không? Không nên nói như vậy… có phải sự không thu thúc ý quyền là ý nghiệp không? ^5-631f
+Có phải sự không thu thúc nhãn quyền là nhãn nghiệp không? Không nên nói như vậy… có phải sự không thu thúc ý quyền là ý nghiệp không? Đúng vậy. ^5-631f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-631g]]
 
-Đúng vậy. Có phải sự không thu thúc nhĩ quyền… sự không thu thúc tỷ quyền… sự không thu thúc thiệt quyền… sự không thu thúc thân quyền là thân nghiệp không? Không nên nói như vậy… ^5-631g
+Có phải sự không thu thúc nhĩ quyền… sự không thu thúc tỷ quyền… sự không thu thúc thiệt quyền… sự không thu thúc thân quyền là thân nghiệp không? Không nên nói như vậy… ^5-631g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-632a]]
 
@@ -21255,19 +21218,19 @@ Có phải tư dục giới, sắc giới, vô sắc giới, bất liên quan lu
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-634e]]
 
 “tất cả tư đều có quả trổ”.
-Có phải tư dục giới, sắc giới, vô sắc giới, vô ký duy tác, không có quả trổ không? ^5-634e
+Có phải tư dục giới, sắc giới, vô sắc giới, vô ký duy tác, không có quả trổ không? Đúng vậy. ^5-634e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-634f]]
 
-Đúng vậy. Nếu tư vô sắc giới, vô ký duy tác, không có quả trổ, thì này bạn, chắc chắn không nên nói – “tất cả tư đều có quả trổ”. ^5-634f
+Nếu tư vô sắc giới, vô ký duy tác, không có quả trổ, thì này bạn, chắc chắn không nên nói – “tất cả tư đều có quả trổ”. ^5-634f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-635a]]
 
-Có phải không nên nói – “tất cả nghiệp đều có quả trổ” không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, ^5-635a
+Có phải không nên nói – “tất cả nghiệp đều có quả trổ” không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – ^5-635a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-635b]]
 
-Ta không nói rằng có sự chấm dứt của các nghiệp có tư đã làm, đã được tích lũy, khi chúng chưa được cảm nhận, và điều ấy là ngay trong đời này, hoặc trong lần tái sinh kế tiếp, ^5-635b
+“Này các tỳ-khưu, Ta không nói rằng có sự chấm dứt của các nghiệp có tư đã làm, đã được tích lũy, khi chúng chưa được cảm nhận, và điều ấy là ngay trong đời này, hoặc trong lần tái sinh kế tiếp, ^5-635b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-635c]]
 
@@ -21333,19 +21296,19 @@ Có phải nhãn xứ là quả không? Đúng vậy. Có phải nó được c�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-638b]]
 
-Không nên nói như vậy… chẳng phải nó không được cảm nhận là lạc… vô cảnh, nó không có sự hướng đến… sự mong cầu sao? ^5-638b
+Không nên nói như vậy… chẳng phải nó không được cảm nhận là lạc… vô cảnh, nó không có sự hướng đến… sự mong cầu sao? Đúng vậy. ^5-638b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-638c]]
 
-Đúng vậy. Nếu nó không được cảm nhận là lạc… vô cảnh, nó không có sự hướng đến… sự mong cầu, thì này bạn, chắc chắn không nên nói – “nhãn xứ là quả”… ^5-638c
+Nếu nó không được cảm nhận là lạc… vô cảnh, nó không có sự hướng đến… sự mong cầu, thì này bạn, chắc chắn không nên nói – “nhãn xứ là quả”… ^5-638c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-638d]]
 
-Có phải xúc là quả, xúc được cảm nhận là lạc… hữu cảnh, nó có sự hướng đến… sự mong cầu không? ^5-638d
+Có phải xúc là quả, xúc được cảm nhận là lạc… hữu cảnh, nó có sự hướng đến… sự mong cầu không? Đúng vậy. ^5-638d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-638e]]
 
-Đúng vậy. Có phải nhãn xứ là quả, nhãn xứ được cảm nhận là lạc… hữu cảnh, nó có sự hướng đến… sự mong cầu không? Không nên nói như vậy… ^5-638e
+Có phải nhãn xứ là quả, nhãn xứ được cảm nhận là lạc… hữu cảnh, nó có sự hướng đến… sự mong cầu không? Không nên nói như vậy… ^5-638e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-638f]]
 
@@ -21361,11 +21324,11 @@ Có phải nhĩ xứ… tỷ xứ… thiệt xứ… thân xứ là quả không
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-639b]]
 
-nó có sự hướng đến… sự mong cầu không? Không nên nói như vậy… chẳng phải nó không được cảm nhận là lạc… vô cảnh, nó không có sự hướng đến… sự mong cầu sao? Đúng vậy. ^5-639b
+nó có sự hướng đến… sự mong cầu không? Không nên nói như vậy… chẳng phải nó không được cảm nhận là lạc… vô cảnh, nó không có sự hướng đến… sự mong cầu sao? ^5-639b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-639c]]
 
-Nếu nó không được cảm nhận là lạc… vô cảnh, nó không có sự hướng đến… sự mong cầu, thì này bạn, chắc chắn không nên nói – “thân xứ là quả”. ^5-639c
+Đúng vậy. Nếu nó không được cảm nhận là lạc… vô cảnh, nó không có sự hướng đến… sự mong cầu, thì này bạn, chắc chắn không nên nói – “thân xứ là quả”. ^5-639c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-639d]]
 
@@ -21402,11 +21365,10 @@ Có phải người thất lai được nhất định vào trạng thái thất
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-641b]]
 
-bậc A-la-hán bị tước đoạt mạng sống… máu của Như Lai bị làm cho chảy với tâm độc ác… Tăng đoàn bị chia rẽ không? ^5-641b
+bậc A-la-hán bị tước đoạt mạng sống… máu của Như Lai bị làm cho chảy với tâm độc ác… Tăng đoàn bị chia rẽ không? Không nên nói như vậy… ^5-641b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-641c]]
 
-Không nên nói như vậy…
 Có phải người thất lai được nhất định vào trạng thái thất lai không? Đúng vậy. Có phải không có khả năng thấu hiểu Giáo Pháp trong khoảng giữa không? ^5-641c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-641d]]
@@ -21468,11 +21430,11 @@ Không nên nói như vậy… có phải nhờ sự nhất định bất lai kh
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-644c]]
 
-Nhờ quyết định nào? Nhờ quyết định dự lưu. Có phải người thất lai được nhất định vào trạng thái thất lai không? Đúng vậy. ^5-644c
+Nhờ quyết định nào? Nhờ quyết định dự lưu. Có phải người thất lai được nhất định vào trạng thái thất lai không? ^5-644c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-644d]]
 
-Có phải bất cứ ai bước vào quyết định dự lưu, tất cả những người ấy đều được nhất định vào trạng thái thất lai không? Không nên nói như vậy… ^5-644d
+Đúng vậy. Có phải bất cứ ai bước vào quyết định dự lưu, tất cả những người ấy đều được nhất định vào trạng thái thất lai không? Không nên nói như vậy… ^5-644d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-645a]]
 
@@ -21506,11 +21468,11 @@ Phần bàn về người gia gia đã hoàn tất. ^5-646b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-647a]]
 
-Có phải không nên nói – “người nhất chủng được nhất định vào trạng thái nhất chủng” không? Đúng vậy. Chẳng phải người ấy là người nhất chủng sao? ^5-647a
+Có phải không nên nói – “người nhất chủng được nhất định vào trạng thái nhất chủng” không? Đúng vậy. Chẳng phải người ấy là người nhất chủng sao? Đúng vậy. ^5-647a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-647b]]
 
-Đúng vậy. Nếu người ấy là người nhất chủng, thì này bạn, chắc chắn nên nói – “người nhất chủng được nhất định vào trạng thái nhất chủng”.
+Nếu người ấy là người nhất chủng, thì này bạn, chắc chắn nên nói – “người nhất chủng được nhất định vào trạng thái nhất chủng”.
 Phần bàn về người nhất chủng đã hoàn tất. ^5-647b
 
 #### Chương thứ mười hai ^5-20-8-0
@@ -21583,19 +21545,19 @@ Phần bàn về việc tước đoạt mạng sống đã hoàn tất. ^5-649f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-650a]]
 
-Có phải đối với người thành tựu về kiến, ác thú đã được đoạn trừ không? Đúng vậy. Có phải người thành tựu về kiến có thể tham đắm các sắc ở cõi khổ không? ^5-650a
+Có phải đối với người thành tựu về kiến, ác thú đã được đoạn trừ không? Đúng vậy. Có phải người thành tựu về kiến có thể tham đắm các sắc ở cõi khổ không? Đúng vậy. ^5-650a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-650b]]
 
-Đúng vậy. Nếu người thành tựu về kiến có thể tham đắm các sắc ở cõi khổ, thì này bạn, chắc chắn không nên nói – “đối với người thành tựu về kiến, ác thú đã được đoạn trừ”. ^5-650b
+Nếu người thành tựu về kiến có thể tham đắm các sắc ở cõi khổ, thì này bạn, chắc chắn không nên nói – “đối với người thành tựu về kiến, ác thú đã được đoạn trừ”. ^5-650b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-650c]]
 
-Có phải đối với người thành tựu về kiến, ác thú đã được đoạn trừ không? Đúng vậy. Có phải người thành tựu về kiến có thể tham đắm các thanh ở cõi khổ… ^5-650c
+Có phải đối với người thành tựu về kiến, ác thú đã được đoạn trừ không? Đúng vậy. Có phải người thành tựu về kiến có thể tham đắm các thanh ở cõi khổ… các hương… các vị… các xúc… ^5-650c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-650d]]
 
-các hương… các vị… các xúc… hưởng thụ hành dâm với người nữ không phải nhân loại, với con cái thuộc bàng sinh, ^5-650d
+hưởng thụ hành dâm với người nữ không phải nhân loại, với con cái thuộc bàng sinh, ^5-650d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-650e]]
 
@@ -21611,32 +21573,31 @@ thì này bạn, chắc chắn không nên nói – “đối với người th�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-651a]]
 
-Có phải đối với người thành tựu về kiến, ác thú đã được đoạn trừ, người thành tựu về kiến có thể tham đắm các sắc ở cõi khổ không? ^5-651a
+Có phải đối với người thành tựu về kiến, ác thú đã được đoạn trừ, người thành tựu về kiến có thể tham đắm các sắc ở cõi khổ không? Đúng vậy. ^5-651a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-651b]]
 
-Đúng vậy. Có phải đối với bậc A-la-hán, ác thú đã được đoạn trừ, bậc A-la-hán có thể tham đắm các sắc ở cõi khổ không? ^5-651b
+Có phải đối với bậc A-la-hán, ác thú đã được đoạn trừ, bậc A-la-hán có thể tham đắm các sắc ở cõi khổ không? Không nên nói như vậy… có phải đối với người thành tựu về kiến, ác thú đã được đoạn trừ, ^5-651b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-651c]]
 
-Không nên nói như vậy… có phải đối với người thành tựu về kiến, ác thú đã được đoạn trừ, người thành tựu về kiến có thể tham đắm các thanh ở cõi khổ… các hương… các vị… các xúc… nhận chim đa đa, chim cút, chim công và chim trĩ không? ^5-651c
+người thành tựu về kiến có thể tham đắm các thanh ở cõi khổ… các hương… các vị… các xúc… nhận chim đa đa, chim cút, chim công và chim trĩ không? Đúng vậy. ^5-651c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-651d]]
 
-Đúng vậy. Có phải đối với bậc A-la-hán, ác thú đã được đoạn trừ, bậc A-la-hán có thể nhận chim đa đa, chim cút, chim công và chim trĩ không? ^5-651d
+Có phải đối với bậc A-la-hán, ác thú đã được đoạn trừ, bậc A-la-hán có thể nhận chim đa đa, chim cút, chim công và chim trĩ không? Không nên nói như vậy… ^5-651d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-651e]]
 
-Không nên nói như vậy…
-Có phải đối với bậc A-la-hán, ác thú đã được đoạn trừ, nhưng bậc A-la-hán không thể tham đắm các sắc ở cõi khổ không? ^5-651e
+Có phải đối với bậc A-la-hán, ác thú đã được đoạn trừ, nhưng bậc A-la-hán không thể tham đắm các sắc ở cõi khổ không? Đúng vậy. Có phải đối với người thành tựu về kiến, ác thú đã được đoạn trừ, ^5-651e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-651f]]
 
-Đúng vậy. Có phải đối với người thành tựu về kiến, ác thú đã được đoạn trừ, nhưng người thành tựu về kiến không thể tham đắm các sắc ở cõi khổ không? Không nên nói như vậy… ^5-651f
+nhưng người thành tựu về kiến không thể tham đắm các sắc ở cõi khổ không? Không nên nói như vậy… có phải đối với bậc A-la-hán, ác thú đã được đoạn trừ, nhưng bậc A-la-hán không thể tham đắm các thanh ở cõi khổ… ^5-651f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-651g]]
 
-có phải đối với bậc A-la-hán, ác thú đã được đoạn trừ, nhưng bậc A-la-hán không thể tham đắm các thanh ở cõi khổ… các hương… các vị… các xúc… hưởng thụ hành dâm với người nữ không phải nhân loại, ^5-651g
+các hương… các vị… các xúc… hưởng thụ hành dâm với người nữ không phải nhân loại, ^5-651g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-651h]]
 
@@ -21644,11 +21605,11 @@ với con cái thuộc bàng sinh, với thiếu nữ loài rồng, nhận dê v
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-651i]]
 
-nhận chim đa đa, chim cút, chim công và chim trĩ không? Đúng vậy. ^5-651i
+nhận chim đa đa, chim cút, chim công và chim trĩ không? Đúng vậy. Có phải đối với người thành tựu về kiến, ác thú đã được đoạn trừ, ^5-651i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-651j]]
 
-Có phải đối với người thành tựu về kiến, ác thú đã được đoạn trừ, nhưng người thành tựu về kiến không thể nhận chim đa đa, chim cút, chim công và chim trĩ không? Không nên nói như vậy… ^5-651j
+nhưng người thành tựu về kiến không thể nhận chim đa đa, chim cút, chim công và chim trĩ không? Không nên nói như vậy… ^5-651j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-652a]]
 
@@ -21673,10 +21634,11 @@ Có phải không nên nói “đối với người thất sinh[^f299], ác th�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-653b]]
 
-Có phải người thất sinh có thể tái sinh vào địa ngục, tái sinh vào cõi bàng sinh, tái sinh vào cõi ngạ quỷ không? Không nên nói như vậy. Vậy thì đối với người thất sinh, ác thú đã được đoạn trừ. ^5-653b
+Có phải người thất sinh có thể tái sinh vào địa ngục, tái sinh vào cõi bàng sinh, tái sinh vào cõi ngạ quỷ không? Không nên nói như vậy. ^5-653b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-653c]]
 
+Vậy thì đối với người thất sinh, ác thú đã được đoạn trừ.
 Phần bàn về người thất sinh đã hoàn tất.
 Chương thứ mười hai. ^5-653c
 
@@ -21731,11 +21693,11 @@ Có phải người bát kiếp có thể kéo dài suốt một kiếp không? 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-656c]]
 
-Không nên nói như vậy…[^f301] có phải đi đến qua không trung không? ^5-656c
+Không nên nói như vậy…[^f301] ^5-656c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-656d]]
 
-Đúng vậy[^f302]. ^5-656d
+có phải đi đến qua không trung không? Đúng vậy[^f302]. ^5-656d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-656e]]
 
@@ -21766,19 +21728,19 @@ Phần bàn về người bát kiếp đã hoàn tất. ^5-657c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-658a]]
 
-Có phải người bát kiếp không thể có được tâm thiện không? Đúng vậy. Có phải người bát kiếp có thể thực hiện sự bố thí không? ^5-658a
+Có phải người bát kiếp không thể có được tâm thiện không? Đúng vậy. Có phải người bát kiếp có thể thực hiện sự bố thí không? Đúng vậy. ^5-658a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-658b]]
 
-Đúng vậy. Nếu người bát kiếp có thể thực hiện sự bố thí, thì này bạn, chắc chắn không nên nói – “người bát kiếp không thể có được tâm thiện”. ^5-658b
+Nếu người bát kiếp có thể thực hiện sự bố thí, thì này bạn, chắc chắn không nên nói – “người bát kiếp không thể có được tâm thiện”. ^5-658b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-658c]]
 
-Có phải người bát kiếp không thể có được tâm thiện không? Đúng vậy. Có phải người bát kiếp có thể cho y… ^5-658c
+Có phải người bát kiếp không thể có được tâm thiện không? Đúng vậy. Có phải người bát kiếp có thể cho y… cho vật thực khất thực… cho sàng tọa… ^5-658c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-658d]]
 
-cho vật thực khất thực… cho sàng tọa… cho y dược … cho món ăn cứng… cho món ăn mềm… cho nước uống… đảnh lễ bảo tháp… dâng vòng hoa lên bảo tháp… ^5-658d
+cho y dược … cho món ăn cứng… cho món ăn mềm… cho nước uống… đảnh lễ bảo tháp… dâng vòng hoa lên bảo tháp… ^5-658d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-658e]]
 
@@ -21790,11 +21752,11 @@ Nếu người bát kiếp có thể đi nhiễu quanh bảo tháp theo chiều 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-659a]]
 
-Có phải người bát kiếp có thể có được tâm thiện không? Đúng vậy. Có phải có thể có được tâm thiện để thoát ra khỏi tình trạng đó không? ^5-659a
+Có phải người bát kiếp có thể có được tâm thiện không? Đúng vậy. Có phải có thể có được tâm thiện để thoát ra khỏi tình trạng đó không? Đúng vậy. ^5-659a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-659b]]
 
-Đúng vậy. Có phải có thể có được tâm thiện sắc giới… vô sắc giới… siêu thế không? Không nên nói như vậy…
+Có phải có thể có được tâm thiện sắc giới… vô sắc giới… siêu thế không? Không nên nói như vậy…
 Phần bàn về sự có được điều thiện đã hoàn tất. ^5-659b
 
 #### Chương thứ mười ba ^5-21-3-0
@@ -21807,11 +21769,11 @@ Có phải người đã khởi xướng nghiệp vô gián có thể bước v�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-660b]]
 
-Không nên nói như vậy… có phải người đã khởi xướng nghiệp vô gián có thể bước vào quyết định theo hướng đúng đắn không? ^5-660b
+Không nên nói như vậy… có phải người đã khởi xướng nghiệp vô gián có thể bước vào quyết định theo hướng đúng đắn không? Đúng vậy. ^5-660b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-660c]]
 
-Đúng vậy. Chẳng phải nghiệp ấy đã được khởi xướng, sự hối hận[^f304] đã được làm sinh khởi, sự ân hận đã được làm sinh ra sao? Đúng vậy. Nếu nghiệp ấy đã được khởi xướng, sự hối hận đã được làm sinh khởi, ^5-660c
+Chẳng phải nghiệp ấy đã được khởi xướng, sự hối hận[^f304] đã được làm sinh khởi, sự ân hận đã được làm sinh ra sao? Đúng vậy. Nếu nghiệp ấy đã được khởi xướng, sự hối hận đã được làm sinh khởi, ^5-660c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-660d]]
 
@@ -21823,41 +21785,39 @@ Có phải người đã khởi xướng nghiệp vô gián không có khả nă
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-661b]]
 
-cha bị tước đoạt mạng sống… bậc A-la-hán bị tước đoạt mạng sống… máu của Như Lai bị làm cho chảy với tâm độc ác… Tăng đoàn bị chia rẽ không? ^5-661b
+cha bị tước đoạt mạng sống… bậc A-la-hán bị tước đoạt mạng sống… máu của Như Lai bị làm cho chảy với tâm độc ác… Tăng đoàn bị chia rẽ không? Không nên nói như vậy… ^5-661b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-661c]]
 
-Không nên nói như vậy…
 Có phải người đã khởi xướng nghiệp vô gián, sau khi rút lại nghiệp ấy, xua tan sự hối hận, dẹp bỏ sự ân hận, ^5-661c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-661d]]
 
-không có khả năng bước vào quyết định theo hướng đúng đắn không? Đúng vậy. Có phải mẹ bị tước đoạt mạng sống… cha bị tước đoạt mạng sống… Tăng đoàn bị chia rẽ không? ^5-661d
+không có khả năng bước vào quyết định theo hướng đúng đắn không? Đúng vậy. Có phải mẹ bị tước đoạt mạng sống… cha bị tước đoạt mạng sống… Tăng đoàn bị chia rẽ không? Không nên nói như vậy… ^5-661d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-661e]]
 
-Không nên nói như vậy…
-Có phải người đã khởi xướng nghiệp vô gián, sau khi rút lại nghiệp ấy, xua tan sự hối hận, dẹp bỏ sự ân hận, không có khả năng bước vào quyết định theo hướng đúng đắn không? ^5-661e
+Có phải người đã khởi xướng nghiệp vô gián, sau khi rút lại nghiệp ấy, xua tan sự hối hận, dẹp bỏ sự ân hận, ^5-661e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-661f]]
 
-Đúng vậy. Chẳng phải nghiệp ấy đã được rút lại, sự hối hận đã được xua tan, sự ân hận đã được dẹp bỏ sao? ^5-661f
+không có khả năng bước vào quyết định theo hướng đúng đắn không? Đúng vậy. Chẳng phải nghiệp ấy đã được rút lại, sự hối hận đã được xua tan, sự ân hận đã được dẹp bỏ sao? Đúng vậy. ^5-661f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-661g]]
 
-Đúng vậy. Nếu nghiệp ấy đã được rút lại, sự hối hận đã được xua tan, sự ân hận đã được dẹp bỏ, thì này bạn, chắc chắn không nên nói – ^5-661g
+Nếu nghiệp ấy đã được rút lại, sự hối hận đã được xua tan, sự ân hận đã được dẹp bỏ, thì này bạn, chắc chắn không nên nói – “người đã khởi xướng nghiệp vô gián, ^5-661g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-661h]]
 
-“người đã khởi xướng nghiệp vô gián, sau khi rút lại nghiệp ấy, xua tan sự hối hận, dẹp bỏ sự ân hận, không có khả năng bước vào quyết định theo hướng đúng đắn”. ^5-661h
+sau khi rút lại nghiệp ấy, xua tan sự hối hận, dẹp bỏ sự ân hận, không có khả năng bước vào quyết định theo hướng đúng đắn”. ^5-661h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-662a]]
 
-Có phải người đã khởi xướng nghiệp vô gián có thể bước vào quyết định theo hướng đúng đắn không? Đúng vậy. Chẳng phải người ấy đã khởi xướng nghiệp ấy sao? Đúng vậy. Nếu người ấy đã khởi xướng nghiệp ấy, thì này bạn, ^5-662a
+Có phải người đã khởi xướng nghiệp vô gián có thể bước vào quyết định theo hướng đúng đắn không? Đúng vậy. Chẳng phải người ấy đã khởi xướng nghiệp ấy sao? Đúng vậy. Nếu người ấy đã khởi xướng nghiệp ấy, ^5-662a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-662b]]
 
-chắc chắn không nên nói – “người đã khởi xướng nghiệp vô gián có thể bước vào quyết định theo hướng đúng đắn”.
+thì này bạn, chắc chắn không nên nói – “người đã khởi xướng nghiệp vô gián có thể bước vào quyết định theo hướng đúng đắn”.
 Phần bàn về người đã khởi xướng nghiệp vô gián đã hoàn tất. ^5-662b
 
 #### Chương thứ mười ba ^5-21-4-0
@@ -21871,19 +21831,20 @@ Có phải người nhất định bước vào quyết định không? Đúng v
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-663b]]
 
 Không nên nói như vậy…
-Có phải người nhất định bước vào quyết định không? Đúng vậy. ^5-663b
+Có phải người nhất định bước vào quyết định không? Đúng vậy. Có phải trước đó tu tập đạo rồi sau đó bước vào quyết định không? ^5-663b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-663c]]
 
-Có phải trước đó tu tập đạo rồi sau đó bước vào quyết định không? Không nên nói như vậy… có phải trước đó tu tập đạo dự lưu rồi sau đó bước vào quyết định dự lưu không? Không nên nói như vậy… ^5-663c
+Không nên nói như vậy… có phải trước đó tu tập đạo dự lưu rồi sau đó bước vào quyết định dự lưu không? Không nên nói như vậy… có phải trước đó tu tập đạo nhất lai… ^5-663c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-663d]]
 
-có phải trước đó tu tập đạo nhất lai… đạo bất lai… đạo A-la-hán rồi sau đó bước vào quyết định A-la-hán không? Không nên nói như vậy… ^5-663d
+đạo bất lai… đạo A-la-hán rồi sau đó bước vào quyết định A-la-hán không? Không nên nói như vậy…
+Có phải trước đó tu tập niệm xứ… ^5-663d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-663e]]
 
-Có phải trước đó tu tập niệm xứ… chánh cần… như ý túc… quyền… lực… giác chi rồi sau đó bước vào quyết định không? Không nên nói như vậy… ^5-663e
+chánh cần… như ý túc… quyền… lực… giác chi rồi sau đó bước vào quyết định không? Không nên nói như vậy… ^5-663e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-664a]]
 
@@ -21925,20 +21886,20 @@ Có phải các pháp thiện và bất thiện, có lỗi và không có lỗi,
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-666b]]
 
-Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, có bốn điều rất xa cách nhau này! ^5-666b
+Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, có bốn điều rất xa cách nhau này! Bốn điều nào? ^5-666b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-666c]]
 
-Bốn điều nào? Này các tỳ-khưu, bầu trời và mặt đất – đây là điều rất xa cách nhau thứ nhất… vì vậy, giáo pháp của người hiền thiện ở xa kẻ không hiền thiện”. Có bài kinh như vậy thật không? Đúng vậy. ^5-666c
+Này các tỳ-khưu, bầu trời và mặt đất – đây là điều rất xa cách nhau thứ nhất… vì vậy, giáo pháp của người hiền thiện ở xa kẻ không hiền thiện”. Có bài kinh như vậy thật không? Đúng vậy. ^5-666c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-666d]]
 
 Vậy thì không nên nói – “các pháp thiện và bất thiện… đi đến chỗ cùng hiện diện đối mặt nhau”.
-Có phải người bị các cái che lấp đoạn trừ cái không? ^5-666d
+Có phải người bị các cái che lấp đoạn trừ cái không? Đúng vậy. ^5-666d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-666e]]
 
-Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – “Khi tâm đã an định như vậy, trong sạch, trong sáng, không còn uế nhiễm, đã lìa tùy phiền não, đã trở nên mềm dẻo, thích dụng, vững vàng, ^5-666e
+Chẳng phải Đức Thế Tôn đã nói thế này sao – “Khi tâm đã an định như vậy, trong sạch, trong sáng, không còn uế nhiễm, đã lìa tùy phiền não, đã trở nên mềm dẻo, thích dụng, vững vàng, ^5-666e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-666f]]
 
@@ -21950,11 +21911,11 @@ Có phải không nên nói – “người bị các cái che lấp đoạn tr�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-667b]]
 
-“Khi vị ấy biết như vậy, thấy như vậy, tâm được giải thoát khỏi dục lậu… tâm được giải thoát khỏi vô minh lậu”! Có bài kinh như vậy thật không? ^5-667b
+“Khi vị ấy biết như vậy, thấy như vậy, tâm được giải thoát khỏi dục lậu… tâm được giải thoát khỏi vô minh lậu”! ^5-667b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-667c]]
 
-Đúng vậy. Vậy thì người bị các cái che lấp đoạn trừ cái.
+Có bài kinh như vậy thật không? Đúng vậy. Vậy thì người bị các cái che lấp đoạn trừ cái.
 Phần bàn về người bị các cái che lấp đã hoàn tất. ^5-667c
 
 #### Chương thứ mười ba ^5-21-6-0
@@ -22022,15 +21983,15 @@ Phần bàn về người đang đối diện với các kiết sử đã hoàn 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-671a]]
 
-Có phải người đang nhập thiền thỏa thích, sự ưa thích thiền có thiền làm cảnh không? Đúng vậy. ^5-671a
+Có phải người đang nhập thiền thỏa thích, sự ưa thích thiền có thiền làm cảnh không? Đúng vậy. Có phải thiền ấy là cảnh của thiền ấy không? ^5-671a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-671b]]
 
-Có phải thiền ấy là cảnh của thiền ấy không? Không nên nói như vậy… có phải thiền ấy là cảnh của thiền ấy không? Đúng vậy. ^5-671b
+Không nên nói như vậy… có phải thiền ấy là cảnh của thiền ấy không? Đúng vậy. Có phải bằng xúc ấy mà chạm vào xúc ấy, ^5-671b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-671c]]
 
-Có phải bằng xúc ấy mà chạm vào xúc ấy, bằng thọ ấy mà cảm nhận thọ ấy, bằng tưởng ấy mà nhận ra tưởng ấy, bằng tư ấy mà cố ý về tư ấy, bằng tâm ấy mà suy nghĩ về tâm ấy, ^5-671c
+bằng thọ ấy mà cảm nhận thọ ấy, bằng tưởng ấy mà nhận ra tưởng ấy, bằng tư ấy mà cố ý về tư ấy, bằng tâm ấy mà suy nghĩ về tâm ấy, ^5-671c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-671d]]
 
@@ -22056,11 +22017,11 @@ Có phải các pháp thiện và bất thiện, có lỗi và không có lỗi,
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-672b]]
 
-Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, có bốn điều rất xa cách nhau này! ^5-672b
+Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, có bốn điều rất xa cách nhau này! Bốn điều nào? ^5-672b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-672c]]
 
-Bốn điều nào? Này các tỳ-khưu, bầu trời và mặt đất – đây là điều rất xa cách nhau thứ nhất… vì vậy, giáo pháp của người hiền thiện ở xa kẻ không hiền thiện”. Có bài kinh như vậy thật không? Đúng vậy. ^5-672c
+Này các tỳ-khưu, bầu trời và mặt đất – đây là điều rất xa cách nhau thứ nhất… vì vậy, giáo pháp của người hiền thiện ở xa kẻ không hiền thiện”. Có bài kinh như vậy thật không? Đúng vậy. ^5-672c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-672d]]
 
@@ -22080,11 +22041,11 @@ chứng nhập và an trú sơ thiền, vị ấy thỏa thích nó, ham muốn 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-673d]]
 
-chứng nhập và an trú tứ thiền, vị ấy thỏa thích nó, ham muốn nó và nhờ nó đạt đến sự hài lòng”[^f305]! Có bài kinh như vậy thật không? ^5-673d
+chứng nhập và an trú tứ thiền, vị ấy thỏa thích nó, ham muốn nó và nhờ nó đạt đến sự hài lòng”[^f305]! ^5-673d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-673e]]
 
-Đúng vậy. Vậy thì người đang nhập thiền thỏa thích, sự ưa thích thiền có thiền làm cảnh.
+Có bài kinh như vậy thật không? Đúng vậy. Vậy thì người đang nhập thiền thỏa thích, sự ưa thích thiền có thiền làm cảnh.
 Phần bàn về việc người đang nhập thiền thỏa thích đã hoàn tất. ^5-673e
 
 #### Chương thứ mười ba ^5-21-8-0
@@ -22093,11 +22054,11 @@ Phần bàn về việc người đang nhập thiền thỏa thích đã hoàn t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-674a]]
 
-Có phải ái đối với điều không khoan khoái tồn tại không? Đúng vậy. Có phải chúng sinh hoan hỷ với khổ, có ai đó mong ước, mong mỏi, tìm kiếm, truy tìm, tìm cầu khổ, cứ bám chặt vào khổ không? ^5-674a
+Có phải ái đối với điều không khoan khoái tồn tại không? Đúng vậy. Có phải chúng sinh hoan hỷ với khổ, có ai đó mong ước, mong mỏi, tìm kiếm, truy tìm, tìm cầu khổ, ^5-674a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-674b]]
 
-Không nên nói như vậy… chẳng phải chúng sinh hoan hỷ với lạc, ^5-674b
+cứ bám chặt vào khổ không? Không nên nói như vậy… chẳng phải chúng sinh hoan hỷ với lạc, ^5-674b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-674c]]
 
@@ -22166,11 +22127,11 @@ Có phải pháp ái là vô ký không? Đúng vậy. Chẳng phải Đức Th�
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-677b]]
 
 “pháp ái là vô ký”.
-Có phải pháp ái là vô ký không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói rằng tham là bất thiện, pháp ái là tham sao? ^5-677b
+Có phải pháp ái là vô ký không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói rằng tham là bất thiện, pháp ái là tham sao? Đúng vậy. ^5-677b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-677c]]
 
-Đúng vậy. Nếu Đức Thế Tôn đã nói rằng tham là bất thiện, pháp ái là tham, thì này bạn, chắc chắn không nên nói – “pháp ái là vô ký”. ^5-677c
+Nếu Đức Thế Tôn đã nói rằng tham là bất thiện, pháp ái là tham, thì này bạn, chắc chắn không nên nói – “pháp ái là vô ký”. ^5-677c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-678a]]
 
@@ -22312,11 +22273,11 @@ Có phải bất thiện căn nối kết với thiện căn, mà không nên n�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-686c]]
 
-“sự hướng đến… sự mong cầu nào để điều bất thiện sinh khởi, thì chính sự hướng đến… sự mong cầu ấy là để điều thiện sinh khởi” không? Đúng vậy. ^5-686c
+“sự hướng đến… sự mong cầu nào để điều bất thiện sinh khởi, thì chính sự hướng đến… sự mong cầu ấy là để điều thiện sinh khởi” không? ^5-686c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-686d]]
 
-Có phải điều thiện sinh khởi nơi người không hướng đến… sinh khởi nơi người không mong cầu không? Không nên nói như vậy… ^5-686d
+Đúng vậy. Có phải điều thiện sinh khởi nơi người không hướng đến… sinh khởi nơi người không mong cầu không? Không nên nói như vậy… ^5-686d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-686e]]
 
@@ -22328,11 +22289,11 @@ sinh khởi nơi người mong cầu, thì này bạn, chắc chắn không nên
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-687a]]
 
-Có phải bất thiện căn nối kết với thiện căn không? Đúng vậy. Có phải bất thiện căn sinh khởi nơi người chú tâm không đúng cách không? ^5-687a
+Có phải bất thiện căn nối kết với thiện căn không? Đúng vậy. Có phải bất thiện căn sinh khởi nơi người chú tâm không đúng cách không? Đúng vậy. ^5-687a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-687b]]
 
-Đúng vậy. Có phải điều thiện sinh khởi nơi người chú tâm không đúng cách không? Không nên nói như vậy… chẳng phải điều thiện sinh khởi nơi người chú tâm đúng cách sao? ^5-687b
+Có phải điều thiện sinh khởi nơi người chú tâm không đúng cách không? Không nên nói như vậy… chẳng phải điều thiện sinh khởi nơi người chú tâm đúng cách sao? ^5-687b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-687c]]
 
@@ -22341,11 +22302,11 @@ Có phải bất thiện căn nối kết với thiện căn không? Đúng vậ
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-687d]]
 
 “bất thiện căn nối kết với thiện căn”.
-Có phải bất thiện căn nối kết với thiện căn không? ^5-687d
+Có phải bất thiện căn nối kết với thiện căn không? Đúng vậy. ^5-687d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-687e]]
 
-Đúng vậy. Có phải tưởng về ly dục sinh khởi ngay sau tưởng về dục lạc, tưởng về vô sân độc sinh khởi ngay sau tưởng về sân độc, ^5-687e
+Có phải tưởng về ly dục sinh khởi ngay sau tưởng về dục lạc, tưởng về vô sân độc sinh khởi ngay sau tưởng về sân độc, ^5-687e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-687f]]
 
@@ -22382,11 +22343,11 @@ sinh khởi nơi người mong cầu, thì này bạn, chắc chắn không nên
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-689a]]
 
-Có phải thiện căn nối kết với bất thiện căn không? Đúng vậy. Có phải điều thiện sinh khởi nơi người chú tâm đúng cách không? ^5-689a
+Có phải thiện căn nối kết với bất thiện căn không? Đúng vậy. Có phải điều thiện sinh khởi nơi người chú tâm đúng cách không? Đúng vậy. ^5-689a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-689b]]
 
-Đúng vậy. Có phải điều bất thiện sinh khởi nơi người chú tâm đúng cách không? Không nên nói như vậy… chẳng phải điều bất thiện sinh khởi nơi người chú tâm không đúng cách sao? ^5-689b
+Có phải điều bất thiện sinh khởi nơi người chú tâm đúng cách không? Không nên nói như vậy… chẳng phải điều bất thiện sinh khởi nơi người chú tâm không đúng cách sao? ^5-689b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-689c]]
 
@@ -22395,11 +22356,11 @@ Có phải thiện căn nối kết với bất thiện căn không? Đúng vậ
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-689d]]
 
 “thiện căn nối kết với bất thiện căn”.
-Có phải thiện căn nối kết với bất thiện căn không? ^5-689d
+Có phải thiện căn nối kết với bất thiện căn không? Đúng vậy. ^5-689d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-689e]]
 
-Đúng vậy. Có phải tưởng về dục lạc sinh khởi ngay sau tưởng về ly dục, tưởng về sân độc sinh khởi ngay sau tưởng về vô sân độc, ^5-689e
+Có phải tưởng về dục lạc sinh khởi ngay sau tưởng về ly dục, tưởng về sân độc sinh khởi ngay sau tưởng về vô sân độc, ^5-689e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-689f]]
 
@@ -22543,15 +22504,15 @@ Có phải tùy thuộc vào nhãn và các sắc, sinh khởi nhĩ thức khôn
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-694e]]
 
-Đúng vậy. “Tùy thuộc vào nhãn và các sắc, sinh khởi nhĩ thức” – có bài kinh như vậy thật không? ^5-694e
+Đúng vậy. “Tùy thuộc vào nhãn và các sắc, sinh khởi nhĩ thức” – có bài kinh như vậy thật không? Không có. ^5-694e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-694f]]
 
-Không có. “Tùy thuộc vào nhãn và các sắc, sinh khởi nhãn thức” – có bài kinh như vậy thật không? Đúng vậy. ^5-694f
+“Tùy thuộc vào nhãn và các sắc, sinh khởi nhãn thức” – có bài kinh như vậy thật không? Đúng vậy. Nếu “tùy thuộc vào nhãn và các sắc, ^5-694f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-694g]]
 
-Nếu “tùy thuộc vào nhãn và các sắc, sinh khởi nhãn thức” – có bài kinh như vậy thật, thì này bạn, chắc chắn không nên nói – “tùy thuộc vào nhãn và các sắc, sinh khởi nhĩ thức”. ^5-694g
+sinh khởi nhãn thức” – có bài kinh như vậy thật, thì này bạn, chắc chắn không nên nói – “tùy thuộc vào nhãn và các sắc, sinh khởi nhĩ thức”. ^5-694g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-694h]]
 
@@ -22563,19 +22524,19 @@ Có phải tỷ thức sinh khởi ngay sau nhĩ thức… thiệt thức sinh k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-695b]]
 
-thân thức sinh khởi ngay sau thiệt thức không? Đúng vậy. Có phải sự hướng đến… sự mong cầu nào để thiệt thức sinh khởi, thì chính sự hướng đến… ^5-695b
+thân thức sinh khởi ngay sau thiệt thức không? Đúng vậy. Có phải sự hướng đến… ^5-695b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-695c]]
 
-sự mong cầu ấy là để thân thức sinh khởi không? Không nên nói như vậy… có phải thân thức sinh khởi ngay sau thiệt thức, ^5-695c
+sự mong cầu nào để thiệt thức sinh khởi, thì chính sự hướng đến… sự mong cầu ấy là để thân thức sinh khởi không? Không nên nói như vậy… có phải thân thức sinh khởi ngay sau thiệt thức, ^5-695c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-695d]]
 
-mà không nên nói – “sự hướng đến… sự mong cầu nào để thiệt thức sinh khởi, thì chính sự hướng đến… sự mong cầu ấy là để thân thức sinh khởi” không? Đúng vậy. ^5-695d
+mà không nên nói – “sự hướng đến… sự mong cầu nào để thiệt thức sinh khởi, thì chính sự hướng đến… sự mong cầu ấy là để thân thức sinh khởi” không? ^5-695d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-695e]]
 
-Có phải thân thức sinh khởi nơi người không hướng đến… sinh khởi nơi người không mong cầu không? Không nên nói như vậy… ^5-695e
+Đúng vậy. Có phải thân thức sinh khởi nơi người không hướng đến… sinh khởi nơi người không mong cầu không? Không nên nói như vậy… ^5-695e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-695f]]
 
@@ -22606,15 +22567,15 @@ Có phải tùy thuộc vào thiệt và các vị, sinh khởi thân thức kh�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-696e]]
 
-Đúng vậy. “Tùy thuộc vào thiệt và các vị, sinh khởi thân thức” – có bài kinh như vậy thật không? ^5-696e
+Đúng vậy. “Tùy thuộc vào thiệt và các vị, sinh khởi thân thức” – có bài kinh như vậy thật không? Không có. ^5-696e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-696f]]
 
-Không có. “Tùy thuộc vào thiệt và các vị, sinh khởi thiệt thức” – có bài kinh như vậy thật không? Đúng vậy. ^5-696f
+“Tùy thuộc vào thiệt và các vị, sinh khởi thiệt thức” – có bài kinh như vậy thật không? Đúng vậy. Nếu “tùy thuộc vào thiệt và các vị, ^5-696f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-696g]]
 
-Nếu “tùy thuộc vào thiệt và các vị, sinh khởi thiệt thức” – có bài kinh như vậy thật, thì này bạn, chắc chắn không nên nói – “tùy thuộc vào thiệt và các vị, sinh khởi thân thức”. ^5-696g
+sinh khởi thiệt thức” – có bài kinh như vậy thật, thì này bạn, chắc chắn không nên nói – “tùy thuộc vào thiệt và các vị, sinh khởi thân thức”. ^5-696g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-696h]]
 
@@ -22626,11 +22587,11 @@ Có phải không nên nói – “năm loại thức sinh khởi liền sau nha
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-697b]]
 
-chơi nhạc, vừa thấy sắc, vừa nghe thanh, vừa ngửi hương, vừa nếm vị, vừa chạm xúc sao? ^5-697b
+chơi nhạc, vừa thấy sắc, vừa nghe thanh, vừa ngửi hương, vừa nếm vị, vừa chạm xúc sao? Đúng vậy. ^5-697b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-697c]]
 
-Đúng vậy. Nếu có ai đó múa, hát, chơi nhạc, vừa thấy sắc, vừa nghe thanh, vừa ngửi hương, vừa nếm vị, vừa chạm xúc, ^5-697c
+Nếu có ai đó múa, hát, chơi nhạc, vừa thấy sắc, vừa nghe thanh, vừa ngửi hương, vừa nếm vị, vừa chạm xúc, ^5-697c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-697d]]
 
@@ -22663,11 +22624,11 @@ Có phải sắc thánh phi cảnh lậu, phi cảnh kiết sử, phi cảnh ph�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-699a]]
 
-Có phải không nên nói – “sắc thánh y sinh từ các đại hiển” không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, ^5-699a
+Có phải không nên nói – “sắc thánh y sinh từ các đại hiển” không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – ^5-699a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-699b]]
 
-bất cứ sắc nào cũng đều là bốn đại hiển và sắc y sinh từ bốn đại hiển”[^f313]! ^5-699b
+“Này các tỳ-khưu, bất cứ sắc nào cũng đều là bốn đại hiển và sắc y sinh từ bốn đại hiển”[^f313]! ^5-699b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-699c]]
 
@@ -22716,11 +22677,11 @@ Không nên nói như vậy… có phải chính kiến ấy là kiến triền 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-700i]]
 
 Không nên nói như vậy…
-Có phải tùy miên hoài nghi là khác, hoài nghi triền là khác không? ^5-700i
+Có phải tùy miên hoài nghi là khác, hoài nghi triền là khác không? Đúng vậy. ^5-700i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-700j]]
 
-Đúng vậy. Có phải hoài nghi là khác, hoài nghi triền là khác không? Không nên nói như vậy… có phải chính hoài nghi ấy là hoài nghi triền ấy không? Đúng vậy. ^5-700j
+Có phải hoài nghi là khác, hoài nghi triền là khác không? Không nên nói như vậy… có phải chính hoài nghi ấy là hoài nghi triền ấy không? Đúng vậy. ^5-700j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-700k]]
 
@@ -22729,16 +22690,16 @@ Có phải tùy miên hữu ái là khác, hữu ái triền là khác không? ^
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-700l]]
 
-Đúng vậy. Có phải hữu ái là khác, hữu ái triền là khác không? Không nên nói như vậy… có phải chính hữu ái ấy là hữu ái triền ấy không? ^5-700l
+Đúng vậy. Có phải hữu ái là khác, hữu ái triền là khác không? Không nên nói như vậy… có phải chính hữu ái ấy là hữu ái triền ấy không? Đúng vậy. ^5-700l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-700m]]
 
-Đúng vậy. Có phải chính tùy miên hữu ái ấy là hữu ái triền ấy không? Không nên nói như vậy…
-Có phải vô minh tùy miên là khác, vô minh triền là khác không? ^5-700m
+Có phải chính tùy miên hữu ái ấy là hữu ái triền ấy không? Không nên nói như vậy…
+Có phải vô minh tùy miên là khác, vô minh triền là khác không? Đúng vậy. ^5-700m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-700n]]
 
-Đúng vậy. Có phải vô minh là khác, vô minh triền là khác không? Không nên nói như vậy… có phải chính vô minh ấy là vô minh triền ấy không? ^5-700n
+Có phải vô minh là khác, vô minh triền là khác không? Không nên nói như vậy… có phải chính vô minh ấy là vô minh triền ấy không? ^5-700n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-700o]]
 
@@ -22771,19 +22732,19 @@ Có phải triền bất tương ưng với tâm không? Đúng vậy. Có phả
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-702b]]
 
-xúc xứ không? Không nên nói như vậy… có phải triền bất tương ưng với tâm không? ^5-702b
+xúc xứ không? Không nên nói như vậy… có phải triền bất tương ưng với tâm không? Đúng vậy. ^5-702b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-702c]]
 
-Đúng vậy. Có phải không có tâm có ái, tâm có sân, tâm có si… tâm bất thiện, tâm phiền toái[^f314] không? ^5-702c
+Có phải không có tâm có ái, tâm có sân, tâm có si… tâm bất thiện, tâm phiền toái[^f314] không? ^5-702c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-702d]]
 
-Không nên nói như vậy… chẳng phải có tâm có ái, tâm có sân, tâm có si… tâm bất thiện, tâm phiền toái sao? ^5-702d
+Không nên nói như vậy… chẳng phải có tâm có ái, tâm có sân, tâm có si… tâm bất thiện, tâm phiền toái sao? Đúng vậy. ^5-702d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-702e]]
 
-Đúng vậy. Nếu có tâm có ái, tâm có sân, tâm có si… tâm bất thiện, tâm phiền toái, thì này bạn, chắc chắn không nên nói – ^5-702e
+Nếu có tâm có ái, tâm có sân, tâm có si… tâm bất thiện, tâm phiền toái, thì này bạn, chắc chắn không nên nói – ^5-702e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-702f]]
 
@@ -22812,20 +22773,20 @@ chẳng phải nó không tìm cầu sự nhập thiền, không tìm cầu sự
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-703e]]
 
-không phải với tâm an trú trong lạc ngay trong đời này mà nó câu hành, cùng sinh, hòa, tương ưng, có cùng một sự sinh khởi, có cùng một sự chấm dứt, có cùng một vật, có cùng một cảnh sao? ^5-703e
+không phải với tâm an trú trong lạc ngay trong đời này mà nó câu hành, cùng sinh, hòa, tương ưng, có cùng một sự sinh khởi, có cùng một sự chấm dứt, có cùng một vật, có cùng một cảnh sao? Đúng vậy. ^5-703e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-703f]]
 
-Đúng vậy. Nếu nó không tìm cầu sự nhập thiền, không tìm cầu sự tái sinh, không an trú trong lạc ngay trong đời này… có cùng một cảnh, thì này bạn, chắc chắn không nên nói – ^5-703f
+Nếu nó không tìm cầu sự nhập thiền, không tìm cầu sự tái sinh, không an trú trong lạc ngay trong đời này… có cùng một cảnh, thì này bạn, chắc chắn không nên nói – ^5-703f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-703g]]
 
 “ái sắc giới tiềm ẩn trong sắc giới, nằm trong sắc giới”…
-Có phải ái sắc giới tiềm ẩn trong sắc giới, nằm trong sắc giới không? ^5-703g
+Có phải ái sắc giới tiềm ẩn trong sắc giới, nằm trong sắc giới không? Đúng vậy. ^5-703g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-703h]]
 
-Đúng vậy. Có phải thanh ái tiềm ẩn trong thanh giới, nằm trong thanh giới không? Không nên nói như vậy… có phải ái sắc giới tiềm ẩn trong sắc giới, nằm trong sắc giới không? ^5-703h
+Có phải thanh ái tiềm ẩn trong thanh giới, nằm trong thanh giới không? Không nên nói như vậy… có phải ái sắc giới tiềm ẩn trong sắc giới, nằm trong sắc giới không? ^5-703h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-703i]]
 
@@ -22834,11 +22795,11 @@ Có phải ái sắc giới tiềm ẩn trong sắc giới, nằm trong sắc gi
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-703j]]
 
 Không nên nói như vậy…
-Có phải thanh ái tiềm ẩn trong thanh giới, mà không nên nói – “nằm trong thanh giới” không? ^5-703j
+Có phải thanh ái tiềm ẩn trong thanh giới, mà không nên nói – “nằm trong thanh giới” không? Đúng vậy. ^5-703j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-703k]]
 
-Đúng vậy. Có phải ái sắc giới tiềm ẩn trong sắc giới, mà không nên nói – “nằm trong sắc giới” không? Không nên nói như vậy… có phải hương ái… ^5-703k
+Có phải ái sắc giới tiềm ẩn trong sắc giới, mà không nên nói – “nằm trong sắc giới” không? Không nên nói như vậy… có phải hương ái… ^5-703k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-703l]]
 
@@ -22862,11 +22823,11 @@ hòa, tương ưng, có cùng một sự sinh khởi, có cùng một sự chấ
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-704d]]
 
-Chẳng phải nó không tìm cầu sự nhập thiền, không tìm cầu sự tái sinh, không an trú trong lạc ngay trong đời này, không phải với tâm tìm cầu sự nhập thiền… có cùng một cảnh sao? ^5-704d
+Chẳng phải nó không tìm cầu sự nhập thiền, không tìm cầu sự tái sinh, không an trú trong lạc ngay trong đời này, không phải với tâm tìm cầu sự nhập thiền… có cùng một cảnh sao? Đúng vậy. ^5-704d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-704e]]
 
-Đúng vậy. Nếu nó không tìm cầu sự nhập thiền, không tìm cầu sự tái sinh… có cùng một cảnh, thì này bạn, chắc chắn không nên nói – “ái vô sắc giới tiềm ẩn trong vô sắc giới, ^5-704e
+Nếu nó không tìm cầu sự nhập thiền, không tìm cầu sự tái sinh… có cùng một cảnh, thì này bạn, chắc chắn không nên nói – “ái vô sắc giới tiềm ẩn trong vô sắc giới, ^5-704e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-704f]]
 
@@ -22875,20 +22836,20 @@ Có phải ái vô sắc giới tiềm ẩn trong vô sắc giới, nằm trong 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-704g]]
 
-nằm trong thanh giới không? Không nên nói như vậy… có phải ái vô sắc giới tiềm ẩn trong vô sắc giới, nằm trong vô sắc giới không? ^5-704g
+nằm trong thanh giới không? Không nên nói như vậy… có phải ái vô sắc giới tiềm ẩn trong vô sắc giới, nằm trong vô sắc giới không? Đúng vậy. ^5-704g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-704h]]
 
-Đúng vậy. Có phải hương ái… vị ái… xúc ái tiềm ẩn trong xúc giới, nằm trong xúc giới không? ^5-704h
+Có phải hương ái… vị ái… xúc ái tiềm ẩn trong xúc giới, nằm trong xúc giới không? ^5-704h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-704i]]
 
 Không nên nói như vậy…
-Có phải thanh ái tiềm ẩn trong thanh giới, mà không nên nói – “nằm trong thanh giới” không? ^5-704i
+Có phải thanh ái tiềm ẩn trong thanh giới, mà không nên nói – “nằm trong thanh giới” không? Đúng vậy. ^5-704i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-704j]]
 
-Đúng vậy. Có phải ái vô sắc giới tiềm ẩn trong vô sắc giới, mà không nên nói – “nằm trong vô sắc giới” không? Không nên nói như vậy… có phải hương ái… ^5-704j
+Có phải ái vô sắc giới tiềm ẩn trong vô sắc giới, mà không nên nói – “nằm trong vô sắc giới” không? Không nên nói như vậy… có phải hương ái… ^5-704j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-704k]]
 
@@ -22904,11 +22865,11 @@ Có phải không nên nói – “ái sắc giới tiềm ẩn trong sắc gi�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-705b]]
 
-Đúng vậy. Chẳng phải dục ái tiềm ẩn trong dục giới, nằm trong dục giới sao? ^5-705b
+Đúng vậy. Chẳng phải dục ái tiềm ẩn trong dục giới, nằm trong dục giới sao? Đúng vậy. ^5-705b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-705c]]
 
-Đúng vậy. Nếu dục ái tiềm ẩn trong dục giới, nằm trong dục giới, thì này bạn, chắc chắn nên nói – “ái sắc giới tiềm ẩn trong sắc giới, nằm trong sắc giới, ^5-705c
+Nếu dục ái tiềm ẩn trong dục giới, nằm trong dục giới, thì này bạn, chắc chắn nên nói – “ái sắc giới tiềm ẩn trong sắc giới, nằm trong sắc giới, ^5-705c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-705d]]
 
@@ -22925,11 +22886,11 @@ Có phải tà kiến vô ký không? Đúng vậy. Có phải đó là điều 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-706b]]
 
-Không nên nói như vậy… có phải tà kiến vô ký không? Đúng vậy. ^5-706b
+Không nên nói như vậy… có phải tà kiến vô ký không? Đúng vậy. Có phải xúc tương ưng với tà kiến thì vô ký không? ^5-706b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-706c]]
 
-Có phải xúc tương ưng với tà kiến thì vô ký không? Không nên nói như vậy… có phải tà kiến vô ký không? Đúng vậy. Có phải thọ… tưởng… tư… tâm tương ưng với tà kiến thì vô ký không? ^5-706c
+Không nên nói như vậy… có phải tà kiến vô ký không? Đúng vậy. Có phải thọ… tưởng… tư… tâm tương ưng với tà kiến thì vô ký không? ^5-706c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-706d]]
 
@@ -22942,11 +22903,11 @@ có phải thọ, tưởng, tư, tâm tương ưng với tà kiến là bất th
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-707a]]
 
-Có phải tà kiến vô ký không? Đúng vậy. Có phải nó không có kết quả, không có quả trổ không? Không nên nói như vậy… chẳng phải nó có kết quả, có quả trổ sao? ^5-707a
+Có phải tà kiến vô ký không? Đúng vậy. Có phải nó không có kết quả, không có quả trổ không? Không nên nói như vậy… chẳng phải nó có kết quả, có quả trổ sao? Đúng vậy. ^5-707a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-707b]]
 
-Đúng vậy. Nếu nó có kết quả, có quả trổ, thì này bạn, chắc chắn không nên nói – “tà kiến vô ký”.
+Nếu nó có kết quả, có quả trổ, thì này bạn, chắc chắn không nên nói – “tà kiến vô ký”.
 Có phải tà kiến vô ký không? ^5-707b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-707c]]
@@ -22964,11 +22925,12 @@ Có phải tà kiến vô ký không? ^5-707d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-707f]]
 
-Có bài kinh như vậy thật không? Đúng vậy. Vậy thì không nên nói – “tà kiến vô ký”. ^5-707f
+Có bài kinh như vậy thật không? Đúng vậy. Vậy thì không nên nói – “tà kiến vô ký”.
+Có phải tà kiến vô ký không? ^5-707f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-707g]]
 
-Có phải tà kiến vô ký không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này Pun-na, đối với người có tà kiến, Ta nói đến một thú hướng trong hai thú hướng – ^5-707g
+Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này Pun-na, đối với người có tà kiến, Ta nói đến một thú hướng trong hai thú hướng – ^5-707g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-707h]]
 
@@ -22992,10 +22954,11 @@ Có phải không nên nói – “tà kiến vô ký” không? Đúng vậy. C
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-708e]]
 
-‘Như Lai không phải còn tồn tại cũng không phải không còn tồn tại sau khi chết’, này Vác-cha, điều này vô ký”[^f318]! Có bài kinh như vậy thật không? Đúng vậy. Vậy thì tà kiến vô ký. ^5-708e
+‘Như Lai không phải còn tồn tại cũng không phải không còn tồn tại sau khi chết’, này Vác-cha, điều này vô ký”[^f318]! Có bài kinh như vậy thật không? ^5-708e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-708f]]
 
+Đúng vậy. Vậy thì tà kiến vô ký.
 Có phải tà kiến vô ký không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, đối với hạng người có tà kiến, ^5-708f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-708g]]
@@ -23004,11 +22967,11 @@ cả thân nghiệp nào được thực hiện trọn vẹn, được thọ tr�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-708h]]
 
-và các hành nào, tất cả các pháp ấy đều dẫn đến điều không đáng mong muốn, không đáng yêu mến, không đáng ưa thích, điều không lợi ích, khổ”[^f319]! Có bài kinh như vậy thật không? ^5-708h
+và các hành nào, tất cả các pháp ấy đều dẫn đến điều không đáng mong muốn, không đáng yêu mến, không đáng ưa thích, điều không lợi ích, khổ”[^f319]! ^5-708h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-708i]]
 
-Đúng vậy. Vậy thì không nên nói – “tà kiến vô ký”.
+Có bài kinh như vậy thật không? Đúng vậy. Vậy thì không nên nói – “tà kiến vô ký”.
 Phần bàn về điều vô ký đã hoàn tất. ^5-708i
 
 #### Chương thứ mười bốn ^5-22-9-0
@@ -23029,15 +22992,15 @@ quả A-la-hán, niệm xứ, chánh cần, như ý túc, quyền, lực, giác 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-710a]]
 
-Có phải không nên nói – “tà kiến là điều bất liên quan luân hồi” không? Đúng vậy. Có phải phàm phu nên gọi là “đã lìa ái đối với các dục lạc” không? ^5-710a
+Có phải không nên nói – “tà kiến là điều bất liên quan luân hồi” không? Đúng vậy. Có phải phàm phu nên gọi là “đã lìa ái đối với các dục lạc” không? Đúng vậy. ^5-710a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-710b]]
 
-Đúng vậy. Có phải nên gọi là “đã lìa kiến” không? Không nên nói như vậy. Vậy thì tà kiến là điều bất liên quan luân hồi. ^5-710b
+Có phải nên gọi là “đã lìa kiến” không? Không nên nói như vậy. Vậy thì tà kiến là điều bất liên quan luân hồi.
+Phần bàn về điều bất liên quan luân hồi đã hoàn tất. ^5-710b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-710c]]
 
-Phần bàn về điều bất liên quan luân hồi đã hoàn tất.
 Chương thứ mười bốn.
 Tóm tắt của chương này –
 Bất thiện căn nối kết với thiện căn, thiện căn nối kết với bất thiện căn, ^5-710c
@@ -23061,11 +23024,11 @@ Có phải tính chất làm duyên được xác định riêng biệt không? 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-711b]]
 
 “làm duyên bằng nhân duyên, làm duyên bằng trưởng duyên”.
-Chẳng phải dục trưởng là trưởng đối với các pháp cùng sinh sao? ^5-711b
+Chẳng phải dục trưởng là trưởng đối với các pháp cùng sinh sao? Đúng vậy. ^5-711b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-711c]]
 
-Đúng vậy. Nếu dục trưởng là trưởng đối với các pháp cùng sinh, thì này bạn, chắc chắn nên nói – “làm duyên bằng trưởng duyên, làm duyên bằng đồng sinh duyên[^f320]”. ^5-711c
+Nếu dục trưởng là trưởng đối với các pháp cùng sinh, thì này bạn, chắc chắn nên nói – “làm duyên bằng trưởng duyên, làm duyên bằng đồng sinh duyên[^f320]”. ^5-711c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-712a]]
 
@@ -23155,11 +23118,11 @@ Chẳng phải các pháp thiện trước, trước nữa làm duyên bằng v�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-716b]]
 
-Nếu các pháp thiện trước, trước nữa làm duyên bằng vô gián duyên cho các pháp thiện sau, sau nữa, và nó là sự thực hành, thì này bạn, ^5-716b
+Nếu các pháp thiện trước, trước nữa làm duyên bằng vô gián duyên cho các pháp thiện sau, sau nữa, ^5-716b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-716c]]
 
-chắc chắn nên nói – “làm duyên bằng vô gián duyên, làm duyên bằng trùng dụng duyên[^f324]”. ^5-716c
+và nó là sự thực hành, thì này bạn, chắc chắn nên nói – “làm duyên bằng vô gián duyên, làm duyên bằng trùng dụng duyên[^f324]”. ^5-716c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-716d]]
 
@@ -23167,15 +23130,16 @@ Chẳng phải các pháp bất thiện trước, trước nữa làm duyên b�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-716e]]
 
-Nếu các pháp bất thiện trước, trước nữa làm duyên bằng vô gián duyên cho các pháp bất thiện sau, sau nữa, và nó là sự thực hành, thì này bạn, chắc chắn nên nói – “làm duyên bằng vô gián duyên, làm duyên bằng trùng dụng duyên”. ^5-716e
+Nếu các pháp bất thiện trước, trước nữa làm duyên bằng vô gián duyên cho các pháp bất thiện sau, sau nữa, và nó là sự thực hành, ^5-716e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-716f]]
 
-Chẳng phải các pháp vô ký duy tác trước, trước nữa làm duyên bằng vô gián duyên cho các pháp vô ký duy tác sau, sau nữa, và nó là sự thực hành sao? ^5-716f
+thì này bạn, chắc chắn nên nói – “làm duyên bằng vô gián duyên, làm duyên bằng trùng dụng duyên”.
+Chẳng phải các pháp vô ký duy tác trước, ^5-716f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-716g]]
 
-Đúng vậy. ^5-716g
+trước nữa làm duyên bằng vô gián duyên cho các pháp vô ký duy tác sau, sau nữa, và nó là sự thực hành sao? Đúng vậy. ^5-716g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-716h]]
 
@@ -23216,20 +23180,20 @@ Nếu ái cùng sinh với thủ, thì này bạn, chắc chắn nên nói – �
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-719a]]
 
-“Này các tỳ-khưu, lão tử làm duyên cho sinh, sinh làm duyên cho hữu” – có bài kinh như vậy thật không? ^5-719a
+“Này các tỳ-khưu, lão tử làm duyên cho sinh, sinh làm duyên cho hữu” – có bài kinh như vậy thật không? Không có. ^5-719a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-719b]]
 
-Không có. Vậy thì chỉ có vô minh làm duyên cho các hành, không nên nói – “hành cũng làm duyên cho vô minh”. Chỉ có ái làm duyên cho thủ, không nên nói – ^5-719b
+Vậy thì chỉ có vô minh làm duyên cho các hành, không nên nói – “hành cũng làm duyên cho vô minh”. Chỉ có ái làm duyên cho thủ, không nên nói – ^5-719b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-719c]]
 
 “thủ cũng làm duyên cho ái”.
-“Này các tỳ-khưu, thức làm duyên cho danh sắc, danh sắc cũng làm duyên cho thức”[^f325] – có bài kinh như vậy thật không? ^5-719c
+“Này các tỳ-khưu, thức làm duyên cho danh sắc, ^5-719c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-719d]]
 
-Đúng vậy. Vậy thì vô minh cũng làm duyên cho các hành, hành cũng làm duyên cho vô minh; ^5-719d
+danh sắc cũng làm duyên cho thức”[^f325] – có bài kinh như vậy thật không? Đúng vậy. Vậy thì vô minh cũng làm duyên cho các hành, hành cũng làm duyên cho vô minh; ^5-719d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-719e]]
 
@@ -23309,11 +23273,11 @@ Ba chủ đề nào? Này các tỳ-khưu, hoặc người ta có thể lấy k�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-721c]]
 
-này các tỳ-khưu, hoặc người ta có thể lấy kỳ gian vị lai làm cảnh mà bàn luận – ‘kỳ gian vị lai sẽ là như vậy’; này các tỳ-khưu, ^5-721c
+này các tỳ-khưu, hoặc người ta có thể lấy kỳ gian vị lai làm cảnh mà bàn luận – ‘kỳ gian vị lai sẽ là như vậy’; ^5-721c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-721d]]
 
-hoặc người ta có thể lấy kỳ gian hiện tại bây giờ làm cảnh mà bàn luận – ‘bây giờ, hiện tại là như vậy’. Này các tỳ-khưu, đây là ba chủ đề bàn luận”[^f327]. ^5-721d
+này các tỳ-khưu, hoặc người ta có thể lấy kỳ gian hiện tại bây giờ làm cảnh mà bàn luận – ‘bây giờ, hiện tại là như vậy’. Này các tỳ-khưu, đây là ba chủ đề bàn luận”[^f327]. ^5-721d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-721e]]
 
@@ -23326,11 +23290,11 @@ Phần bàn về kỳ gian đã hoàn tất. ^5-721e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-722a]]
 
-Có phải sát-na thành tựu, chốc lát thành tựu, thời khắc thành tựu không? Đúng vậy. ^5-722a
+Có phải sát-na thành tựu, chốc lát thành tựu, thời khắc thành tựu không? Đúng vậy. Có phải đó là sắc không? ^5-722a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-722b]]
 
-Có phải đó là sắc không? Không nên nói như vậy… có phải đó là thọ… tưởng… các hành… thức không? Không nên nói như vậy… ^5-722b
+Không nên nói như vậy… có phải đó là thọ… tưởng… các hành… thức không? Không nên nói như vậy… ^5-722b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-723a]]
 
@@ -23342,15 +23306,15 @@ Ba chủ đề nào? Này các tỳ-khưu, hoặc người ta có thể lấy k�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-723c]]
 
-này các tỳ-khưu, hoặc người ta có thể lấy kỳ gian vị lai làm cảnh mà bàn luận – ‘kỳ gian vị lai sẽ là như vậy’; này các tỳ-khưu, ^5-723c
+này các tỳ-khưu, hoặc người ta có thể lấy kỳ gian vị lai làm cảnh mà bàn luận – ‘kỳ gian vị lai sẽ là như vậy’; ^5-723c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-723d]]
 
-hoặc người ta có thể lấy kỳ gian hiện tại bây giờ làm cảnh mà bàn luận – ‘bây giờ, hiện tại là như vậy’. Này các tỳ-khưu, đây là ba chủ đề bàn luận”. Có bài kinh như vậy thật không? ^5-723d
+này các tỳ-khưu, hoặc người ta có thể lấy kỳ gian hiện tại bây giờ làm cảnh mà bàn luận – ‘bây giờ, hiện tại là như vậy’. Này các tỳ-khưu, đây là ba chủ đề bàn luận”. ^5-723d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-723e]]
 
-Đúng vậy. Vậy thì thời khắc thành tựu.
+Có bài kinh như vậy thật không? Đúng vậy. Vậy thì thời khắc thành tựu.
 Phần bàn về sát-na, chốc lát và thời khắc đã hoàn tất. ^5-723e
 
 #### Chương thứ mười lăm ^5-23-5-0
@@ -23480,19 +23444,19 @@ thọ lúc lâm chung, tưởng lúc lâm chung, tư lúc lâm chung, tâm lúc 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-732f]]
 
 “người đang nhập diệt thọ tưởng có thể qua đời”.
-Có phải người đang nhập diệt thọ tưởng có thể qua đời không? Đúng vậy. ^5-732f
+Có phải người đang nhập diệt thọ tưởng có thể qua đời không? ^5-732f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-732g]]
 
-Có phải người đang nhập diệt thọ tưởng có xúc, thọ, tưởng, tư, tâm không? ^5-732g
+Đúng vậy. Có phải người đang nhập diệt thọ tưởng có xúc, thọ, tưởng, tư, tâm không? ^5-732g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-732h]]
 
-Không nên nói như vậy… có phải người đang nhập diệt thọ tưởng không có xúc, thọ, tưởng, tư, tâm không? Đúng vậy. ^5-732h
+Không nên nói như vậy… có phải người đang nhập diệt thọ tưởng không có xúc, thọ, tưởng, tư, tâm không? ^5-732h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-732i]]
 
-Có phải người không có xúc có sự qua đời, người không có thọ có sự qua đời… người không có tâm có sự qua đời không? ^5-732i
+Đúng vậy. Có phải người không có xúc có sự qua đời, người không có thọ có sự qua đời… người không có tâm có sự qua đời không? ^5-732i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-732j]]
 
@@ -23505,11 +23469,11 @@ Không nên nói như vậy… chẳng phải người có xúc có sự qua đ�
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-732l]]
 
 “người đang nhập diệt thọ tưởng có thể qua đời”.
-Có phải người đang nhập diệt thọ tưởng có thể qua đời không? Đúng vậy. ^5-732l
+Có phải người đang nhập diệt thọ tưởng có thể qua đời không? ^5-732l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-732m]]
 
-Có phải chất độc có thể tác động vào thân của người đang nhập diệt thọ tưởng, dao kiếm có thể tác động, lửa có thể tác động không? ^5-732m
+Đúng vậy. Có phải chất độc có thể tác động vào thân của người đang nhập diệt thọ tưởng, dao kiếm có thể tác động, lửa có thể tác động không? ^5-732m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-732n]]
 
@@ -23582,19 +23546,20 @@ tức thiện căn, vô sân, tức thiện căn, vô si, tức thiện căn, t�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-735f]]
 
-“nhập thiền diệt hướng đến cõi chúng sinh Vô Tưởng”. ^5-735f
+“nhập thiền diệt hướng đến cõi chúng sinh Vô Tưởng”.
+Có phải nhập thiền diệt hướng đến cõi chúng sinh Vô Tưởng không? ^5-735f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-735g]]
 
-Có phải nhập thiền diệt hướng đến cõi chúng sinh Vô Tưởng không? Đúng vậy. Có phải người đang nhập diệt thọ tưởng có xúc, thọ, tưởng, tư, tâm không? ^5-735g
+Đúng vậy. Có phải người đang nhập diệt thọ tưởng có xúc, thọ, tưởng, tư, tâm không? ^5-735g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-735h]]
 
-Không nên nói như vậy… có phải người đang nhập diệt thọ tưởng không có xúc, thọ, tưởng, tư, tâm không? ^5-735h
+Không nên nói như vậy… có phải người đang nhập diệt thọ tưởng không có xúc, thọ, tưởng, tư, tâm không? Đúng vậy. ^5-735h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-735i]]
 
-Đúng vậy. Có phải người không có xúc có sự tu tập đạo… người không có tâm có sự tu tập đạo không? Không nên nói như vậy… chẳng phải người có xúc có sự tu tập đạo… ^5-735i
+Có phải người không có xúc có sự tu tập đạo… người không có tâm có sự tu tập đạo không? Không nên nói như vậy… chẳng phải người có xúc có sự tu tập đạo… ^5-735i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-735j]]
 
@@ -23650,11 +23615,11 @@ Có phải sự tích lũy nghiệp cùng sinh với nghiệp không? ^5-738a
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-738b]]
 
 Đúng vậy. Có phải sự tích lũy nghiệp cùng sinh với nghiệp thiện là thiện không? Không nên nói như vậy…
-Có phải sự tích lũy nghiệp cùng sinh với nghiệp thiện là thiện không? ^5-738b
+Có phải sự tích lũy nghiệp cùng sinh với nghiệp thiện là thiện không? Đúng vậy. ^5-738b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-738c]]
 
-Đúng vậy. Có phải sự tích lũy nghiệp cùng sinh với nghiệp tương ưng với lạc thọ thì tương ưng với lạc thọ không? Không nên nói như vậy… khổ thọ… ^5-738c
+Có phải sự tích lũy nghiệp cùng sinh với nghiệp tương ưng với lạc thọ thì tương ưng với lạc thọ không? Không nên nói như vậy… khổ thọ… ^5-738c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-738d]]
 
@@ -23667,11 +23632,11 @@ Có phải sự tích lũy nghiệp cùng sinh với nghiệp không? Đúng v�
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-739b]]
 
 Không nên nói như vậy…
-Có phải sự tích lũy nghiệp cùng sinh với nghiệp bất thiện là bất thiện không? ^5-739b
+Có phải sự tích lũy nghiệp cùng sinh với nghiệp bất thiện là bất thiện không? Đúng vậy. ^5-739b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-739c]]
 
-Đúng vậy. Có phải sự tích lũy nghiệp cùng sinh với nghiệp tương ưng với lạc thọ thì tương ưng với lạc thọ không? Không nên nói như vậy… khổ thọ… ^5-739c
+Có phải sự tích lũy nghiệp cùng sinh với nghiệp tương ưng với lạc thọ thì tương ưng với lạc thọ không? Không nên nói như vậy… khổ thọ… ^5-739c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-739d]]
 
@@ -23688,19 +23653,19 @@ Không nên nói như vậy… có phải sự tích lũy nghiệp cùng sinh v�
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-740c]]
 
 Không nên nói như vậy…
-Có phải nghiệp cùng sinh với tâm, khi tâm đang tan rã thì nghiệp tan rã không? ^5-740c
+Có phải nghiệp cùng sinh với tâm, khi tâm đang tan rã thì nghiệp tan rã không? Đúng vậy. ^5-740c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-740d]]
 
-Đúng vậy. Có phải sự tích lũy nghiệp cùng sinh với tâm, khi tâm đang tan rã thì sự tích lũy nghiệp tan rã không? Không nên nói như vậy… ^5-740d
+Có phải sự tích lũy nghiệp cùng sinh với tâm, khi tâm đang tan rã thì sự tích lũy nghiệp tan rã không? Không nên nói như vậy… ^5-740d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-740e]]
 
-Có phải sự tích lũy nghiệp cùng sinh với tâm, khi tâm đang tan rã thì sự tích lũy nghiệp không tan rã không? ^5-740e
+Có phải sự tích lũy nghiệp cùng sinh với tâm, khi tâm đang tan rã thì sự tích lũy nghiệp không tan rã không? Đúng vậy. ^5-740e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-740f]]
 
-Đúng vậy. Có phải nghiệp cùng sinh với tâm, khi tâm đang tan rã thì nghiệp không tan rã không? Không nên nói như vậy… ^5-740f
+Có phải nghiệp cùng sinh với tâm, khi tâm đang tan rã thì nghiệp không tan rã không? Không nên nói như vậy… ^5-740f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-741a]]
 
@@ -23721,11 +23686,11 @@ Có phải sự tích lũy nghiệp hữu cảnh không? Không nên nói như v
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-742a]]
 
-Có phải nghiệp là khác, sự tích lũy nghiệp là khác không? Đúng vậy. ^5-742a
+Có phải nghiệp là khác, sự tích lũy nghiệp là khác không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – “Ở đời này, ^5-742a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-742b]]
 
-Chẳng phải Đức Thế Tôn đã nói thế này sao – “Ở đời này, này Pun-na, có người tạo thân hành vừa gây hại vừa không gây hại, tạo khẩu hành vừa gây hại vừa không gây hại… ^5-742b
+này Pun-na, có người tạo thân hành vừa gây hại vừa không gây hại, tạo khẩu hành vừa gây hại vừa không gây hại… ^5-742b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-742c]]
 
@@ -23741,24 +23706,24 @@ Khi người ấy đã tái sinh vào thế gian vừa gây hại vừa không g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-742f]]
 
-Khi bị những xúc vừa gây hại vừa không gây hại chạm đến, người ấy cảm nhận thọ vừa gây hại vừa không gây hại, có lạc và khổ xen lẫn, ví như nhân loại, một số chư thiên và một số chúng sinh ở cõi đọa lạc. ^5-742f
+Khi bị những xúc vừa gây hại vừa không gây hại chạm đến, người ấy cảm nhận thọ vừa gây hại vừa không gây hại, có lạc và khổ xen lẫn, ^5-742f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-742g]]
 
-Như vậy, này Pun-na, sự tái sinh của một sinh thể là do chính sinh thể ấy: người ta làm điều gì thì do điều ấy mà tái sinh; khi người ấy đã tái sinh, những xúc chạm đến người ấy. ^5-742g
+ví như nhân loại, một số chư thiên và một số chúng sinh ở cõi đọa lạc. Như vậy, này Pun-na, sự tái sinh của một sinh thể là do chính sinh thể ấy: ^5-742g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-742h]]
 
-Này Pun-na, cũng như vậy, Ta nói ‘chúng sinh là người thừa kế của nghiệp’”[^f328]. Có bài kinh như vậy thật không? Đúng vậy. ^5-742h
+người ta làm điều gì thì do điều ấy mà tái sinh; khi người ấy đã tái sinh, những xúc chạm đến người ấy. Này Pun-na, cũng như vậy, Ta nói ‘chúng sinh là người thừa kế của nghiệp’”[^f328]. ^5-742h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-742i]]
 
-Vậy thì không nên nói – “nghiệp là khác, sự tích lũy nghiệp là khác”.
-Phần bàn về sự tích lũy nghiệp đã hoàn tất.
-Chương thứ mười lăm. ^5-742i
+Có bài kinh như vậy thật không? Đúng vậy. Vậy thì không nên nói – “nghiệp là khác, sự tích lũy nghiệp là khác”.
+Phần bàn về sự tích lũy nghiệp đã hoàn tất. ^5-742i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-742j]]
 
+Chương thứ mười lăm.
 Tóm tắt của chương này –
 Tính chất làm duyên được xác định riêng biệt; duyên khởi; kỳ gian; sát-na, chốc lát và thời khắc; bốn lậu phi cảnh lậu; ^5-742j
 
@@ -23768,10 +23733,11 @@ lão tử của các pháp siêu thế là siêu thế; nhập thiền diệt l�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-742l]]
 
-nhập thiền diệt hiệp thế; người đang nhập diệt thọ tưởng có thể qua đời; chính đạo ấy hướng đến sự tái sinh vào cõi chúng sinh Vô Tưởng; nghiệp là khác, sự tích lũy nghiệp là khác. ^5-742l
+nhập thiền diệt hiệp thế; người đang nhập diệt thọ tưởng có thể qua đời; chính đạo ấy hướng đến sự tái sinh vào cõi chúng sinh Vô Tưởng; ^5-742l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-742m]]
 
+nghiệp là khác, sự tích lũy nghiệp là khác.
 Nhóm năm mươi thứ ba.
 Tóm tắt của nhóm này –
 Các tùy miên, sự thu thúc, kiếp, căn, và được xác định riêng biệt. ^5-742m
@@ -23794,11 +23760,10 @@ Không nên nói như vậy… có phải một người chế ngự thọ sinh 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-743d]]
 
-tín sinh tồn… tinh tấn sinh tồn… niệm sinh tồn… định sinh tồn… tuệ sinh tồn, bảo rằng “đừng chấm dứt” không? ^5-743d
+tín sinh tồn… tinh tấn sinh tồn… niệm sinh tồn… định sinh tồn… tuệ sinh tồn, bảo rằng “đừng chấm dứt” không? Không nên nói như vậy… ^5-743d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-743e]]
 
-Không nên nói như vậy…
 Có phải một người chế ngự tâm của người khác không? Đúng vậy. Có phải một người, vì lợi ích của người khác, đoạn trừ ái… đoạn trừ sân… đoạn trừ vô quý không? ^5-743e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-743f]]
@@ -23836,11 +23801,11 @@ Có bài kinh như vậy thật không? Đúng vậy. Vậy thì không nên nó
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-744a]]
 
-Có phải không nên nói – “một người chế ngự tâm của người khác” không? Đúng vậy. Chẳng phải có những người đã đạt đến lực, có những người đã đạt được sự làm chủ sao? ^5-744a
+Có phải không nên nói – “một người chế ngự tâm của người khác” không? Đúng vậy. Chẳng phải có những người đã đạt đến lực, có những người đã đạt được sự làm chủ sao? Đúng vậy. ^5-744a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-744b]]
 
-Đúng vậy. Nếu có những người đã đạt đến lực, có những người đã đạt được sự làm chủ, thì này bạn, chắc chắn nên nói – “một người chế ngự tâm của người khác”.
+Nếu có những người đã đạt đến lực, có những người đã đạt được sự làm chủ, thì này bạn, chắc chắn nên nói – “một người chế ngự tâm của người khác”.
 Phần bàn về sự chế ngự đã hoàn tất. ^5-744b
 
 #### Chương thứ mười sáu ^5-24-2-0
@@ -23853,11 +23818,11 @@ Có phải một người nâng tâm của người khác lên không? Đúng v�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-745b]]
 
-Không nên nói như vậy… có phải một người nâng tâm của người khác lên không? Đúng vậy. Có phải một người làm sinh khởi nơi người khác vô tham, tức thiện căn… ^5-745b
+Không nên nói như vậy… có phải một người nâng tâm của người khác lên không? Đúng vậy. Có phải một người làm sinh khởi nơi người khác vô tham, tức thiện căn… làm sinh khởi vô sân, tức thiện căn… ^5-745b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-745c]]
 
-làm sinh khởi vô sân, tức thiện căn… làm sinh khởi vô si, tức thiện căn… làm sinh khởi tín… làm sinh khởi tinh tấn… làm sinh khởi niệm… làm sinh khởi định… làm sinh khởi tuệ không? ^5-745c
+làm sinh khởi vô si, tức thiện căn… làm sinh khởi tín… làm sinh khởi tinh tấn… làm sinh khởi niệm… làm sinh khởi định… làm sinh khởi tuệ không? ^5-745c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-745d]]
 
@@ -23875,20 +23840,18 @@ Có phải một người nâng tâm của người khác lên không? Đúng v�
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-745g]]
 
 đoạn trừ sân… đoạn trừ si… đoạn trừ vô quý không? Không nên nói như vậy…
-Có phải một người nâng tâm của người khác lên không? ^5-745g
+Có phải một người nâng tâm của người khác lên không? Đúng vậy. ^5-745g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-745h]]
 
-Đúng vậy. Có phải một người, vì lợi ích của người khác, tu tập đạo… tu tập niệm xứ… tu tập giác chi không? ^5-745h
+Có phải một người, vì lợi ích của người khác, tu tập đạo… tu tập niệm xứ… tu tập giác chi không? Không nên nói như vậy… ^5-745h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-745i]]
 
-Không nên nói như vậy…
-Có phải một người nâng tâm của người khác lên không? Đúng vậy. Có phải một người, vì lợi ích của người khác, biến tri khổ… tu tập đạo không? ^5-745i
+Có phải một người nâng tâm của người khác lên không? Đúng vậy. Có phải một người, vì lợi ích của người khác, biến tri khổ… tu tập đạo không? Không nên nói như vậy… ^5-745i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-745j]]
 
-Không nên nói như vậy…
 Có phải một người nâng tâm của người khác lên không? Đúng vậy. Có phải một người là người tạo cho người khác, lạc và khổ do người khác làm ra, một người làm, một người khác cảm nhận không? ^5-745j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-745k]]
@@ -23902,11 +23865,11 @@ không ai có thể làm cho người khác trong sạch”. Có bài kinh như 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-746a]]
 
-Có phải không nên nói – “một người nâng tâm của người khác lên” không? Đúng vậy. Chẳng phải có những người đã đạt đến lực, có những người đã đạt được sự làm chủ sao? ^5-746a
+Có phải không nên nói – “một người nâng tâm của người khác lên” không? Đúng vậy. Chẳng phải có những người đã đạt đến lực, có những người đã đạt được sự làm chủ sao? Đúng vậy. ^5-746a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-746b]]
 
-Đúng vậy. Nếu có những người đã đạt đến lực, có những người đã đạt được sự làm chủ, thì này bạn, chắc chắn nên nói – “một người nâng tâm của người khác lên”.
+Nếu có những người đã đạt đến lực, có những người đã đạt được sự làm chủ, thì này bạn, chắc chắn nên nói – “một người nâng tâm của người khác lên”.
 Phần bàn về sự nâng lên đã hoàn tất. ^5-746b
 
 #### Chương thứ mười sáu ^5-24-3-0
@@ -23919,11 +23882,11 @@ Có phải một người trao lạc cho người khác không? Đúng vậy. C�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-747b]]
 
-Đúng vậy. Có phải một người không trao lạc cho người khác không? Không nên nói như vậy… có phải một người trao lạc cho người khác không? Đúng vậy. ^5-747b
+Đúng vậy. Có phải một người không trao lạc cho người khác không? Không nên nói như vậy… có phải một người trao lạc cho người khác không? ^5-747b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-747c]]
 
-Có phải một người trao cho người khác lạc của chính mình, trao lạc của người khác, trao lạc của người ấy không? ^5-747c
+Đúng vậy. Có phải một người trao cho người khác lạc của chính mình, trao lạc của người khác, trao lạc của người ấy không? ^5-747c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-747d]]
 
@@ -23961,20 +23924,20 @@ Phần bàn về việc trao lạc đã hoàn tất. ^5-748d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-749a]]
 
-Có phải chú tâm bằng cách nắm gộp lại không? Đúng vậy. Có phải bằng tâm ấy mà hiểu rõ tâm ấy không? Không nên nói như vậy… có phải bằng tâm ấy mà hiểu rõ tâm ấy không? ^5-749a
+Có phải chú tâm bằng cách nắm gộp lại không? Đúng vậy. Có phải bằng tâm ấy mà hiểu rõ tâm ấy không? Không nên nói như vậy… có phải bằng tâm ấy mà hiểu rõ tâm ấy không? Đúng vậy. ^5-749a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-749b]]
 
-Đúng vậy. Có phải bằng tâm ấy mà hiểu rõ tâm ấy là “tâm” không? Không nên nói như vậy… có phải bằng tâm ấy mà hiểu rõ tâm ấy là “tâm” không? ^5-749b
+Có phải bằng tâm ấy mà hiểu rõ tâm ấy là “tâm” không? Không nên nói như vậy… có phải bằng tâm ấy mà hiểu rõ tâm ấy là “tâm” không? ^5-749b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-749c]]
 
 Đúng vậy. Có phải tâm ấy là cảnh của tâm ấy không? Không nên nói như vậy…
-Có phải tâm ấy là cảnh của tâm ấy không? Đúng vậy. ^5-749c
+Có phải tâm ấy là cảnh của tâm ấy không? ^5-749c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-749d]]
 
-Có phải bằng xúc ấy mà chạm vào xúc ấy, bằng thọ ấy… bằng tưởng ấy… bằng tư ấy… bằng tâm ấy… bằng tầm ấy… ^5-749d
+Đúng vậy. Có phải bằng xúc ấy mà chạm vào xúc ấy, bằng thọ ấy… bằng tưởng ấy… bằng tư ấy… bằng tâm ấy… bằng tầm ấy… ^5-749d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-749e]]
 
@@ -24119,11 +24082,11 @@ Có phải sắc là nhân không? Đúng vậy. Có phải nó hữu cảnh, n�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-754c]]
 
-Không nên nói như vậy… chẳng phải nó vô cảnh, nó không có sự hướng đến… sự mong cầu sao? ^5-754c
+Không nên nói như vậy… chẳng phải nó vô cảnh, nó không có sự hướng đến… sự mong cầu sao? Đúng vậy. ^5-754c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-754d]]
 
-Đúng vậy. Nếu nó vô cảnh, nó không có sự hướng đến… sự mong cầu, thì này bạn, chắc chắn không nên nói – “sắc là nhân”. ^5-754d
+Nếu nó vô cảnh, nó không có sự hướng đến… sự mong cầu, thì này bạn, chắc chắn không nên nói – “sắc là nhân”. ^5-754d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-755a]]
 
@@ -24135,11 +24098,10 @@ Không nên nói như vậy… có phải vô sân là nhân… vô si là nhân
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-755c]]
 
-Đúng vậy. Có phải sắc là nhân, hữu cảnh, nó có sự hướng đến… sự mong cầu không? ^5-755c
+Đúng vậy. Có phải sắc là nhân, hữu cảnh, nó có sự hướng đến… sự mong cầu không? Không nên nói như vậy… ^5-755c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-755d]]
 
-Không nên nói như vậy…
 Có phải sắc là nhân, vô cảnh, nó không có sự hướng đến… sự mong cầu không? Đúng vậy. Có phải vô tham là nhân, vô cảnh, nó không có sự hướng đến… sự mong cầu không? ^5-755d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-755e]]
@@ -24152,11 +24114,11 @@ Có phải vô sân là nhân… vô si là nhân… tham là nhân… sân là 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-756a]]
 
-Có phải không nên nói – “sắc là nhân” không? Đúng vậy. Chẳng phải các đại hiển là nhân mà sắc y sinh dựa vào sao? ^5-756a
+Có phải không nên nói – “sắc là nhân” không? Đúng vậy. Chẳng phải các đại hiển là nhân mà sắc y sinh dựa vào sao? Đúng vậy. ^5-756a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-756b]]
 
-Đúng vậy. Nếu các đại hiển là nhân mà sắc y sinh dựa vào, thì này bạn, chắc chắn nên nói – “sắc là nhân”.
+Nếu các đại hiển là nhân mà sắc y sinh dựa vào, thì này bạn, chắc chắn nên nói – “sắc là nhân”.
 Phần bàn về việc sắc là nhân đã hoàn tất. ^5-756b
 
 #### Chương thứ mười sáu ^5-24-6-0
@@ -24170,11 +24132,11 @@ Có phải sắc có nhân không? Đúng vậy. Có phải nó có nhân vô th
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-757b]]
 
 có nhân vô si… có nhân tham… có nhân sân… có nhân si không? Không nên nói như vậy…
-Có phải sắc có nhân không? ^5-757b
+Có phải sắc có nhân không? Đúng vậy. ^5-757b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-757c]]
 
-Đúng vậy. Có phải nó hữu cảnh, nó có sự hướng đến… sự mong cầu không? Không nên nói như vậy… chẳng phải nó vô cảnh, nó không có sự hướng đến… sự mong cầu sao? ^5-757c
+Có phải nó hữu cảnh, nó có sự hướng đến… sự mong cầu không? Không nên nói như vậy… chẳng phải nó vô cảnh, nó không có sự hướng đến… sự mong cầu sao? ^5-757c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-757d]]
 
@@ -24194,11 +24156,10 @@ kiến… hoài nghi… hôn trầm… trạo cử… vô tàm… vô quý có n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-758d]]
 
-Đúng vậy. Có phải sắc có nhân, hữu cảnh, nó có sự hướng đến… sự mong cầu không? ^5-758d
+Đúng vậy. Có phải sắc có nhân, hữu cảnh, nó có sự hướng đến… sự mong cầu không? Không nên nói như vậy… ^5-758d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-758e]]
 
-Không nên nói như vậy…
 Có phải sắc có nhân, vô cảnh, nó không có sự hướng đến… sự mong cầu không? Đúng vậy. Có phải vô tham có nhân, vô cảnh, nó không có sự hướng đến… ^5-758e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-758f]]
@@ -24211,11 +24172,11 @@ Có phải vô sân có nhân… vô quý có nhân, vô cảnh, nó không có 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-759a]]
 
-Có phải không nên nói – “sắc có nhân” không? Đúng vậy. Chẳng phải sắc hữu duyên sao? ^5-759a
+Có phải không nên nói – “sắc có nhân” không? Đúng vậy. Chẳng phải sắc hữu duyên sao? Đúng vậy. ^5-759a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-759b]]
 
-Đúng vậy. Nếu sắc hữu duyên, thì này bạn, chắc chắn nên nói – “sắc có nhân”.
+Nếu sắc hữu duyên, thì này bạn, chắc chắn nên nói – “sắc có nhân”.
 Phần bàn về việc sắc có nhân đã hoàn tất. ^5-759b
 
 #### Chương thứ mười sáu ^5-24-7-0
@@ -24245,11 +24206,10 @@ Có phải vô sân là thiện… vô si là thiện… tín… tinh tấn… n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-761c]]
 
-nó có sự hướng đến… sự mong cầu không? Đúng vậy. Có phải sắc là thiện, hữu cảnh, nó có sự hướng đến… sự mong cầu không? ^5-761c
+nó có sự hướng đến… sự mong cầu không? Đúng vậy. Có phải sắc là thiện, hữu cảnh, nó có sự hướng đến… sự mong cầu không? Không nên nói như vậy… ^5-761c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-761d]]
 
-Không nên nói như vậy…
 Có phải sắc là thiện, vô cảnh, nó không có sự hướng đến… sự mong cầu không? Đúng vậy. Có phải vô tham là thiện, vô cảnh, nó không có sự hướng đến… sự mong cầu không? ^5-761d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-761e]]
@@ -24267,11 +24227,11 @@ Có phải sắc là bất thiện không? Đúng vậy. Có phải nó hữu c�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-762b]]
 
-Không nên nói như vậy… chẳng phải nó vô cảnh, nó không có sự hướng đến… sự mong cầu sao? ^5-762b
+Không nên nói như vậy… chẳng phải nó vô cảnh, nó không có sự hướng đến… sự mong cầu sao? Đúng vậy. ^5-762b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-762c]]
 
-Đúng vậy. Nếu nó vô cảnh, nó không có sự hướng đến… sự mong cầu, thì này bạn, chắc chắn không nên nói – “sắc là bất thiện”… ^5-762c
+Nếu nó vô cảnh, nó không có sự hướng đến… sự mong cầu, thì này bạn, chắc chắn không nên nói – “sắc là bất thiện”… ^5-762c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-763a]]
 
@@ -24283,11 +24243,10 @@ Không nên nói như vậy… có phải sân… si… mạn… vô quý là b�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-763c]]
 
-Đúng vậy. Có phải sắc là bất thiện, hữu cảnh, nó có sự hướng đến… sự mong cầu không? ^5-763c
+Đúng vậy. Có phải sắc là bất thiện, hữu cảnh, nó có sự hướng đến… sự mong cầu không? Không nên nói như vậy… ^5-763c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-763d]]
 
-Không nên nói như vậy…
 Có phải sắc là bất thiện, vô cảnh, nó không có sự hướng đến… sự mong cầu không? Đúng vậy. Có phải tham là bất thiện, vô cảnh, nó không có sự hướng đến… ^5-763d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-763e]]
@@ -24439,11 +24398,11 @@ Có phải ái sắc giới nằm trong sắc giới không? Đúng vậy. Có p
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-771b]]
 
-với tâm tìm cầu sự nhập thiền, với tâm tìm cầu sự tái sinh, với tâm an trú trong lạc ngay trong đời này mà nó câu hành, cùng sinh, hòa, tương ưng, có cùng một sự sinh khởi, có cùng một sự chấm dứt, có cùng một vật, có cùng một cảnh không? ^5-771b
+với tâm tìm cầu sự nhập thiền, với tâm tìm cầu sự tái sinh, với tâm an trú trong lạc ngay trong đời này mà nó câu hành, cùng sinh, hòa, tương ưng, có cùng một sự sinh khởi, ^5-771b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-771c]]
 
-Không nên nói như vậy… chẳng phải nó không tìm cầu sự nhập thiền, không tìm cầu sự tái sinh, không an trú trong lạc ngay trong đời này, ^5-771c
+có cùng một sự chấm dứt, có cùng một vật, có cùng một cảnh không? Không nên nói như vậy… chẳng phải nó không tìm cầu sự nhập thiền, không tìm cầu sự tái sinh, không an trú trong lạc ngay trong đời này, ^5-771c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-771d]]
 
@@ -24484,11 +24443,11 @@ Không nên nói như vậy… có phải ái vô sắc giới nằm trong vô s
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-773c]]
 
-an trú trong lạc ngay trong đời này, với tâm tìm cầu sự nhập thiền, với tâm tìm cầu sự tái sinh, với tâm an trú trong lạc ngay trong đời này mà nó câu hành, cùng sinh, hòa, tương ưng, có cùng một sự sinh khởi, có cùng một sự chấm dứt, có cùng một vật, có cùng một cảnh không? ^5-773c
+an trú trong lạc ngay trong đời này, với tâm tìm cầu sự nhập thiền, với tâm tìm cầu sự tái sinh, với tâm an trú trong lạc ngay trong đời này mà nó câu hành, cùng sinh, hòa, tương ưng, có cùng một sự sinh khởi, ^5-773c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-773d]]
 
-Không nên nói như vậy… chẳng phải nó không tìm cầu sự nhập thiền, không tìm cầu sự tái sinh, không an trú trong lạc ngay trong đời này, ^5-773d
+có cùng một sự chấm dứt, có cùng một vật, có cùng một cảnh không? Không nên nói như vậy… chẳng phải nó không tìm cầu sự nhập thiền, không tìm cầu sự tái sinh, không an trú trong lạc ngay trong đời này, ^5-773d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-773e]]
 
@@ -24525,11 +24484,11 @@ Có phải đối với thanh ái, không nên nói – “nằm trong thanh gi�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-775a]]
 
-Có phải không nên nói – “ái sắc giới nằm trong sắc giới, ái vô sắc giới nằm trong vô sắc giới” không? ^5-775a
+Có phải không nên nói – “ái sắc giới nằm trong sắc giới, ái vô sắc giới nằm trong vô sắc giới” không? Đúng vậy. ^5-775a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-775b]]
 
-Đúng vậy. Chẳng phải dục ái nằm trong dục giới sao? Đúng vậy. Nếu dục ái nằm trong dục giới, ^5-775b
+Chẳng phải dục ái nằm trong dục giới sao? Đúng vậy. Nếu dục ái nằm trong dục giới, ^5-775b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-775c]]
 
@@ -24588,11 +24547,11 @@ có phải bậc A-la-hán đoạn trừ… bậc A-la-hán bám víu… bậc A
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-778c]]
 
-Không nên nói như vậy… chẳng phải bậc A-la-hán không tích lũy cũng không giảm trừ, đứng vững sau khi đã giảm trừ sao? Đúng vậy. Nếu bậc A-la-hán không tích lũy cũng không giảm trừ, đứng vững sau khi đã giảm trừ, thì này bạn, ^5-778c
+Không nên nói như vậy… chẳng phải bậc A-la-hán không tích lũy cũng không giảm trừ, đứng vững sau khi đã giảm trừ sao? Đúng vậy. Nếu bậc A-la-hán không tích lũy cũng không giảm trừ, đứng vững sau khi đã giảm trừ, ^5-778c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-778d]]
 
-chắc chắn không nên nói – “bậc A-la-hán có sự tích lũy phước”.
+thì này bạn, chắc chắn không nên nói – “bậc A-la-hán có sự tích lũy phước”.
 Chẳng phải bậc A-la-hán không đoạn trừ cũng không bám víu, đứng vững sau khi đã đoạn trừ, ^5-778d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-778e]]
@@ -24610,11 +24569,11 @@ Có phải bậc A-la-hán không có sự tích lũy phước không? Đúng v�
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-779b]]
 
 “bậc A-la-hán không có sự tích lũy phước”.
-Có phải bậc A-la-hán có thể cho y… ^5-779b
+Có phải bậc A-la-hán có thể cho y… cho vật thực khất thực… cho sàng tọa… ^5-779b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-779c]]
 
-cho vật thực khất thực… cho sàng tọa… cho y dược… cho món ăn cứng… cho món ăn mềm… cho nước uống… ^5-779c
+cho y dược… cho món ăn cứng… cho món ăn mềm… cho nước uống… ^5-779c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-779d]]
 
@@ -24622,11 +24581,11 @@ cho vật thực khất thực… cho sàng tọa… cho y dược… cho món �
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-779e]]
 
-đi nhiễu quanh bảo tháp theo chiều bên phải không? Đúng vậy. Nếu bậc A-la-hán có thể đi nhiễu quanh bảo tháp theo chiều bên phải, thì này bạn, ^5-779e
+đi nhiễu quanh bảo tháp theo chiều bên phải không? Đúng vậy. Nếu bậc A-la-hán có thể đi nhiễu quanh bảo tháp theo chiều bên phải, ^5-779e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-779f]]
 
-chắc chắn không nên nói – “bậc A-la-hán không có sự tích lũy phước”.
+thì này bạn, chắc chắn không nên nói – “bậc A-la-hán không có sự tích lũy phước”.
 Phần bàn về việc bậc A-la-hán có sự tích lũy phước đã hoàn tất. ^5-779f
 
 #### Chương thứ mười bảy ^5-25-2-0
@@ -24639,11 +24598,11 @@ Có phải bậc A-la-hán không có cái chết không đúng lúc không? Đ�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-780b]]
 
-Đúng vậy. Có phải bậc A-la-hán có cái chết không đúng lúc không? Không nên nói như vậy… có phải bậc A-la-hán không có cái chết không đúng lúc không? ^5-780b
+Đúng vậy. Có phải bậc A-la-hán có cái chết không đúng lúc không? Không nên nói như vậy… có phải bậc A-la-hán không có cái chết không đúng lúc không? Đúng vậy. ^5-780b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-780c]]
 
-Đúng vậy. Ai tước đoạt mạng sống của bậc A-la-hán thì tước đoạt mạng sống khi có sự sống, có phần còn lại của sự sống, hay tước đoạt mạng sống khi không có sự sống, không có phần còn lại của sự sống? ^5-780c
+Ai tước đoạt mạng sống của bậc A-la-hán thì tước đoạt mạng sống khi có sự sống, có phần còn lại của sự sống, hay tước đoạt mạng sống khi không có sự sống, không có phần còn lại của sự sống? ^5-780c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-780d]]
 
@@ -24659,11 +24618,11 @@ Có phải bậc A-la-hán không có cái chết không đúng lúc không? Đ�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-781b]]
 
-Không nên nói như vậy… chẳng phải chất độc có thể tác động lên thân của bậc A-la-hán, dao kiếm có thể tác động, lửa có thể tác động sao? ^5-781b
+Không nên nói như vậy… chẳng phải chất độc có thể tác động lên thân của bậc A-la-hán, dao kiếm có thể tác động, lửa có thể tác động sao? Đúng vậy. ^5-781b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-781c]]
 
-Đúng vậy. Nếu chất độc có thể tác động lên thân của bậc A-la-hán, dao kiếm có thể tác động, lửa có thể tác động, thì này bạn, chắc chắn không nên nói – “bậc A-la-hán không có cái chết không đúng lúc”. ^5-781c
+Nếu chất độc có thể tác động lên thân của bậc A-la-hán, dao kiếm có thể tác động, lửa có thể tác động, thì này bạn, chắc chắn không nên nói – “bậc A-la-hán không có cái chết không đúng lúc”. ^5-781c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-781d]]
 
@@ -24712,11 +24671,11 @@ cướp bóc… cướp một ngôi nhà… mai phục bên đường… đi l�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-784e]]
 
-do dị thục quả mà có thể thực hiện sự bố thí… cho y… cho vật thực khất thực… cho sàng tọa… cho y dược không? Đúng vậy. ^5-784e
+do dị thục quả mà có thể thực hiện sự bố thí… cho y… cho vật thực khất thực… cho sàng tọa… cho y dược không? ^5-784e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-784f]]
 
-Có phải y dược có kết quả không? Đúng vậy. Có phải dị thục quả có kết quả không? ^5-784f
+Đúng vậy. Có phải y dược có kết quả không? Đúng vậy. Có phải dị thục quả có kết quả không? ^5-784f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-784g]]
 
@@ -24729,11 +24688,11 @@ Có phải không nên nói – “tất cả điều này đều do nghiệp”
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-785b]]
 
-Chúng sinh bị nghiệp ràng buộc, như chốt trục của cỗ xe đang chạy[^f333]. ^5-785b
+Chúng sinh bị nghiệp ràng buộc, như chốt trục của cỗ xe đang chạy[^f333].
+“Do nghiệp mà được danh tiếng, lời khen ngợi, ^5-785b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-785c]]
 
-“Do nghiệp mà được danh tiếng, lời khen ngợi,
 Do nghiệp mà bị mất mát, bị giết hại và bị giam cầm;
 Sau khi biết nghiệp ấy tạo nên sự khác nhau,
 Tại sao lại nói trong thế gian rằng không có nghiệp”. ^5-785c
@@ -24832,12 +24791,11 @@ khổ, khổ tập, khổ diệt, khổ diệt tiến hành sao? Đúng vậy. N
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-789d]]
 
-khổ, khổ tập, khổ diệt, khổ diệt tiến hành; thì này bạn, chắc chắn không nên nói – “chỉ có ba thánh đế”.
-Có phải khổ tập cũng là khổ không? ^5-789d
+khổ, khổ tập, khổ diệt, khổ diệt tiến hành; thì này bạn, chắc chắn không nên nói – “chỉ có ba thánh đế”. ^5-789d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-789e]]
 
-Đúng vậy. Theo nghĩa nào? Theo nghĩa vô thường. Có phải thánh đạo là vô thường không? Đúng vậy. Có phải thánh đạo là khổ không? ^5-789e
+Có phải khổ tập cũng là khổ không? Đúng vậy. Theo nghĩa nào? Theo nghĩa vô thường. Có phải thánh đạo là vô thường không? Đúng vậy. Có phải thánh đạo là khổ không? ^5-789e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-789f]]
 
@@ -24893,15 +24851,15 @@ Có phải không nên nói – “Tăng đoàn nhận phần cúng dường” 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-791g]]
 
-Chẳng phải có những người thực hiện sự bố thí cho Tăng đoàn sao? Đúng vậy. Nếu có những người thực hiện sự bố thí cho Tăng đoàn, ^5-791g
+Chẳng phải có những người thực hiện sự bố thí cho Tăng đoàn sao? Đúng vậy. Nếu có những người thực hiện sự bố thí cho Tăng đoàn, thì này bạn, chắc chắn nên nói – ^5-791g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-791h]]
 
-thì này bạn, chắc chắn nên nói – “Tăng đoàn nhận phần cúng dường”. Chẳng phải có những người cho Tăng đoàn y… ^5-791h
+“Tăng đoàn nhận phần cúng dường”. Chẳng phải có những người cho Tăng đoàn y… cho vật thực khất thực… cho sàng tọa… ^5-791h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-791i]]
 
-cho vật thực khất thực… cho sàng tọa… cho y dược… cho món ăn cứng… cho món ăn mềm… cho nước uống sao? ^5-791i
+cho y dược… cho món ăn cứng… cho món ăn mềm… cho nước uống sao? ^5-791i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-791j]]
 
@@ -24932,31 +24890,32 @@ Phần bàn về việc không nên nói rằng Tăng đoàn nhận phần cúng
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-793a]]
 
-Có phải không nên nói – “Tăng đoàn làm thanh tịnh phần cúng dường” không? Đúng vậy. ^5-793a
+Có phải không nên nói – “Tăng đoàn làm thanh tịnh phần cúng dường” không? Đúng vậy. Chẳng phải Tăng đoàn xứng đáng được dâng lễ vật, xứng đáng được tiếp đãi, đáng cúng dường, ^5-793a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-793b]]
 
-Chẳng phải Tăng đoàn xứng đáng được dâng lễ vật, xứng đáng được tiếp đãi, đáng cúng dường, xứng đáng được chắp tay cung kính, là phước điền vô thượng cho thế gian sao? Đúng vậy. ^5-793b
+xứng đáng được chắp tay cung kính, là phước điền vô thượng cho thế gian sao? Đúng vậy. Nếu Tăng đoàn xứng đáng được dâng lễ vật… là phước điền vô thượng cho thế gian, ^5-793b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-793c]]
 
-Nếu Tăng đoàn xứng đáng được dâng lễ vật… là phước điền vô thượng cho thế gian, thì này bạn, chắc chắn nên nói – “Tăng đoàn làm thanh tịnh phần cúng dường”. ^5-793c
+thì này bạn, chắc chắn nên nói – “Tăng đoàn làm thanh tịnh phần cúng dường”.
+Có phải không nên nói – “Tăng đoàn làm thanh tịnh phần cúng dường” không? ^5-793c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-793d]]
 
-Có phải không nên nói – “Tăng đoàn làm thanh tịnh phần cúng dường” không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói rằng bốn đôi người, tám hạng người đáng cúng dường sao? ^5-793d
+Đúng vậy. Chẳng phải Đức Thế Tôn đã nói rằng bốn đôi người, tám hạng người đáng cúng dường sao? Đúng vậy. ^5-793d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-793e]]
 
-Đúng vậy. Nếu Đức Thế Tôn đã nói rằng bốn đôi người, tám hạng người đáng cúng dường, thì này bạn, chắc chắn nên nói – “Tăng đoàn làm thanh tịnh phần cúng dường”. ^5-793e
+Nếu Đức Thế Tôn đã nói rằng bốn đôi người, tám hạng người đáng cúng dường, thì này bạn, chắc chắn nên nói – “Tăng đoàn làm thanh tịnh phần cúng dường”. ^5-793e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-793f]]
 
-Có phải không nên nói – “Tăng đoàn làm thanh tịnh phần cúng dường” không? Đúng vậy. Chẳng phải có những người, sau khi thực hiện sự bố thí cho Tăng đoàn, làm cho phần cúng dường được thành tựu sao? ^5-793f
+Có phải không nên nói – “Tăng đoàn làm thanh tịnh phần cúng dường” không? Đúng vậy. Chẳng phải có những người, sau khi thực hiện sự bố thí cho Tăng đoàn, làm cho phần cúng dường được thành tựu sao? Đúng vậy. ^5-793f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-793g]]
 
-Đúng vậy. Nếu có những người, sau khi thực hiện sự bố thí cho Tăng đoàn, làm cho phần cúng dường được thành tựu, thì này bạn, chắc chắn nên nói – “Tăng đoàn làm thanh tịnh phần cúng dường”. ^5-793g
+Nếu có những người, sau khi thực hiện sự bố thí cho Tăng đoàn, làm cho phần cúng dường được thành tựu, thì này bạn, chắc chắn nên nói – “Tăng đoàn làm thanh tịnh phần cúng dường”. ^5-793g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-793h]]
 
@@ -25040,20 +24999,20 @@ Có phải không nên nói – “điều được bố thí cho Tăng đoàn c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-797b]]
 
-Chẳng phải Tăng đoàn xứng đáng được dâng lễ vật, xứng đáng được tiếp đãi, đáng cúng dường, xứng đáng được chắp tay cung kính, là phước điền vô thượng cho thế gian sao? ^5-797b
+Chẳng phải Tăng đoàn xứng đáng được dâng lễ vật, xứng đáng được tiếp đãi, đáng cúng dường, xứng đáng được chắp tay cung kính, là phước điền vô thượng cho thế gian sao? Đúng vậy. ^5-797b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-797c]]
 
-Đúng vậy. Nếu Tăng đoàn xứng đáng được dâng lễ vật… là phước điền vô thượng cho thế gian, thì này bạn, chắc chắn nên nói – “điều được bố thí cho Tăng đoàn có quả lớn”.
+Nếu Tăng đoàn xứng đáng được dâng lễ vật… là phước điền vô thượng cho thế gian, thì này bạn, chắc chắn nên nói – “điều được bố thí cho Tăng đoàn có quả lớn”.
 Có phải không nên nói – ^5-797c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-797d]]
 
-“điều được bố thí cho Tăng đoàn có quả lớn” không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói rằng bốn đôi người, tám hạng người đáng cúng dường sao? ^5-797d
+“điều được bố thí cho Tăng đoàn có quả lớn” không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói rằng bốn đôi người, tám hạng người đáng cúng dường sao? Đúng vậy. ^5-797d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-797e]]
 
-Đúng vậy. Nếu Đức Thế Tôn đã nói rằng bốn đôi người, tám hạng người đáng cúng dường, thì này bạn, chắc chắn nên nói – “điều được bố thí cho Tăng đoàn có quả lớn”. ^5-797e
+Nếu Đức Thế Tôn đã nói rằng bốn đôi người, tám hạng người đáng cúng dường, thì này bạn, chắc chắn nên nói – “điều được bố thí cho Tăng đoàn có quả lớn”. ^5-797e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-798a]]
 
@@ -25072,10 +25031,11 @@ Có phải không nên nói – “điều được bố thí cho Tăng đoàn c
 
 Chẳng phải Đế Thích, vua của chư thiên, đã nói với Đức Thế Tôn điều này sao –
 “Đối với nhân loại đang tế lễ, đối với chúng sinh mong cầu phước;
-Làm phước dẫn đến tái sinh, điều được bố thí ở đâu có quả lớn. ^5-798d
+Làm phước dẫn đến tái sinh, ^5-798d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-798e]]
 
+điều được bố thí ở đâu có quả lớn.
 “Bốn bậc đang tiến hành, và bốn bậc đã đứng vững nơi quả;
 Đó là Tăng đoàn ngay thẳng, an định trong tuệ và giới. ^5-798e
 
@@ -25102,11 +25062,11 @@ Có quả lớn, được các bậc Thế Gian Giải tán thán. ^5-798h
 
 “Nhớ lại sự tế lễ như vậy,
 Những ai tràn đầy niềm hoan hỷ đi lại[^d48] trong thế gian;
-Sau khi loại bỏ cấu uế của sự keo kiệt cùng với căn, ^5-798i
+Sau khi loại bỏ cấu uế của sự keo kiệt cùng với căn,
+Không bị chê trách, họ đi đến nơi chốn cõi trời”[^f341]. ^5-798i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-798j]]
 
-Không bị chê trách, họ đi đến nơi chốn cõi trời”[^f341].
 Có bài kinh như vậy thật không? Đúng vậy. Vậy thì điều được bố thí cho Tăng đoàn có quả lớn.
 Phần bàn về việc không nên nói rằng điều được bố thí cho Tăng đoàn có quả lớn đã hoàn tất. ^5-798j
 
@@ -25160,15 +25120,15 @@ Phần bàn về việc không nên nói rằng điều được bố thí cho �
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-800a]]
 
-Có phải sự bố thí được thanh tịnh chỉ từ phía người bố thí, không phải từ phía người nhận không? ^5-800a
+Có phải sự bố thí được thanh tịnh chỉ từ phía người bố thí, không phải từ phía người nhận không? Đúng vậy. ^5-800a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-800b]]
 
-Đúng vậy. Chẳng phải có những người nhận xứng đáng được dâng lễ vật, xứng đáng được tiếp đãi, đáng cúng dường, xứng đáng được chắp tay cung kính, là phước điền vô thượng cho thế gian sao? ^5-800b
+Chẳng phải có những người nhận xứng đáng được dâng lễ vật, xứng đáng được tiếp đãi, đáng cúng dường, xứng đáng được chắp tay cung kính, là phước điền vô thượng cho thế gian sao? Đúng vậy. ^5-800b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-800c]]
 
-Đúng vậy. Nếu có những người nhận xứng đáng được dâng lễ vật, xứng đáng được tiếp đãi, đáng cúng dường, xứng đáng được chắp tay cung kính, là phước điền vô thượng cho thế gian, thì này bạn, chắc chắn không nên nói – ^5-800c
+Nếu có những người nhận xứng đáng được dâng lễ vật, xứng đáng được tiếp đãi, đáng cúng dường, xứng đáng được chắp tay cung kính, là phước điền vô thượng cho thế gian, thì này bạn, chắc chắn không nên nói – ^5-800c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-800d]]
 
@@ -25177,20 +25137,20 @@ Có phải sự bố thí được thanh tịnh chỉ từ phía người bố t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-800e]]
 
-Đúng vậy. Chẳng phải Đức Thế Tôn đã nói rằng bốn đôi người, tám hạng người đáng cúng dường sao? ^5-800e
+Đúng vậy. Chẳng phải Đức Thế Tôn đã nói rằng bốn đôi người, tám hạng người đáng cúng dường sao? Đúng vậy. ^5-800e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-800f]]
 
-Đúng vậy. Nếu Đức Thế Tôn đã nói rằng bốn đôi người, tám hạng người đáng cúng dường, thì này bạn, chắc chắn không nên nói – ^5-800f
+Nếu Đức Thế Tôn đã nói rằng bốn đôi người, tám hạng người đáng cúng dường, thì này bạn, chắc chắn không nên nói – ^5-800f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-800g]]
 
 “sự bố thí được thanh tịnh chỉ từ phía người bố thí, không phải từ phía người nhận”.
-Có phải sự bố thí được thanh tịnh chỉ từ phía người bố thí, không phải từ phía người nhận không? Đúng vậy. ^5-800g
+Có phải sự bố thí được thanh tịnh chỉ từ phía người bố thí, không phải từ phía người nhận không? ^5-800g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-800h]]
 
-Chẳng phải có những người, sau khi thực hiện sự bố thí cho bậc dự lưu, làm cho phần cúng dường được thành tựu sao? Đúng vậy. ^5-800h
+Đúng vậy. Chẳng phải có những người, sau khi thực hiện sự bố thí cho bậc dự lưu, làm cho phần cúng dường được thành tựu sao? Đúng vậy. ^5-800h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-800i]]
 
@@ -25227,11 +25187,11 @@ này A-nan, có phần cúng dường không được thanh tịnh từ phía ng
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-801f]]
 
-Có bài kinh như vậy thật không? Đúng vậy. Vậy thì không nên nói – “sự bố thí được thanh tịnh chỉ từ phía người bố thí, không phải từ phía người nhận”. ^5-801f
+Có bài kinh như vậy thật không? Đúng vậy. Vậy thì không nên nói – “sự bố thí được thanh tịnh chỉ từ phía người bố thí, không phải từ phía người nhận”.
+Phần bàn về sự thanh tịnh của phần cúng dường đã hoàn tất. ^5-801f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-801g]]
 
-Phần bàn về sự thanh tịnh của phần cúng dường đã hoàn tất.
 Chương thứ mười bảy.
 Tóm tắt của chương này –
 Bậc A-la-hán có sự tích lũy phước; bậc A-la-hán không có cái chết không đúng lúc; ^5-801g
@@ -25250,15 +25210,15 @@ Tăng đoàn làm thanh tịnh phần cúng dường; Tăng đoàn ăn, uống, 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-802a]]
 
-Có phải không nên nói – “Đức Phật, Đức Thế Tôn đã sống trong thế giới nhân loại” không? ^5-802a
+Có phải không nên nói – “Đức Phật, Đức Thế Tôn đã sống trong thế giới nhân loại” không? Đúng vậy. ^5-802a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-802b]]
 
-Đúng vậy. Chẳng phải có các bảo tháp, vườn cây, tịnh xá, làng, thị trấn, thành phố, đất nước, xứ nơi Đức Phật đã cư trú sao? ^5-802b
+Chẳng phải có các bảo tháp, vườn cây, tịnh xá, làng, thị trấn, thành phố, đất nước, xứ nơi Đức Phật đã cư trú sao? Đúng vậy. ^5-802b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-802c]]
 
-Đúng vậy. Nếu có các bảo tháp, vườn cây, tịnh xá, làng, thị trấn, thành phố, đất nước, xứ nơi Đức Phật đã cư trú, thì này bạn, chắc chắn nên nói – ^5-802c
+Nếu có các bảo tháp, vườn cây, tịnh xá, làng, thị trấn, thành phố, đất nước, xứ nơi Đức Phật đã cư trú, thì này bạn, chắc chắn nên nói – ^5-802c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-802d]]
 
@@ -25296,11 +25256,11 @@ khi vừa mới giác ngộ hoàn toàn”[^f345]; “Này các tỳ-khưu, mộ
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-802l]]
 
-“Này các tỳ-khưu, một thời Ta trú ở Tỳ-xá-ly, tại Đại Lâm, ^5-802l
+“Này các tỳ-khưu, một thời Ta trú ở Tỳ-xá-ly, tại Đại Lâm, trong giảng đường có mái nhọn”[^f347]! ^5-802l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-802m]]
 
-trong giảng đường có mái nhọn”[^f347]! Có bài kinh như vậy thật không? Đúng vậy. Vậy thì Đức Phật, Đức Thế Tôn đã sống trong thế giới nhân loại. ^5-802m
+Có bài kinh như vậy thật không? Đúng vậy. Vậy thì Đức Phật, Đức Thế Tôn đã sống trong thế giới nhân loại. ^5-802m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-803a]]
 
@@ -25412,11 +25372,11 @@ Nếu Đức Thế Tôn là người có bi, người mang lại lợi ích cho 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-807h]]
 
-Có phải Đức Phật, Đức Thế Tôn không có bi không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nhập thiền đại bi sao? ^5-807h
+Có phải Đức Phật, Đức Thế Tôn không có bi không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nhập thiền đại bi sao? Đúng vậy. ^5-807h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-807i]]
 
-Đúng vậy. Nếu Đức Thế Tôn đã nhập thiền đại bi, thì này bạn, chắc chắn không nên nói – “Đức Phật, Đức Thế Tôn không có bi”. ^5-807i
+Nếu Đức Thế Tôn đã nhập thiền đại bi, thì này bạn, chắc chắn không nên nói – “Đức Phật, Đức Thế Tôn không có bi”. ^5-807i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-808a]]
 
@@ -25483,14 +25443,15 @@ Không nên nói như vậy… có phải đoạn trừ thân kiến, hoài nghi
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-810f]]
 
-Đúng vậy. Chẳng phải Đức Thế Tôn đã nói rằng sự đoạn trừ ba kiết sử là quả dự lưu sao? ^5-810f
+Đúng vậy. Chẳng phải Đức Thế Tôn đã nói rằng sự đoạn trừ ba kiết sử là quả dự lưu sao? Đúng vậy. ^5-810f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-810g]]
 
-Đúng vậy. Nếu Đức Thế Tôn đã nói rằng sự đoạn trừ ba kiết sử là quả dự lưu, thì này bạn, chắc chắn không nên nói – “đoạn trừ thân kiến, hoài nghi, giới cấm thủ bằng đạo A-la-hán”. ^5-810g
+Nếu Đức Thế Tôn đã nói rằng sự đoạn trừ ba kiết sử là quả dự lưu, thì này bạn, chắc chắn không nên nói – “đoạn trừ thân kiến, hoài nghi, ^5-810g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-810h]]
 
+giới cấm thủ bằng đạo A-la-hán”.
 Có phải đoạn trừ dục ái ở dạng thô, sân độc ở dạng thô bằng đạo A-la-hán không? ^5-810h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-810i]]
@@ -25499,14 +25460,15 @@ Không nên nói như vậy… có phải đoạn trừ dục ái ở dạng th�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-810j]]
 
-Đúng vậy. Chẳng phải Đức Thế Tôn đã nói rằng sự suy yếu của dục ái và sân độc là quả nhất lai sao? ^5-810j
+Đúng vậy. Chẳng phải Đức Thế Tôn đã nói rằng sự suy yếu của dục ái và sân độc là quả nhất lai sao? Đúng vậy. ^5-810j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-810k]]
 
-Đúng vậy. Nếu Đức Thế Tôn đã nói rằng sự suy yếu của dục ái và sân độc là quả nhất lai, thì này bạn, chắc chắn không nên nói – “đoạn trừ dục ái ở dạng thô, sân độc ở dạng thô bằng đạo A-la-hán”. ^5-810k
+Nếu Đức Thế Tôn đã nói rằng sự suy yếu của dục ái và sân độc là quả nhất lai, thì này bạn, chắc chắn không nên nói – “đoạn trừ dục ái ở dạng thô, ^5-810k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-810l]]
 
+sân độc ở dạng thô bằng đạo A-la-hán”.
 Có phải đoạn trừ dục ái ở dạng nhỏ nhiệm, sân độc ở dạng nhỏ nhiệm bằng đạo A-la-hán không? ^5-810l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-810m]]
@@ -25556,16 +25518,16 @@ Phần bàn về một đạo đã hoàn tất. ^5-812c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-813a]]
 
-Có phải chuyển từ thiền sang thiền không? Đúng vậy. Có phải chuyển từ sơ thiền sang tam thiền không? Không nên nói như vậy… có phải chuyển từ thiền sang thiền không? ^5-813a
+Có phải chuyển từ thiền sang thiền không? Đúng vậy. Có phải chuyển từ sơ thiền sang tam thiền không? Không nên nói như vậy… có phải chuyển từ thiền sang thiền không? Đúng vậy. ^5-813a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-813b]]
 
-Đúng vậy. Có phải chuyển từ nhị thiền sang tứ thiền không? Không nên nói như vậy…
-Có phải chuyển từ sơ thiền sang nhị thiền không? ^5-813b
+Có phải chuyển từ nhị thiền sang tứ thiền không? Không nên nói như vậy…
+Có phải chuyển từ sơ thiền sang nhị thiền không? Đúng vậy. ^5-813b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-813c]]
 
-Đúng vậy. Có phải sự hướng đến… sự mong cầu nào để sơ thiền sinh khởi, thì chính sự hướng đến… sự mong cầu ấy là để nhị thiền sinh khởi không? ^5-813c
+Có phải sự hướng đến… sự mong cầu nào để sơ thiền sinh khởi, thì chính sự hướng đến… sự mong cầu ấy là để nhị thiền sinh khởi không? ^5-813c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-813d]]
 
@@ -25578,11 +25540,11 @@ sự mong cầu nào để sơ thiền sinh khởi, thì chính sự hướng đ
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-813f]]
 
-sinh khởi nơi người không mong cầu không? Không nên nói như vậy… chẳng phải nhị thiền sinh khởi nơi người hướng đến… sinh khởi nơi người mong cầu sao? Đúng vậy. ^5-813f
+sinh khởi nơi người không mong cầu không? Không nên nói như vậy… chẳng phải nhị thiền sinh khởi nơi người hướng đến… sinh khởi nơi người mong cầu sao? ^5-813f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-813g]]
 
-Nếu nhị thiền sinh khởi nơi người hướng đến… sinh khởi nơi người mong cầu, thì này bạn, chắc chắn không nên nói – ^5-813g
+Đúng vậy. Nếu nhị thiền sinh khởi nơi người hướng đến… sinh khởi nơi người mong cầu, thì này bạn, chắc chắn không nên nói – ^5-813g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-813h]]
 
@@ -25613,11 +25575,11 @@ Có phải chuyển từ nhị thiền sang tam thiền, nhưng không nên nói
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-814c]]
 
-“sự hướng đến… sự mong cầu nào để nhị thiền sinh khởi, thì chính sự hướng đến… sự mong cầu ấy là để tam thiền sinh khởi” không? Đúng vậy. ^5-814c
+“sự hướng đến… sự mong cầu nào để nhị thiền sinh khởi, thì chính sự hướng đến… sự mong cầu ấy là để tam thiền sinh khởi” không? ^5-814c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-814d]]
 
-Có phải tam thiền sinh khởi nơi người không hướng đến… sinh khởi nơi người không mong cầu không? Không nên nói như vậy… ^5-814d
+Đúng vậy. Có phải tam thiền sinh khởi nơi người không hướng đến… sinh khởi nơi người không mong cầu không? Không nên nói như vậy… ^5-814d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-814e]]
 
@@ -25629,11 +25591,11 @@ sinh khởi nơi người mong cầu, thì này bạn, chắc chắn không nên
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-814g]]
 
-Có phải chuyển từ nhị thiền sang tam thiền không? Đúng vậy. Có phải nhị thiền sinh khởi nơi người chú tâm đến tầm và tứ như là sự nguy hại không? Đúng vậy. ^5-814g
+Có phải chuyển từ nhị thiền sang tam thiền không? Đúng vậy. Có phải nhị thiền sinh khởi nơi người chú tâm đến tầm và tứ như là sự nguy hại không? ^5-814g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-814h]]
 
-Có phải tam thiền sinh khởi nơi người chú tâm đến tầm và tứ như là sự nguy hại không? Không nên nói như vậy… ^5-814h
+Đúng vậy. Có phải tam thiền sinh khởi nơi người chú tâm đến tầm và tứ như là sự nguy hại không? Không nên nói như vậy… ^5-814h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-814i]]
 
@@ -25654,19 +25616,19 @@ Có phải chuyển từ tam thiền sang tứ thiền, ^5-815b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-815c]]
 
-nhưng không nên nói – “sự hướng đến… sự mong cầu nào để tam thiền sinh khởi, thì chính sự hướng đến… sự mong cầu ấy là để tứ thiền sinh khởi” không? Đúng vậy. ^5-815c
+nhưng không nên nói – “sự hướng đến… sự mong cầu nào để tam thiền sinh khởi, thì chính sự hướng đến… sự mong cầu ấy là để tứ thiền sinh khởi” không? ^5-815c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-815d]]
 
-Có phải tứ thiền sinh khởi nơi người không hướng đến… sinh khởi nơi người không mong cầu không? ^5-815d
+Đúng vậy. Có phải tứ thiền sinh khởi nơi người không hướng đến… sinh khởi nơi người không mong cầu không? ^5-815d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-815e]]
 
-Không nên nói như vậy… chẳng phải tứ thiền sinh khởi nơi người hướng đến… sinh khởi nơi người mong cầu sao? Đúng vậy. ^5-815e
+Không nên nói như vậy… chẳng phải tứ thiền sinh khởi nơi người hướng đến… sinh khởi nơi người mong cầu sao? ^5-815e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-815f]]
 
-Nếu tứ thiền sinh khởi nơi người hướng đến… sinh khởi nơi người mong cầu, thì này bạn, chắc chắn không nên nói – ^5-815f
+Đúng vậy. Nếu tứ thiền sinh khởi nơi người hướng đến… sinh khởi nơi người mong cầu, thì này bạn, chắc chắn không nên nói – ^5-815f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-815g]]
 
@@ -25719,20 +25681,20 @@ Có phải thiền hữu gián tồn tại không? Đúng vậy. Có phải ở 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-817d]]
 
 Không nên nói như vậy…
-Có phải ở khoảng giữa nhị thiền và tam thiền, thiền hữu gián không tồn tại không? ^5-817d
+Có phải ở khoảng giữa nhị thiền và tam thiền, thiền hữu gián không tồn tại không? Đúng vậy. ^5-817d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-817e]]
 
-Đúng vậy. Nếu ở khoảng giữa nhị thiền và tam thiền, thiền hữu gián không tồn tại, thì này bạn, chắc chắn không nên nói – ^5-817e
+Nếu ở khoảng giữa nhị thiền và tam thiền, thiền hữu gián không tồn tại, thì này bạn, chắc chắn không nên nói – ^5-817e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-817f]]
 
 “thiền hữu gián tồn tại”.
-Có phải ở khoảng giữa tam thiền và tứ thiền, thiền hữu gián không tồn tại không? ^5-817f
+Có phải ở khoảng giữa tam thiền và tứ thiền, thiền hữu gián không tồn tại không? Đúng vậy. ^5-817f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-817g]]
 
-Đúng vậy. Nếu ở khoảng giữa tam thiền và tứ thiền, thiền hữu gián không tồn tại, thì này bạn, chắc chắn không nên nói – “thiền hữu gián tồn tại”. ^5-817g
+Nếu ở khoảng giữa tam thiền và tứ thiền, thiền hữu gián không tồn tại, thì này bạn, chắc chắn không nên nói – “thiền hữu gián tồn tại”. ^5-817g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-818a]]
 
@@ -25782,11 +25744,11 @@ Có phải định vô tầm vô tứ không phải là thiền hữu gián khô
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-820a]]
 
-Có phải ở khoảng giữa hai thiền đã sinh khởi có định vô tầm hữu tứ không? ^5-820a
+Có phải ở khoảng giữa hai thiền đã sinh khởi có định vô tầm hữu tứ không? Đúng vậy. ^5-820a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-820b]]
 
-Đúng vậy. Chẳng phải khi định vô tầm hữu tứ đang diễn ra, sơ thiền đã chấm dứt, nhị thiền đã sinh khởi sao? Đúng vậy. ^5-820b
+Chẳng phải khi định vô tầm hữu tứ đang diễn ra, sơ thiền đã chấm dứt, nhị thiền đã sinh khởi sao? Đúng vậy. ^5-820b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-820c]]
 
@@ -25853,28 +25815,27 @@ Có phải định thuộc về người có được ý thức, người có đ
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-824a]]
 
-Có phải không nên nói – “người đang nhập thiền nghe thanh” không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói rằng đối với sơ thiền, thanh là cái gai sao? ^5-824a
+Có phải không nên nói – “người đang nhập thiền nghe thanh” không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói rằng đối với sơ thiền, thanh là cái gai sao? Đúng vậy. ^5-824a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-824b]]
 
-Đúng vậy. Nếu Đức Thế Tôn đã nói rằng đối với sơ thiền, thanh là cái gai, thì này bạn, chắc chắn nên nói – “người đang nhập thiền nghe thanh”. ^5-824b
+Nếu Đức Thế Tôn đã nói rằng đối với sơ thiền, thanh là cái gai, thì này bạn, chắc chắn nên nói – “người đang nhập thiền nghe thanh”. ^5-824b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-825a]]
 
-Có phải vì Đức Thế Tôn đã nói rằng đối với sơ thiền, thanh là cái gai, nên người đang nhập thiền nghe thanh không? ^5-825a
+Có phải vì Đức Thế Tôn đã nói rằng đối với sơ thiền, thanh là cái gai, nên người đang nhập thiền nghe thanh không? Đúng vậy. ^5-825a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-825b]]
 
-Đúng vậy. Có phải Đức Thế Tôn đã nói rằng đối với nhị thiền, tầm và tứ là cái gai, nên người ấy hữu tầm hữu tứ không? ^5-825b
+Có phải Đức Thế Tôn đã nói rằng đối với nhị thiền, tầm và tứ là cái gai, nên người ấy hữu tầm hữu tứ không? Không nên nói như vậy… ^5-825b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-825c]]
 
-Không nên nói như vậy…
-Có phải vì Đức Thế Tôn đã nói rằng đối với sơ thiền, thanh là cái gai, nên người đang nhập thiền nghe thanh không? ^5-825c
+Có phải vì Đức Thế Tôn đã nói rằng đối với sơ thiền, thanh là cái gai, nên người đang nhập thiền nghe thanh không? Đúng vậy. ^5-825c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-825d]]
 
-Đúng vậy. Có phải Đức Thế Tôn đã nói rằng đối với tam thiền, hỷ là cái gai… đối với tứ thiền, hơi thở ra vô là cái gai… đối với người đang nhập không vô biên xứ, tưởng về sắc là cái gai… ^5-825d
+Có phải Đức Thế Tôn đã nói rằng đối với tam thiền, hỷ là cái gai… đối với tứ thiền, hơi thở ra vô là cái gai… đối với người đang nhập không vô biên xứ, tưởng về sắc là cái gai… ^5-825d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-825e]]
 
@@ -25882,11 +25843,11 @@ Có phải vì Đức Thế Tôn đã nói rằng đối với sơ thiền, than
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-825f]]
 
-đối với người đang nhập phi tưởng phi phi tưởng xứ, tưởng về vô sở hữu xứ là cái gai… ^5-825f
+đối với người đang nhập phi tưởng phi phi tưởng xứ, tưởng về vô sở hữu xứ là cái gai… đối với người đang nhập diệt thọ tưởng, ^5-825f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-825g]]
 
-đối với người đang nhập diệt thọ tưởng, thọ tưởng là cái gai, nên người ấy có thọ tưởng không? Không nên nói như vậy…
+thọ tưởng là cái gai, nên người ấy có thọ tưởng không? Không nên nói như vậy…
 Phần bàn về việc nghe thanh đã hoàn tất. ^5-825g
 
 #### Chương thứ mười tám ^5-26-9-0
@@ -25895,27 +25856,27 @@ Phần bàn về việc nghe thanh đã hoàn tất. ^5-825g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-826a]]
 
-Có phải thấy sắc bằng mắt không? Đúng vậy. Có phải thấy sắc bằng sắc không? Không nên nói như vậy… có phải thấy sắc bằng sắc không? ^5-826a
+Có phải thấy sắc bằng mắt không? Đúng vậy. Có phải thấy sắc bằng sắc không? Không nên nói như vậy… có phải thấy sắc bằng sắc không? Đúng vậy. ^5-826a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-826b]]
 
-Đúng vậy. Có phải nhận biết rõ sắc bằng sắc không? Không nên nói như vậy… có phải nhận biết rõ sắc bằng sắc không? Đúng vậy. Có phải sắc là ý thức không? Không nên nói như vậy… ^5-826b
+Có phải nhận biết rõ sắc bằng sắc không? Không nên nói như vậy… có phải nhận biết rõ sắc bằng sắc không? Đúng vậy. Có phải sắc là ý thức không? Không nên nói như vậy… ^5-826b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-826c]]
 
-có phải thấy sắc bằng mắt không? Đúng vậy. Có phải nhãn có sự hướng đến… sự mong cầu không? Không nên nói như vậy… ^5-826c
+có phải thấy sắc bằng mắt không? Đúng vậy. Có phải nhãn có sự hướng đến… sự mong cầu không? Không nên nói như vậy… chẳng phải nhãn không có sự hướng đến… ^5-826c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-826d]]
 
-chẳng phải nhãn không có sự hướng đến… sự mong cầu sao? Đúng vậy. Nếu nhãn không có sự hướng đến… sự mong cầu, thì này bạn, chắc chắn không nên nói – “thấy sắc bằng mắt”. ^5-826d
+sự mong cầu sao? Đúng vậy. Nếu nhãn không có sự hướng đến… sự mong cầu, thì này bạn, chắc chắn không nên nói – “thấy sắc bằng mắt”. ^5-826d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-826e]]
 
-Có phải nghe thanh bằng tai… ngửi hương bằng mũi… nếm vị bằng lưỡi… chạm vào xúc bằng thân không? Đúng vậy. Có phải chạm vào sắc bằng sắc không? ^5-826e
+Có phải nghe thanh bằng tai… ngửi hương bằng mũi… nếm vị bằng lưỡi… chạm vào xúc bằng thân không? Đúng vậy. ^5-826e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-826f]]
 
-Không nên nói như vậy…
+Có phải chạm vào sắc bằng sắc không? Không nên nói như vậy…
 Có phải chạm vào sắc bằng sắc không? Đúng vậy. Có phải nhận biết rõ sắc bằng sắc không? ^5-826f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-826g]]
@@ -25924,11 +25885,11 @@ Không nên nói như vậy… có phải nhận biết rõ sắc bằng sắc k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-826h]]
 
-Đúng vậy. Có phải thân có sự hướng đến… sự mong cầu không? Không nên nói như vậy… chẳng phải thân không có sự hướng đến… sự mong cầu sao? ^5-826h
+Đúng vậy. Có phải thân có sự hướng đến… sự mong cầu không? Không nên nói như vậy… chẳng phải thân không có sự hướng đến… sự mong cầu sao? Đúng vậy. ^5-826h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-826i]]
 
-Đúng vậy. Nếu thân không có sự hướng đến… sự mong cầu, thì này bạn, chắc chắn không nên nói – “chạm vào xúc bằng thân”… ^5-826i
+Nếu thân không có sự hướng đến… sự mong cầu, thì này bạn, chắc chắn không nên nói – “chạm vào xúc bằng thân”… ^5-826i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-827a]]
 
@@ -25987,15 +25948,15 @@ Có phải đoạn trừ các phiền não vị lai không? Đúng vậy. Có ph
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-829b]]
 
-Không nên nói như vậy… có phải đoạn trừ các phiền não vị lai không? Đúng vậy. Chẳng phải vị lai chưa sinh ra sao? ^5-829b
+Không nên nói như vậy… có phải đoạn trừ các phiền não vị lai không? Đúng vậy. Chẳng phải vị lai chưa sinh ra sao? Đúng vậy. ^5-829b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-829c]]
 
-Đúng vậy. Nếu vị lai chưa sinh ra, thì này bạn, chắc chắn không nên nói – “đoạn trừ các phiền não vị lai”. Có phải đoạn trừ các phiền não vị lai không? ^5-829c
+Nếu vị lai chưa sinh ra, thì này bạn, chắc chắn không nên nói – “đoạn trừ các phiền não vị lai”. Có phải đoạn trừ các phiền não vị lai không? Đúng vậy. ^5-829c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-829d]]
 
-Đúng vậy. Chẳng phải vị lai không tồn tại sao? Đúng vậy. Nếu vị lai không tồn tại, thì này bạn, chắc chắn không nên nói – “đoạn trừ các phiền não vị lai”. ^5-829d
+Chẳng phải vị lai không tồn tại sao? Đúng vậy. Nếu vị lai không tồn tại, thì này bạn, chắc chắn không nên nói – “đoạn trừ các phiền não vị lai”. ^5-829d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-830a]]
 
@@ -26062,12 +26023,11 @@ Có phải đối với tánh không, không nên nói – “nằm trong hành 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-832e]]
 
-“nằm trong hành uẩn” không? Đúng vậy. Có phải đối với tánh không, không nên nói – “nằm trong hành uẩn” không? Không nên nói như vậy…
-Có phải tánh không nằm trong hành uẩn không? ^5-832e
+“nằm trong hành uẩn” không? Đúng vậy. Có phải đối với tánh không, không nên nói – “nằm trong hành uẩn” không? Không nên nói như vậy… ^5-832e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-832f]]
 
-Đúng vậy. Có phải hành uẩn không vô thường, vô vi, không duyên sinh, không có bản chất diệt tận, ^5-832f
+Có phải tánh không nằm trong hành uẩn không? Đúng vậy. Có phải hành uẩn không vô thường, vô vi, không duyên sinh, không có bản chất diệt tận, ^5-832f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-832g]]
 
@@ -26087,15 +26047,14 @@ Có phải tánh không của sắc uẩn nằm trong hành uẩn không? Đúng
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-833b]]
 
-Không nên nói như vậy… có phải tánh không của thọ uẩn… của tưởng uẩn… của thức uẩn nằm trong hành uẩn không? Đúng vậy. ^5-833b
+Không nên nói như vậy… có phải tánh không của thọ uẩn… của tưởng uẩn… của thức uẩn nằm trong hành uẩn không? ^5-833b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-833c]]
 
-Có phải tánh không của hành uẩn nằm trong thức uẩn không? ^5-833c
+Đúng vậy. Có phải tánh không của hành uẩn nằm trong thức uẩn không? Không nên nói như vậy… ^5-833c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-833d]]
 
-Không nên nói như vậy…
 Có phải đối với tánh không của hành uẩn, không nên nói – “nằm trong sắc uẩn” không? Đúng vậy. Có phải đối với tánh không của sắc uẩn, không nên nói – ^5-833d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-833e]]
@@ -26133,28 +26092,29 @@ Có phải quả sa-môn vô vi không? Đúng vậy. Có phải đó là Niết
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-835b]]
 
-Không nên nói như vậy… có phải quả sa-môn vô vi, Niết-bàn vô vi không? Đúng vậy. ^5-835b
+Không nên nói như vậy… có phải quả sa-môn vô vi, Niết-bàn vô vi không? Đúng vậy. Có phải có hai điều vô vi không? ^5-835b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-835c]]
 
-Có phải có hai điều vô vi không? Không nên nói như vậy… có phải có hai điều vô vi không? Đúng vậy. Có phải có hai nơi che chở… hoặc khoảng cách không? Không nên nói như vậy… ^5-835c
+Không nên nói như vậy… có phải có hai điều vô vi không? Đúng vậy. Có phải có hai nơi che chở… hoặc khoảng cách không? Không nên nói như vậy… ^5-835c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-836a]]
 
-Có phải quả sa-môn vô vi không? Đúng vậy. Có phải đời sống sa-môn vô vi không? Không nên nói như vậy… có phải đời sống sa-môn hữu vi không? ^5-836a
+Có phải quả sa-môn vô vi không? Đúng vậy. Có phải đời sống sa-môn vô vi không? Không nên nói như vậy… có phải đời sống sa-môn hữu vi không? Đúng vậy. ^5-836a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-836b]]
 
-Đúng vậy. Có phải quả sa-môn hữu vi không? Không nên nói như vậy…
-Có phải quả dự lưu vô vi không? Đúng vậy. ^5-836b
+Có phải quả sa-môn hữu vi không? Không nên nói như vậy…
+Có phải quả dự lưu vô vi không? Đúng vậy. Có phải đạo dự lưu vô vi không? ^5-836b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-836c]]
 
-Có phải đạo dự lưu vô vi không? Không nên nói như vậy… có phải đạo dự lưu hữu vi không? Đúng vậy. Có phải quả dự lưu hữu vi không? Không nên nói như vậy… ^5-836c
+Không nên nói như vậy… có phải đạo dự lưu hữu vi không? Đúng vậy. Có phải quả dự lưu hữu vi không? Không nên nói như vậy…
+Có phải quả nhất lai… ^5-836c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-836d]]
 
-Có phải quả nhất lai… quả bất lai… quả A-la-hán vô vi không? Đúng vậy. Có phải đạo A-la-hán vô vi không? Không nên nói như vậy… có phải đạo A-la-hán hữu vi không? ^5-836d
+quả bất lai… quả A-la-hán vô vi không? Đúng vậy. Có phải đạo A-la-hán vô vi không? Không nên nói như vậy… có phải đạo A-la-hán hữu vi không? ^5-836d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-836e]]
 
@@ -26180,11 +26140,11 @@ Có phải sự đạt đến vô vi không? Đúng vậy. Có phải đó là N
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-837b]]
 
-Không nên nói như vậy… có phải sự đạt đến vô vi, Niết-bàn vô vi không? Đúng vậy. ^5-837b
+Không nên nói như vậy… có phải sự đạt đến vô vi, Niết-bàn vô vi không? Đúng vậy. Có phải có hai điều vô vi không? ^5-837b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-837c]]
 
-Có phải có hai điều vô vi không? Không nên nói như vậy… có phải có hai điều vô vi không? Đúng vậy. Có phải có hai nơi che chở… hoặc khoảng cách không? Không nên nói như vậy… ^5-837c
+Không nên nói như vậy… có phải có hai điều vô vi không? Đúng vậy. Có phải có hai nơi che chở… hoặc khoảng cách không? Không nên nói như vậy… ^5-837c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-838a]]
 
@@ -26238,11 +26198,11 @@ có phải sự đạt đến quả A-la-hán vô vi, Niết-bàn vô vi không?
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-839f]]
 
 Có phải có hai nơi che chở… hoặc khoảng cách không? Không nên nói như vậy…
-Có phải sự đạt đến đạo dự lưu vô vi… sự đạt đến quả dự lưu vô vi… sự đạt đến đạo A-la-hán vô vi… ^5-839f
+Có phải sự đạt đến đạo dự lưu vô vi… sự đạt đến quả dự lưu vô vi… ^5-839f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-839g]]
 
-sự đạt đến quả A-la-hán vô vi… Niết-bàn vô vi không? Đúng vậy. Có phải có chín điều vô vi không? ^5-839g
+sự đạt đến đạo A-la-hán vô vi… sự đạt đến quả A-la-hán vô vi… Niết-bàn vô vi không? Đúng vậy. Có phải có chín điều vô vi không? ^5-839g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-839h]]
 
@@ -26334,11 +26294,10 @@ Không nên nói như vậy… có phải vô sân là thiện… vô si là thi
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-845c]]
 
-nó có sự hướng đến… sự mong cầu không? Đúng vậy. Có phải Niết-bàn giới là thiện, hữu cảnh, nó có sự hướng đến… sự mong cầu không? ^5-845c
+nó có sự hướng đến… sự mong cầu không? Đúng vậy. Có phải Niết-bàn giới là thiện, hữu cảnh, nó có sự hướng đến… sự mong cầu không? Không nên nói như vậy… ^5-845c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-845d]]
 
-Không nên nói như vậy…
 Có phải Niết-bàn giới là thiện, vô cảnh, nó không có sự hướng đến… sự mong cầu không? Đúng vậy. Có phải vô tham là thiện, vô cảnh, nó không có sự hướng đến… ^5-845d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-845e]]
@@ -26351,11 +26310,11 @@ vô si là thiện… tín… tinh tấn… niệm… định… tuệ là thi�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-846a]]
 
-Có phải không nên nói – “Niết-bàn giới là thiện” không? Đúng vậy. Chẳng phải Niết-bàn giới không có lỗi sao? ^5-846a
+Có phải không nên nói – “Niết-bàn giới là thiện” không? Đúng vậy. Chẳng phải Niết-bàn giới không có lỗi sao? Đúng vậy. ^5-846a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-846b]]
 
-Đúng vậy. Nếu Niết-bàn giới không có lỗi, thì này bạn, chắc chắn nên nói – “Niết-bàn giới là thiện”.
+Nếu Niết-bàn giới không có lỗi, thì này bạn, chắc chắn nên nói – “Niết-bàn giới là thiện”.
 Phần bàn về điều thiện đã hoàn tất. ^5-846b
 
 #### Chương thứ mười chín ^5-27-7-0
@@ -26400,19 +26359,19 @@ là cảnh phiền não, thì này bạn, chắc chắn không nên nói – “
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-849a]]
 
-Có phải đoạn kiến có thể sinh khởi nơi người nhất định theo thường kiến không? ^5-849a
+Có phải đoạn kiến có thể sinh khởi nơi người nhất định theo thường kiến không? Đúng vậy. ^5-849a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-849b]]
 
-Đúng vậy. Nếu đoạn kiến có thể sinh khởi nơi người nhất định theo thường kiến, thì này bạn, chắc chắn không nên nói – “phàm phu có tính nhất định hoàn toàn”. ^5-849b
+Nếu đoạn kiến có thể sinh khởi nơi người nhất định theo thường kiến, thì này bạn, chắc chắn không nên nói – “phàm phu có tính nhất định hoàn toàn”. ^5-849b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-849c]]
 
-Có phải đoạn kiến không thể sinh khởi nơi người nhất định theo thường kiến không? Đúng vậy. Có phải nó đã được đoạn trừ không? Không nên nói như vậy… có phải nó đã được đoạn trừ không? ^5-849c
+Có phải đoạn kiến không thể sinh khởi nơi người nhất định theo thường kiến không? Đúng vậy. Có phải nó đã được đoạn trừ không? Không nên nói như vậy… có phải nó đã được đoạn trừ không? Đúng vậy. ^5-849c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-849d]]
 
-Đúng vậy. Có phải bằng đạo dự lưu không? Không nên nói như vậy… có phải bằng đạo nhất lai… đạo bất lai… đạo A-la-hán không? ^5-849d
+Có phải bằng đạo dự lưu không? Không nên nói như vậy… có phải bằng đạo nhất lai… đạo bất lai… đạo A-la-hán không? ^5-849d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-849e]]
 
@@ -26425,19 +26384,19 @@ Bằng đạo nào? Bằng đạo bất thiện. Đạo bất thiện… thì n�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-850a]]
 
-Có phải thường kiến có thể sinh khởi nơi người nhất định theo đoạn kiến không? ^5-850a
+Có phải thường kiến có thể sinh khởi nơi người nhất định theo đoạn kiến không? Đúng vậy. ^5-850a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-850b]]
 
-Đúng vậy. Nếu thường kiến có thể sinh khởi nơi người nhất định theo đoạn kiến, thì này bạn, chắc chắn không nên nói – “phàm phu có tính nhất định hoàn toàn”. ^5-850b
+Nếu thường kiến có thể sinh khởi nơi người nhất định theo đoạn kiến, thì này bạn, chắc chắn không nên nói – “phàm phu có tính nhất định hoàn toàn”. ^5-850b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-850c]]
 
-Có phải thường kiến không thể sinh khởi nơi người nhất định theo đoạn kiến không? Đúng vậy. Có phải nó đã được đoạn trừ không? Không nên nói như vậy… có phải nó đã được đoạn trừ không? ^5-850c
+Có phải thường kiến không thể sinh khởi nơi người nhất định theo đoạn kiến không? Đúng vậy. Có phải nó đã được đoạn trừ không? Không nên nói như vậy… có phải nó đã được đoạn trừ không? Đúng vậy. ^5-850c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-850d]]
 
-Đúng vậy. Có phải bằng đạo dự lưu không? Không nên nói như vậy… có phải bằng đạo nhất lai… đạo bất lai… đạo A-la-hán không? ^5-850d
+Có phải bằng đạo dự lưu không? Không nên nói như vậy… có phải bằng đạo nhất lai… đạo bất lai… đạo A-la-hán không? ^5-850d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-850e]]
 
@@ -26466,11 +26425,11 @@ Có phải vì cho rằng Đức Thế Tôn đã nói – “Ở đời này, n�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-852b]]
 
-người ấy một lần chìm thì chìm luôn”, và vì lý do ấy, phàm phu có tính cố định hoàn toàn không? Đúng vậy. ^5-852b
+người ấy một lần chìm thì chìm luôn”, và vì lý do ấy, phàm phu có tính cố định hoàn toàn không? ^5-852b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-852c]]
 
-Đức Thế Tôn đã nói – “Ở đời này, này các tỳ-khưu, có người trồi lên rồi lại chìm”[^f358]! ^5-852c
+Đúng vậy. Đức Thế Tôn đã nói – “Ở đời này, này các tỳ-khưu, có người trồi lên rồi lại chìm”[^f358]! ^5-852c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-852d]]
 
@@ -26483,11 +26442,11 @@ Có phải vì cho rằng Đức Thế Tôn đã nói – ^5-852d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-852f]]
 
-và vì lý do ấy, phàm phu có tính cố định hoàn toàn không? Đúng vậy. Đức Thế Tôn đã nói – “Ở đời này, này các tỳ-khưu, ^5-852f
+và vì lý do ấy, phàm phu có tính cố định hoàn toàn không? Đúng vậy. Đức Thế Tôn đã nói – “Ở đời này, ^5-852f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-852g]]
 
-có người trồi lên rồi đứng yên, trồi lên rồi nhìn thấy rõ, nhìn quanh, trồi lên rồi bơi qua, trồi lên rồi đạt đến chỗ chân chạm đáy”[^f359]! ^5-852g
+này các tỳ-khưu, có người trồi lên rồi đứng yên, trồi lên rồi nhìn thấy rõ, nhìn quanh, trồi lên rồi bơi qua, trồi lên rồi đạt đến chỗ chân chạm đáy”[^f359]! ^5-852g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-852h]]
 
@@ -26509,24 +26468,25 @@ Có phải tín hiệp thế tồn tại không? ^5-853b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-853c]]
 
-Đúng vậy. Có phải tín quyền hiệp thế tồn tại không? Không nên nói như vậy… có phải tinh tấn hiệp thế… niệm… định… tuệ tồn tại không? ^5-853c
+Đúng vậy. Có phải tín quyền hiệp thế tồn tại không? Không nên nói như vậy… có phải tinh tấn hiệp thế… niệm… định… tuệ tồn tại không? Đúng vậy. ^5-853c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-853d]]
 
-Đúng vậy. Có phải tuệ quyền hiệp thế tồn tại không? Không nên nói như vậy…
-Có phải ý hiệp thế tồn tại, ý quyền hiệp thế tồn tại không? ^5-853d
+Có phải tuệ quyền hiệp thế tồn tại không? Không nên nói như vậy…
+Có phải ý hiệp thế tồn tại, ý quyền hiệp thế tồn tại không? Đúng vậy. ^5-853d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-853e]]
 
-Đúng vậy. Có phải tín hiệp thế tồn tại, tín quyền hiệp thế tồn tại không? Không nên nói như vậy… có phải ý hiệp thế tồn tại, ý quyền hiệp thế tồn tại không? ^5-853e
+Có phải tín hiệp thế tồn tại, tín quyền hiệp thế tồn tại không? Không nên nói như vậy… có phải ý hiệp thế tồn tại, ý quyền hiệp thế tồn tại không? Đúng vậy. ^5-853e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-853f]]
 
-Đúng vậy. Có phải tuệ hiệp thế tồn tại, tuệ quyền hiệp thế tồn tại không? Không nên nói như vậy… ^5-853f
+Có phải tuệ hiệp thế tồn tại, tuệ quyền hiệp thế tồn tại không? Không nên nói như vậy…
+Có phải hỷ thọ hiệp thế tồn tại, hỷ quyền hiệp thế tồn tại… ^5-853f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-853g]]
 
-Có phải hỷ thọ hiệp thế tồn tại, hỷ quyền hiệp thế tồn tại… mạng hiệp thế tồn tại, mạng quyền hiệp thế tồn tại không? Đúng vậy. Có phải tín hiệp thế tồn tại, tín quyền hiệp thế tồn tại không? Không nên nói như vậy… ^5-853g
+mạng hiệp thế tồn tại, mạng quyền hiệp thế tồn tại không? Đúng vậy. Có phải tín hiệp thế tồn tại, tín quyền hiệp thế tồn tại không? Không nên nói như vậy… ^5-853g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-853h]]
 
@@ -26538,20 +26498,19 @@ Có phải tín hiệp thế tồn tại, tín quyền hiệp thế không tồn
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-854b]]
 
-có phải tuệ hiệp thế tồn tại, tuệ quyền hiệp thế không tồn tại không? Đúng vậy. Có phải ý hiệp thế tồn tại, ý quyền hiệp thế không tồn tại không? ^5-854b
+có phải tuệ hiệp thế tồn tại, tuệ quyền hiệp thế không tồn tại không? Đúng vậy. Có phải ý hiệp thế tồn tại, ý quyền hiệp thế không tồn tại không? Không nên nói như vậy… ^5-854b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-854c]]
 
-Không nên nói như vậy…
 Có phải tín hiệp thế tồn tại, tín quyền hiệp thế không tồn tại không? Đúng vậy. Có phải hỷ thọ hiệp thế tồn tại, hỷ quyền hiệp thế không tồn tại… ^5-854c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-854d]]
 
-mạng hiệp thế tồn tại, mạng quyền hiệp thế không tồn tại không? Không nên nói như vậy… có phải tuệ hiệp thế tồn tại, tuệ quyền hiệp thế không tồn tại không? ^5-854d
+mạng hiệp thế tồn tại, mạng quyền hiệp thế không tồn tại không? Không nên nói như vậy… có phải tuệ hiệp thế tồn tại, tuệ quyền hiệp thế không tồn tại không? Đúng vậy. ^5-854d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-854e]]
 
-Đúng vậy. Có phải ý hiệp thế tồn tại, ý quyền hiệp thế không tồn tại… mạng hiệp thế tồn tại, mạng quyền hiệp thế không tồn tại không? Không nên nói như vậy… ^5-854e
+Có phải ý hiệp thế tồn tại, ý quyền hiệp thế không tồn tại… mạng hiệp thế tồn tại, mạng quyền hiệp thế không tồn tại không? Không nên nói như vậy… ^5-854e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-855a]]
 
@@ -26576,24 +26535,24 @@ tuệ quyền hiệp thế không tồn tại không? Đúng vậy. Có phải t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-856a]]
 
-Có phải năm quyền hiệp thế không tồn tại không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, ^5-856a
+Có phải năm quyền hiệp thế không tồn tại không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, khi quan sát thế gian bằng nhãn của Đức Phật, ^5-856a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-856b]]
 
-khi quan sát thế gian bằng nhãn của Đức Phật, Ta đã thấy các chúng sinh có ít bụi trong nhãn, có nhiều bụi trong nhãn, có các quyền sắc bén, có các quyền non yếu, ^5-856b
+Ta đã thấy các chúng sinh có ít bụi trong nhãn, có nhiều bụi trong nhãn, có các quyền sắc bén, có các quyền non yếu, ^5-856b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-856c]]
 
-có phẩm chất tốt, dễ hướng dẫn, và một số sống thấy sự đáng sợ nơi thế gian khác và nơi lỗi lầm”[^f360]! Có bài kinh như vậy thật không? ^5-856c
+có phẩm chất tốt, dễ hướng dẫn, và một số sống thấy sự đáng sợ nơi thế gian khác và nơi lỗi lầm”[^f360]! ^5-856c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-856d]]
 
-Đúng vậy. Vậy thì năm quyền hiệp thế tồn tại.
-Phần bàn về các quyền đã hoàn tất.
-Chương thứ mười chín. ^5-856d
+Có bài kinh như vậy thật không? Đúng vậy. Vậy thì năm quyền hiệp thế tồn tại.
+Phần bàn về các quyền đã hoàn tất. ^5-856d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-856e]]
 
+Chương thứ mười chín.
 Tóm tắt của chương này –
 Đoạn trừ các phiền não quá khứ, đoạn trừ các phiền não vị lai, đoạn trừ các phiền não hiện tại; tánh không nằm trong hành uẩn; ^5-856e
 
@@ -26620,11 +26579,11 @@ Không nên nói như vậy… có phải không cố ý tước đoạt mạng 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-857c]]
 
 vọng ngữ thì trở thành người vọng ngữ không? Không nên nói như vậy…
-Có phải không cố ý sát sinh thì không trở thành người sát sinh không? ^5-857c
+Có phải không cố ý sát sinh thì không trở thành người sát sinh không? Đúng vậy. ^5-857c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-857d]]
 
-Đúng vậy. Có phải không cố ý tước đoạt mạng sống của mẹ thì không trở thành người tạo nghiệp vô gián không? Không nên nói như vậy… có phải không cố ý trộm cắp… ^5-857d
+Có phải không cố ý tước đoạt mạng sống của mẹ thì không trở thành người tạo nghiệp vô gián không? Không nên nói như vậy… có phải không cố ý trộm cắp… ^5-857d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-857e]]
 
@@ -26653,16 +26612,16 @@ Có phải không nên nói – “kẻ sát mẫu là người tạo nghiệp v
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-859b]]
 
 “kẻ sát mẫu là người tạo nghiệp vô gián”.
-Có phải không nên nói – “kẻ sát phụ là người tạo nghiệp vô gián” không? Đúng vậy. Chẳng phải cha bị tước đoạt mạng sống sao? ^5-859b
+Có phải không nên nói – “kẻ sát phụ là người tạo nghiệp vô gián” không? Đúng vậy. Chẳng phải cha bị tước đoạt mạng sống sao? Đúng vậy. ^5-859b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-859c]]
 
-Đúng vậy. Nếu cha bị tước đoạt mạng sống, thì này bạn, chắc chắn nên nói – “kẻ sát phụ là người tạo nghiệp vô gián”.
-Có phải không nên nói – “kẻ sát A-la-hán là người tạo nghiệp vô gián” không? ^5-859c
+Nếu cha bị tước đoạt mạng sống, thì này bạn, chắc chắn nên nói – “kẻ sát phụ là người tạo nghiệp vô gián”.
+Có phải không nên nói – “kẻ sát A-la-hán là người tạo nghiệp vô gián” không? Đúng vậy. ^5-859c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-859d]]
 
-Đúng vậy. Chẳng phải bậc A-la-hán bị tước đoạt mạng sống sao? Đúng vậy. Nếu bậc A-la-hán bị tước đoạt mạng sống, thì này bạn, chắc chắn nên nói – “kẻ sát A-la-hán là người tạo nghiệp vô gián”. ^5-859d
+Chẳng phải bậc A-la-hán bị tước đoạt mạng sống sao? Đúng vậy. Nếu bậc A-la-hán bị tước đoạt mạng sống, thì này bạn, chắc chắn nên nói – “kẻ sát A-la-hán là người tạo nghiệp vô gián”. ^5-859d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-859e]]
 
@@ -26717,19 +26676,19 @@ Có phải phàm phu không có trí không? Đúng vậy. Có phải phàm phu 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-863b]]
 
-sự nhận xét, sự nhận diện, sự nhận diện chính xác không? Không nên nói như vậy… chẳng phải phàm phu có tuệ, sự hiểu rõ, sự tìm hiểu… sự nhận diện chính xác sao? ^5-863b
+sự nhận xét, sự nhận diện, sự nhận diện chính xác không? Không nên nói như vậy… chẳng phải phàm phu có tuệ, sự hiểu rõ, sự tìm hiểu… sự nhận diện chính xác sao? Đúng vậy. ^5-863b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-863c]]
 
-Đúng vậy. Nếu phàm phu có tuệ, sự hiểu rõ, sự tìm hiểu… sự nhận diện chính xác, thì này bạn, chắc chắn không nên nói – “phàm phu không có trí”. ^5-863c
+Nếu phàm phu có tuệ, sự hiểu rõ, sự tìm hiểu… sự nhận diện chính xác, thì này bạn, chắc chắn không nên nói – “phàm phu không có trí”. ^5-863c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-864a]]
 
-Có phải phàm phu không có trí không? Đúng vậy. Có phải phàm phu có thể nhập sơ thiền không? ^5-864a
+Có phải phàm phu không có trí không? Đúng vậy. Có phải phàm phu có thể nhập sơ thiền không? Đúng vậy. ^5-864a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-864b]]
 
-Đúng vậy. Nếu phàm phu có thể nhập sơ thiền, thì này bạn, chắc chắn không nên nói – “phàm phu không có trí”. ^5-864b
+Nếu phàm phu có thể nhập sơ thiền, thì này bạn, chắc chắn không nên nói – “phàm phu không có trí”. ^5-864b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-864c]]
 
@@ -26790,11 +26749,11 @@ Có bài kinh như vậy thật không? Đúng vậy. Vậy thì trong các đ�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-868a]]
 
-Có phải trong các địa ngục không có những ngục tốt không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, ^5-868a
+Có phải trong các địa ngục không có những ngục tốt không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – ^5-868a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-868b]]
 
-những ngục tốt bắt người ấy chịu hình phạt có tên là sự trói buộc năm cách – chúng đóng cây cọc sắt nung đỏ vào bàn tay, đóng cây cọc sắt nung đỏ vào bàn tay thứ hai, ^5-868b
+“Này các tỳ-khưu, những ngục tốt bắt người ấy chịu hình phạt có tên là sự trói buộc năm cách – chúng đóng cây cọc sắt nung đỏ vào bàn tay, đóng cây cọc sắt nung đỏ vào bàn tay thứ hai, ^5-868b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-868c]]
 
@@ -26815,11 +26774,11 @@ Có phải trong các địa ngục không có những ngục tốt không? ^5-8
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-868g]]
 
-này các tỳ-khưu, những ngục tốt dựng người ấy chân lên trên, đầu xuống dưới rồi đẽo bằng rìu lưỡi ngang… này các tỳ-khưu, ^5-868g
+này các tỳ-khưu, những ngục tốt dựng người ấy chân lên trên, đầu xuống dưới rồi đẽo bằng rìu lưỡi ngang… ^5-868g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-868h]]
 
-những ngục tốt buộc người ấy vào xe rồi bắt chạy tới và chạy lui trên mặt đất đang bốc cháy, rực lửa, cháy sáng… ^5-868h
+này các tỳ-khưu, những ngục tốt buộc người ấy vào xe rồi bắt chạy tới và chạy lui trên mặt đất đang bốc cháy, rực lửa, cháy sáng… ^5-868h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-868i]]
 
@@ -26862,11 +26821,11 @@ Phần bàn về những ngục tốt đã hoàn tất. ^5-868p
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-869a]]
 
-Có phải giữa chư thiên có bàng sinh không? Đúng vậy. Có phải giữa bàng sinh có chư thiên không? Không nên nói như vậy… có phải giữa chư thiên có bàng sinh không? Đúng vậy. ^5-869a
+Có phải giữa chư thiên có bàng sinh không? Đúng vậy. Có phải giữa bàng sinh có chư thiên không? Không nên nói như vậy… có phải giữa chư thiên có bàng sinh không? ^5-869a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-869b]]
 
-Có phải thế giới chư thiên là cõi bàng sinh không? Không nên nói như vậy… có phải giữa chư thiên có bàng sinh không? Đúng vậy. ^5-869b
+Đúng vậy. Có phải thế giới chư thiên là cõi bàng sinh không? Không nên nói như vậy… có phải giữa chư thiên có bàng sinh không? Đúng vậy. ^5-869b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-869c]]
 
@@ -26874,11 +26833,11 @@ Có phải ở đó có sâu bọ, châu chấu, muỗi, ruồi, rắn, bọ c�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-870a]]
 
-Có phải giữa chư thiên không có bàng sinh không? Đúng vậy. Chẳng phải ở đó có con voi chúa có tên là Ê-ra-va-na, và cỗ xe cõi trời do một nghìn con kéo sao? ^5-870a
+Có phải giữa chư thiên không có bàng sinh không? Đúng vậy. Chẳng phải ở đó có con voi chúa có tên là Ê-ra-va-na, và cỗ xe cõi trời do một nghìn con kéo sao? Đúng vậy. ^5-870a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-870b]]
 
-Đúng vậy. Nếu ở đó có con voi chúa có tên là Ê-ra-va-na, và cỗ xe cõi trời do một nghìn con kéo, thì này bạn, chắc chắn nên nói – “giữa chư thiên có bàng sinh”. ^5-870b
+Nếu ở đó có con voi chúa có tên là Ê-ra-va-na, và cỗ xe cõi trời do một nghìn con kéo, thì này bạn, chắc chắn nên nói – “giữa chư thiên có bàng sinh”. ^5-870b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-871a]]
 
@@ -26899,12 +26858,11 @@ Có phải ngũ chi đạo không? Đúng vậy. Chẳng phải Đức Thế Tô
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-872b]]
 
-Nếu Đức Thế Tôn đã nói rằng bát chi đạo, cụ thể là – chánh kiến … chánh định, thì này bạn, chắc chắn không nên nói – “ngũ chi đạo”.
-Có phải ngũ chi đạo không? ^5-872b
+Nếu Đức Thế Tôn đã nói rằng bát chi đạo, cụ thể là – chánh kiến … chánh định, thì này bạn, chắc chắn không nên nói – “ngũ chi đạo”. ^5-872b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-872c]]
 
-Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao –
+Có phải ngũ chi đạo không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao –
 “Trong các đạo, bát chi đạo là bậc tối thắng, trong các đế, bốn câu; ^5-872c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-872d]]
@@ -26990,11 +26948,11 @@ Có phải trí có mười hai chủ đề là siêu thế không? Đúng vậy
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-876b]]
 
-Đúng vậy. Có phải có mười hai đạo dự lưu không? Không nên nói như vậy… có phải có mười hai đạo dự lưu không? ^5-876b
+Đúng vậy. Có phải có mười hai đạo dự lưu không? Không nên nói như vậy… có phải có mười hai đạo dự lưu không? Đúng vậy. ^5-876b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-876c]]
 
-Đúng vậy. Có phải có mười hai quả dự lưu không? Không nên nói như vậy… có phải có mười hai đạo nhất lai… đạo bất lai… đạo A-la-hán không? ^5-876c
+Có phải có mười hai quả dự lưu không? Không nên nói như vậy… có phải có mười hai đạo nhất lai… đạo bất lai… đạo A-la-hán không? ^5-876c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-876d]]
 
@@ -27002,11 +26960,11 @@ Không nên nói như vậy… có phải có mười hai đạo A-la-hán khôn
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-877a]]
 
-Có phải không nên nói – “trí có mười hai chủ đề là siêu thế” không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – “‘Đây là khổ thánh đế’, nơi Ta, này các tỳ-khưu, ^5-877a
+Có phải không nên nói – “trí có mười hai chủ đề là siêu thế” không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – “‘Đây là khổ thánh đế’, nơi Ta, ^5-877a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-877b]]
 
-trong những điều chưa từng được nghe trước đây, con mắt đã sinh khởi, trí đã sinh khởi, tuệ đã sinh khởi, hiểu biết chân thật đã sinh khởi, ánh sáng đã sinh khởi. ^5-877b
+này các tỳ-khưu, trong những điều chưa từng được nghe trước đây, con mắt đã sinh khởi, trí đã sinh khởi, tuệ đã sinh khởi, hiểu biết chân thật đã sinh khởi, ánh sáng đã sinh khởi. ^5-877b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-877c]]
 
@@ -27034,11 +26992,11 @@ nơi Ta, này các tỳ-khưu… ‘đây là khổ diệt tiến hành thánh �
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-877i]]
 
-đã được tu tập, nơi Ta, này các tỳ-khưu, trong những điều chưa từng được nghe trước đây, con mắt đã sinh khởi… ^5-877i
+đã được tu tập, nơi Ta, này các tỳ-khưu, trong những điều chưa từng được nghe trước đây, con mắt đã sinh khởi… ánh sáng đã sinh khởi”[^f368]! ^5-877i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-877j]]
 
-ánh sáng đã sinh khởi”[^f368]! Có bài kinh như vậy thật không? Đúng vậy. Vậy thì trí có mười hai chủ đề là siêu thế.
+Có bài kinh như vậy thật không? Đúng vậy. Vậy thì trí có mười hai chủ đề là siêu thế.
 Phần bàn về trí đã hoàn tất.
 Chương thứ hai mươi.
 Tóm tắt của chương này – ^5-877j
@@ -27072,33 +27030,33 @@ Có phải giáo pháp đã được làm mới không? Đúng vậy. Có phải
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-878c]]
 
-Không nên nói như vậy… có phải điều trước đây là bất thiện, sau đó đã được làm thành thiện không? Không nên nói như vậy… ^5-878c
+Không nên nói như vậy… có phải điều trước đây là bất thiện, sau đó đã được làm thành thiện không? Không nên nói như vậy… có phải điều trước đây là cảnh lậu… ^5-878c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-878d]]
 
-có phải điều trước đây là cảnh lậu… là cảnh kiết sử, là cảnh phược, là cảnh bộc lưu, là cảnh ách, là cảnh cái, là cảnh khinh thị, là cảnh thủ… là cảnh phiền não, sau đó đã được làm thành phi cảnh phiền não không? ^5-878d
+là cảnh kiết sử, là cảnh phược, là cảnh bộc lưu, là cảnh ách, là cảnh cái, là cảnh khinh thị, là cảnh thủ… là cảnh phiền não, sau đó đã được làm thành phi cảnh phiền não không? ^5-878d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-878e]]
 
 Không nên nói như vậy…
-Có phải có ai đó làm mới giáo pháp của Như Lai không? ^5-878e
+Có phải có ai đó làm mới giáo pháp của Như Lai không? Đúng vậy. Có phải có ai đó làm mới các niệm xứ không? ^5-878e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-878f]]
 
-Đúng vậy. Có phải có ai đó làm mới các niệm xứ không? Không nên nói như vậy… có phải có ai đó làm mới các chánh cần… các như ý túc… các quyền… các lực… các giác chi không? ^5-878f
+Không nên nói như vậy… có phải có ai đó làm mới các chánh cần… các như ý túc… các quyền… các lực… các giác chi không? ^5-878f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-878g]]
 
-Không nên nói như vậy… có phải có ai đó làm cho điều trước đây là bất thiện, sau đó thành thiện không? Không nên nói như vậy… ^5-878g
+Không nên nói như vậy… có phải có ai đó làm cho điều trước đây là bất thiện, sau đó thành thiện không? Không nên nói như vậy… có phải có ai đó làm cho điều trước đây là cảnh lậu… ^5-878g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-878h]]
 
-có phải có ai đó làm cho điều trước đây là cảnh lậu… là cảnh phiền não, sau đó thành phi cảnh phiền não không? Không nên nói như vậy…
-Có phải có thể làm mới lại giáo pháp của Như Lai không? ^5-878h
+là cảnh phiền não, sau đó thành phi cảnh phiền não không? Không nên nói như vậy…
+Có phải có thể làm mới lại giáo pháp của Như Lai không? Đúng vậy. ^5-878h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-878i]]
 
-Đúng vậy. Có phải có thể làm mới lại các niệm xứ không? Không nên nói như vậy… có phải có thể làm mới lại các chánh cần… các như ý túc… các quyền… ^5-878i
+Có phải có thể làm mới lại các niệm xứ không? Không nên nói như vậy… có phải có thể làm mới lại các chánh cần… các như ý túc… các quyền… ^5-878i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-878j]]
 
@@ -27162,19 +27120,19 @@ khi chưa đoạn trừ hoài nghi… khi chưa đoạn trừ giới cấm thủ
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-881c]]
 
 khi chưa đoạn trừ si… khi chưa đoạn trừ vô quý không? Không nên nói như vậy…
-Có phải có sự đạt đến trạng thái A-la-hán khi chưa đoạn trừ một kiết sử nào đó không? Đúng vậy. ^5-881c
+Có phải có sự đạt đến trạng thái A-la-hán khi chưa đoạn trừ một kiết sử nào đó không? ^5-881c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-881d]]
 
-Có phải bậc A-la-hán có ái, có sân, có si, có mạn, có gièm pha, có ganh đua, có tuyệt vọng, có phiền não không? Không nên nói như vậy… ^5-881d
+Đúng vậy. Có phải bậc A-la-hán có ái, có sân, có si, có mạn, có gièm pha, có ganh đua, có tuyệt vọng, có phiền não không? Không nên nói như vậy… ^5-881d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-881e]]
 
-chẳng phải bậc A-la-hán không có ái, không có sân, không có si, không có mạn, không có gièm pha, không có ganh đua, không có tuyệt vọng, không có phiền não sao? ^5-881e
+chẳng phải bậc A-la-hán không có ái, không có sân, không có si, không có mạn, không có gièm pha, không có ganh đua, không có tuyệt vọng, không có phiền não sao? Đúng vậy. ^5-881e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-881f]]
 
-Đúng vậy. Nếu bậc A-la-hán không có ái… không có phiền não, thì này bạn, chắc chắn không nên nói – “có sự đạt đến trạng thái A-la-hán khi chưa đoạn trừ một kiết sử nào đó”. ^5-881f
+Nếu bậc A-la-hán không có ái… không có phiền não, thì này bạn, chắc chắn không nên nói – “có sự đạt đến trạng thái A-la-hán khi chưa đoạn trừ một kiết sử nào đó”. ^5-881f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-882a]]
 
@@ -27208,11 +27166,10 @@ Có phải có thần thông theo ý định của chư Phật hay của các th
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-883e]]
 
-“Mong xúc đã sinh khởi đừng chấm dứt” – có phải có thần thông theo ý định của chư Phật hay của các thanh văn không? ^5-883e
+“Mong xúc đã sinh khởi đừng chấm dứt” – có phải có thần thông theo ý định của chư Phật hay của các thanh văn không? Không nên nói như vậy… ^5-883e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-883f]]
 
-Không nên nói như vậy…
 Mong thọ đã sinh khởi… tưởng… tư… tâm… tín… tinh tấn… niệm… định… tuệ đừng chấm dứt – ^5-883f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-883g]]
@@ -27343,11 +27300,11 @@ Không nên nói như vậy… có phải thọ… tưởng… các hành… th�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-888a]]
 
-Có phải không nên nói – “sắc nhất định theo nghĩa sắc… thọ… tưởng… các hành… thức nhất định theo nghĩa thức” không? Đúng vậy. ^5-888a
+Có phải không nên nói – “sắc nhất định theo nghĩa sắc… thọ… tưởng… các hành… thức nhất định theo nghĩa thức” không? ^5-888a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-888b]]
 
-Có phải sắc trở thành thọ… trở thành tưởng… trở thành các hành… trở thành thức… thọ… tưởng… ^5-888b
+Đúng vậy. Có phải sắc trở thành thọ… trở thành tưởng… trở thành các hành… trở thành thức… thọ… tưởng… ^5-888b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-888c]]
 
@@ -27372,11 +27329,11 @@ Không nên nói như vậy… chẳng phải có nhóm bất định sao? Đún
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-889c]]
 
-Có phải tất cả các nghiệp đều nhất định không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói đến ba nhóm – nhóm tà cho quả nhất định, nhóm chánh cho quả nhất định, nhóm bất định sao? ^5-889c
+Có phải tất cả các nghiệp đều nhất định không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói đến ba nhóm – nhóm tà cho quả nhất định, nhóm chánh cho quả nhất định, nhóm bất định sao? Đúng vậy. ^5-889c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-889d]]
 
-Đúng vậy. Nếu Đức Thế Tôn đã nói đến ba nhóm – nhóm tà cho quả nhất định, nhóm chánh cho quả nhất định, nhóm bất định, thì này bạn, chắc chắn không nên nói – “tất cả các nghiệp đều nhất định”. ^5-889d
+Nếu Đức Thế Tôn đã nói đến ba nhóm – nhóm tà cho quả nhất định, nhóm chánh cho quả nhất định, nhóm bất định, thì này bạn, chắc chắn không nên nói – “tất cả các nghiệp đều nhất định”. ^5-889d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-890a]]
 
@@ -27408,20 +27365,20 @@ trở thành được cảm nhận trong các đời kế tiếp… nghiệp đ�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-891d]]
 
-nghiệp được cảm nhận trong các đời kế tiếp trở thành được cảm nhận ngay trong đời này, trở thành được cảm nhận khi tái sinh không? ^5-891d
+nghiệp được cảm nhận trong các đời kế tiếp trở thành được cảm nhận ngay trong đời này, trở thành được cảm nhận khi tái sinh không? Không nên nói như vậy. ^5-891d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-891e]]
 
-Không nên nói như vậy. Vậy thì nghiệp được cảm nhận ngay trong đời này nhất định theo nghĩa được cảm nhận ngay trong đời này, nghiệp được cảm nhận khi tái sinh… ^5-891e
+Vậy thì nghiệp được cảm nhận ngay trong đời này nhất định theo nghĩa được cảm nhận ngay trong đời này, nghiệp được cảm nhận khi tái sinh… ^5-891e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-891f]]
 
 nghiệp được cảm nhận trong các đời kế tiếp nhất định theo nghĩa được cảm nhận trong các đời kế tiếp.
-Phần bàn về nghiệp đã hoàn tất. ^5-891f
+Phần bàn về nghiệp đã hoàn tất.
+Chương thứ hai mươi mốt. ^5-891f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-891g]]
 
-Chương thứ hai mươi mốt.
 Tóm tắt của chương này –
 Giáo pháp đã được làm mới, có ai đó làm mới giáo pháp của Như Lai, có thể làm mới lại giáo pháp của Như Lai, ^5-891g
 
@@ -27527,11 +27484,11 @@ Phần bàn về tâm thiện đã hoàn tất. ^5-895c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-896a]]
 
-Có phải bậc A-la-hán viên tịch khi đang đứng vững trong trạng thái bất động không? Đúng vậy. Chẳng phải bậc A-la-hán viên tịch khi đang đứng vững trong tâm bình thường sao? ^5-896a
+Có phải bậc A-la-hán viên tịch khi đang đứng vững trong trạng thái bất động không? Đúng vậy. Chẳng phải bậc A-la-hán viên tịch khi đang đứng vững trong tâm bình thường sao? Đúng vậy. ^5-896a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-896b]]
 
-Đúng vậy. Nếu bậc A-la-hán viên tịch khi đang đứng vững trong tâm bình thường, thì này bạn, chắc chắn không nên nói – “bậc A-la-hán viên tịch khi đang đứng vững trong trạng thái bất động”. ^5-896b
+Nếu bậc A-la-hán viên tịch khi đang đứng vững trong tâm bình thường, thì này bạn, chắc chắn không nên nói – “bậc A-la-hán viên tịch khi đang đứng vững trong trạng thái bất động”. ^5-896b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-896c]]
 
@@ -27539,28 +27496,28 @@ Có phải bậc A-la-hán viên tịch khi đang đứng vững trong trạng t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-896d]]
 
-Không nên nói như vậy… chẳng phải bậc A-la-hán viên tịch khi đang đứng vững trong tâm thuộc dị thục quả sao? Đúng vậy. ^5-896d
+Không nên nói như vậy… chẳng phải bậc A-la-hán viên tịch khi đang đứng vững trong tâm thuộc dị thục quả sao? Đúng vậy. Nếu bậc A-la-hán viên tịch khi đang đứng vững trong tâm thuộc dị thục quả, ^5-896d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-896e]]
 
-Nếu bậc A-la-hán viên tịch khi đang đứng vững trong tâm thuộc dị thục quả, thì này bạn, chắc chắn không nên nói – “bậc A-la-hán viên tịch khi đang đứng vững trong trạng thái bất động”.
-Có phải bậc A-la-hán viên tịch khi đang đứng vững trong trạng thái bất động không? ^5-896e
+thì này bạn, chắc chắn không nên nói – “bậc A-la-hán viên tịch khi đang đứng vững trong trạng thái bất động”.
+Có phải bậc A-la-hán viên tịch khi đang đứng vững trong trạng thái bất động không? Đúng vậy. ^5-896e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-896f]]
 
-Đúng vậy. Có phải bậc A-la-hán viên tịch khi đang đứng vững trong tâm vô ký duy tác không? Không nên nói như vậy… chẳng phải bậc A-la-hán viên tịch khi đang đứng vững trong tâm vô ký thuộc dị thục quả sao? ^5-896f
+Có phải bậc A-la-hán viên tịch khi đang đứng vững trong tâm vô ký duy tác không? Không nên nói như vậy… chẳng phải bậc A-la-hán viên tịch khi đang đứng vững trong tâm vô ký thuộc dị thục quả sao? Đúng vậy. ^5-896f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-896g]]
 
-Đúng vậy. Nếu bậc A-la-hán viên tịch khi đang đứng vững trong tâm vô ký thuộc dị thục quả, thì này bạn, chắc chắn không nên nói – “bậc A-la-hán viên tịch khi đang đứng vững trong trạng thái bất động”. ^5-896g
+Nếu bậc A-la-hán viên tịch khi đang đứng vững trong tâm vô ký thuộc dị thục quả, thì này bạn, chắc chắn không nên nói – “bậc A-la-hán viên tịch khi đang đứng vững trong trạng thái bất động”. ^5-896g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-896h]]
 
-Có phải bậc A-la-hán viên tịch khi đang đứng vững trong trạng thái bất động không? Đúng vậy. ^5-896h
+Có phải bậc A-la-hán viên tịch khi đang đứng vững trong trạng thái bất động không? Đúng vậy. Chẳng phải Đức Thế Tôn, sau khi xuất khỏi tứ thiền, liền sau đó đã viên tịch[^f372] sao? ^5-896h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-896i]]
 
-Chẳng phải Đức Thế Tôn, sau khi xuất khỏi tứ thiền, liền sau đó đã viên tịch[^f372] sao? Đúng vậy. Nếu Đức Thế Tôn, sau khi xuất khỏi tứ thiền, liền sau đó đã viên tịch, ^5-896i
+Đúng vậy. Nếu Đức Thế Tôn, sau khi xuất khỏi tứ thiền, liền sau đó đã viên tịch, ^5-896i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-896j]]
 
@@ -27581,11 +27538,11 @@ việc hỏi han, việc thọ trì giới, thu thúc môn quyền[^f373], tri �
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-897c]]
 
-Không nên nói như vậy… có phải khi đang nằm trong bào thai không có việc thuyết pháp, việc nghe Giáo Pháp… sự chuyên tâm thực hành việc thức canh vào đầu đêm và cuối đêm không? ^5-897c
+Không nên nói như vậy… có phải khi đang nằm trong bào thai không có việc thuyết pháp, việc nghe Giáo Pháp… sự chuyên tâm thực hành việc thức canh vào đầu đêm và cuối đêm không? Đúng vậy. ^5-897c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-897d]]
 
-Đúng vậy. Nếu khi đang nằm trong bào thai không có việc thuyết pháp, việc nghe Giáo Pháp… sự chuyên tâm thực hành việc thức canh vào đầu đêm và cuối đêm, thì này bạn, chắc chắn không nên nói – ^5-897d
+Nếu khi đang nằm trong bào thai không có việc thuyết pháp, việc nghe Giáo Pháp… sự chuyên tâm thực hành việc thức canh vào đầu đêm và cuối đêm, thì này bạn, chắc chắn không nên nói – ^5-897d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-897e]]
 
@@ -27599,11 +27556,11 @@ tiếng nói từ người khác, và tác ý đúng cách sao? Đúng vậy. N�
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-897g]]
 
 thì này bạn, chắc chắn không nên nói – “khi đang nằm trong bào thai có sự thấu hiểu Giáo Pháp”.
-Có phải khi đang nằm trong bào thai có sự thấu hiểu Giáo Pháp không? ^5-897g
+Có phải khi đang nằm trong bào thai có sự thấu hiểu Giáo Pháp không? Đúng vậy. ^5-897g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-897h]]
 
-Đúng vậy. Có phải người đang ngủ, buông thả, thất niệm, không tỉnh giác có sự thấu hiểu Giáo Pháp không? Không nên nói như vậy…
+Có phải người đang ngủ, buông thả, thất niệm, không tỉnh giác có sự thấu hiểu Giáo Pháp không? Không nên nói như vậy…
 Phần bàn về sự thấu hiểu Giáo Pháp đã hoàn tất. ^5-897h
 
 #### Chương thứ hai mươi hai ^5-30-5-0
@@ -27612,11 +27569,11 @@ Phần bàn về sự thấu hiểu Giáo Pháp đã hoàn tất. ^5-897h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-898a]]
 
-Có phải khi đang nằm trong bào thai có sự đạt đến trạng thái A-la-hán không? ^5-898a
+Có phải khi đang nằm trong bào thai có sự đạt đến trạng thái A-la-hán không? Đúng vậy. ^5-898a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-898b]]
 
-Đúng vậy. Có phải người đang ngủ, buông thả, thất niệm, không tỉnh giác có sự đạt đến trạng thái A-la-hán không? Không nên nói như vậy… ^5-898b
+Có phải người đang ngủ, buông thả, thất niệm, không tỉnh giác có sự đạt đến trạng thái A-la-hán không? Không nên nói như vậy… ^5-898b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-899a]]
 
@@ -27665,11 +27622,11 @@ cho vật thực khất thực, cho sàng tọa, cho y dược, cho món ăn c�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-901g]]
 
-cho nước uống, đảnh lễ bảo tháp, dâng vòng hoa lên bảo tháp, dâng hương thơm, dâng dầu thoa… đi nhiễu quanh bảo tháp theo chiều bên phải không? Đúng vậy. ^5-901g
+cho nước uống, đảnh lễ bảo tháp, dâng vòng hoa lên bảo tháp, dâng hương thơm, dâng dầu thoa… đi nhiễu quanh bảo tháp theo chiều bên phải không? ^5-901g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-901h]]
 
-Nếu trong giấc mơ có thể đi nhiễu quanh bảo tháp theo chiều bên phải, thì này bạn, chắc chắn không nên nói – “tất cả tâm của người đang nằm mơ đều vô ký”. ^5-901h
+Đúng vậy. Nếu trong giấc mơ có thể đi nhiễu quanh bảo tháp theo chiều bên phải, thì này bạn, chắc chắn không nên nói – “tất cả tâm của người đang nằm mơ đều vô ký”. ^5-901h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-902a]]
 
@@ -27690,11 +27647,11 @@ Phần bàn về điều vô ký đã hoàn tất. ^5-902c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-903a]]
 
-Có phải không tồn tại bất cứ tính chất làm trùng dụng duyên nào không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, ^5-903a
+Có phải không tồn tại bất cứ tính chất làm trùng dụng duyên nào không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, sát sinh, ^5-903a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-903b]]
 
-sát sinh, khi được thực hành, được tu tập, được làm đi làm lại, dẫn đến địa ngục, dẫn đến cõi bàng sinh, dẫn đến cõi ngạ quỷ, ^5-903b
+khi được thực hành, được tu tập, được làm đi làm lại, dẫn đến địa ngục, dẫn đến cõi bàng sinh, dẫn đến cõi ngạ quỷ, ^5-903b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-903c]]
 
@@ -27703,11 +27660,11 @@ quả nhẹ nhất của sát sinh, đối với người sinh làm người, d�
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-903d]]
 
 Vậy thì có tồn tại tính chất làm trùng dụng duyên nào đó.
-Có phải không tồn tại bất cứ tính chất làm trùng dụng duyên nào không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, ^5-903d
+Có phải không tồn tại bất cứ tính chất làm trùng dụng duyên nào không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, trộm cắp, ^5-903d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-903e]]
 
-trộm cắp, khi được thực hành, được tu tập, được làm đi làm lại, dẫn đến địa ngục, dẫn đến cõi bàng sinh, dẫn đến cõi ngạ quỷ, ^5-903e
+khi được thực hành, được tu tập, được làm đi làm lại, dẫn đến địa ngục, dẫn đến cõi bàng sinh, dẫn đến cõi ngạ quỷ, ^5-903e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-903f]]
 
@@ -27743,11 +27700,11 @@ Có bài kinh như vậy thật không? Đúng vậy. Vậy thì có tồn tại
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-904a]]
 
-Có phải không tồn tại bất cứ tính chất làm trùng dụng duyên nào không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, ^5-904a
+Có phải không tồn tại bất cứ tính chất làm trùng dụng duyên nào không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, tà kiến, ^5-904a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-904b]]
 
-tà kiến, khi được thực hành, được tu tập, được làm đi làm lại, dẫn đến địa ngục, dẫn đến cõi bàng sinh, dẫn đến cõi ngạ quỷ”. ^5-904b
+khi được thực hành, được tu tập, được làm đi làm lại, dẫn đến địa ngục, dẫn đến cõi bàng sinh, dẫn đến cõi ngạ quỷ”. ^5-904b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-904c]]
 
@@ -27764,28 +27721,28 @@ dẫn đến cõi ngạ quỷ”! Có bài kinh như vậy thật không? Đúng
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-905a]]
 
-Có phải không tồn tại bất cứ tính chất làm trùng dụng duyên nào không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, ^5-905a
+Có phải không tồn tại bất cứ tính chất làm trùng dụng duyên nào không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, chánh kiến, khi được thực hành, ^5-905a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-905b]]
 
-chánh kiến, khi được thực hành, được tu tập, được làm đi làm lại, thâm nhập vào điều bất tử, lấy điều bất tử làm nơi đến cuối cùng, lấy điều bất tử làm điểm kết thúc”! ^5-905b
+được tu tập, được làm đi làm lại, thâm nhập vào điều bất tử, lấy điều bất tử làm nơi đến cuối cùng, lấy điều bất tử làm điểm kết thúc”! Có bài kinh như vậy thật không? ^5-905b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-905c]]
 
-Có bài kinh như vậy thật không? Đúng vậy. Vậy thì có tồn tại tính chất làm trùng dụng duyên nào đó.
-Có phải không tồn tại bất cứ tính chất làm trùng dụng duyên nào không? ^5-905c
+Đúng vậy. Vậy thì có tồn tại tính chất làm trùng dụng duyên nào đó.
+Có phải không tồn tại bất cứ tính chất làm trùng dụng duyên nào không? Đúng vậy. ^5-905c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-905d]]
 
-Đúng vậy. Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, chánh tư duy, khi được thực hành, được tu tập, được làm đi làm lại… này các tỳ-khưu, chánh định, ^5-905d
+Chẳng phải Đức Thế Tôn đã nói thế này sao – “Này các tỳ-khưu, chánh tư duy, khi được thực hành, được tu tập, được làm đi làm lại… này các tỳ-khưu, chánh định, ^5-905d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-905e]]
 
-khi được thực hành, được tu tập, được làm đi làm lại, thâm nhập vào điều bất tử, lấy điều bất tử làm nơi đến cuối cùng, lấy điều bất tử làm điểm kết thúc”. ^5-905e
+khi được thực hành, được tu tập, được làm đi làm lại, thâm nhập vào điều bất tử, lấy điều bất tử làm nơi đến cuối cùng, lấy điều bất tử làm điểm kết thúc”. Có bài kinh như vậy thật không? ^5-905e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-905f]]
 
-Có bài kinh như vậy thật không? Đúng vậy. Vậy thì có tồn tại tính chất làm trùng dụng duyên nào đó.
+Đúng vậy. Vậy thì có tồn tại tính chất làm trùng dụng duyên nào đó.
 Phần bàn về trùng dụng duyên đã hoàn tất. ^5-905f
 
 #### Chương thứ hai mươi hai ^5-30-8-0
@@ -27799,19 +27756,19 @@ Có phải tất cả các pháp đều kéo dài trong sát-na của một tâm
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-906b]]
 
 vua của các ngọn núi đứng vững, nước đứng vững, lửa đứng vững, gió đứng vững, cỏ, gỗ và cây rừng đứng vững không? Không nên nói như vậy…
-Có phải tất cả các pháp đều kéo dài trong sát-na của một tâm không? ^5-906b
+Có phải tất cả các pháp đều kéo dài trong sát-na của một tâm không? Đúng vậy. ^5-906b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-906c]]
 
-Đúng vậy. Có phải nhãn xứ cùng sinh với nhãn thức không? Không nên nói như vậy… có phải nhãn xứ cùng sinh với nhãn thức không? ^5-906c
+Có phải nhãn xứ cùng sinh với nhãn thức không? Không nên nói như vậy… có phải nhãn xứ cùng sinh với nhãn thức không? ^5-906c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-906d]]
 
-Đúng vậy. ^5-906d
+Đúng vậy. Chẳng phải tôn giả Xá-lợi-phất đã nói điều này sao – “Này các hiền giả, ^5-906d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-906e]]
 
-Chẳng phải tôn giả Xá-lợi-phất đã nói điều này sao – “Này các hiền giả, nếu nhãn nội không bị hư hoại, các sắc ngoại không đi vào tầm, và không có sự lưu ý tương ứng, thì chưa có sự xuất hiện của phần thức tương ứng[^d51]. ^5-906e
+nếu nhãn nội không bị hư hoại, các sắc ngoại không đi vào tầm, và không có sự lưu ý tương ứng, thì chưa có sự xuất hiện của phần thức tương ứng[^d51]. ^5-906e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-906f]]
 
@@ -27819,11 +27776,11 @@ Này các hiền giả, nếu nhãn nội không bị hư hoại, ^5-906f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-906g]]
 
-các sắc ngoại đi vào tầm, và không có sự lưu ý tương ứng, thì chưa có sự xuất hiện của phần thức tương ứng. ^5-906g
+các sắc ngoại đi vào tầm, và không có sự lưu ý tương ứng, thì chưa có sự xuất hiện của phần thức tương ứng. Này các hiền giả, khi nào nhãn nội không bị hư hoại, ^5-906g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-906h]]
 
-Này các hiền giả, khi nào nhãn nội không bị hư hoại, các sắc ngoại đi vào tầm, và có sự lưu ý tương ứng, thì như vậy có sự xuất hiện của phần thức tương ứng”[^f377]! ^5-906h
+các sắc ngoại đi vào tầm, và có sự lưu ý tương ứng, thì như vậy có sự xuất hiện của phần thức tương ứng”[^f377]! ^5-906h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-906i]]
 
@@ -27860,11 +27817,11 @@ Có phải không nên nói – “tất cả các pháp đều kéo dài trong 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-907b]]
 
 Không nên nói như vậy. Vậy thì tất cả các pháp đều kéo dài trong sát-na của một tâm.
-Phần bàn về việc kéo dài trong sát-na đã hoàn tất. ^5-907b
+Phần bàn về việc kéo dài trong sát-na đã hoàn tất.
+Chương thứ hai mươi hai. ^5-907b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-907c]]
 
-Chương thứ hai mươi hai.
 Tóm tắt của chương này –
 Có viên tịch mà chưa đoạn trừ một kiết sử nào đó, bậc A-la-hán viên tịch với tâm thiện, ^5-907c
 
@@ -27911,15 +27868,15 @@ Phần bàn về cùng một ý định đã hoàn tất. ^5-908e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-909a]]
 
-Có phải những chúng sinh không phải nhân loại, trong hình dạng của các bậc A-la-hán, hưởng thụ hành dâm không? Đúng vậy. ^5-909a
+Có phải những chúng sinh không phải nhân loại, trong hình dạng của các bậc A-la-hán, hưởng thụ hành dâm không? Đúng vậy. Có phải những chúng sinh không phải nhân loại, trong hình dạng của các bậc A-la-hán, sát sinh… ^5-909a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-909b]]
 
-Có phải những chúng sinh không phải nhân loại, trong hình dạng của các bậc A-la-hán, sát sinh… trộm cắp, ^5-909b
+trộm cắp, vọng ngữ, lưỡng thiệt, ác khẩu, ỷ ngữ, đột nhập nhà, ^5-909b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-909c]]
 
-vọng ngữ, lưỡng thiệt, ác khẩu, ỷ ngữ, đột nhập nhà, cướp bóc, cướp một ngôi nhà, mai phục bên đường, ^5-909c
+cướp bóc, cướp một ngôi nhà, mai phục bên đường, ^5-909c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-909d]]
 
@@ -27962,11 +27919,11 @@ Có phải Bồ-tát, do việc làm theo ý muốn nhờ quyền uy, nhập và
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-911b]]
 
 tái sinh vào cõi bàng sinh không? Không nên nói như vậy…
-Có phải Bồ-tát, do việc làm theo ý muốn nhờ quyền uy, nhập vào bào thai không? Đúng vậy. ^5-911b
+Có phải Bồ-tát, do việc làm theo ý muốn nhờ quyền uy, nhập vào bào thai không? ^5-911b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-911c]]
 
-Có phải Bồ-tát có thần thông không? Không nên nói như vậy… có phải Bồ-tát có thần thông không? Đúng vậy. ^5-911c
+Đúng vậy. Có phải Bồ-tát có thần thông không? Không nên nói như vậy… có phải Bồ-tát có thần thông không? Đúng vậy. ^5-911c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-911d]]
 
@@ -27998,11 +27955,10 @@ Có phải Bồ-tát, do việc làm theo ý muốn nhờ quyền uy, đã làm 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-912d]]
 
-“Như Lai vừa còn tồn tại vừa không còn tồn tại sau khi chết”… đã chấp nhận “Như Lai không phải còn tồn tại cũng không phải không còn tồn tại sau khi chết” không? ^5-912d
+“Như Lai vừa còn tồn tại vừa không còn tồn tại sau khi chết”… đã chấp nhận “Như Lai không phải còn tồn tại cũng không phải không còn tồn tại sau khi chết” không? Không nên nói như vậy… ^5-912d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-912e]]
 
-Không nên nói như vậy…
 Có phải Bồ-tát, do việc làm theo ý muốn nhờ quyền uy, đã làm những việc khổ hạnh khó làm không? Đúng vậy. “Bồ-tát, do việc làm theo ý muốn nhờ quyền uy, đã làm những việc khổ hạnh khó làm” – ^5-912e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-912f]]
@@ -28056,11 +28012,11 @@ có cái không phải là định nhưng tương tự định, có cái không 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-916a]]
 
-Có phải có cái không phải là sân nhưng tương tự sân, có cái không phải là si nhưng tương tự si, có cái không phải là phiền não nhưng tương tự phiền não không? ^5-916a
+Có phải có cái không phải là sân nhưng tương tự sân, có cái không phải là si nhưng tương tự si, có cái không phải là phiền não nhưng tương tự phiền não không? Đúng vậy. ^5-916a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-916b]]
 
-Đúng vậy. Có phải có cái không phải là xúc nhưng tương tự xúc… có cái không phải là tuệ nhưng tương tự tuệ không? Không nên nói như vậy…
+Có phải có cái không phải là xúc nhưng tương tự xúc… có cái không phải là tuệ nhưng tương tự tuệ không? Không nên nói như vậy…
 Phần bàn về cái tương tự đã hoàn tất. ^5-916b
 
 #### Chương thứ hai mươi ba ^5-31-5-0
@@ -28077,19 +28033,19 @@ không có bản chất diệt tận, không có bản chất suy tàn, không c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-917c]]
 
-chẳng phải sắc là vô thường, hữu vi, duyên sinh, có bản chất diệt tận, có bản chất suy tàn, có bản chất phai nhạt, có bản chất chấm dứt, có bản chất biến đổi sao? ^5-917c
+chẳng phải sắc là vô thường, hữu vi, duyên sinh, có bản chất diệt tận, có bản chất suy tàn, có bản chất phai nhạt, có bản chất chấm dứt, có bản chất biến đổi sao? Đúng vậy. ^5-917c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-917d]]
 
-Đúng vậy. Nếu sắc là vô thường, hữu vi… có bản chất biến đổi, thì này bạn, chắc chắn không nên nói – “sắc không thành tựu”. ^5-917d
+Nếu sắc là vô thường, hữu vi… có bản chất biến đổi, thì này bạn, chắc chắn không nên nói – “sắc không thành tựu”. ^5-917d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-917e]]
 
-Có phải chỉ khổ mới thành tựu không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói rằng cái gì vô thường thì cái ấy là khổ[^f380], và đã nói – “sắc là vô thường” sao? ^5-917e
+Có phải chỉ khổ mới thành tựu không? Đúng vậy. Chẳng phải Đức Thế Tôn đã nói rằng cái gì vô thường thì cái ấy là khổ[^f380], và đã nói – “sắc là vô thường” sao? Đúng vậy. ^5-917e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-917f]]
 
-Đúng vậy. Nếu Đức Thế Tôn đã nói rằng cái gì vô thường thì cái ấy là khổ, và đã nói – “sắc là vô thường”, thì này bạn, chắc chắn không nên nói – “chỉ khổ mới thành tựu”… ^5-917f
+Nếu Đức Thế Tôn đã nói rằng cái gì vô thường thì cái ấy là khổ, và đã nói – “sắc là vô thường”, thì này bạn, chắc chắn không nên nói – “chỉ khổ mới thành tựu”… ^5-917f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-918a]]
 
