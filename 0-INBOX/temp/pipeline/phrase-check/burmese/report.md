@@ -4,7 +4,7 @@
 
 ## Fixed (2026-12-27)
 
-The two texts in `3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/` changed, and then their two subtitle copies were rebuilt from them with their ids kept (pi-5 2,503 of 6,922 pieces change, pi-6 4,088 of 16,653). Nothing is uploaded or committed.
+The two texts in `3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/` changed, and then their two subtitle copies were rebuilt from them with their ids kept (pi-5 2,503 of 6,922 pieces change, pi-6 4,088 of 16,653). Both subtitle copies are live on prod since 2026-12-27 and all is committed.
 
 | Book | Cuts moved | Blocks | Off at the fixed phrases and sentence ends | align_check flags |
 |---|---|---|---|---|
@@ -151,4 +151,4 @@ Cut N is the cut between piece N and piece N+1. ‖ is the cut.
 
 ## Files
 
-`move.py 5|6` (finds the places, writes only `trial/pi-N.md`), `after.py`, `rest.py`, `moved.py`, `diff.py` (checks of the result). `check.py 5|6 [examples]` (the check), `tally.py` (the figures), `sample.py` with `sample-5.txt` and `sample-6.txt` (the cuts read by hand), `variants.py` and `inline.py` (how each phrase is rendered).
+The programs named in this report and the samples read by hand were deleted after the work was done. They are in git at 51cfe2f7.
