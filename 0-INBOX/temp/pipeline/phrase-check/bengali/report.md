@@ -1,6 +1,6 @@
 # Bengali: subtitle cuts of pi-5 and pi-6 checked by phrase
 
-Read only, 2026-12-27. Piece counts agree in every block (888 and 1,804 blocks). All flagged cuts are in `flagged.tsv`; the check is `check.py` and `totals.py`.
+Read only, 2026-12-27. Piece counts agree in every block (888 and 1,804 blocks). The check is `check.py` and `totals.py`; `totals.py` writes the list of flagged cuts to `flagged.tsv` (deleted after the fix).
 
 ## Fixed on 2026-12-27 (the numbers below are from before the fix)
 
@@ -9,7 +9,7 @@ Read only, 2026-12-27. Piece counts agree in every block (888 and 1,804 blocks).
 | pi-5 | 45 | 37 | 33 -> 0 | 0 |
 | pi-6 | 330 | 211 | 246 -> 0 | 27 |
 
-Only marks moved in `pi-5-bengali-plain.md` and `pi-6-bengali-plain.md`: without the marks both files are the same as before, and the counts still agree with the Pāli. The 27 left in pi-6 have only the Pāli verb after the cut; a cut before the Bengali verb reads worse. `flagged.tsv` is the list before the fix, `flagged-after.tsv` after it: 3 more there are good (cut right before «কিন্তু»). `move.py` made the moves, `by_hand.json` holds the ones set by hand, `verify.py` compares with git. The slips inside long sentences and lists were not touched. Subtitle copies rebuilt (90 and 659 pieces changed) and live on prod since 2026-12-27.
+Only marks moved in `pi-5-bengali-plain.md` and `pi-6-bengali-plain.md`: without the marks both files are the same as before, and the counts still agree with the Pāli. The 27 left in pi-6 have only the Pāli verb after the cut; a cut before the Bengali verb reads worse. A new count shows 30 there: 3 of them are good (cut right before «কিন্তু»). The one-time scripts that made and checked the moves (`move.py`, `short.py`, `by_hand.json`, `verify.py`) are deleted; they are in git at `28754bb6`. The slips inside long sentences and lists were not touched. Subtitle copies rebuilt (90 and 659 pieces changed) and live on prod since 2026-12-27.
 
 ## Totals
 
