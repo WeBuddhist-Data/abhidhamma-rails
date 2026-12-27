@@ -1,0 +1,2 @@
+W=0-INBOX/temp/pipeline/th-6-cuts
+(python -X utf8 -B $W/recheck.py >$W/r.txt & python -X utf8 -B $W/look.py quest 8 > $W/q.txt & python -X utf8 -B $W/look.py line 60 > $W/l.txt & python -X utf8 -B $W/look.py left > $W/left.txt & python -X utf8 -B $W/look.py long | sort -k2 -n -r > $W/long.txt & wait); cat $W/r.txt; head -3 $W/q.txt; cut -c1-330 $W/l.txt|head -30; grep -o "\^6-[0-9-]*" $W/left.txt | sort | uniq -c | wc -l; cut -c1-60 $W/long.txt | head; wc -l $W/long.txt

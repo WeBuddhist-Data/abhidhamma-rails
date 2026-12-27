@@ -1,0 +1,91 @@
+sentence cut at another place ^6-1-91 piece 1
+   P …ekato uppajjanti nāmamūlāni ekamūlamūlāni ceva aññamaññamūlamūlāni ca. ‖ Avasesā nāmamūlasahajātā dhammā nāmamūlena ekamūlamūlā, na ca aññamaññ
+   T …่วมกันกับนามมูลที่เหลือนอกนั้น มีมูลอย่างเดียวกัน โดยเป็นนามมูลเป็นมูล ‖ แต่ไม่ใช่มีมูลอาศัยกันและกันเป็นมูล /
+whole sentences out of step ^6-5-114 piece 2
+   P …ccaṃ na nirujjhati, no ca tesaṃ tattha samudayasaccaṃ na nirujjhittha. ‖ Suddhāvāsānaṃ upapatticittassa uppādakkhaṇe asaññasattaṃ upapajjantāna
+   T …แต่สมุทยสัจของสัตว์เหล่านั้นในภูมินั้น ซึ่งอยู่ในชั้นสุทธาวาส ‖ ในอุปปาทขณะแห่ง อุปปัตติจิต และสัตว์ซึ่งเข้าถึงอสัญญสัตตภูมิ ย่อมไม่ดั
+start of the next sentence shown early ^6-5-114 piece 10
+   P …asaccaṃ na nirujjhati, no ca tesaṃ tattha maggasaccaṃ na nirujjhittha. ‖ Suddhāvāsānaṃ upapatticittassa uppādakkhaṇe anabhisametāvīnaṃ upapajja
+   T …้นในภูมินั้น ไม่เคยดับไปแล้วก็หาไม่ ทุกขสัจของสัตว์เหล่านั้นในภูมินั้น ‖ ซึ่งอยู่ในชั้นสุทธาวาส ในอุปปาทขณะแห่งอุปัตติจิต ของสัตว์ซึ่งยังไม่ได้
+"but" clause cut at another place ^6-5-140 piece 0
+   P …na nirujjhatīti? / Taṇhāya bhaṅgakkhaṇe tesaṃ dukkhasaccaṃ nuppajjati, ‖ no ca tesaṃ samudayasaccaṃ na nirujjhati. Sabbesaṃ cavantānaṃ pavatte 
+   T …สัตว์นั้น ย่อมไม่ดับไป หรือ? / ทุกขสัจย่อมไม่เกิดขึ้นแก่สัตว์เหล่านั้น ‖ ในภังคขณะแห่งตัณหา แต่สมุทยสัจของสัตว์ เหล่านั้นย่อมไม่ดับไปก็หาไม่ ทุ
+answer shown with the wrong question ^6-7-31 piece 12
+   P …ighānusayo ca anusenti tassa tattha bhavarāgānusayo anusetīti? Natthi. ‖ (Kha) yassa vā pana yattha bhavarāgānusayo anuseti tassa tattha kāmarā
+   T …ี่ใด ภวราคานุสัย ย่อมนอนเนื่องแก่บุคคลนั้น ในที่นั้นหรือ? / หามิได้. / ‖ / หรือว่า ภวราคานุสัย ย่อมนอนเนื่องแก่บุคคลใด ในที่ใด กามราคานุสัย และ
+sentence cut at another place ^6-7-60 piece 2
+   P …nne tesaṃ tattha bhavarāgānusayo ca nānuseti avijjānusayo ca nānuseti. ‖ Arahato sabbattha bhavarāgānusayo ca nānuseti avijjānusayo ca nānuseti
+   T …ภวราคานุสัย ‖ และอวิชชานุสัย ย่อมไม่นอนเนื่องแก่พระอรหันต์ ในที่ทั้งปวง. /
+whole sentences out of step ^6-7-254 piece 13
+   P …cchānusayaṃ na parijānāti, no ca so tato paṭighānusayaṃ na parijānāti. ‖ Sveva puggalo kāmadhātuyā dvīsu vedanāsu rūpadhātuyā arūpadhātuyā apar
+   T … ความพร้อมเพรียงด้วยอนาคามิมรรคนั้น จะไม่กำหนดรู้ปฏิฆานุสัย จากที่นั้น ‖ บุคคลนั้นนั่นแหละ ไม่กำหนดรู้ในเวทนา ๒ ในกามธาตุ ในรูปธาตุ ในอรูปธาตุ 
+whole sentences out of step ^6-10-302 piece 17
+   P …hindriyaṃ uppajjissati, no ca tesaṃ tattha purisindriyaṃ uppajjissati. ‖ Itaresaṃ kāmāvacarānaṃ tesaṃ tattha upekkhindriyañca uppajjissati puri
+   T …่สัตว์เหล่านั้นในภูมินั้น แต่ปุริสินทรีย์จักเกิดขึ้นแก่ สัตว์เหล่านั้น ‖ ในภูมินั้น  คือ  กามาวรสัตว์  นอกนี้ /
+whole sentences out of step ^6-10-349 piece 13
+   P …pavatte cittassa bhaṅgakkhaṇe tesaṃ tattha upekkhindriyaṃ uppajjittha, ‖ no ca tesaṃ tattha jīvitindriyaṃ uppajjati. Catuvokāraṃ pañcavokāraṃ u
+   T … คือ สัตว์ซึ่งกำลังจุติจาก จตุโวการภูมิ ปัญจโวการภูมิ ในภังคขณะแห่งจิต ‖ ในปวัตติกาลและชีวิตินทรีย์ย่อมเกิดขึ้นแก่ สัตว์เหล่านั้น ในภูมินั้นก็ห
+whole sentences out of step ^6-10-435 piece 5
+   P …eti so cakkhundriyaṃ parijānātīti? / Dve puggalā aññindriyaṃ bhāventi, ‖ no ca cakkhundriyaṃ parijānanti. Aggamaggasamaṅgī aññindriyañca bhāvet
+   T …ว / หรือว่า ผู้ใดย่อมเจริญอัญญินทรีย์ ผู้นั้นย่อมกำหนดรู้จักขุนทรีย์ / ‖ / ถูกแล้ว /
+whole sentences out of step ^6-3-138 piece 1
+   P …a ghānāyatanaṃ nirujjhissatīti? / Rūpāvacarānaṃ…pe… kāmāvacarānaṃ…pe…. ‖ (Kha) yassa vā pana yattha…pe…? Āmantā. / (Ka) yassa yattha cakkhāyata
+   T …อ ...? / ของสัตว์เหล่านั้น ซึ่งเป็นรูปาวจรสัตว์ ฯลฯ กามาวจรสัตว์ ... ฯ ‖ ซึ่งเป็นอสัญญสัตว์ ฯลฯ ซึ่งมีขันธ์ ๕ ฯ ...
+whole sentences out of step ^6-3-138 piece 2
+   P … cakkhāyatanaṃ nirujjhissati tassa tattha manāyatanaṃ nirujjhissatīti? ‖ Āmantā. / (Kha) yassa vā pana yattha…pe…? / Arūpānaṃ…pe… pañcavokārāna
+   T …ซึ่งเป็นอสัญญสัตว์ ฯลฯ ซึ่งมีขันธ์ ๕ ฯ ... ‖ ซึ่งเป็นอรูปสัตว์ ฯลฯ ซึ่งมีขันธ์ ๕ ฯ ...
+start of the next sentence shown early ^6-5-76 piece 2
+   P …khasaccaṃ nuppajjati, no ca tesaṃ tattha samudayasaccaṃ nuppajjissati. ‖ Aggamaggassa bhaṅgakkhaṇe arahantānaṃ cittassa bhaṅgakkhaṇe yassa citt
+   T …่อมไม่เกิดขึ้น และสมุทยสัจ ก็จักไม่เกิดขึ้นแก่สัตว์เหล่านั้นในภูมินั้น ‖ ในภังคขณะแห่งอรหัตมรรค แก่พระอรหันต์ทั้งหลาย ในภังคขณะแห่งจิต สัตว์เหล
+whole sentences out of step ^6-7-32 piece 6
+   P …ā arūpadhātuyā tesaṃ tattha bhavarāgānusayo ca mānānusayo ca anusenti, ‖ no ca tesaṃ tattha kāmarāgānusayo ca paṭighānusayo ca anusenti. / (Ka)
+   T …คานุสัย ปฏิฆานุสัย และมานานุสัย ย่อมนอนเนื่องแก่บุคคลนั้น ในที่นั้น? / ‖ / หามิได้. / กามราคานุสัย ปฏิฆานุสัย และมานานุสัย ย่อมนอนเนื่องแก่บุคค
+sentence cut at another place ^6-7-54 piece 6
+   P …nusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca nānusenti. ‖ (Ka) yattha kāmarāgānusayo ca paṭighānusayo ca mānānusayo ca diṭṭhānus
+   T …ภวราคานุสัย ‖ กามราคานุสัย ปฏิฆานุสัย มานานุสัย ทิฏฐานุสัย และวิจิกิจฉานุสัย
+whole sentences out of step ^6-7-329 piece 1
+   P …sa vā pana yattha avijjānusayo appahīno tassa tattha kāmarāgānusayo ca ‖ no ca tassa tattha diṭṭhānusayo ca vicikicchānusayo ca appahīnā; kāmar
+   T …มี. / หรือว่า อวิชชานุสัย อันบุคคลใด ยังไม่ละแล้ว ในที่ใด กามราคานุสัย ‖ ปฏิฆานุสัย มานานุสัย ทิฏฐานุสัย วิจิกิจฉานุสัย และภวราคานุสัย อันบุคคล
+whole sentences out of step ^6-8-115 piece 0
+   P …ti na nirujjhati tassa kusalaṃ cittaṃ nirujjhissati na uppajjissatīti? ‖ Pacchimakusalacittassa uppādakkhaṇe tesaṃ kusalaṃ cittaṃ uppajjati na 
+   T …[๗๗] ในข้อที่ว่า จิตของบุคคลใด ท่านแสดงไว้โดยภาวะแห่งตนในข้อที่ว่า ‖ ในจิต ใดแล ในจิตของบุคคลใด
+whole sentences out of step ^6-8-115 piece 1
+   P …kusalaṃ cittaṃ uppajjati na nirujjhati, nirujjhissati na uppajjissati. ‖ Itaresaṃ kusalacittassa uppādakkhaṇe tesaṃ…pe…. / Yassa vā pana…pe…? Ā
+   T …ในจิต ใดแล ในจิตของบุคคลใด ‖ ท่านแสดงไว้โดยอรรถอันเดียวกัน
+whole sentences out of step ^6-10-310 piece 14
+   P … upapajjitvā parinibbāyissanti tāsaṃ somanassindriyaṃ na uppajjissati, ‖ no ca tāsaṃ itthindriyaṃ na uppajjissati. Pacchimabhavikānaṃ ye ca arū
+   T …/ โสมนัสสินทรีย์จักไม่เกิดขึ้นแก่สัตว์เหล่านั้น ‖ คือ สัตว์ซึ่งเป็นอิตถี ไปปฏิสนธิใน ภพไรๆ ก็โดยภาวะนั่นแหละ มีอุเบกขาเก
+whole sentences out of step ^6-10-310 piece 21
+   P …na upapajjitvā parinibbāyissanti tāsaṃ upekkhindriyaṃ na uppajjissati, ‖ no ca tāsaṃ itthindriyaṃ na uppajjissati. Pacchimabhavikānaṃ ye ca pur
+   T …/ อุเปกขินทรีย์จักไม่เกิดขึ้นแก่สัตว์เหล่านั้น ‖ คือ สัตว์ซึ่งเป็นอิตถี ไปปฏิสนธิในภพไรๆ ก็โดยภาวะนั่นแหละ มีโสมนัสเกิด
+start of the next sentence shown early ^6-10-395 piece 20
+   P …driyaṃ na uppajjissati, no ca tesaṃ tattha cakkhundriyaṃ na uppajjati. ‖ Kāmāvacare parinibbantānaṃ rūpāvacarā cavantānaṃ asaññasattānaṃ arūpān
+   T …อมไม่เกิดขึ้นแก่สัตว์เหล่านั้น ในภูมินั้น คือสัตว์ซึ่งกำลังจะปรินิพพาน ‖ ในกามาวจรภูมิ สัตว์ซึ่งกำลังจุติจากรูปาวจรภูมิ อสัญญสัตว์ อรูปสัตว์ แล
+whole sentences out of step ^6-10-397 piece 33
+   P …ṃ rūpāvacarānaṃ arūpāvacarānaṃ tesaṃ tattha itthindriyaṃ na uppajjati, ‖ no ca tesaṃ tattha manindriyaṃ na uppajjissati. Kāmāvacare parinibbant
+   T …/ อิตถินทรีย์ย่อมไม่เกิดขึ้นแก่สัตว์เหล่านั้น ในภูมินั้น ‖ คือสัตว์ซึ่งกำลังจุติจากกามาวจรภูมิ สัตว์ซึ่งไม่เป็นอิตถีที่กำลังเข้าถ
+=== counting
+(5, 4) ^6-3-166 piece 13
+   P …e parinibbantānaṃ tesaṃ cakkhāyatanaṃ nirujjhati, no ca tesaṃ dhammāyatanaṃ nirujjhissati. ‖ Itaresaṃ sacakkhukānaṃ cavantānaṃ tesaṃ cakkhāyatanañca nirujjhati dhammāyatanañca nirujjh
+   T …/ [๖๑๗] จักขายตนะของสัตว์ใด ย่อมดับไป มนายตนะ ฯลฯ ธัมมายตนะของ สัตว์นั้นจักดับไปหรือ? / ‖ / จักขายตนะของสัตว์เหล่านั้น ซึ่งจะปรินิพพานอยู่ในปัญจโวการภูมิ ย่อมดับไป แต่ ธัมมายตนะของ
+(5, 4) ^6-7-329 piece 9
+   P … tesaṃ tattha avijjānusayo ca kāmarāgānusayo ca mānānusayo ca appahīnā, no ca tesaṃ tattha ‖ diṭṭhānusayo ca vicikicchānusayo ca appahīnā; paṭighānusayo ca bhavarāgānusayo ca na vatta
+   T …ย อันบุคคล เหล่านั้น ยังไม่ละแล้ว ในที่นั้น คือ บุคคลเหล่านั้นนั่นแหละ ในเวทนา ๒ ในกามธาตุ ‖ แต่ทิฏฐานุสัย และวิจิกิจฉานุสัย อันบุคคลเหล่านั้น ยังไม่ละแล้ว ในที่นั้นก็หาไม่ ปฏิฆานุสัย
+(1, 0) ^6-7-213 piece 3
+   P …(Kha) yato vā pana bhavarāgānusayaṃ parijānāti tato vicikicchānusayaṃ parijānātīti? ‖ Āmantā. / (Ka) yato vicikicchānusayaṃ parijānāti tato avijjānusayaṃ parijānātīti? Āmantā.
+   T …/ บุคคลกำหนดรู้ภวราคานุสัย จากที่ใด ย่อมกำหนดรู้วิจิกิจฉานุสัย จากที่นั้นหรือ? / ‖ / ถูกแล้ว. / หรือว่า บุคคลกำหนดรู้วิจิกิจฉานุสัย จากที่ใด ย่อมกำหนดรู้อวิชชานุสัย จาก ที่น
+(3, 2) ^6-10-293 piece 8
+   P …(Kha) yattha purisindriyaṃ uppajjissati tattha upekkhindriyaṃ uppajjissatīti? Āmantā. ‖ (Kha) yattha vā pana upekkhindriyaṃ uppajjissati tattha purisindriyaṃ uppajjissatīti?
+   T …/ [๘๘๗] ปุริสินทรีย์จักเกิดขึ้นในภูมิใด อุเปกขินทรีย์จักเกิดขึ้นในภูมินั้นหรือ / ถูกแล้ว / ‖ / หรือว่า อุเปกขินทรีย์จักเกิดขึ้นในภูมิใด ปุริสินทรีย์จักเกิดขึ้นในภูมินั้น /
+(4, 3) ^6-10-293 piece 9
+   P …(Kha) yattha vā pana upekkhindriyaṃ uppajjissati tattha purisindriyaṃ uppajjissatīti? ‖ Rūpāvacare arūpāvacare tattha upekkhindriyaṃ uppajjissati, no ca tattha purisindriyaṃ uppa
+   T …/ หรือว่า อุเปกขินทรีย์จักเกิดขึ้นในภูมิใด ปุริสินทรีย์จักเกิดขึ้นในภูมินั้น / ‖ / อุเปกขินทรีย์จักเกิดขึ้นในภูมินั้น คือ รูปาวจรภูมิ อรูปาวจรภูมิ แต่ปุริสินทรีย์จักเกิดขึ
+(4, 3) ^6-10-293 piece 10
+   P …e arūpāvacare tattha upekkhindriyaṃ uppajjissati, no ca tattha purisindriyaṃ uppajjissati. ‖ Kāmāvacare tattha upekkhindriyañca uppajjissati purisindriyañca uppajjissati.
+   T …ิดขึ้นในภูมินั้น คือ รูปาวจรภูมิ อรูปาวจรภูมิ แต่ปุริสินทรีย์จักเกิดขึ้น ในภูมินั้นก็หาไม่ ‖ อุเปกขินทรีย์จักเกิดขึ้น และปุริสินทรีย์ก็จักเกิดขึ้นในภูมินั้น คือ กามาวจรภูมิ /
+(4, 3) ^6-10-293 piece 11
+   P …Kāmāvacare tattha upekkhindriyañca uppajjissati purisindriyañca uppajjissati. ‖ Yattha purisindriyaṃ uppajjissati tattha saddhindriyaṃ…pe… paññindriyaṃ…pe… manindriyaṃ up
+   T …อุเปกขินทรีย์จักเกิดขึ้น และปุริสินทรีย์ก็จักเกิดขึ้นในภูมินั้น คือ กามาวจรภูมิ / ‖ / [๘๘๘] ปุริสินทรีย์จักเกิดขึ้นในภูมิใด สัทธินทรีย์ ฯลฯปัญญินทรีย์ มนินทรีย์ จักเกิดขึ้นใน
+(4, 3) ^6-10-293 piece 12
+   P …ndriyaṃ uppajjissati tattha saddhindriyaṃ…pe… paññindriyaṃ…pe… manindriyaṃ uppajjissatīti? ‖ Āmantā. / Yattha vā pana manindriyaṃ uppajjissati tattha purisindriyaṃ uppajjissatīti?
+   T …นทรีย์จักเกิดขึ้นในภูมิใด สัทธินทรีย์ ฯลฯปัญญินทรีย์ มนินทรีย์ จักเกิดขึ้นในภูมินั้นหรือ / ‖ / ถูกแล้ว / หรือว่า มนินทรีย์จักเกิดขึ้นในภูมิใด ปุริสินทรีย์จักเกิดขึ้นในภูมินั้น /
