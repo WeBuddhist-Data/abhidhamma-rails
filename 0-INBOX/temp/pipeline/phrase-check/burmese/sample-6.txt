@@ -1,0 +1,226 @@
+FLAGGED
+1 other sentence ends+Āmantā ends 36
+^6-3-132 cut 1
+   P …naṃ nirujjhittha tassa sotāyatanaṃ nirujjhitthāti? / Āmantā. ‖ (Uppādavārepi nirodhavārepi uppādanirodhavārepi atītā pucchā
+   B …သူအား သောတာယတန ချုပ်ငြိမ်းခဲ့သလော။ / ဟုတ်ပါသည်။ (ဖြစ်ပေါ်ခြင်းအလိုက် ဖော်ပြချက်၌လည်း၊ ‖ ချုပ်ငြိမ်းခြင်းအလိုက် ဖော်ပြချက်၌လည်း၊ ဖြစ်ပေါ်ခြင်းနှင့် ချုပ်ငြိမ်းခြင်းအလိုက် ဖော
+2 …pe… ends 16
+^6-3-15 cut 4
+   P … Rūpaṃ ṭhapetvā…pe… saddaṃ ṭhapetvā…pe… gandhaṃ ṭhapetvā…pe… ‖ rasaṃ ṭhapetvā…pe… phoṭṭhabbaṃ ṭhapetvā…pe… na ca āyatanā. N
+   B …န မဟုတ်သလော။ / ရုပ်ကို ချန်ထား၍… အသံကို ချန်ထား၍… အနံ့ကို ချန်ထား၍… အရသာကို ချန်ထား၍… ‖ အထိအတွေ့ကို ချန်ထား၍… အာယတနတို့လည်း မဟုတ်။ အာယတနတို့ မဟုတ်သော အရာသည် ဖောဋ္ဌဗ္ဗာယတန မဟ
+3 Āmantā starts+question ends -54
+^6-5-11 cut 4
+   P … na ca samudayasaccaṃ. / (Ka) na nirodho na nirodhasaccanti? ‖ Āmantā. / (Kha) na nirodhasaccaṃ na nirodhoti? / Nirodhasacc
+   B …စ္စာကို ချန်ထား၍၊ ကြွင်းကျန်သော အရာသည် ဖြစ်ပေါ်ခြင်းလည်း မဟုတ်၊ သမုဒယသစ္စာလည်း မဟုတ်။ ‖ (က) ချုပ်ငြိမ်းခြင်း မဟုတ်သော အရာသည် နိရောဓသစ္စာ မဟုတ်သလော။ ဟုတ်ပါသည်။ / (ခ) နိရောဓသစ
+4 Āmantā starts+question ends -40
+^6-2-26 cut 5
+   P …va saṅkhārakkhandho ca. / (Kha) saṅkhārakkhandho saṅkhārāti? ‖ Āmantā. / (Ka) viññāṇaṃ viññāṇakkhandhoti? Āmantā. / (Kha) v
+   B …ရက္ခန္ဓာ မဟုတ်ကြ။ သင်္ခါရက္ခန္ဓာသည် သင်္ခါရများလည်း ဖြစ်၊ သင်္ခါရက္ခန္ဓာလည်း ဖြစ်သည်။ ‖ (ခ) သင်္ခါရက္ခန္ဓာသည် သင်္ခါရများ ဖြစ်သလော။ ဟုတ်ပါသည်။ / (က) ဝိညာဏ်သည် ဝိညာဏက္ခန္ဓာ ဖ
+5 other sentence ends -83
+^6-5-11 cut 5
+   P … / Nirodhasaccaṃ ṭhapetvā avaseso na nirodhasaccaṃ, nirodho. ‖ Nirodhañca nirodhasaccañca ṭhapetvā avaseso na ceva nirodho 
+   B …ာ မဟုတ်သလော။ ဟုတ်ပါသည်။ / (ခ) နိရောဓသစ္စာ မဟုတ်သော အရာသည် ချုပ်ငြိမ်းခြင်း မဟုတ်သလော။ ‖ နိရောဓသစ္စာကို ချန်ထား၍၊ ကြွင်းကျန်သော အရာသည် နိရောဓသစ္စာ မဟုတ်၊ ချုပ်ငြိမ်းခြင်း ဖြစ
+6 no ca starts 49
+^6-10-405 cut 9
+   P …satīti? / Pacchimabhavikānaṃ tesaṃ ghānindriyaṃ uppajjittha, ‖ no ca tesaṃ jīvitindriyaṃ uppajjissati. Itaresaṃ tesaṃ ghāni
+   B …ို့အား ဃာနိန္ဒြေ ဖြစ်ပေါ်ခဲ့သည်၊ သို့သော် ထိုသူတို့အား ဇီဝိတိန္ဒြေ မဖြစ်ပေါ်လိမ့်မည်။ ‖ အခြားသူတို့အား ဃာနိန္ဒြေလည်း ဖြစ်ပေါ်ခဲ့သည်၊ ဇီဝိတိန္ဒြေလည်း ဖြစ်ပေါ်လိမ့်မည်။
+7 Āmantā starts+question ends -36
+^6-4-15 cut 2
+   P … ṭhapetvā…pe… jivha ṭhapetvā…pe…. / (Ka) na kāyo na dhātūti? ‖ Āmantā. / (Kha) na dhātū na kāyadhātūti? Āmantā. / Na rūpaṃ 
+   B …ာ အရာသည် ဓာတ် မဟုတ်သလော။ / နားကို ချန်ထား၍… နှာခေါင်းကို ချန်ထား၍… လျှာကို ချန်ထား၍…။ ‖ (က) ကိုယ် မဟုတ်သော အရာသည် ဓာတ် မဟုတ်သလော။ ဟုတ်ပါသည်။ / (ခ) ဓာတ်တို့ မဟုတ်သော အရာသည် က
+8 Āmantā starts+question ends -38
+^6-3-11 cut 7
+   P …va kāyo na ca kāyāyatanaṃ. / (Ka) na rūpaṃ na rūpāyatananti? ‖ Āmantā. / (Kha) na rūpāyatanaṃ na rūpanti? / Rūpāyatanaṃ ṭha
+   B …ယ်နှင့် ကာယာယတနကို ချန်ထား၍၊ ကြွင်းကျန်သော အရာသည် ကိုယ်လည်း မဟုတ်၊ ကာယာယတနလည်း မဟုတ်။ ‖ (က) ရုပ် မဟုတ်သော အရာသည် ရူပါယတန မဟုတ်သလော။ ဟုတ်ပါသည်။ / (ခ) ရူပါယတန မဟုတ်သော အရာသည် 
+9 other sentence ends 79
+^6-10-329 cut 26
+   P …ppajjissati, no ca tesaṃ tattha manindriyaṃ na uppajjissati. ‖ Pacchimabhavikānaṃ asaññasattānaṃ tesaṃ tattha purisindriyañ
+   B …နောက်ဆုံး ဘဝ ရှိသူတို့နှင့် အသညသတ်တို့အား ထိုနေရာ၌ ပုရိသိန္ဒြေလည်း မဖြစ်ပေါ်လိမ့်မည်၊ ‖ မနိန္ဒြေလည်း မဖြစ်ပေါ်လိမ့်မည်။
+10 no ca starts 40
+^6-10-186 cut 26
+   P …/ Acakkhukānaṃ upapajjantānaṃ tesaṃ jīvitindriyaṃ uppajjati, ‖ no ca tesaṃ cakkhundriyaṃ uppajjati. Sacakkhukānaṃ upapajjan
+   B …်ပေါ်ဆဲသူတို့အား ဇီဝိတိန္ဒြေ ဖြစ်ပေါ်သည်၊ သို့သော် ထိုသူတို့အား စက္ခုန္ဒြေ မဖြစ်ပေါ်။ ‖ မျက်စိ ရှိလျက် ပြန်လည် ဖြစ်ပေါ်ဆဲသူတို့အား ဇီဝိတိန္ဒြေလည်း ဖြစ်ပေါ်သည်၊ စက္ခုန္ဒြေလည်
+11 Āmantā starts+question ends -38
+^6-3-11 cut 9
+   P … rūpaṃ na ca rūpāyatanaṃ. / (Ka) na saddo na saddāyatananti? ‖ Āmantā. / (Kha) na saddāyatanaṃ na saddoti? Āmantā. / (Ka) n
+   B …ုပ်နှင့် ရူပါယတနကို ချန်ထား၍၊ ကြွင်းကျန်သော အရာသည် ရုပ်လည်း မဟုတ်၊ ရူပါယတနလည်း မဟုတ်။ ‖ (က) အသံ မဟုတ်သော အရာသည် သဒ္ဒါယတန မဟုတ်သလော။ ဟုတ်ပါသည်။ / (ခ) သဒ္ဒါယတန မဟုတ်သော အရာသည်
+12 Āmantā starts+question ends -37
+^6-4-11 cut 9
+   P …eva gandho na ca gandhadhātu. / (Ka) na raso na rasadhātūti? ‖ Āmantā. / (Kha) na rasadhātu na rasoti? / Attharaso dhammara
+   B …့နှင့် ဂန္ဓဓာတ်ကို ချန်ထား၍၊ ကြွင်းကျန်သော အရာသည် အနံ့လည်း မဟုတ်၊ ဂန္ဓဓာတ်လည်း မဟုတ်။ ‖ (က) အရသာ မဟုတ်သော အရာသည် ရသဓာတ် မဟုတ်သလော။ ဟုတ်ပါသည်။ / (ခ) ရသဓာတ် မဟုတ်သော အရာသည် အရ
+13 other sentence ends -69
+^6-4-11 cut 8
+   P …Sīlagandho samādhigandho paññāgandho na gandhadhātu, gandho. ‖ Gandhañca gandhadhātuñca ṭhapetvā avaseso na ceva gandho na 
+   B …်သော အရာသည် ဂန္ဓဓာတ် မဟုတ်သလော။ ဟုတ်ပါသည်။ / ဂန္ဓဓာတ် မဟုတ်သော အရာသည် အနံ့ မဟုတ်သလော။ ‖ သီလ၏ အနံ့၊ သမာဓိ၏ အနံ့နှင့် ပညာ၏ အနံ့တို့သည် ဂန္ဓဓာတ် မဟုတ်ကြ၊ အနံ့ ဖြစ်ကြသည်။ အနံ့နှ
+14 no ca starts 52
+^6-3-175 cut 5
+   P …issanti tesaṃ cavantānaṃ tesaṃ sotāyatanaṃ na nirujjhissati, ‖ no ca tesaṃ cakkhāyatanaṃ na nirujjhati. Arūpe pacchimabhavi
+   B …ာတာယတန မချုပ်ငြိမ်းလိမ့်မည်၊ သို့သော် ထိုသူတို့အား စက္ခာယတန မချုပ်ငြိမ်းသည်ကား မဟုတ်။ ‖ ရုပ်မရှိသော ဘုံ၌ နောက်ဆုံး ဘဝ ရှိသူတို့အား သောတာယတနလည်း မချုပ်ငြိမ်းလိမ့်မည်၊ စက္ခာယတ
+15 Āmantā starts+question ends -39
+^6-5-11 cut 6
+   P …rodho na ca nirodhasaccaṃ. / (Ka) na maggo na maggasaccanti? ‖ Āmantā. / (Kha) na maggasaccaṃ na maggoti? / Maggasaccaṃ ṭha
+   B …ကို ချန်ထား၍၊ ကြွင်းကျန်သော အရာသည် ချုပ်ငြိမ်းခြင်းလည်း မဟုတ်၊ နိရောဓသစ္စာလည်း မဟုတ်။ ‖ (က) မဂ် မဟုတ်သော အရာသည် မဂ္ဂသစ္စာ မဟုတ်သလော။ ဟုတ်ပါသည်။ / (ခ) မဂ္ဂသစ္စာ မဟုတ်သော အရာသ
+16 Āmantā starts+question ends -24
+^6-6-118 cut 4
+   P …ha vacīsaṅkhāro ca nirujjhissati. / (Kha) yassa vā pana…pe…? ‖ Āmantā. / (Ka) yassa kāyasaṅkhāro nirujjhittha tassa cittasa
+   B …တို့အား ကိုယ်၏ သင်္ခါရလည်း ချုပ်ငြိမ်းခဲ့သည်၊ နှုတ်၏ သင်္ခါရလည်း ချုပ်ငြိမ်းလိမ့်မည်။ ‖ (ခ) တစ်ဖန် အကြင်သူအား…လော။ ဟုတ်ပါသည်။ / (က) အကြင်သူအား ကိုယ်၏ သင်္ခါရ ချုပ်ငြိမ်းခဲ့၏
+17 other sentence ends -45
+^6-6-9 cut 6
+   P …a cittasaṅkhāroti? / Cittasaṅkhāro na cittaṃ, cittasaṅkhāro. ‖ Cittañca cittasaṅkhārañca ṭhapetvā avasesā na ceva cittaṃ na
+   B …(က) စိတ် မဟုတ်သော အရာသည် စိတ်၏ သင်္ခါရ မဟုတ်သလော။ ‖ စိတ်၏ သင်္ခါရသည် စိတ် မဟုတ်၊ စိတ်၏ သင်္ခါရ ဖြစ်သည်။ စိတ်နှင့် စိတ်၏ သင်္ခါရကို ချန်ထာ
+18 no ca starts 64
+^6-7-57 cut 29
+   P …ūpadhātuyā arūpadhātuyā tesaṃ tattha paṭighānusayo nānuseti, ‖ no ca tesaṃ tattha avijjānusayo nānuseti. Tesaññeva puggalān
+   B … မကိန်းအောင်း၊ သို့သော် ထိုသူတို့အား ထိုနေရာ၌ အဝိဇ္ဇာ အနုသယ မကိန်းအောင်းသည်ကား မဟုတ်။ ‖ ထိုပုဂ္ဂိုလ်တို့အားပင် ဘဝဘုံတို့၌ အကျုံးမဝင်သော အရာ ဟူသော ထိုနေရာ၌ ပဋိဃ အနုသယလည်း မကိ
+19 Āmantā starts+question ends -37
+^6-3-11 cut 12
+   P …gandho na ca gandhāyatanaṃ. / (Ka) na raso na rasāyatananti? ‖ Āmantā. / (Kha) na rasāyatanaṃ na rasoti? / Attharaso dhamma
+   B …့နှင့် ဂန္ဓာယတနကို ချန်ထား၍၊ ကြွင်းကျန်သော အရာသည် အနံ့လည်း မဟုတ်၊ ဂန္ဓာယတနလည်း မဟုတ်။ ‖ (က) အရသာ မဟုတ်သော အရာသည် ရသာယတန မဟုတ်သလော။ ဟုတ်ပါသည်။ / (ခ) ရသာယတန မဟုတ်သော အရာသည် အရ
+20 other sentence ends 55
+^6-10-310 cut 30
+   P …aṃ na uppajjissati, no ca tesaṃ manindriyaṃ na uppajjissati. ‖ Pacchimabhavikānaṃ tesaṃ itthindriyañca na uppajjissati mani
+   B …နောက်ဆုံး ဘဝ ရှိသူတို့အား ဣတ္ထိန္ဒြေလည်း မဖြစ်ပေါ်လိမ့်မည်၊ ‖ မနိန္ဒြေလည်း မဖြစ်ပေါ်လိမ့်မည်။
+21 no ca starts -24
+^6-7-328 cut 10
+   P …dhātuyā tassa tattha avijjānusayo ca mānānusayo ca appahīnā, ‖ no ca tassa tattha diṭṭhānusayo ca vicikicchānusayo ca appah
+   B …။ / အနာဂါမ်အား သိမ်မွေ့သော ရုပ်ဘုံနှင့် အရူပဓာတ် ဟူသော ထိုနေရာ၌ အဝိဇ္ဇာ အနုသယကိုလည်း၊ ‖ မာန အနုသယကိုလည်း မပယ်ရသေး၊ သို့သော် ထိုသူအား ထိုနေရာ၌ ဒိဋ္ဌိ အနုသယကိုလည်း၊ ဝိစိကိစ္ဆာ
+22 other sentence ends -64
+^6-4-11 cut 5
+   P …na kāyoti? / Kāyadhātuṃ ṭhapetvā avaseso na kāyadhātu, kāyo. ‖ Kāyañca kāyadhātuñca ṭhapetvā avaseso na ceva kāyo na ca kāy
+   B …ာ အရာသည် ကာယဓာတ် မဟုတ်သလော။ ဟုတ်ပါသည်။ / (ခ) ကာယဓာတ် မဟုတ်သော အရာသည် ကိုယ် မဟုတ်သလော။ ‖ ကာယဓာတ်ကို ချန်ထား၍၊ ကြွင်းကျန်သော အရာသည် ကာယဓာတ် မဟုတ်၊ ကိုယ် ဖြစ်သည်။ ကိုယ်နှင့် ကာ
+23 no ca starts 50
+^6-10-407 cut 5
+   P …apajjitvā parinibbāyissanti tesaṃ purisindriyaṃ uppajjittha, ‖ no ca tesaṃ somanassindriyaṃ uppajjissati. Itaresaṃ tesaṃ pu
+   B …အား ပုရိသိန္ဒြေ ဖြစ်ပေါ်ခဲ့သည်၊ သို့သော် ထိုသူတို့အား သောမနဿိန္ဒြေ မဖြစ်ပေါ်လိမ့်မည်။ ‖ အခြားသူတို့အား ပုရိသိန္ဒြေလည်း ဖြစ်ပေါ်ခဲ့သည်၊ သောမနဿိန္ဒြေလည်း ဖြစ်ပေါ်လိမ့်မည်။
+24 other sentence ends 78
+^6-10-328 cut 35
+   P …ppajjissati, no ca tesaṃ tattha manindriyaṃ na uppajjissati. ‖ Pacchimabhavikānaṃ asaññasattānaṃ tesaṃ tattha itthindriyañc
+   B …နောက်ဆုံး ဘဝ ရှိသူတို့နှင့် အသညသတ်တို့အား ထိုနေရာ၌ ဣတ္ထိန္ဒြေလည်း မဖြစ်ပေါ်လိမ့်မည်၊ ‖ မနိန္ဒြေလည်း မဖြစ်ပေါ်လိမ့်မည်။
+25 no ca starts 37
+^6-4-18 cut 6
+   P …ānaṃ aghānakānaṃ upapajjantānaṃ tesaṃ cakkhudhātu uppajjati, ‖ no ca tesaṃ ghānadhātu uppajjati. Sacakkhukānaṃ saghānakānaṃ
+   B …် ဖြစ်ပေါ်ဆဲသူတို့အား စက္ခုဓာတ် ဖြစ်ပေါ်သည်၊ သို့သော် ထိုသူတို့အား ဃာနဓာတ် မဖြစ်ပေါ်။ ‖ မျက်စိ ရှိလျက် နှာခေါင်း ရှိလျက် ပြန်လည် ဖြစ်ပေါ်ဆဲသူတို့အား စက္ခုဓာတ်လည်း ဖြစ်ပေါ်သည
+26 other sentence ends -28
+^6-7-294 cut 10
+   P … paṭighānusayo ca na vattabbā "pahīnā"ti vā "appahīnā"ti vā. ‖ Tasseva puggalassa kāmadhātuyā dvīsu vedanāsu tassa tattha v
+   B …ရာ၌ မာန အနုသယကို မပယ်ရသေး၊ ကာမရာဂ အနုသယကိုလည်း၊ ပဋိဃ အနုသယကိုလည်း “ပယ်ပြီး”ဟူ၍ဖြစ်စေ၊ ‖ “မပယ်ရသေး”ဟူ၍ဖြစ်စေ ခေါ်ဆို၍ မရ။ ထိုပုဂ္ဂိုလ်အားပင် ကာမဓာတ်ရှိ ဝေဒနာ နှစ်ပါး ဟူသော ထိ
+27 no ca starts 49
+^6-10-223 cut 5
+   P … uppajjatīti? / Rūpāvacare tattha ghānindriyaṃ na uppajjati, ‖ no ca tattha somanassindriyaṃ na uppajjati. Asaññasatte arūp
+   B …ာ ရုပ်ဘုံ၌ ဃာနိန္ဒြေ မဖြစ်ပေါ်၊ သို့သော် ထိုနေရာ၌ သောမနဿိန္ဒြေ မဖြစ်ပေါ်သည်ကား မဟုတ်။ ‖ အသညသတ် ဘုံနှင့် ရုပ်မရှိသော ဘုံ၌ ဃာနိန္ဒြေလည်း မဖြစ်ပေါ်၊ သောမနဿိန္ဒြေလည်း မဖြစ်ပေါ်။
+28 other sentence ends 83
+^6-10-377 cut 34
+   P …yaṃ uppajjissati, no ca tesaṃ tattha ghānindriyaṃ uppajjati. ‖ Saghānakānaṃ upapajjantānaṃ tesaṃ tattha upekkhindriyañca up
+   B …ေါင်း ရှိလျက် ပြန်လည် ဖြစ်ပေါ်ဆဲသူတို့အား ထိုနေရာ၌ ဥပေက္ခိန္ဒြေလည်း ဖြစ်ပေါ်လိမ့်မည်၊ ‖ ဃာနိန္ဒြေလည်း ဖြစ်ပေါ်သည်။
+29 no ca starts 40
+^6-10-190 cut 10
+   P …ppayuttacittassa uppādakkhaṇe tesaṃ jīvitindriyaṃ uppajjati, ‖ no ca tesaṃ saddhindriyaṃ uppajjati. Sahetukānaṃ upapajjantā
+   B …ခဏ၌ ထိုသူတို့အား ဇီဝိတိန္ဒြေ ဖြစ်ပေါ်သည်၊ သို့သော် ထိုသူတို့အား သဒ္ဓိန္ဒြေ မဖြစ်ပေါ်။ ‖ ဟိတ် ရှိလျက် ပြန်လည် ဖြစ်ပေါ်ဆဲသူတို့၊ ဘဝ တည်နေစဉ် သဒ္ဓါနှင့် ယှဉ်တွဲသော စိတ်၏ ဖြစ်ခြ
+30 other sentence ends -77
+^6-4-11 cut 10
+   P …soti? / Attharaso dhammaraso vimuttiraso na rasadhātu, raso. ‖ Rasañca rasadhātuñca ṭhapetvā avaseso na ceva raso na ca ras
+   B …်သော အရာသည် ရသဓာတ် မဟုတ်သလော။ ဟုတ်ပါသည်။ / (ခ) ရသဓာတ် မဟုတ်သော အရာသည် အရသာ မဟုတ်သလော။ ‖ အနက်၏ အရသာ၊ တရား၏ အရသာနှင့် လွတ်မြောက်မှု၏ အရသာတို့သည် ရသဓာတ် မဟုတ်ကြ၊ အရသာ ဖြစ်ကြသည်
+31 no ca starts -62
+^6-10-188 cut 18
+   P …īnaṃ ahetukānaṃ upapajjantīnaṃ tāsaṃ itthindriyaṃ uppajjati, ‖ no ca tāsaṃ saddhindriyaṃ uppajjati. Itthīnaṃ sahetukānaṃ up
+   B …(က) အကြင်သူအား ဣတ္ထိန္ဒြေ ဖြစ်ပေါ်၏၊ ထိုသူအား သဒ္ဓိန္ဒြေ ဖြစ်ပေါ်သလော။ ‖ ဟိတ် မရှိဘဲ ပြန်လည် ဖြစ်ပေါ်ဆဲ မိန်းမတို့အား ဣတ္ထိန္ဒြေ ဖြစ်ပေါ်သည်၊ သို့သော် ထိုမိန်
+32 other sentence ends 98
+^6-10-376 cut 51
+   P …aṃ uppajjissati, no ca tesaṃ tattha cakkhundriyaṃ uppajjati. ‖ Sacakkhukānaṃ upapajjantānaṃ tesaṃ tattha manindriyaṃ uppajj
+   B …် ဖြစ်ပေါ်ဆဲသူတို့အား ထိုနေရာ၌ မနိန္ဒြေ ဖြစ်ပေါ်လိမ့်မည်၊ စက္ခုန္ဒြေလည်း ဖြစ်ပေါ်သည်။ ‖ (စက္ခုန္ဒြေကို အခြေခံ၍)
+33 no ca starts 63
+^6-7-259 cut 39
+   P …nāsu so tato avijjānusayañca paṭighānusayañca na parijānāti, ‖ no ca so tato kāmarāgānusayaṃ na parijānāti. Sveva puggalo r
+   B …ိုင်းခြား မသိ၊ သို့သော် ထိုသူသည် ထိုနေရာ၌ ကာမရာဂ အနုသယကို ပိုင်းခြား မသိသည်ကား မဟုတ်။ ‖ ထိုပုဂ္ဂိုလ်သည်ပင် သိမ်မွေ့သော ရုပ်ဘုံ၊ အရူပဓာတ်၊ ဘဝဘုံတို့၌ အကျုံးမဝင်သော အရာ ဟူသော 
+34 other sentence ends -66
+^6-5-11 cut 7
+   P …ggoti? / Maggasaccaṃ ṭhapetvā avaseso na maggasaccaṃ, maggo. ‖ Maggañca maggasaccañca ṭhapetvā avaseso na ceva maggo na ca 
+   B …အရာသည် မဂ္ဂသစ္စာ မဟုတ်သလော။ ဟုတ်ပါသည်။ / (ခ) မဂ္ဂသစ္စာ မဟုတ်သော အရာသည် မဂ် မဟုတ်သလော။ ‖ မဂ္ဂသစ္စာကို ချန်ထား၍၊ ကြွင်းကျန်သော အရာသည် မဂ္ဂသစ္စာ မဟုတ်၊ မဂ် ဖြစ်သည်။ မဂ်နှင့် မဂ
+35 no ca starts 52
+^6-7-48 cut 7
+   P …o nānusetīti? / Dukkhāya vedanāya ettha mānānusayo nānuseti, ‖ no ca tattha avijjānusayo nānuseti. Apariyāpanne ettha mānān
+   B …ရာ၌ မာန အနုသယ မကိန်းအောင်း၊ သို့သော် ထိုနေရာ၌ အဝိဇ္ဇာ အနုသယ မကိန်းအောင်းသည်ကား မဟုတ်။ ‖ ဘဝဘုံတို့၌ အကျုံးမဝင်သော အရာ ဟူသော ဤနေရာ၌ မာန အနုသယလည်း မကိန်းအောင်း၊ အဝိဇ္ဇာ အနုသယလည
+36 other sentence ends 88
+^6-7-61 cut 30
+   P …yo ca nānusenti, no ca tesaṃ tattha kāmarāgānusayo nānuseti. ‖ Tesaññeva puggalānaṃ apariyāpanne tesaṃ tattha bhavarāgānusa
+   B …်တို့အားပင် ဘဝဘုံတို့၌ အကျုံးမဝင်သော အရာ ဟူသော ထိုနေရာ၌ ဘဝရာဂ အနုသယလည်း မကိန်းအောင်း၊ ‖ ကာမရာဂ အနုသယလည်း၊ ပဋိဃ အနုသယလည်း မကိန်းအောင်းကြ။
+37 no ca starts 47
+^6-9-209 cut 5
+   P …pannānaṃ asaññasattānaṃ tesaṃ akusalā dhammā nirujjhissanti, ‖ no ca tesaṃ kusalā dhammā uppajjanti. Kusalānaṃ uppādakkhaṇe
+   B …် တရားများ ချုပ်ငြိမ်းကြလိမ့်မည်၊ သို့သော် ထိုသူတို့အား ကုသိုလ် တရားများ မဖြစ်ပေါ်ကြ။ ‖ ကုသိုလ် တရားတို့၏ ဖြစ်ခြင်း ခဏ၌ ထိုသူတို့အား အကုသိုလ် တရားများလည်း ချုပ်ငြိမ်းကြလိမ့်
+38 other sentence ends -28
+^6-7-294 cut 12
+   P …no; paṭighānusayo na vattabbo "pahīno"ti vā "appahīno"ti vā. ‖ Tasseva puggalassa dukkhāya vedanāya tassa tattha vicikicchā
+   B …၊ သို့သော် ထိုသူအား ထိုနေရာ၌ မာန အနုသယကို မပယ်ရသေး၊ ပဋိဃ အနုသယကို “ပယ်ပြီး”ဟူ၍ဖြစ်စေ၊ ‖ “မပယ်ရသေး”ဟူ၍ဖြစ်စေ ခေါ်ဆို၍ မရ။ ထိုပုဂ္ဂိုလ်အားပင် ဒုက္ခဝေဒနာ ဟူသော ထိုနေရာ၌ ဝိစိကိစ
+39 no ca starts 40
+^6-7-98 cut 8
+   P …jānusayena ca mānānusayena ca bhavarāgānusayena ca sānusayo, ‖ no ca so tato kāmarāgānusayena ca paṭighānusayena ca diṭṭhān
+   B …နုသယလည်း၊ ဘဝရာဂ အနုသယလည်း ရှိသူ ဖြစ်သည်၊ သို့သော် ထိုသူသည် ထိုနေရာ၌ ကာမရာဂ အနုသယလည်း၊ ‖ ပဋိဃ အနုသယလည်း၊ ဒိဋ္ဌိ အနုသယလည်း၊ ဝိစိကိစ္ဆာ အနုသယလည်း ရှိသူ မဟုတ်။
+40 other sentence ends 78
+^6-10-376 cut 42
+   P …ṃ uppajjati, no ca tesaṃ tattha upekkhindriyaṃ uppajjissati. ‖ Itaresaṃ sacakkhukānaṃ upapajjantānaṃ tesaṃ tattha cakkhundr
+   B …မျက်စိ ရှိလျက် ပြန်လည် ဖြစ်ပေါ်ဆဲ အခြားသူတို့အား ထိုနေရာ၌ စက္ခုန္ဒြေလည်း ဖြစ်ပေါ်သည်၊ ‖ ဥပေက္ခိန္ဒြေလည်း ဖြစ်ပေါ်လိမ့်မည်။
+41 no ca starts 58
+^6-5-122 cut 3
+   P …āpannānaṃ asaññasattānaṃ tesaṃ samudayasaccaṃ na nirujjhati, ‖ no ca tesaṃ maggasaccaṃ na nirujjhissati. Aggamaggassa bhaṅg
+   B …ုဒယသစ္စာ မချုပ်ငြိမ်း၊ သို့သော် ထိုသူတို့အား မဂ္ဂသစ္စာ မချုပ်ငြိမ်းလိမ့်မည်ကား မဟုတ်။ ‖ အမြတ်ဆုံး မဂ်၏ ပြိုပျက်ခြင်း ခဏ၌၊ ရဟန္တာတို့နှင့် မဂ်ကို မရရှိမည့် ပုထုဇဉ်တို့၊ ထိုသူ
+42 other sentence ends 64
+^6-10-414 cut 16
+   P … uppajjittha, no ca tesaṃ tattha purisindriyaṃ uppajjissati. ‖ Itaresaṃ kāmāvacarānaṃ tesaṃ tattha cakkhundriyañca uppajjit
+   B …ကာမဘုံ၌ ရှိသော အခြားသူတို့အား ထိုနေရာ၌ စက္ခုန္ဒြေလည်း ဖြစ်ပေါ်ခဲ့သည်၊ ‖ ပုရိသိန္ဒြေလည်း ဖြစ်ပေါ်လိမ့်မည်။
+43 no ca starts 64
+^6-3-244 cut 13
+   P …ntānaṃ asaññasattānaṃ tesaṃ tattha cakkhāyatanaṃ nuppajjati, ‖ no ca tesaṃ tattha rūpāyatanaṃ na nirujjhissati. Pañcavokāre
+   B …ာယတန မဖြစ်ပေါ်၊ သို့သော် ထိုသူတို့အား ထိုနေရာ၌ ရူပါယတန မချုပ်ငြိမ်းလိမ့်မည်ကား မဟုတ်။ ‖ ခန္ဓာ ငါးပါး ရှိသော ဘဝ၌ ပရိနိဗ္ဗာန် ပြုဆဲသူတို့နှင့် ရုပ်မရှိသော ဘုံ၌ ရှိသူတို့အား ထိ
+44 other sentence ends 64
+^6-10-416 cut 3
+   P … uppajjittha, no ca tesaṃ tattha purisindriyaṃ uppajjissati. ‖ Itaresaṃ kāmāvacarānaṃ tesaṃ tattha itthindriyañca uppajjitt
+   B …ကာမဘုံ၌ ရှိသော အခြားသူတို့အား ထိုနေရာ၌ ဣတ္ထိန္ဒြေလည်း ဖြစ်ပေါ်ခဲ့သည်၊ ‖ ပုရိသိန္ဒြေလည်း ဖြစ်ပေါ်လိမ့်မည်။
+FINE
+^6-3-195 cut 10
+   P …irujjhissati cakkhāyatanañca na nirujjhittha. ‖ (Ka) yassa yattha cakkhāyatanaṃ na nirujjhitt
+   B …ုနေရာ၌ ဃာနာယတနလည်း မချုပ်ငြိမ်းလိမ့်မည်၊ စက္ခာယတနလည်း မချုပ်ငြိမ်းခဲ့။ ‖ (က) အကြင်သူအား အကြင်နေရာ၌ စက္ခာယတန မချုပ်ငြိမ်းခဲ့၊ ထိုသူအား ထိုနေရာ၌ 
+^6-7-50 cut 2
+   P …ānusayo ca nānuseti avijjānusayo ca nānuseti. ‖ (Kha) yattha vā pana avijjānusayo nānuseti ta
+   B …ာ ဤနေရာ၌ ဘဝရာဂ အနုသယလည်း မကိန်းအောင်း၊ အဝိဇ္ဇာ အနုသယလည်း မကိန်းအောင်း။ ‖ (ခ) တစ်ဖန် အကြင်နေရာ၌ အဝိဇ္ဇာ အနုသယ မကိန်းအောင်း၊ ထိုနေရာ၌ ဘဝရာဂ အနုသယ
+^6-10-407 cut 7
+   P …pajjissati tassa purisindriyaṃ uppajjitthāti? ‖ Āmantā. / (Ka) yassa purisindriyaṃ uppajjitth
+   B …း သောမနဿိန္ဒြေ ဖြစ်ပေါ်လိမ့်မည်၊ ထိုသူအား ပုရိသိန္ဒြေ ဖြစ်ပေါ်ခဲ့သလော။ ‖ ဟုတ်ပါသည်။ / (က) အကြင်သူအား ပုရိသိန္ဒြေ ဖြစ်ပေါ်ခဲ့၏၊ ထိုသူအား ဥပေက္ခိ
+^6-10-299 cut 30
+   P …ti tassa tattha cakkhundriyaṃ uppajjissatīti? ‖ Arūpānaṃ tesaṃ tattha manindriyaṃ uppajjissat
+   B …ြေ ဖြစ်ပေါ်လိမ့်မည်၊ ထိုသူအား ထိုနေရာ၌ စက္ခုန္ဒြေ ဖြစ်ပေါ်လိမ့်မည်လော။ ‖ ရုပ်မရှိသော ဘုံ၌ ရှိသူတို့အား ထိုနေရာ၌ မနိန္ဒြေ ဖြစ်ပေါ်လိမ့်မည်၊ သို့
+^6-7-94 cut 6
+   P …na…pe… vicikicchānusayena sānusayoti? Natthi. ‖ Yo vā pana yato vicikicchānusayena sānusayo s
+   B …ုသူသည် ထိုနေရာ၌ ဒိဋ္ဌိ အနုသယ… ဝိစိကိစ္ဆာ အနုသယ ရှိသူ ဖြစ်သလော။ မရှိပါ။ ‖ တစ်ဖန် အကြင်သူသည် အကြင်နေရာ၌ ဝိစိကိစ္ဆာ အနုသယ ရှိသူ ဖြစ်၏၊ ထိုသူသည် ထိ
+^6-7-7 cut 1
+   P …āgānusayo…pe… avijjānusayo anusetīti? Āmantā. ‖ Yassa vā pana avijjānusayo anuseti tassa vici
+   B …ာင်း၏၊ ထိုသူအား ဘဝရာဂ အနုသယ… အဝိဇ္ဇာ အနုသယ ကိန်းအောင်းသလော။ ဟုတ်ပါသည်။ ‖ တစ်ဖန် အကြင်သူအား အဝိဇ္ဇာ အနုသယ ကိန်းအောင်း၏၊ ထိုသူအား ဝိစိကိစ္ဆာ အနုသ
+^6-9-92 cut 2
+   P …ca tesaṃ tattha akusalā dhammā uppajjissanti. ‖ Itaresaṃ catuvokārānaṃ pañcavokārānaṃ tesaṃ t
+   B … သို့သော် ထိုသူတို့အား ထိုနေရာ၌ အကုသိုလ် တရားများ မဖြစ်ပေါ်ကြလိမ့်မည်။ ‖ ခန္ဓာ လေးပါး ရှိသော ဘဝနှင့် ခန္ဓာ ငါးပါး ရှိသော ဘဝ၌ ရှိသော အခြားသူတို့
+^6-10-417 cut 5
+   P …no ca tesaṃ tattha purisindriyaṃ uppajjittha. ‖ Kāmāvacarānaṃ tesaṃ tattha jīvitindriyañca up
+   B …ပေါ်လိမ့်မည်၊ သို့သော် ထိုသူတို့အား ထိုနေရာ၌ ပုရိသိန္ဒြေ မဖြစ်ပေါ်ခဲ့။ ‖ ကာမဘုံ၌ ရှိသူတို့အား ထိုနေရာ၌ ဇီဝိတိန္ဒြေလည်း ဖြစ်ပေါ်လိမ့်မည်၊ ပုရိသိ
+^6-5-105 cut 3
+   P …ca tesaṃ tattha maggasaccaṃ na nirujjhissati. ‖ Aggamaggassa bhaṅgakkhaṇe arahantānaṃ asaññas
+   B …ို့သော် ထိုသူတို့အား ထိုနေရာ၌ မဂ္ဂသစ္စာ မချုပ်ငြိမ်းလိမ့်မည်ကား မဟုတ်။ ‖ အမြတ်ဆုံး မဂ်၏ ပြိုပျက်ခြင်း ခဏ၌၊ ရဟန္တာတို့နှင့် အသညသတ်တို့အား ထိုနေရ
+^6-10-287 cut 1
+   P … paññindriyaṃ…pe… manindriyaṃ uppajjissatīti? ‖ Āmantā. / Yassa vā pana manindriyaṃ uppajjiss
+   B …လိမ့်မည်၊ ထိုသူအား သဒ္ဓိန္ဒြေ… ပညိန္ဒြေ… မနိန္ဒြေ ဖြစ်ပေါ်လိမ့်မည်လော။ ‖ ဟုတ်ပါသည်။ / တစ်ဖန် အကြင်သူအား မနိန္ဒြေ ဖြစ်ပေါ်လိမ့်မည်၊ ထိုသူအား ဥပေ
+^6-7-334 cut 7
+   P … kati anusayā nānusenti, kati anusayā bhaṅgā? ‖ Arūpadhātuyā cutassa na rūpadhātuṃ na arūpadh
+   B … အနုသယ မည်မျှ မကိန်းအောင်းကြသနည်း၊ ခွဲခြားရမည့် အနုသယ မည်မျှ ရှိသနည်း။ ‖ အရူပဓာတ်မှ စုတေ၍ သိမ်မွေ့သော ရုပ်ဘုံလည်း မဟုတ်၊ အရူပဓာတ်လည်း မဟုတ်သော 
+^6-10-231 cut 4
+   P …ti tassa tattha cakkhundriyaṃ na uppajjatīti? ‖ Asotakānaṃ sacakkhukānaṃ upapajjantānaṃ tesaṃ
+   B …ေရာ၌ သောတိန္ဒြေ မဖြစ်ပေါ်၊ ထိုသူအား ထိုနေရာ၌ စက္ခုန္ဒြေ မဖြစ်ပေါ်သလော။ ‖ နား မရှိဘဲ မျက်စိ ရှိလျက် ပြန်လည် ဖြစ်ပေါ်ဆဲသူတို့အား ထိုနေရာ၌ သောတိန္
+^6-7-57 cut 8
+   P …i, no ca tesaṃ tattha paṭighānusayo nānuseti. ‖ Tesaññeva puggalānaṃ apariyāpanne tesaṃ tatth
+   B …း၊ သို့သော် ထိုသူတို့အား ထိုနေရာ၌ ပဋိဃ အနုသယ မကိန်းအောင်းသည်ကား မဟုတ်။ ‖ ထိုပုဂ္ဂိုလ်တို့အားပင် ဘဝဘုံတို့၌ အကျုံးမဝင်သော အရာ ဟူသော ထိုနေရာ၌ မာန
+^6-10-221 cut 3
+   P …añca na uppajjati manindriyañca na uppajjati. ‖ (Kha) yassa vā pana manindriyaṃ na uppajjati 
+   B …ို့နှင့် အသညသတ်တို့အား ပညိန္ဒြေလည်း မဖြစ်ပေါ်၊ မနိန္ဒြေလည်း မဖြစ်ပေါ်။ ‖ (ခ) တစ်ဖန် အကြင်သူအား မနိန္ဒြေ မဖြစ်ပေါ်၊ ထိုသူအား ပညိန္ဒြေ မဖြစ်ပေါ်သ
+^6-9-193 cut 2
+   P …santi tassa kusalā dhammā na uppajjissantīti? ‖ Yassa cittassa anantarā aggamaggaṃ paṭilabhis
+   B …ုပ်ငြိမ်းကြလိမ့်မည်၊ ထိုသူအား ကုသိုလ် တရားများ မဖြစ်ပေါ်ကြလိမ့်မည်လော။ ‖ အကြင်စိတ်၏ ချက်ချင်း နောက်၌ အမြတ်ဆုံး မဂ်ကို ရရှိမည့်သူတို့အား အကုသိုလ
+^6-10-448 cut 2
+   P …no ca anaññātaññassāmītindriyaṃ na bhāvittha. ‖ Dve puggalā domanassindriyañca nappajahittha 
+   B …ု မပယ်ခဲ့ကြ၊ သို့သော် အနညာတညဿာမီတိန္ဒြေကို မပွားများခဲ့ကြသည်ကား မဟုတ်။ ‖ ပုဂ္ဂိုလ် နှစ်ယောက်တို့သည် ဒေါမနဿိန္ဒြေကိုလည်း မပယ်ခဲ့ကြ၊ အနညာတညဿာမီတိ
