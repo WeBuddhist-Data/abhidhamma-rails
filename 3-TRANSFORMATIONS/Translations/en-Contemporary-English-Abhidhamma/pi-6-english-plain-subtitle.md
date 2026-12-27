@@ -23,7 +23,7 @@ status: draft
 translation_of: ckmavXWffdpwq6w2oenL5
 text_id: v8kaARDLmJRRDmXPugY8q
 edition_id: JyYmPmlUcY0RfhuMXCGZd
-toc_id: z2C3W5SnRNHLtgiAbM9OW
+toc_id: Jarp95XQ73sxktDhkCOET
 aligned_to_edition_id: YRz49QHmHD9yxLYx3k582
 ---
 
@@ -431,10 +431,11 @@ The remaining wholesome phenomena are not wholesome roots-of-roots.
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-1-54a]]
 
 (a) Whatever phenomena are wholesome – are they all of one root-of-roots with a wholesome root? Yes.
-(b) And whatever are of one root-of-roots with a wholesome root – are they all wholesome phenomena? ^6-1-54a
+(b) And whatever are of one root-of-roots with a wholesome root – ^6-1-54a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-1-54b]]
 
+are they all wholesome phenomena?
 Material form produced by wholesome phenomena is of one root-of-roots with a wholesome root, but is not wholesome. What is wholesome is both of one root-of-roots with a wholesome root and wholesome. ^6-1-54b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-1-55a]]
@@ -503,10 +504,11 @@ Material form produced by wholesome phenomena is based on a wholesome root-of-ro
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-1-60a]]
 
 (a) Whatever phenomena are wholesome – are they all based on one root-of-roots with a wholesome root? Yes.
-(b) And whatever are based on one root-of-roots with a wholesome root – are they all wholesome phenomena? ^6-1-60a
+(b) And whatever are based on one root-of-roots with a wholesome root – ^6-1-60a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-1-60b]]
 
+are they all wholesome phenomena?
 Material form produced by wholesome phenomena is based on one root-of-roots with a wholesome root, but is not wholesome. What is wholesome is both based on one root-of-roots with a wholesome root and wholesome. ^6-1-60b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-1-61a]]
@@ -1583,10 +1585,11 @@ The remaining aggregates are not the aggregate of form.
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-2-29c]]
 
 The aggregate of perception is both an aggregate and the aggregate of perception. The remaining aggregates are not the aggregate of perception.
-(a) Is feeling the aggregate of feeling? Yes. ^6-2-29c
+(a) Is feeling the aggregate of feeling? ^6-2-29c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-2-29d]]
 
+Yes.
 (b) Are the aggregates the aggregate of formations?
 The aggregate of formations is both an aggregate and the aggregate of formations. ^6-2-29d
 
@@ -1703,10 +1706,11 @@ The remaining aggregates are not the aggregate of form.
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-2-32c]]
 
 The aggregate of feeling is both an aggregate and the aggregate of feeling. The remaining aggregates are not the aggregate of feeling.
-(a) Is consciousness the aggregate of consciousness? Yes. ^6-2-32c
+(a) Is consciousness the aggregate of consciousness? ^6-2-32c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-2-32d]]
 
+Yes.
 (b) Are the aggregates the aggregate of perception?
 The aggregate of perception is both an aggregate and the aggregate of perception. ^6-2-32d
 
@@ -1948,10 +1952,11 @@ The remaining aggregates are not the aggregate of form.
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-2-41c]]
 
 The aggregate of perception is both an aggregate and the aggregate of perception. The remaining aggregates are not the aggregate of perception.
-(a) Is feeling an aggregate? Yes. ^6-2-41c
+(a) Is feeling an aggregate? ^6-2-41c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-2-41d]]
 
+Yes.
 (b) Are the aggregates the aggregate of formations?
 The aggregate of formations is both an aggregate and the aggregate of formations. ^6-2-41d
 
@@ -2014,10 +2019,11 @@ The aggregate of feeling is both an aggregate and the aggregate of feeling. The 
 
 (b) Are the aggregates the aggregate of perception?
 The aggregate of perception is both an aggregate and the aggregate of perception. The remaining aggregates are not the aggregate of perception.
-(a) Are formations an aggregate? Yes. ^6-2-43d
+(a) Are formations an aggregate? ^6-2-43d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-2-43e]]
 
+Yes.
 (b) Are the aggregates the aggregate of consciousness?
 The aggregate of consciousness is both an aggregate and the aggregate of consciousness. The remaining aggregates are not the aggregate of consciousness. ^6-2-43e
 
@@ -2088,10 +2094,11 @@ Apart from material form and the aggregates, the rest are neither material form 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-2-46a]]
 
 (a) Is what is not feeling not an aggregate?
-Apart from feeling, the remaining aggregates are not feeling, but they are aggregates. Apart from feeling and the aggregates, the rest are neither feeling nor aggregates. ^6-2-46a
+Apart from feeling, the remaining aggregates are not feeling, but they are aggregates. Apart from feeling and the aggregates, ^6-2-46a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-2-46b]]
 
+the rest are neither feeling nor aggregates.
 (b) Is what is not an aggregate not the aggregate of form? Yes.
 (a) Is what is not feeling not an aggregate?
 Apart from feeling, the remaining aggregates are not feeling, but they are aggregates. ^6-2-46b
@@ -2120,10 +2127,11 @@ Apart from feeling and the aggregates, the rest are neither feeling nor aggregat
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-2-47a]]
 
 (a) Is what is not perception not an aggregate?
-Apart from perception, the remaining aggregates are not perception, but they are aggregates. Apart from perception and the aggregates, the rest are neither perception nor aggregates. ^6-2-47a
+Apart from perception, the remaining aggregates are not perception, but they are aggregates. Apart from perception and the aggregates, ^6-2-47a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-2-47b]]
 
+the rest are neither perception nor aggregates.
 (b) Is what is not an aggregate not the aggregate of form? Yes.
 (a) Is what is not perception not an aggregate?
 Apart from perception, the remaining aggregates are not perception, but they are aggregates. ^6-2-47b
@@ -2639,10 +2647,11 @@ For those being reborn in the Pure Abodes and those being reborn as non-percipie
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-2-72c]]
 
-but the aggregate of feeling has not arisen there. For the others being reborn in five-aggregate existence, the aggregate of form arises there, and the aggregate of feeling has arisen there too. ^6-2-72c
+but the aggregate of feeling has not arisen there. For the others being reborn in five-aggregate existence, the aggregate of form arises there, ^6-2-72c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-2-72d]]
 
+and the aggregate of feeling has arisen there too.
 (b) And for whomever and wherever the aggregate of feeling has arisen, does the aggregate of form arise for them there? ^6-2-72d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-2-72e]]
@@ -2973,10 +2982,11 @@ For those passing away from five-aggregate existence and those in the formless s
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-2-90c]]
 
-For those attaining final nibbāna in five-aggregate existence, those in their final existence in the formless sphere and those passing away from among non-percipient beings, the aggregate of form does not arise there, and the aggregate of feeling will not arise there either. ^6-2-90c
+For those attaining final nibbāna in five-aggregate existence, those in their final existence in the formless sphere and those passing away from among non-percipient beings, the aggregate of form does not arise there, ^6-2-90c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-2-90d]]
 
+and the aggregate of feeling will not arise there either.
 (b) And for whomever and wherever the aggregate of feeling will not arise, does the aggregate of form not arise for them there? ^6-2-90d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-2-90e]]
@@ -4531,10 +4541,11 @@ For those in their final existence being reborn in five-aggregate existence and 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-2-183c]]
 
-the aggregate of form will not arise there, but the aggregate of feeling will cease there. For those attaining final nibbāna, the aggregate of form will not arise there, and the aggregate of feeling will not cease there either. ^6-2-183c
+the aggregate of form will not arise there, but the aggregate of feeling will cease there. For those attaining final nibbāna, the aggregate of form will not arise there, ^6-2-183c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-2-183d]]
 
+and the aggregate of feeling will not cease there either.
 (b) And for whomever and wherever the aggregate of feeling will not cease, will the aggregate of form not arise for them there? ^6-2-183d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-2-183e]]
@@ -4909,10 +4920,11 @@ For those attaining final nibbāna, the aggregate of perception will not cease t
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-2-205f]]
 
-For those attaining final nibbāna in the Pure Abodes and non-percipient beings, the aggregate of perception will not cease there, and the aggregate of feeling has not arisen there either. ^6-2-205f
+For those attaining final nibbāna in the Pure Abodes and non-percipient beings, the aggregate of perception will not cease there, ^6-2-205f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-2-205g]]
 
+and the aggregate of feeling has not arisen there either.
 The section on arising and ending.
 The section on occurrence is complete. ^6-2-205g
 
@@ -5622,10 +5634,11 @@ The divine eye and the eye of wisdom are eyes, but not the eye base. The eye bas
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-12d]]
 
 Are the bases the nose base?…pe… are the bases the mind-object base?
-The mind-object base is both a base and the mind-object base. The remaining bases are not the mind-object base. ^6-3-12d
+The mind-object base is both a base and the mind-object base. ^6-3-12d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-12e]]
 
+The remaining bases are not the mind-object base.
 Is the ear the ear base?…pe… the remaining bases are not the mind-object base…pe…
 Is a phenomenon the mind-object base? ^6-3-12e
 
@@ -5692,10 +5705,11 @@ Is what is not a base not the ear base?…pe… is what is not a base not the mi
 
 (a) Is the eye a base? Yes.
 (b) Are the bases the eye base?
-The eye base is both a base and the eye base. The remaining bases are not the eye base. ^6-3-14a
+The eye base is both a base and the eye base. ^6-3-14a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-14b]]
 
+The remaining bases are not the eye base.
 Is the ear a base?
 Yes.…pe… the nose… the tongue… the body… material form… sound… scent… taste… the tangible… the mind… ^6-3-14b
 
@@ -5723,10 +5737,11 @@ Is what is not the ear not a base? ^6-3-15b
 
 Apart from the ear…pe… apart from the nose…pe… apart from the tongue…pe… nor bases.
 Is what is not a base not the tongue base? Yes.
-(a) Is what is not the body not a base? Yes. ^6-3-15c
+(a) Is what is not the body not a base? ^6-3-15c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-15d]]
 
+Yes.
 (b) Is what is not a base not the body base? Yes.
 Is what is not material form not a base?
 Apart from material form…pe… apart from sound…pe… apart from scent…pe… apart from taste…pe… ^6-3-15d
@@ -5766,10 +5781,11 @@ The mind-object base is both a base and the mind-object base. ^6-3-16b
 
 The remaining bases are not the mind-object base.
 Is the ear a base? Yes.
-Are the bases the eye base?…pe… are not the eye base…pe… Are the bases the mind-object base?…pe… are not the mind-object base. ^6-3-16c
+Are the bases the eye base?…pe… are not the eye base…pe… ^6-3-16c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-16d]]
 
+Are the bases the mind-object base?…pe… are not the mind-object base.
 Is the nose a base? Yes.
 Are the bases the eye base?…pe… ^6-3-16d
 
@@ -5789,10 +5805,11 @@ The mind base is both a base and the mind base. The remaining bases are not the 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-17a]]
 
 (a) Is what is not the eye not a base?
-Apart from the eye, the remaining bases are not the eye, but they are bases. Apart from the eye and the bases, the rest are neither the eye nor bases. ^6-3-17a
+Apart from the eye, the remaining bases are not the eye, but they are bases. Apart from the eye and the bases, ^6-3-17a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-17b]]
 
+the rest are neither the eye nor bases.
 (b) Is what is not a base not the ear base? Yes.
 Is what is not the eye not a base?
 Apart from the eye, the remaining bases are not the eye, but they are bases. ^6-3-17b
@@ -5985,10 +6002,11 @@ For those being reborn with mind and material form, the mind base arises, and th
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-20e]]
 
 (a) For whomever the visible-form base arises, does the mind-object base arise for them? Yes.
-(b) And for whomever the mind-object base arises, does the visible-form base arise for them? ^6-3-20e
+(b) And for whomever the mind-object base arises, ^6-3-20e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-20f]]
 
+does the visible-form base arise for them?
 For those being reborn without material form, the mind-object base arises, but the visible-form base does not arise. ^6-3-20f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-20g]]
@@ -5998,10 +6016,11 @@ For those being reborn with material form, the mind-object base arises, and the 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-21a]]
 
 (a) For whomever the mind base arises, does the mind-object base arise for them? Yes.
-(b) And for whomever the mind-object base arises, does the mind base arise for them? ^6-3-21a
+(b) And for whomever the mind-object base arises, ^6-3-21a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-21b]]
 
+does the mind base arise for them?
 For those being reborn without mind, the mind-object base arises, but the mind base does not arise. ^6-3-21b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-21c]]
@@ -6579,10 +6598,11 @@ the present and future, and the past and future. Only the extra wording, such as
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-41b]]
 
-(b) And for whomever and wherever the ear base has arisen, has the eye base arisen for them there? Yes. ^6-3-41b
+(b) And for whomever and wherever the ear base has arisen, has the eye base arisen for them there? ^6-3-41b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-41c]]
 
+Yes.
 (a) For whomever and wherever the eye base has arisen, has the nose base arisen for them there? ^6-3-41c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-41d]]
@@ -6595,10 +6615,11 @@ For those in the sense sphere, the eye base has arisen there, and the nose base 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-41f]]
 
-(b) And for whomever and wherever the nose base has arisen, has the eye base arisen for them there? Yes. ^6-3-41f
+(b) And for whomever and wherever the nose base has arisen, has the eye base arisen for them there? ^6-3-41f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-41g]]
 
+Yes.
 (a) For whomever and wherever the eye base has arisen, has the visible-form base arisen for them there? Yes. ^6-3-41g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-41h]]
@@ -6959,10 +6980,11 @@ For those in the Pure Abodes, the mind base has not arisen there, and the mind-o
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-52b]]
 
-(b) And for whomever the ear base will arise, will the eye base arise for them? Yes. ^6-3-52b
+(b) And for whomever the ear base will arise, will the eye base arise for them? ^6-3-52b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-52c]]
 
+Yes.
 (a) For whomever the eye base will arise, will the nose base arise for them? ^6-3-52c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-52d]]
@@ -6975,10 +6997,11 @@ For the others, the eye base will arise, and the nose base will arise too. ^6-3-
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-52f]]
 
-(b) And for whomever the nose base will arise, will the eye base arise for them? Yes. ^6-3-52f
+(b) And for whomever the nose base will arise, will the eye base arise for them? ^6-3-52f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-52g]]
 
+Yes.
 (a) For whomever the eye base will arise, will the visible-form base arise for them? Yes. ^6-3-52g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-52h]]
@@ -7037,10 +7060,11 @@ For the others, the mind-object base will arise, and the nose base will arise to
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-54a]]
 
-For whomever the visible-form base will arise, will the mind base…pe… the mind-object base arise for them? Yes. ^6-3-54a
+For whomever the visible-form base will arise, will the mind base…pe… the mind-object base arise for them? ^6-3-54a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-54b]]
 
+Yes.
 And for whomever the mind-object base will arise, will the visible-form base arise for them? ^6-3-54b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-54c]]
@@ -7073,10 +7097,11 @@ Wherever the eye base will arise…pe… ^6-3-56
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-57b]]
 
-(b) And for whomever and wherever the ear base will arise, will the eye base arise for them there? Yes. ^6-3-57b
+(b) And for whomever and wherever the ear base will arise, will the eye base arise for them there? ^6-3-57b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-57c]]
 
+Yes.
 (a) For whomever and wherever the eye base will arise, will the nose base arise for them there? ^6-3-57c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-57d]]
@@ -7089,10 +7114,11 @@ For those in the sense sphere, the eye base will arise there, and the nose base 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-57f]]
 
-(b) And for whomever and wherever the nose base will arise, will the eye base arise for them there? Yes. ^6-3-57f
+(b) And for whomever and wherever the nose base will arise, will the eye base arise for them there? ^6-3-57f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-57g]]
 
+Yes.
 (a) For whomever and wherever the eye base will arise, will the visible-form base arise for them there? Yes. ^6-3-57g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-57h]]
@@ -7157,10 +7183,11 @@ For those in the sense sphere, the visible-form base will arise there, and the n
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-58e]]
 
-For whomever and wherever the nose base will arise, will the mind base…pe… the mind-object base arise for them there? Yes. ^6-3-58e
+For whomever and wherever the nose base will arise, will the mind base…pe… the mind-object base arise for them there? ^6-3-58e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-58f]]
 
+Yes.
 And for whomever and wherever the mind-object base will arise, will the nose base arise for them there? ^6-3-58f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-58g]]
@@ -7543,10 +7570,11 @@ For those being reborn with eyes, the ear base has arisen, and the eye base aris
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-70e]]
 
-For whomever the eye base arises, has the nose base…pe… the visible-form base… the mind base… the mind-object base arisen for them? Yes. ^6-3-70e
+For whomever the eye base arises, has the nose base…pe… the visible-form base… the mind base… the mind-object base arisen for them? ^6-3-70e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-70f]]
 
+Yes.
 And for whomever the mind-object base has arisen, does the eye base arise for them? ^6-3-70f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-70g]]
@@ -7576,10 +7604,11 @@ For those being reborn with a nose, the mind-object base has arisen, and the nos
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-72a]]
 
-For whomever the visible-form base arises, has the mind base…pe… the mind-object base arisen for them? Yes. ^6-3-72a
+For whomever the visible-form base arises, has the mind base…pe… the mind-object base arisen for them? ^6-3-72a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-72b]]
 
+Yes.
 And for whomever the mind-object base has arisen, does the visible-form base arise for them? ^6-3-72b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-72c]]
@@ -7684,10 +7713,11 @@ For those passing away from five-aggregate existence, those being reborn in the 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-75r]]
 
-For those being reborn with eyes, the visible-form base has arisen there, and the eye base arises there too. ^6-3-75r
+For those being reborn with eyes, the visible-form base has arisen there, ^6-3-75r
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-75s]]
 
+and the eye base arises there too.
 (a) For whomever and wherever the eye base arises, has the mind base arisen for them there? ^6-3-75s
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-75t]]
@@ -7866,10 +7896,11 @@ For those being reborn with mind, the mind-object base has arisen there, and the
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-79c]]
 
-For whomever the eye base does not arise, has the nose base…pe… the visible-form base… the mind base… the mind-object base not arisen for them? It has arisen. ^6-3-79c
+For whomever the eye base does not arise, has the nose base…pe… the visible-form base… the mind base… the mind-object base not arisen for them? ^6-3-79c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-79d]]
 
+It has arisen.
 And for whomever the mind-object base has not arisen, does the eye base not arise for them? There is no such case. ^6-3-79d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-80a]]
@@ -8168,10 +8199,11 @@ For those in their final existence being reborn in five-aggregate existence and 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-86i]]
 
-For the others being reborn with eyes, the eye base arises, and the nose base will arise too. ^6-3-86i
+For the others being reborn with eyes, the eye base arises, ^6-3-86i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-86j]]
 
+and the nose base will arise too.
 (b) And for whomever the nose base will arise, does the eye base arise for them? ^6-3-86j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-86k]]
@@ -8693,10 +8725,11 @@ For those in their final existence being reborn in five-aggregate existence and 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-95f]]
 
-For those attaining final nibbāna in five-aggregate existence, those in their final existence in the formless sphere and those passing away who will be reborn in the formless sphere and attain final nibbāna, the ear base will not arise, and the eye base does not arise either. ^6-3-95f
+For those attaining final nibbāna in five-aggregate existence, those in their final existence in the formless sphere and those passing away who will be reborn in the formless sphere and attain final nibbāna, ^6-3-95f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-95g]]
 
+the ear base will not arise, and the eye base does not arise either.
 (a) For whomever the eye base does not arise, will the nose base not arise for them? ^6-3-95g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-95h]]
@@ -8751,10 +8784,11 @@ For those in their final existence being reborn in five-aggregate existence and 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-95t]]
 
-For those attaining final nibbāna in five-aggregate existence, those in their final existence in the formless sphere and those passing away who will be reborn in the formless sphere and attain final nibbāna, the visible-form base will not arise, and the eye base does not arise either. ^6-3-95t
+For those attaining final nibbāna in five-aggregate existence, those in their final existence in the formless sphere and those passing away who will be reborn in the formless sphere and attain final nibbāna, ^6-3-95t
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-95u]]
 
+the visible-form base will not arise, and the eye base does not arise either.
 (a) For whomever the eye base does not arise, will the mind base not arise for them? ^6-3-95u
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-95v]]
@@ -8843,10 +8877,11 @@ For all those passing away and those being reborn without a nose, the nose base 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-96k]]
 
-For those attaining final nibbāna in the sense sphere and those in their final existence in the fine-material and formless spheres, the nose base does not arise, and the mind-object base will not arise either. ^6-3-96k
+For those attaining final nibbāna in the sense sphere and those in their final existence in the fine-material and formless spheres, the nose base does not arise, ^6-3-96k
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-96l]]
 
+and the mind-object base will not arise either.
 And for whomever the mind-object base will not arise, does the nose base not arise for them? ^6-3-96l
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-96m]]
@@ -9023,10 +9058,11 @@ For those in their final existence being reborn in five-aggregate existence, the
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-100aa]]
 
-For those attaining final nibbāna in five-aggregate existence, those in their final existence in the formless sphere and non-percipient beings, the mind base will not arise there, and the eye base does not arise there either. ^6-3-100aa
+For those attaining final nibbāna in five-aggregate existence, those in their final existence in the formless sphere and non-percipient beings, the mind base will not arise there, ^6-3-100aa
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-100ab]]
 
+and the eye base does not arise there either.
 (a) For whomever and wherever the eye base does not arise, will the mind-object base not arise for them there? ^6-3-100ab
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-100ac]]
@@ -9079,10 +9115,11 @@ For those in their final existence being reborn in the sense sphere, the visible
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-101g]]
 
-For those attaining final nibbāna in the sense sphere, those in their final existence in the fine-material sphere and those in the formless sphere, the visible-form base will not arise there, and the nose base does not arise there either. ^6-3-101g
+For those attaining final nibbāna in the sense sphere, those in their final existence in the fine-material sphere and those in the formless sphere, the visible-form base will not arise there, ^6-3-101g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-101h]]
 
+and the nose base does not arise there either.
 (a) For whomever and wherever the nose base does not arise, will the mind base not arise for them there? ^6-3-101h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-101i]]
@@ -9107,10 +9144,11 @@ For those in their final existence being reborn in the sense sphere, the mind ba
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-101n]]
 
-For those attaining final nibbāna in the sense sphere, those in their final existence in the fine-material and formless spheres and non-percipient beings, the mind base will not arise there, and the nose base does not arise there either. ^6-3-101n
+For those attaining final nibbāna in the sense sphere, those in their final existence in the fine-material and formless spheres and non-percipient beings, the mind base will not arise there, ^6-3-101n
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-101o]]
 
+and the nose base does not arise there either.
 (a) For whomever and wherever the nose base does not arise, will the mind-object base not arise for them there? ^6-3-101o
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-101p]]
@@ -9119,10 +9157,11 @@ For all those passing away and those being reborn without a nose, the nose base 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-101q]]
 
-For those attaining final nibbāna in the sense sphere and those in their final existence in the fine-material and formless spheres, the nose base does not arise there, and the mind-object base will not arise there either. ^6-3-101q
+For those attaining final nibbāna in the sense sphere and those in their final existence in the fine-material and formless spheres, the nose base does not arise there, ^6-3-101q
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-101r]]
 
+and the mind-object base will not arise there either.
 (b) And for whomever and wherever the mind-object base will not arise, does the nose base not arise for them there? ^6-3-101r
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-101s]]
@@ -9147,10 +9186,11 @@ For those passing away from five-aggregate existence and those in the formless s
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-102c]]
 
-For those attaining final nibbāna in five-aggregate existence, those in their final existence in the formless sphere and those passing away from among non-percipient beings, the visible-form base does not arise there, and the mind base will not arise there either. ^6-3-102c
+For those attaining final nibbāna in five-aggregate existence, those in their final existence in the formless sphere and those passing away from among non-percipient beings, the visible-form base does not arise there, ^6-3-102c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-102d]]
 
+and the mind base will not arise there either.
 (b) And for whomever and wherever the mind base will not arise, does the visible-form base not arise for them there? ^6-3-102d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-102e]]
@@ -9235,10 +9275,11 @@ the eye base has arisen, but the ear base will not arise. For the others, the ey
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-104d]]
 
-(b) And for whomever the ear base will arise, has the eye base arisen for them? Yes. ^6-3-104d
+(b) And for whomever the ear base will arise, has the eye base arisen for them? ^6-3-104d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-104e]]
 
+Yes.
 (a) For whomever the eye base has arisen, will the nose base arise for them? ^6-3-104e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-104f]]
@@ -9351,10 +9392,11 @@ For the others in five-aggregate existence, the eye base has arisen there, and t
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-109d]]
 
-(b) And for whomever and wherever the ear base will arise, has the eye base arisen for them there? Yes. ^6-3-109d
+(b) And for whomever and wherever the ear base will arise, has the eye base arisen for them there? ^6-3-109d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-109e]]
 
+Yes.
 (a) For whomever and wherever the eye base has arisen, will the nose base arise for them there? ^6-3-109e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-109f]]
@@ -10282,10 +10324,11 @@ For the others, the eye base will cease, and the nose base will cease too. ^6-3-
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-133f]]
 
-(b) And for whomever the nose base will cease, will the eye base cease for them? Yes. ^6-3-133f
+(b) And for whomever the nose base will cease, will the eye base cease for them? ^6-3-133f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-133g]]
 
+Yes.
 (a) For whomever the eye base will cease, will the visible-form base cease for them? Yes. ^6-3-133g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-133h]]
@@ -10388,10 +10431,11 @@ For those in the fine-material sphere…pe… for those in the sense sphere…pe
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-138c]]
 
 (b) And for whomever and wherever…pe…? Yes.
-(a) For whomever and wherever the eye base will cease, will the visible-form base cease for them there? Yes. ^6-3-138c
+(a) For whomever and wherever the eye base will cease, will the visible-form base cease for them there? ^6-3-138c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-138d]]
 
+Yes.
 (b) And for whomever and wherever the visible-form base will cease, will the eye base cease for them there? ^6-3-138d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-138e]]
@@ -10422,10 +10466,11 @@ For non-percipient beings and those in the formless sphere…pe… for those in 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-139b]]
 
 For those in the fine-material sphere…pe… for those in the sense sphere…pe…
-(a) For whomever and wherever the nose base will cease, will the mind base cease for them there? Yes. ^6-3-139b
+(a) For whomever and wherever the nose base will cease, will the mind base cease for them there? ^6-3-139b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-139c]]
 
+Yes.
 (b) And for whomever and wherever…pe…?
 For those in the fine-material sphere and those in the formless sphere…pe… for those in the sense sphere…pe… ^6-3-139c
 
@@ -10800,10 +10845,11 @@ For those passing away with eyes, the ear base has ceased, and the eye base ceas
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-151e]]
 
-For whomever the eye base ceases, has the nose base…pe… the visible-form base…pe… the mind base…pe… the mind-object base ceased for them? Yes. ^6-3-151e
+For whomever the eye base ceases, has the nose base…pe… the visible-form base…pe… the mind base…pe… the mind-object base ceased for them? ^6-3-151e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-151f]]
 
+Yes.
 And for whomever the mind-object base has ceased, does the eye base cease for them? ^6-3-151f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-151g]]
@@ -10833,10 +10879,11 @@ For those passing away with a nose, the mind-object base has ceased, and the nos
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-153a]]
 
-For whomever the visible-form base ceases, has the mind base…pe… the mind-object base ceased for them? Yes. ^6-3-153a
+For whomever the visible-form base ceases, has the mind base…pe… the mind-object base ceased for them? ^6-3-153a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-153b]]
 
+Yes.
 And for whomever the mind-object base has ceased, does the visible-form base cease for them? ^6-3-153b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-153c]]
@@ -11123,10 +11170,11 @@ For those passing away with mind, the mind-object base has ceased there, and the
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-160c]]
 
-For whomever the eye base…pe… the nose base…pe… the visible-form base…pe… the mind base does not cease, has the mind-object base not ceased for them? It has ceased. ^6-3-160c
+For whomever the eye base…pe… the nose base…pe… the visible-form base…pe… the mind base does not cease, has the mind-object base not ceased for them? ^6-3-160c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-160d]]
 
+It has ceased.
 And for whomever the mind-object base has not ceased, does the mind base not cease for them? There is no such case. ^6-3-160d
 
 ##### (e) Negative: Place ^6-3-22-5-0
@@ -11765,10 +11813,11 @@ For all those being reborn and those passing away without eyes, the eye base doe
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-175i]]
 
-For those in their final existence being reborn in the fine-material sphere and those in their final existence in the formless sphere, the eye base does not cease, and the nose base will not cease either. ^6-3-175i
+For those in their final existence being reborn in the fine-material sphere and those in their final existence in the formless sphere, the eye base does not cease, ^6-3-175i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-175j]]
 
+and the nose base will not cease either.
 (b) And for whomever the nose base will not cease, does the eye base not cease for them? ^6-3-175j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-175k]]
@@ -11777,10 +11826,11 @@ For those attaining final nibbāna in five-aggregate existence and those passing
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-175l]]
 
-For those in their final existence being reborn in the fine-material sphere and those in their final existence in the formless sphere, the nose base will not cease, and the eye base does not cease either. ^6-3-175l
+For those in their final existence being reborn in the fine-material sphere and those in their final existence in the formless sphere, the nose base will not cease, ^6-3-175l
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-175m]]
 
+and the eye base does not cease either.
 (a) For whomever the eye base does not cease, will the visible-form base not cease for them? ^6-3-175m
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-175n]]
@@ -12331,10 +12381,11 @@ For the others in the sense sphere, the eye base has ceased there, and the nose 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-189j]]
 
-(b) And for whomever and wherever the nose base will cease, has the eye base ceased for them there? Yes. ^6-3-189j
+(b) And for whomever and wherever the nose base will cease, has the eye base ceased for them there? ^6-3-189j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-189k]]
 
+Yes.
 (a) For whomever and wherever the eye base has ceased, will the visible-form base cease for them there? ^6-3-189k
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-189l]]
@@ -12626,10 +12677,11 @@ For those being reborn in the Pure Abodes and those in the formless sphere, the 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-195s]]
 
-For those attaining final nibbāna in the Pure Abodes, those attaining final nibbāna in the formless sphere and non-percipient beings, the eye base has not ceased there, and the mind base will not cease there either. ^6-3-195s
+For those attaining final nibbāna in the Pure Abodes, those attaining final nibbāna in the formless sphere and non-percipient beings, the eye base has not ceased there, ^6-3-195s
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-195t]]
 
+and the mind base will not cease there either.
 (b) And for whomever and wherever the mind base will not cease, has the eye base not ceased for them there? ^6-3-195t
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-195u]]
@@ -12638,10 +12690,11 @@ For those attaining final nibbāna in five-aggregate existence, the mind base wi
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-195v]]
 
-For those attaining final nibbāna in the Pure Abodes, those attaining final nibbāna in the formless sphere and non-percipient beings, the mind base will not cease there, and the eye base has not ceased there either. ^6-3-195v
+For those attaining final nibbāna in the Pure Abodes, those attaining final nibbāna in the formless sphere and non-percipient beings, the mind base will not cease there, ^6-3-195v
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-195w]]
 
+and the eye base has not ceased there either.
 (a) For whomever and wherever the eye base has not ceased, will the mind-object base not cease for them there? ^6-3-195w
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-195x]]
@@ -13269,10 +13322,11 @@ the mind-object base will cease, but the nose base will not arise. For the other
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-213a]]
 
-For whomever the visible-form base will arise, will the mind base…pe… the mind-object base cease for them? Yes. ^6-3-213a
+For whomever the visible-form base will arise, will the mind base…pe… the mind-object base cease for them? ^6-3-213a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-213b]]
 
+Yes.
 And for whomever the mind-object base will cease, will the visible-form base arise for them? ^6-3-213b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-213c]]
@@ -13723,10 +13777,11 @@ For those in their final existence being reborn in five-aggregate existence, non
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-225s]]
 
-For those attaining final nibbāna, the eye base will not arise there, and the mind-object base will not cease there either. ^6-3-225s
+For those attaining final nibbāna, the eye base will not arise there, ^6-3-225s
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-225t]]
 
+and the mind-object base will not cease there either.
 (b) And for whomever and wherever…pe…? Yes. (Based on the eye base.) ^6-3-225t
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-226a]]
@@ -13811,10 +13866,11 @@ For those in their final existence being reborn in five-aggregate existence and 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-227i]]
 
-but the mind-object base will cease there. For those attaining final nibbāna, the visible-form base will not arise there, and the mind-object base will not cease there either. ^6-3-227i
+but the mind-object base will cease there. For those attaining final nibbāna, the visible-form base will not arise there, ^6-3-227i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-227j]]
 
+and the mind-object base will not cease there either.
 (b) And for whomever and wherever…pe…? Yes. (Based on the visible-form base.) ^6-3-227j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-228a]]
@@ -13960,10 +14016,11 @@ For those being reborn with a nose, the mind-object base will cease, and the nos
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-232a]]
 
-For whomever the visible-form base arises, will the mind base…pe… the mind-object base cease for them? Yes. ^6-3-232a
+For whomever the visible-form base arises, will the mind base…pe… the mind-object base cease for them? ^6-3-232a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-232b]]
 
+Yes.
 And for whomever the mind-object base will cease, does the visible-form base arise for them? ^6-3-232b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-232c]]
@@ -14192,10 +14249,11 @@ For those attaining final nibbāna in five-aggregate existence, those in their f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-239e]]
 
-(b) And for whomever the ear base will not cease, does the eye base not arise for them? Yes. ^6-3-239e
+(b) And for whomever the ear base will not cease, does the eye base not arise for them? ^6-3-239e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-239f]]
 
+Yes.
 (a) For whomever the eye base does not arise, will the nose base not cease for them? ^6-3-239f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-239g]]
@@ -14369,10 +14427,11 @@ For those being reborn in the fine-material sphere, the nose base will not cease
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-244k]]
 
-For those attaining final nibbāna in the sense sphere, those passing away from the fine-material sphere, non-percipient beings and those in the formless sphere, the nose base will not cease there, and the eye base does not arise there either. ^6-3-244k
+For those attaining final nibbāna in the sense sphere, those passing away from the fine-material sphere, non-percipient beings and those in the formless sphere, the nose base will not cease there, ^6-3-244k
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-244l]]
 
+and the eye base does not arise there either.
 (a) For whomever and wherever the eye base does not arise, will the visible-form base not cease for them there? ^6-3-244l
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-3-244m]]
@@ -15169,10 +15228,11 @@ The mind-element is both an element and the mind-element. The remaining elements
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-4-14f]]
 
 The mind-consciousness element is both an element and the mind-consciousness element. The remaining elements are not the mind-consciousness element.
-(a) Is a phenomenon an element? Yes. ^6-4-14f
+(a) Is a phenomenon an element? ^6-4-14f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-4-14g]]
 
+Yes.
 (b) Are the elements the mind-object element?
 The mind-object element is both an element and the mind-object element. The remaining elements are not the mind-object element. ^6-4-14g
 
@@ -15270,10 +15330,11 @@ For those being reborn with eyes but without ears, the eye element arises, but t
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-4-18b]]
 
-For those being reborn with eyes and ears, the eye element arises, and the ear element arises too. ^6-4-18b
+For those being reborn with eyes and ears, the eye element arises, ^6-4-18b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-4-18c]]
 
+and the ear element arises too.
 (b) And for whomever the ear element arises, does the eye element arise for them? ^6-4-18c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-4-18d]]
@@ -15291,10 +15352,11 @@ For those being reborn with eyes but without a nose, the eye element arises, but
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-4-18g]]
 
-For those being reborn with eyes and a nose, the eye element arises, and the nose element arises too. ^6-4-18g
+For those being reborn with eyes and a nose, the eye element arises, ^6-4-18g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-4-18h]]
 
+and the nose element arises too.
 (b) And for whomever the nose element arises, does the eye element arise for them? ^6-4-18h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-4-18i]]
@@ -15803,10 +15865,11 @@ The truth of suffering is both a truth and the truth of suffering. ^6-5-20a
 The remaining truths are not the truth of suffering.
 Is origin a truth? Yes…pe…
 Is ending a truth? Yes…pe…
-(a) Is the path a truth? Yes. ^6-5-20b
+(a) Is the path a truth? ^6-5-20b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-20c]]
 
+Yes.
 (b) Are the truths the truth of the path?
 The truth of the path is both a truth and the truth of the path. The remaining truths are not the truth of the path. ^6-5-20c
 
@@ -15871,10 +15934,11 @@ The truth of the ending is both a truth and the truth of the ending. The remaini
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-23a]]
 
 (a) Is what is not suffering not a truth?
-Apart from suffering, the remaining truths are not suffering, but they are truths. Apart from suffering and the truths, the rest are neither suffering nor truths. ^6-5-23a
+Apart from suffering, the remaining truths are not suffering, but they are truths. Apart from suffering and the truths, ^6-5-23a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-23b]]
 
+the rest are neither suffering nor truths.
 (b) Is what is not a truth not the truth of the origin? Yes.
 Is what is not suffering not a truth?
 Apart from suffering, the remaining truths are not suffering, but they are truths. ^6-5-23b
@@ -15940,10 +16004,11 @@ but the truth of the origin does not arise. At the moment of arising of craving,
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-27d]]
 
-(b) And for whomever the truth of the origin arises, does the truth of suffering arise for them? Yes. ^6-5-27d
+(b) And for whomever the truth of the origin arises, does the truth of suffering arise for them? ^6-5-27d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-27e]]
 
+Yes.
 (a) For whomever the truth of suffering arises, does the truth of the path arise for them? ^6-5-27e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-27f]]
@@ -16051,10 +16116,11 @@ In the formless sphere, at the moment of arising of the path, the truth of suffe
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-32g]]
 
-For all those passing away, during life, at the moment of dissolution of consciousness, in the formless sphere, at the moment of arising of the fruit, the truth of suffering does not arise, and the truth of the path does not arise either. ^6-5-32g
+For all those passing away, during life, at the moment of dissolution of consciousness, in the formless sphere, at the moment of arising of the fruit, the truth of suffering does not arise, ^6-5-32g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-32h]]
 
+and the truth of the path does not arise either.
 (b) And for whomever the truth of the path does not arise, does the truth of suffering not arise for them? ^6-5-32h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-32i]]
@@ -16159,10 +16225,11 @@ In the formless sphere, at the moment of arising of the path, the truth of suffe
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-36h]]
 
-For all those passing away, during life, at the moment of dissolution of consciousness, in the formless sphere, at the moment of arising of the fruit, the truth of suffering does not arise there, and the truth of the path does not arise there either. ^6-5-36h
+For all those passing away, during life, at the moment of dissolution of consciousness, in the formless sphere, at the moment of arising of the fruit, the truth of suffering does not arise there, ^6-5-36h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-36i]]
 
+and the truth of the path does not arise there either.
 (b) And for whomever and wherever the truth of the path does not arise, does the truth of suffering not arise for them there? ^6-5-36i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-36j]]
@@ -16187,10 +16254,11 @@ At the moment of arising of the path, the truth of the origin does not arise the
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-37c]]
 
-For everyone, at the moment of dissolution of consciousness, at the moment of arising of consciousness not associated with craving or with the path, for non-percipient beings, the truth of the origin does not arise there, and the truth of the path does not arise there either. ^6-5-37c
+For everyone, at the moment of dissolution of consciousness, at the moment of arising of consciousness not associated with craving or with the path, for non-percipient beings, the truth of the origin does not arise there, ^6-5-37c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-37d]]
 
+and the truth of the path does not arise there either.
 (b) And for whomever and wherever the truth of the path does not arise, does the truth of the origin not arise for them there? ^6-5-37d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-37e]]
@@ -16215,10 +16283,11 @@ for non-percipient beings, the truth of the path does not arise there, and the t
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-38b]]
 
-(b) And for whomever the truth of the origin has arisen, has the truth of suffering arisen for them? Yes. ^6-5-38b
+(b) And for whomever the truth of the origin has arisen, has the truth of suffering arisen for them? ^6-5-38b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-38c]]
 
+Yes.
 (a) For whomever the truth of suffering has arisen, has the truth of the path arisen for them? ^6-5-38c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-38d]]
@@ -16852,10 +16921,11 @@ while consciousness not associated with craving is occurring, for those in the a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-64c]]
 
-For those who have not realized the truths, at the moment of dissolution of craving, while consciousness not associated with craving is occurring, for non-percipient beings, the truth of the origin does not arise, and the truth of the path has not arisen either. ^6-5-64c
+For those who have not realized the truths, at the moment of dissolution of craving, while consciousness not associated with craving is occurring, for non-percipient beings, the truth of the origin does not arise, ^6-5-64c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-64d]]
 
+and the truth of the path has not arisen either.
 (b) And for whomever the truth of the path has not arisen, does the truth of the origin not arise for them? ^6-5-64d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-64e]]
@@ -16888,10 +16958,11 @@ at the moment of arising of the path and its fruit, the truth of suffering does 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-66d]]
 
-For those in the Pure Abodes, at the moment of dissolution of the rebirth consciousness, for those passing away from among non-percipient beings, the truth of suffering does not arise there, and the truth of the origin has not arisen there either. ^6-5-66d
+For those in the Pure Abodes, at the moment of dissolution of the rebirth consciousness, for those passing away from among non-percipient beings, the truth of suffering does not arise there, ^6-5-66d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-66e]]
 
+and the truth of the origin has not arisen there either.
 (b) And for whomever and wherever the truth of the origin has not arisen, does the truth of suffering not arise for them there? ^6-5-66e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-66f]]
@@ -17097,10 +17168,11 @@ at the moment of arising of that consciousness, for those being reborn as non-pe
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-71d]]
 
-For the others being reborn in four- or five-aggregate existence, during life, at the moment of arising of consciousness, the truth of suffering arises there, and the truth of the origin will arise there too. ^6-5-71d
+For the others being reborn in four- or five-aggregate existence, during life, at the moment of arising of consciousness, the truth of suffering arises there, ^6-5-71d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-71e]]
 
+and the truth of the origin will arise there too.
 (b) And for whomever and wherever the truth of the origin will arise, does the truth of suffering arise for them there? ^6-5-71e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-71f]]
@@ -17113,10 +17185,11 @@ at the moment of arising of the path and its fruit, the truth of the origin will
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-71h]]
 
-For those being reborn in four- or five-aggregate existence, during life, at the moment of arising of consciousness, the truth of the origin will arise there, and the truth of suffering arises there too. ^6-5-71h
+For those being reborn in four- or five-aggregate existence, during life, at the moment of arising of consciousness, the truth of the origin will arise there, ^6-5-71h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-71i]]
 
+and the truth of suffering arises there too.
 (a) For whomever and wherever the truth of suffering arises, will the truth of the path arise for them there? ^6-5-71i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-71j]]
@@ -17700,10 +17773,11 @@ but the truth of the origin does not cease. At the moment of dissolution of crav
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-88d]]
 
-(b) And for whomever the truth of the origin ceases, does the truth of suffering cease for them? Yes. ^6-5-88d
+(b) And for whomever the truth of the origin ceases, does the truth of suffering cease for them? ^6-5-88d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-88e]]
 
+Yes.
 (a) For whomever the truth of suffering ceases, does the truth of the path cease for them? ^6-5-88e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-88f]]
@@ -17781,10 +17855,11 @@ In the formless sphere, at the moment of dissolution of the path, the truth of s
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-92h]]
 
-For all those being reborn, during life, at the moment of arising of consciousness, in the formless sphere, at the moment of dissolution of the fruit, the truth of suffering does not cease, and the truth of the path does not cease either. ^6-5-92h
+For all those being reborn, during life, at the moment of arising of consciousness, in the formless sphere, at the moment of dissolution of the fruit, the truth of suffering does not cease, ^6-5-92h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-92i]]
 
+and the truth of the path does not cease either.
 (b) And for whomever the truth of the path does not cease, does the truth of suffering not cease for them? ^6-5-92i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-92j]]
@@ -18093,10 +18168,11 @@ For all those being reborn, during life, at the moment of arising of consciousne
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-106d]]
 
-For all those passing away, during life, at the moment of dissolution of consciousness, the truth of the origin has ceased, and the truth of suffering ceases too. ^6-5-106d
+For all those passing away, during life, at the moment of dissolution of consciousness, the truth of the origin has ceased, ^6-5-106d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-106e]]
 
+and the truth of suffering ceases too.
 (a) For whomever the truth of suffering ceases, has the truth of the path ceased for them? ^6-5-106e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-106f]]
@@ -18183,10 +18259,11 @@ the truth of the origin has ceased there, but the truth of suffering does not ce
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-109h]]
 
-For those passing away from four- or five-aggregate existence, during life, at the moment of dissolution of consciousness, the truth of the origin has ceased there, and the truth of suffering ceases there too. ^6-5-109h
+For those passing away from four- or five-aggregate existence, during life, at the moment of dissolution of consciousness, the truth of the origin has ceased there, ^6-5-109h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-109i]]
 
+and the truth of suffering ceases there too.
 (a) For whomever and wherever the truth of suffering ceases, has the truth of the path ceased for them there? ^6-5-109i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-109j]]
@@ -18331,10 +18408,11 @@ at the moment of dissolution of the path and its fruit, the truth of suffering d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-114d]]
 
-For those in the Pure Abodes, at the moment of arising of the rebirth consciousness, for those being reborn as non-percipient beings, the truth of suffering does not cease there, and the truth of the origin has not ceased there either. ^6-5-114d
+For those in the Pure Abodes, at the moment of arising of the rebirth consciousness, for those being reborn as non-percipient beings, the truth of suffering does not cease there, ^6-5-114d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-114e]]
 
+and the truth of the origin has not ceased there either.
 (b) And for whomever and wherever the truth of the origin has not ceased, does the truth of suffering not cease for them there? ^6-5-114e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-114f]]
@@ -18544,10 +18622,11 @@ at the moment of dissolution of that consciousness, for those passing away from 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-119d]]
 
-For the others passing away from four- or five-aggregate existence, during life, at the moment of dissolution of consciousness, the truth of suffering ceases there, and the truth of the origin will cease there too. ^6-5-119d
+For the others passing away from four- or five-aggregate existence, during life, at the moment of dissolution of consciousness, the truth of suffering ceases there, ^6-5-119d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-119e]]
 
+and the truth of the origin will cease there too.
 (b) And for whomever and wherever the truth of the origin will cease, does the truth of suffering cease for them there? ^6-5-119e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-119f]]
@@ -18560,10 +18639,11 @@ at the moment of dissolution of the path and its fruit, the truth of the origin 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-119h]]
 
-For those passing away from four- or five-aggregate existence, during life, at the moment of dissolution of consciousness, the truth of the origin will cease there, and the truth of suffering ceases there too. ^6-5-119h
+For those passing away from four- or five-aggregate existence, during life, at the moment of dissolution of consciousness, the truth of the origin will cease there, ^6-5-119h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-119i]]
 
+and the truth of suffering ceases there too.
 (a) For whomever and wherever the truth of suffering ceases, will the truth of the path cease for them there? ^6-5-119i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-119j]]
@@ -19493,10 +19573,11 @@ For all those passing away, during life, at the moment of dissolution of conscio
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-154g]]
 
-For all those being reborn, during life, at the moment of arising of consciousness, the truth of the origin will cease, and the truth of suffering arises too. ^6-5-154g
+For all those being reborn, during life, at the moment of arising of consciousness, the truth of the origin will cease, ^6-5-154g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-154h]]
 
+and the truth of suffering arises too.
 (a) For whomever the truth of suffering arises, will the truth of the path cease for them? ^6-5-154h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-154i]]
@@ -19602,10 +19683,11 @@ at the moment of arising of the path and its fruit, the truth of the origin will
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-157h]]
 
-For those being reborn in four- or five-aggregate existence, during life, at the moment of arising of consciousness, the truth of the origin will cease there, and the truth of suffering arises there too. ^6-5-157h
+For those being reborn in four- or five-aggregate existence, during life, at the moment of arising of consciousness, the truth of the origin will cease there, ^6-5-157h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-157i]]
 
+and the truth of suffering arises there too.
 (a) For whomever and wherever the truth of suffering arises, will the truth of the path cease for them there? ^6-5-157i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-157j]]
@@ -19622,10 +19704,11 @@ At the moment of arising of the highest path, for those who will attain the high
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-157m]]
 
-for others who will attain the path, for those being reborn, during life, at the moment of arising of consciousness, the truth of suffering arises there, and the truth of the path will cease there too. ^6-5-157m
+for others who will attain the path, for those being reborn, during life, at the moment of arising of consciousness, the truth of suffering arises there, ^6-5-157m
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-157n]]
 
+and the truth of the path will cease there too.
 (b) And for whomever and wherever the truth of the path will cease, does the truth of suffering arise for them there? ^6-5-157n
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-157o]]
@@ -20078,10 +20161,11 @@ An arahant will not abandon the truth of the origin, but has fully understood th
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-170f]]
 
-One who possesses the highest path and ordinary persons who will not attain the path will not abandon the truth of the origin and have not fully understood the truth of suffering either. ^6-5-170f
+One who possesses the highest path and ordinary persons who will not attain the path will not abandon the truth of the origin ^6-5-170f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-5-170g]]
 
+and have not fully understood the truth of suffering either.
 The section on full understanding.
 The Pairs on Truths are complete. ^6-5-170g
 
@@ -20326,10 +20410,11 @@ The verbal formation is both a formation and the verbal formation. The remaining
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-13a]]
 
 (a) Is what is not the body not the bodily formation?
-The bodily formation is not the body, but it is the bodily formation. Apart from the body and the bodily formation, the rest are neither the body nor the bodily formation. ^6-6-13a
+The bodily formation is not the body, but it is the bodily formation. Apart from the body and the bodily formation, ^6-6-13a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-13b]]
 
+the rest are neither the body nor the bodily formation.
 (b) Is what is not a formation not the verbal formation? Yes.
 (a) Is what is not the body not the bodily formation?
 The bodily formation is not the body, but it is the bodily formation. ^6-6-13b
@@ -20342,10 +20427,11 @@ Apart from the body and the bodily formation, the rest are neither the body nor 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-14a]]
 
 (a) Is what is not speech not the verbal formation?
-The verbal formation is not speech, but it is the verbal formation. Apart from speech and the verbal formation, the rest are neither speech nor the verbal formation. ^6-6-14a
+The verbal formation is not speech, but it is the verbal formation. Apart from speech and the verbal formation, ^6-6-14a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-14b]]
 
+the rest are neither speech nor the verbal formation.
 (b) Is what is not a formation not the bodily formation? Yes.
 (a) Is what is not speech not the verbal formation?
 The verbal formation is not speech, but it is the verbal formation. ^6-6-14b
@@ -20473,10 +20559,11 @@ At the moment of arising of thought and holding the thought without in-and-out b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-19f]]
 
-For those attaining the first jhāna, for those in the sense sphere, at the moment of arising of in-and-out breathing, the verbal formation arises, and the bodily formation arises too. ^6-6-19f
+For those attaining the first jhāna, for those in the sense sphere, at the moment of arising of in-and-out breathing, ^6-6-19f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-19g]]
 
+the verbal formation arises, and the bodily formation arises too.
 (a) For whomever the bodily formation arises, does the mental formation arise for them? ^6-6-19g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-19h]]
@@ -20579,10 +20666,11 @@ At the moment of arising of thought and holding the thought without in-and-out b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-24c]]
 
-For everyone, at the moment of dissolution of consciousness, at the moment of arising of consciousness without in-and-out breathing and without thought and holding the thought, for those in the attainment of cessation, for non-percipient beings, the bodily formation does not arise, and the verbal formation does not arise either. ^6-6-24c
+For everyone, at the moment of dissolution of consciousness, at the moment of arising of consciousness without in-and-out breathing and without thought and holding the thought, for those in the attainment of cessation, for non-percipient beings, ^6-6-24c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-24d]]
 
+the bodily formation does not arise, and the verbal formation does not arise either.
 (b) And for whomever the verbal formation does not arise, does the bodily formation not arise for them? ^6-6-24d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-24e]]
@@ -20828,10 +20916,11 @@ For those in the fine-material sphere and those in the formless sphere, the bodi
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-37c]]
 
-For those attaining the fourth jhāna, for those in the Pure Abodes, while the second consciousness is occurring, for non-percipient beings, the bodily formation has not arisen there, and the verbal formation has not arisen there either. ^6-6-37c
+For those attaining the fourth jhāna, for those in the Pure Abodes, while the second consciousness is occurring, for non-percipient beings, the bodily formation has not arisen there, ^6-6-37c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-37d]]
 
+and the verbal formation has not arisen there either.
 (b) And for whomever and wherever the verbal formation has not arisen, has the bodily formation not arisen for them there? ^6-6-37d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-37e]]
@@ -20840,10 +20929,11 @@ For those attaining the second or third jhāna, the verbal formation has not ari
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-37f]]
 
-For those attaining the fourth jhāna, for those in the Pure Abodes, while the second consciousness is occurring, for non-percipient beings, the verbal formation has not arisen there, and the bodily formation has not arisen there either. ^6-6-37f
+For those attaining the fourth jhāna, for those in the Pure Abodes, while the second consciousness is occurring, for non-percipient beings, the verbal formation has not arisen there, ^6-6-37f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-37g]]
 
+and the bodily formation has not arisen there either.
 (a) For whomever and wherever the bodily formation has not arisen, has the mental formation not arisen for them there? ^6-6-37g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-37h]]
@@ -20852,10 +20942,11 @@ For those attaining the fourth jhāna, those in the fine-material sphere and tho
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-37i]]
 
-the bodily formation has not arisen there, but the mental formation has arisen there. For those being reborn in the Pure Abodes and non-percipient beings, the bodily formation has not arisen there, and the mental formation has not arisen there either. ^6-6-37i
+the bodily formation has not arisen there, but the mental formation has arisen there. For those being reborn in the Pure Abodes and non-percipient beings, the bodily formation has not arisen there, ^6-6-37i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-37j]]
 
+and the mental formation has not arisen there either.
 (b) And for whomever and wherever…pe…? Yes. ^6-6-37j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-38a]]
@@ -21119,10 +21210,11 @@ For those in the sense sphere whose final consciousness will arise immediately a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-47k]]
 
-For those possessing the final consciousness and non-percipient beings, the bodily formation will not arise there, and the mental formation will not arise there either. ^6-6-47k
+For those possessing the final consciousness and non-percipient beings, the bodily formation will not arise there, ^6-6-47k
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-47l]]
 
+and the mental formation will not arise there either.
 (b) And for whomever and wherever…pe…? Yes. ^6-6-47l
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-48a]]
@@ -21215,10 +21307,11 @@ For those attaining the second or third jhāna, at the moment of arising of in-a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-52c]]
 
-For those attaining the first jhāna, for those in the sense sphere, at the moment of arising of in-and-out breathing, the bodily formation arises there, and the verbal formation has arisen there too. ^6-6-52c
+For those attaining the first jhāna, for those in the sense sphere, at the moment of arising of in-and-out breathing, the bodily formation arises there, ^6-6-52c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-52d]]
 
+and the verbal formation has arisen there too.
 (b) And for whomever and wherever the verbal formation has arisen, does the bodily formation arise for them there? ^6-6-52d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-52e]]
@@ -21231,10 +21324,11 @@ for those in the fine-material sphere, for those in the formless sphere, the ver
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-52g]]
 
-For those attaining the first jhāna, for those in the sense sphere, at the moment of arising of in-and-out breathing, the verbal formation has arisen there, and the bodily formation arises there too. ^6-6-52g
+For those attaining the first jhāna, for those in the sense sphere, at the moment of arising of in-and-out breathing, the verbal formation has arisen there, ^6-6-52g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-52h]]
 
+and the bodily formation arises there too.
 (a) For whomever and wherever the bodily formation arises, has the mental formation arisen for them there? Yes. ^6-6-52h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-52i]]
@@ -21315,10 +21409,11 @@ For those attaining the second or third jhāna, at the moment of dissolution of 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-57e]]
 
-at the moment of arising of consciousness without in-and-out breathing, for those attaining the fourth jhāna, for those in the Pure Abodes, while the second consciousness is occurring, for non-percipient beings, the bodily formation does not arise there, and the verbal formation has not arisen there either. ^6-6-57e
+at the moment of arising of consciousness without in-and-out breathing, for those attaining the fourth jhāna, for those in the Pure Abodes, while the second consciousness is occurring, for non-percipient beings, ^6-6-57e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-57f]]
 
+the bodily formation does not arise there, and the verbal formation has not arisen there either.
 (b) And for whomever and wherever the verbal formation has not arisen, does the bodily formation not arise for them there? ^6-6-57f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-57g]]
@@ -21451,10 +21546,11 @@ For those attaining the second or third jhāna, at the moment of arising of in-a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-62c]]
 
-For those attaining the first jhāna, for those in the sense sphere, at the moment of arising of in-and-out breathing, the bodily formation arises there, and the verbal formation will arise there too. ^6-6-62c
+For those attaining the first jhāna, for those in the sense sphere, at the moment of arising of in-and-out breathing, the bodily formation arises there, ^6-6-62c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-62d]]
 
+and the verbal formation will arise there too.
 (b) And for whomever and wherever the verbal formation will arise, does the bodily formation arise for them there? ^6-6-62d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-62e]]
@@ -21467,10 +21563,11 @@ for those in the fine-material sphere, for those in the formless sphere, the ver
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-62g]]
 
-For those attaining the first jhāna, for those in the sense sphere, at the moment of arising of in-and-out breathing, the verbal formation will arise there, and the bodily formation arises there too. ^6-6-62g
+For those attaining the first jhāna, for those in the sense sphere, at the moment of arising of in-and-out breathing, the verbal formation will arise there, ^6-6-62g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-62h]]
 
+and the bodily formation arises there too.
 (a) For whomever and wherever the bodily formation arises, will the mental formation arise for them there? Yes. ^6-6-62h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-62i]]
@@ -21757,10 +21854,11 @@ In the sense sphere, for those possessing the final consciousness, the bodily fo
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-72i]]
 
-For those attaining the first, second or third jhāna and the others in the sense sphere, the bodily formation has arisen there, and the mental formation will arise there too. ^6-6-72i
+For those attaining the first, second or third jhāna and the others in the sense sphere, the bodily formation has arisen there, ^6-6-72i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-72j]]
 
+and the mental formation will arise there too.
 (b) And for whomever and wherever the mental formation will arise, has the bodily formation arisen for them there? ^6-6-72j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-72k]]
@@ -21863,10 +21961,11 @@ but the bodily formation has arisen there. ^6-6-77g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-77h]]
 
-In the fine-material and formless spheres, for those possessing the final consciousness, for those whose final consciousness without thought and holding the thought will arise immediately after a given consciousness, for those attaining the fourth jhāna, for non-percipient beings, the verbal formation will not arise there, and the bodily formation has not arisen there either. ^6-6-77h
+In the fine-material and formless spheres, for those possessing the final consciousness, for those whose final consciousness without thought and holding the thought will arise immediately after a given consciousness, for those attaining the fourth jhāna, for non-percipient beings, ^6-6-77h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-77i]]
 
+the verbal formation will not arise there, and the bodily formation has not arisen there either.
 (a) For whomever and wherever the bodily formation has not arisen, will the mental formation not arise for them there? ^6-6-77i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-77j]]
@@ -21907,10 +22006,11 @@ In a plane without thought and holding the thought, the verbal formation has not
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-78c]]
 
-In a plane without thought and holding the thought, for those possessing the final consciousness, for non-percipient beings, the verbal formation has not arisen there, and the mental formation will not arise there either. ^6-6-78c
+In a plane without thought and holding the thought, for those possessing the final consciousness, for non-percipient beings, the verbal formation has not arisen there, ^6-6-78c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-78d]]
 
+and the mental formation will not arise there either.
 (b) And for whomever and wherever the mental formation will not arise, has the verbal formation not arisen for them there? ^6-6-78d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-78e]]
@@ -21942,10 +22042,11 @@ At the moment of dissolution of in-and-out breathing without thought and holding
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-79c]]
 
-For those attaining the first jhāna, for those in the sense sphere, at the moment of dissolution of in-and-out breathing, the bodily formation ceases, and the verbal formation ceases too. ^6-6-79c
+For those attaining the first jhāna, for those in the sense sphere, at the moment of dissolution of in-and-out breathing, ^6-6-79c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-79d]]
 
+the bodily formation ceases, and the verbal formation ceases too.
 (b) And for whomever the verbal formation ceases, does the bodily formation cease for them? ^6-6-79d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-79e]]
@@ -21954,10 +22055,11 @@ At the moment of dissolution of thought and holding the thought without in-and-o
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-79f]]
 
-For those attaining the first jhāna, for those in the sense sphere, at the moment of dissolution of in-and-out breathing, the verbal formation ceases, and the bodily formation ceases too. ^6-6-79f
+For those attaining the first jhāna, for those in the sense sphere, at the moment of dissolution of in-and-out breathing, ^6-6-79f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-79g]]
 
+the verbal formation ceases, and the bodily formation ceases too.
 (a) For whomever the bodily formation ceases, does the mental formation cease for them? ^6-6-79g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-79h]]
@@ -22042,10 +22144,11 @@ At the moment of dissolution of consciousness without in-and-out breathing, the 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-83j]]
 
-For everyone, at the moment of arising of consciousness, for those in the attainment of cessation, for non-percipient beings, the bodily formation does not cease, and the mental formation does not cease either. ^6-6-83j
+For everyone, at the moment of arising of consciousness, for those in the attainment of cessation, for non-percipient beings, ^6-6-83j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-83k]]
 
+the bodily formation does not cease, and the mental formation does not cease either.
 (b) And for whomever…pe…? Yes. ^6-6-83k
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-84a]]
@@ -22345,10 +22448,11 @@ At the moment of dissolution of the final consciousness with thought and holding
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-96e]]
 
-for those whose final consciousness without thought and holding the thought will arise immediately after a given consciousness, for those attaining the fourth jhāna, for non-percipient beings, the bodily formation will not cease there, and the verbal formation will not cease there either. ^6-6-96e
+for those whose final consciousness without thought and holding the thought will arise immediately after a given consciousness, for those attaining the fourth jhāna, for non-percipient beings, the bodily formation will not cease there, ^6-6-96e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-96f]]
 
+and the verbal formation will not cease there either.
 (b) And for whomever and wherever the verbal formation will not cease, will the bodily formation not cease for them there? ^6-6-96f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-96g]]
@@ -22361,10 +22465,11 @@ At the moment of dissolution of the final consciousness with thought and holding
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-96i]]
 
-for those whose final consciousness without thought and holding the thought will arise immediately after a given consciousness, for those attaining the fourth jhāna, for non-percipient beings, the verbal formation will not cease there, and the bodily formation will not cease there either. ^6-6-96i
+for those whose final consciousness without thought and holding the thought will arise immediately after a given consciousness, for those attaining the fourth jhāna, for non-percipient beings, the verbal formation will not cease there, ^6-6-96i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-96j]]
 
+and the bodily formation will not cease there either.
 (a) For whomever and wherever the bodily formation will not cease, will the mental formation not cease for them there? ^6-6-96j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-96k]]
@@ -22476,10 +22581,11 @@ For those attaining the second or third jhāna, at the moment of dissolution of 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-101c]]
 
-For those attaining the first jhāna, for those in the sense sphere, at the moment of dissolution of in-and-out breathing, the bodily formation ceases there, and the verbal formation has ceased there too. ^6-6-101c
+For those attaining the first jhāna, for those in the sense sphere, at the moment of dissolution of in-and-out breathing, the bodily formation ceases there, ^6-6-101c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-101d]]
 
+and the verbal formation has ceased there too.
 (b) And for whomever and wherever the verbal formation has ceased, does the bodily formation cease for them there? ^6-6-101d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-101e]]
@@ -22492,10 +22598,11 @@ for those in the fine-material sphere, for those in the formless sphere, the ver
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-101g]]
 
-For those attaining the first jhāna, for those in the sense sphere, at the moment of dissolution of in-and-out breathing, the verbal formation has ceased there, and the bodily formation ceases there too. ^6-6-101g
+For those attaining the first jhāna, for those in the sense sphere, at the moment of dissolution of in-and-out breathing, the verbal formation has ceased there, ^6-6-101g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-101h]]
 
+and the bodily formation ceases there too.
 (a) For whomever and wherever the bodily formation ceases, has the mental formation ceased for them there? Yes. ^6-6-101h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-101i]]
@@ -22579,10 +22686,11 @@ For those attaining the second or third jhāna, at the moment of arising of in-a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-106e]]
 
-at the moment of dissolution of consciousness without in-and-out breathing, for those attaining the fourth jhāna, for those in the Pure Abodes, while the second consciousness is occurring, for non-percipient beings, the bodily formation does not cease there, and the verbal formation has not ceased there either. ^6-6-106e
+at the moment of dissolution of consciousness without in-and-out breathing, for those attaining the fourth jhāna, for those in the Pure Abodes, while the second consciousness is occurring, for non-percipient beings, the bodily formation does not cease there, ^6-6-106e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-106f]]
 
+and the verbal formation has not ceased there either.
 (b) And for whomever and wherever the verbal formation has not ceased, does the bodily formation not cease for them there? ^6-6-106f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-106g]]
@@ -22715,10 +22823,11 @@ For those attaining the second or third jhāna, at the moment of dissolution of 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-111c]]
 
-For those attaining the first jhāna, for those in the sense sphere, at the moment of dissolution of in-and-out breathing, the bodily formation ceases there, and the verbal formation will cease there too. ^6-6-111c
+For those attaining the first jhāna, for those in the sense sphere, at the moment of dissolution of in-and-out breathing, the bodily formation ceases there, ^6-6-111c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-111d]]
 
+and the verbal formation will cease there too.
 (b) And for whomever and wherever the verbal formation will cease, does the bodily formation cease for them there? ^6-6-111d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-111e]]
@@ -22731,10 +22840,11 @@ for those in the fine-material sphere, for those in the formless sphere, the ver
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-111g]]
 
-For those attaining the first jhāna, for those in the sense sphere, at the moment of dissolution of in-and-out breathing, the verbal formation will cease there, and the bodily formation ceases there too. ^6-6-111g
+For those attaining the first jhāna, for those in the sense sphere, at the moment of dissolution of in-and-out breathing, the verbal formation will cease there, ^6-6-111g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-111h]]
 
+and the bodily formation ceases there too.
 (a) For whomever and wherever the bodily formation ceases, will the mental formation cease for them there? Yes. ^6-6-111h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-111i]]
@@ -22872,10 +22982,11 @@ for those whose final consciousness without thought and holding the thought will
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-116f]]
 
-for those same beings, at the moment of dissolution of consciousness without in-and-out breathing, for those attaining the fourth jhāna, for non-percipient beings, the bodily formation does not cease there, and the verbal formation will not cease there either. ^6-6-116f
+for those same beings, at the moment of dissolution of consciousness without in-and-out breathing, for those attaining the fourth jhāna, for non-percipient beings, the bodily formation does not cease there, ^6-6-116f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-116g]]
 
+and the verbal formation will not cease there either.
 (b) And for whomever and wherever the verbal formation will not cease, does the bodily formation not cease for them there? ^6-6-116g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-116h]]
@@ -22908,10 +23019,11 @@ For everyone, at the moment of arising of consciousness, at the moment of dissol
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-116o]]
 
-At the moment of dissolution of the final consciousness, for non-percipient beings, the bodily formation does not cease there, and the mental formation will not cease there either. ^6-6-116o
+At the moment of dissolution of the final consciousness, for non-percipient beings, the bodily formation does not cease there, ^6-6-116o
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-116p]]
 
+and the mental formation will not cease there either.
 (b) And for whomever…pe…? Yes. ^6-6-116p
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-117a]]
@@ -23036,10 +23148,11 @@ In the sense sphere, at the moment of dissolution of the final consciousness, th
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-121i]]
 
-For those attaining the first, second or third jhāna and the others in the sense sphere, the bodily formation has ceased there, and the mental formation will cease there too. ^6-6-121i
+For those attaining the first, second or third jhāna and the others in the sense sphere, the bodily formation has ceased there, ^6-6-121i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-121j]]
 
+and the mental formation will cease there too.
 (b) And for whomever and wherever the mental formation will cease, has the bodily formation ceased for them there? ^6-6-121j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-121k]]
@@ -23195,10 +23308,11 @@ In a plane without thought and holding the thought, the verbal formation has not
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-127c]]
 
-In a plane without thought and holding the thought, at the moment of dissolution of the final consciousness, for non-percipient beings, the verbal formation has not ceased there, and the mental formation will not cease there either. ^6-6-127c
+In a plane without thought and holding the thought, at the moment of dissolution of the final consciousness, for non-percipient beings, the verbal formation has not ceased there, ^6-6-127c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-127d]]
 
+and the mental formation will not cease there either.
 (b) And for whomever and wherever the mental formation will not cease, has the verbal formation not ceased for them there? ^6-6-127d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-127e]]
@@ -23280,10 +23394,11 @@ At the moment of arising of in-and-out breathing, the verbal formation does not 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-132f]]
 
-At the moment of arising of consciousness without in-and-out breathing, at the moment of dissolution of consciousness without thought and holding the thought, for those in the attainment of cessation, for non-percipient beings, the verbal formation does not cease, and the bodily formation does not arise either. ^6-6-132f
+At the moment of arising of consciousness without in-and-out breathing, at the moment of dissolution of consciousness without thought and holding the thought, for those in the attainment of cessation, for non-percipient beings, ^6-6-132f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-132g]]
 
+the verbal formation does not cease, and the bodily formation does not arise either.
 (a) For whomever the bodily formation does not arise, does the mental formation cease for them? ^6-6-132g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-132h]]
@@ -23292,10 +23407,11 @@ For everyone, at the moment of dissolution of consciousness, the bodily formatio
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-132i]]
 
-At the moment of arising of consciousness without in-and-out breathing, for those in the attainment of cessation, for non-percipient beings, the bodily formation does not arise, and the mental formation does not cease either. ^6-6-132i
+At the moment of arising of consciousness without in-and-out breathing, for those in the attainment of cessation, for non-percipient beings, ^6-6-132i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-132j]]
 
+the bodily formation does not arise, and the mental formation does not cease either.
 (b) And for whomever the mental formation does not cease, does the bodily formation not arise for them? ^6-6-132j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-132k]]
@@ -23522,10 +23638,11 @@ At the moment of dissolution of the final consciousness with thought and holding
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-142e]]
 
-for those whose final consciousness without thought and holding the thought will arise immediately after a given consciousness, the bodily formation will not arise, and the verbal formation will not cease either. ^6-6-142e
+for those whose final consciousness without thought and holding the thought will arise immediately after a given consciousness, the bodily formation will not arise, ^6-6-142e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-142f]]
 
+and the verbal formation will not cease either.
 (b) And for whomever…pe…? Yes.
 (a) For whomever the bodily formation will not arise, will the mental formation not cease for them? ^6-6-142f
 
@@ -23586,10 +23703,11 @@ At the moment of dissolution of the final consciousness with thought and holding
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-145e]]
 
-for those whose final consciousness without thought and holding the thought will arise immediately after a given consciousness, for those attaining the fourth jhāna, for non-percipient beings, the bodily formation will not arise there, and the verbal formation will not cease there either. ^6-6-145e
+for those whose final consciousness without thought and holding the thought will arise immediately after a given consciousness, for those attaining the fourth jhāna, for non-percipient beings, the bodily formation will not arise there, ^6-6-145e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-145f]]
 
+and the verbal formation will not cease there either.
 (b) And for whomever and wherever the verbal formation will not cease, will the bodily formation not arise for them there? ^6-6-145f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-145g]]
@@ -23602,10 +23720,11 @@ At the moment of dissolution of the final consciousness with thought and holding
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-145i]]
 
-for those whose final consciousness without thought and holding the thought will arise immediately after a given consciousness, for those attaining the fourth jhāna, for non-percipient beings, the verbal formation will not cease there, and the bodily formation will not arise there either. ^6-6-145i
+for those whose final consciousness without thought and holding the thought will arise immediately after a given consciousness, for those attaining the fourth jhāna, for non-percipient beings, the verbal formation will not cease there, ^6-6-145i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-145j]]
 
+and the bodily formation will not arise there either.
 (a) For whomever and wherever the bodily formation will not arise, will the mental formation not cease for them there? ^6-6-145j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-145k]]
@@ -23618,10 +23737,11 @@ for those attaining the fourth jhāna, for those in the fine-material sphere, fo
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-145m]]
 
-At the moment of dissolution of the final consciousness, for non-percipient beings, the bodily formation will not arise there, and the mental formation will not cease there either. ^6-6-145m
+At the moment of dissolution of the final consciousness, for non-percipient beings, the bodily formation will not arise there, ^6-6-145m
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-145n]]
 
+and the mental formation will not cease there either.
 (b) And for whomever and wherever…pe…? Yes. ^6-6-145n
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-146a]]
@@ -23743,10 +23863,11 @@ For those attaining the second or third jhāna, at the moment of arising of in-a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-151c]]
 
-For those attaining the first jhāna, for those in the sense sphere, at the moment of arising of in-and-out breathing, the bodily formation arises there, and the verbal formation will cease there too. ^6-6-151c
+For those attaining the first jhāna, for those in the sense sphere, at the moment of arising of in-and-out breathing, the bodily formation arises there, ^6-6-151c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-151d]]
 
+and the verbal formation will cease there too.
 (b) And for whomever and wherever the verbal formation will cease, does the bodily formation arise for them there? ^6-6-151d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-151e]]
@@ -23759,10 +23880,11 @@ for those in the fine-material sphere, for those in the formless sphere, the ver
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-151g]]
 
-For those attaining the first jhāna, for those in the sense sphere, at the moment of arising of in-and-out breathing, the verbal formation will cease there, and the bodily formation arises there too. ^6-6-151g
+For those attaining the first jhāna, for those in the sense sphere, at the moment of arising of in-and-out breathing, the verbal formation will cease there, ^6-6-151g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-151h]]
 
+and the bodily formation arises there too.
 (a) For whomever and wherever the bodily formation arises, will the mental formation cease for them there? Yes. ^6-6-151h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-151i]]
@@ -23879,10 +24001,11 @@ for those whose final consciousness without thought and holding the thought will
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-156f]]
 
-for those same beings, at the moment of arising of consciousness without in-and-out breathing, for those attaining the fourth jhāna, for non-percipient beings, the bodily formation does not arise there, and the verbal formation will not cease there either. ^6-6-156f
+for those same beings, at the moment of arising of consciousness without in-and-out breathing, for those attaining the fourth jhāna, for non-percipient beings, the bodily formation does not arise there, ^6-6-156f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-156g]]
 
+and the verbal formation will not cease there either.
 (b) And for whomever and wherever the verbal formation will not cease, does the bodily formation not arise for them there? ^6-6-156g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-6-156h]]
@@ -24055,10 +24178,11 @@ The section on the place of arising. ^6-7-2g
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-3b]]
 
 (b) And for whomever the underlying tendency to aversion lies latent, does the underlying tendency to sensual desire lie latent for them? Yes.
-(a) For whomever the underlying tendency to sensual desire lies latent, does the underlying tendency to conceit lie latent for them? Yes. ^6-7-3b
+(a) For whomever the underlying tendency to sensual desire lies latent, does the underlying tendency to conceit lie latent for them? ^6-7-3b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-3c]]
 
+Yes.
 (b) And for whomever the underlying tendency to conceit lies latent, does the underlying tendency to sensual desire lie latent for them?
 For a non-returner, the underlying tendency to conceit lies latent, but the underlying tendency to sensual desire does not lie latent. ^6-7-3c
 
@@ -24089,10 +24213,11 @@ For an ordinary person, the underlying tendency to sensual desire lies latent, a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-3j]]
 
-(b) And for whomever the underlying tendency to doubt lies latent, does the underlying tendency to sensual desire lie latent for them? Yes. ^6-7-3j
+(b) And for whomever the underlying tendency to doubt lies latent, does the underlying tendency to sensual desire lie latent for them? ^6-7-3j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-3k]]
 
+Yes.
 (a) For whomever the underlying tendency to sensual desire lies latent, does the underlying tendency to desire for existence lie latent for them? Yes. ^6-7-3k
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-3l]]
@@ -24246,10 +24371,11 @@ And for whomever the underlying tendency to doubt lies latent, do the underlying
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-9i]]
 
-For whomever the underlying tendencies to sensual desire and aversion lie latent, does the underlying tendency to desire for existence…pe… to ignorance lie latent for them? Yes. ^6-7-9i
+For whomever the underlying tendencies to sensual desire and aversion lie latent, does the underlying tendency to desire for existence…pe… to ignorance lie latent for them? ^6-7-9i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-9j]]
 
+Yes.
 And for whomever the underlying tendency to ignorance lies latent, do the underlying tendencies to sensual desire and aversion lie latent for them? ^6-7-9j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-9k]]
@@ -24278,10 +24404,11 @@ And for whomever the underlying tendency to doubt lies latent, do the underlying
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-10e]]
 
-For whomever the underlying tendencies to sensual desire, aversion and conceit lie latent, does the underlying tendency to desire for existence…pe… to ignorance lie latent for them? Yes. ^6-7-10e
+For whomever the underlying tendencies to sensual desire, aversion and conceit lie latent, does the underlying tendency to desire for existence…pe… to ignorance lie latent for them? ^6-7-10e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-10f]]
 
+Yes.
 And for whomever the underlying tendency to ignorance lies latent, do the underlying tendencies to sensual desire, aversion and conceit lie latent for them? ^6-7-10f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-10g]]
@@ -24302,10 +24429,11 @@ For three kinds of person, the underlying tendency to ignorance lies latent, and
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-11c]]
 
-For whomever the underlying tendencies to sensual desire, aversion, conceit and wrong view lie latent, does the underlying tendency to desire for existence…pe… to ignorance lie latent for them? Yes. ^6-7-11c
+For whomever the underlying tendencies to sensual desire, aversion, conceit and wrong view lie latent, does the underlying tendency to desire for existence…pe… to ignorance lie latent for them? ^6-7-11c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-11d]]
 
+Yes.
 And for whomever the underlying tendency to ignorance lies latent, do the underlying tendencies to sensual desire, aversion, conceit and wrong view lie latent for them? ^6-7-11d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-11e]]
@@ -24388,10 +24516,11 @@ and the underlying tendencies to sensual desire, aversion, conceit, wrong view, 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-14b]]
 
 (b) And wherever the underlying tendency to aversion lies latent, does the underlying tendency to sensual desire lie latent there? No.
-(a) Wherever the underlying tendency to sensual desire lies latent, does the underlying tendency to conceit lie latent there? Yes. ^6-7-14b
+(a) Wherever the underlying tendency to sensual desire lies latent, does the underlying tendency to conceit lie latent there? ^6-7-14b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-14c]]
 
+Yes.
 (b) And wherever the underlying tendency to conceit lies latent, does the underlying tendency to sensual desire lie latent there?
 In the material-form element and in the immaterial element, the underlying tendency to conceit lies latent there, but the underlying tendency to sensual desire does not lie latent there. ^6-7-14c
 
@@ -24423,10 +24552,11 @@ In the sense-pleasure element, in two kinds of feeling, the underlying tendency 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-14j]]
 
 (b) And wherever the underlying tendency to desire for existence lies latent, does the underlying tendency to sensual desire lie latent there? No.
-(a) Wherever the underlying tendency to sensual desire lies latent, does the underlying tendency to ignorance lie latent there? Yes. ^6-7-14j
+(a) Wherever the underlying tendency to sensual desire lies latent, does the underlying tendency to ignorance lie latent there? ^6-7-14j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-14k]]
 
+Yes.
 (b) And wherever the underlying tendency to ignorance lies latent, does the underlying tendency to sensual desire lie latent there? ^6-7-14k
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-14l]]
@@ -24466,10 +24596,11 @@ In painful feeling, the underlying tendency to doubt lies latent there, and the 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-15g]]
 
 (b) And wherever the underlying tendency to desire for existence lies latent, does the underlying tendency to aversion lie latent there? No.
-(a) Wherever the underlying tendency to aversion lies latent, does the underlying tendency to ignorance lie latent there? Yes. ^6-7-15g
+(a) Wherever the underlying tendency to aversion lies latent, does the underlying tendency to ignorance lie latent there? ^6-7-15g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-15h]]
 
+Yes.
 (b) And wherever the underlying tendency to ignorance lies latent, does the underlying tendency to aversion lie latent there? ^6-7-15h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-15i]]
@@ -24491,18 +24622,20 @@ In painful feeling, the underlying tendency to doubt lies latent there, but the 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-16c]]
 
-In the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, the underlying tendency to doubt lies latent there, and the underlying tendency to conceit lies latent there too. ^6-7-16c
+In the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, the underlying tendency to doubt lies latent there, ^6-7-16c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-16d]]
 
+and the underlying tendency to conceit lies latent there too.
 (a) Wherever the underlying tendency to conceit lies latent, does the underlying tendency to desire for existence lie latent there? ^6-7-16d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-16e]]
 
-In the sense-pleasure element, in two kinds of feeling, the underlying tendency to conceit lies latent there, but the underlying tendency to desire for existence does not lie latent there. In the material-form element and in the immaterial element, the underlying tendency to conceit lies latent there, and the underlying tendency to desire for existence lies latent there too. ^6-7-16e
+In the sense-pleasure element, in two kinds of feeling, the underlying tendency to conceit lies latent there, but the underlying tendency to desire for existence does not lie latent there. In the material-form element and in the immaterial element, the underlying tendency to conceit lies latent there, ^6-7-16e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-16f]]
 
+and the underlying tendency to desire for existence lies latent there too.
 (b) And wherever the underlying tendency to desire for existence lies latent, does the underlying tendency to conceit lie latent there? ^6-7-16f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-16g]]
@@ -24624,10 +24757,11 @@ In painful feeling, the underlying tendencies to doubt and aversion lie latent t
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-20k]]
 
-(b) And wherever the underlying tendency to desire for existence lies latent, do the underlying tendencies to sensual desire and aversion lie latent there? No. ^6-7-20k
+(b) And wherever the underlying tendency to desire for existence lies latent, do the underlying tendencies to sensual desire and aversion lie latent there? ^6-7-20k
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-20l]]
 
+No.
 (a) Wherever the underlying tendencies to sensual desire and aversion lie latent, does the underlying tendency to ignorance lie latent there? There is no such case. ^6-7-20l
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-20m]]
@@ -24732,22 +24866,25 @@ In painful feeling, the underlying tendencies to doubt, aversion and wrong view 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-22i]]
 
-In the material-form element and in the immaterial element, the underlying tendencies to desire for existence, conceit and wrong view lie latent there, but the underlying tendencies to sensual desire and aversion do not lie latent there. ^6-7-22i
+In the material-form element and in the immaterial element, the underlying tendencies to desire for existence, conceit and wrong view lie latent there, but the underlying tendencies to sensual desire ^6-7-22i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-22j]]
 
-(a) Wherever the underlying tendencies to sensual desire, aversion, conceit and wrong view lie latent, does the underlying tendency to ignorance lie latent there? There is no such case. ^6-7-22j
+and aversion do not lie latent there.
+(a) Wherever the underlying tendencies to sensual desire, aversion, conceit and wrong view lie latent, does the underlying tendency to ignorance lie latent there? ^6-7-22j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-22k]]
 
+There is no such case.
 (b) And wherever the underlying tendency to ignorance lies latent, do the underlying tendencies to sensual desire, aversion, conceit and wrong view lie latent there? ^6-7-22k
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-22l]]
 
-In the material-form element and in the immaterial element, the underlying tendencies to ignorance, conceit and wrong view lie latent there, but the underlying tendencies to sensual desire and aversion do not lie latent there. ^6-7-22l
+In the material-form element and in the immaterial element, the underlying tendencies to ignorance, conceit and wrong view lie latent there, but the underlying tendencies to sensual desire ^6-7-22l
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-22m]]
 
+and aversion do not lie latent there.
 In the sense-pleasure element, in two kinds of feeling, the underlying tendencies to ignorance, sensual desire, conceit and wrong view lie latent there, ^6-7-22m
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-22n]]
@@ -24885,18 +25022,21 @@ For an ordinary person, in painful feeling, in the material-form element and in 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-25m]]
 
-For that same person, in the sense-pleasure element, in two kinds of feeling, the underlying tendency to doubt lies latent there, and the underlying tendency to sensual desire lies latent there too. ^6-7-25m
+For that same person, in the sense-pleasure element, in two kinds of feeling, the underlying tendency to doubt lies latent there, ^6-7-25m
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-25n]]
 
-(a) For whomever and wherever the underlying tendency to sensual desire lies latent, does the underlying tendency to desire for existence lie latent for them there? No. ^6-7-25n
+and the underlying tendency to sensual desire lies latent there too.
+(a) For whomever and wherever the underlying tendency to sensual desire lies latent, does the underlying tendency to desire for existence lie latent for them there? ^6-7-25n
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-25o]]
 
-(b) And for whomever and wherever the underlying tendency to desire for existence lies latent, does the underlying tendency to sensual desire lie latent for them there? No. ^6-7-25o
+No.
+(b) And for whomever and wherever the underlying tendency to desire for existence lies latent, does the underlying tendency to sensual desire lie latent for them there? ^6-7-25o
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-25p]]
 
+No.
 (a) For whomever and wherever the underlying tendency to sensual desire lies latent, does the underlying tendency to ignorance lie latent for them there? Yes. ^6-7-25p
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-25q]]
@@ -24949,18 +25089,21 @@ For an ordinary person, in the sense-pleasure element, in two kinds of feeling, 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-26h]]
 
-For that same person, in painful feeling, the underlying tendency to doubt lies latent there, and the underlying tendency to aversion lies latent there too. ^6-7-26h
+For that same person, in painful feeling, the underlying tendency to doubt lies latent there, ^6-7-26h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-26i]]
 
-(a) For whomever and wherever the underlying tendency to aversion lies latent, does the underlying tendency to desire for existence lie latent for them there? No. ^6-7-26i
+and the underlying tendency to aversion lies latent there too.
+(a) For whomever and wherever the underlying tendency to aversion lies latent, does the underlying tendency to desire for existence lie latent for them there? ^6-7-26i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-26j]]
 
-(b) And for whomever and wherever the underlying tendency to desire for existence lies latent, does the underlying tendency to aversion lie latent for them there? No. ^6-7-26j
+No.
+(b) And for whomever and wherever the underlying tendency to desire for existence lies latent, does the underlying tendency to aversion lie latent for them there? ^6-7-26j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-26k]]
 
+No.
 (a) For whomever and wherever the underlying tendency to aversion lies latent, does the underlying tendency to ignorance lie latent for them there? Yes. ^6-7-26k
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-26l]]
@@ -24993,10 +25136,11 @@ For three kinds of person, in the sense-pleasure element, in two kinds of feelin
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-27c]]
 
-For an ordinary person, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, the underlying tendency to conceit lies latent there, and the underlying tendency to doubt lies latent there too. ^6-7-27c
+For an ordinary person, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, the underlying tendency to conceit lies latent there, ^6-7-27c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-27d]]
 
+and the underlying tendency to doubt lies latent there too.
 And for whomever and wherever the underlying tendency to doubt lies latent, does the underlying tendency to conceit lie latent for them there? ^6-7-27d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-27e]]
@@ -25301,14 +25445,16 @@ but the underlying tendencies to sensual desire and conceit do not lie latent th
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-33h]]
 
-(a) For whomever and wherever the underlying tendencies to sensual desire, aversion, conceit and wrong view lie latent, does the underlying tendency to desire for existence lie latent for them there? There is no such case. ^6-7-33h
+(a) For whomever and wherever the underlying tendencies to sensual desire, aversion, conceit and wrong view lie latent, does the underlying tendency to desire for existence lie latent for them there? ^6-7-33h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-33i]]
 
-(b) And for whomever and wherever the underlying tendency to desire for existence lies latent, do the underlying tendencies to sensual desire, aversion, conceit and wrong view lie latent for them there? ^6-7-33i
+There is no such case.
+(b) And for whomever and wherever the underlying tendency to desire for existence lies latent, do the underlying tendencies to sensual desire, aversion, ^6-7-33i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-33j]]
 
+conceit and wrong view lie latent for them there?
 For three kinds of person, in the material-form element and in the immaterial element, the underlying tendencies to desire for existence and conceit lie latent there, ^6-7-33j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-33k]]
@@ -25482,10 +25628,11 @@ There is no such case. ^6-7-35b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-35c]]
 
-(b) And for whomever and wherever the underlying tendency to ignorance lies latent, do the underlying tendencies to sensual desire, aversion, conceit, wrong view, doubt and desire for existence lie latent for them there? ^6-7-35c
+(b) And for whomever and wherever the underlying tendency to ignorance lies latent, do the underlying tendencies to sensual desire, aversion, conceit, wrong view, ^6-7-35c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-35d]]
 
+doubt and desire for existence lie latent for them there?
 For a non-returner, in painful feeling, ^6-7-35d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-35e]]
@@ -25955,10 +26102,11 @@ In painful feeling, the underlying tendency to desire for existence does not lie
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-47l]]
 
-In the sense-pleasure element, in two kinds of feeling and in what is not included in the realms, the underlying tendency to desire for existence does not lie latent there, and the underlying tendency to aversion does not lie latent there either. ^6-7-47l
+In the sense-pleasure element, in two kinds of feeling and in what is not included in the realms, the underlying tendency to desire for existence does not lie latent there, ^6-7-47l
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-47m]]
 
+and the underlying tendency to aversion does not lie latent there either.
 (a) Wherever the underlying tendency to aversion does not lie latent, does the underlying tendency to ignorance not lie latent there? ^6-7-47m
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-47n]]
@@ -25979,14 +26127,16 @@ Wherever the underlying tendency to conceit does not lie latent, does the underl
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-48b]]
 
-In painful feeling, the underlying tendency to conceit does not lie latent there, but the underlying tendency to doubt does lie latent there. In what is not included in the realms, the underlying tendency to conceit does not lie latent there, and the underlying tendency to doubt does not lie latent there either. ^6-7-48b
+In painful feeling, the underlying tendency to conceit does not lie latent there, but the underlying tendency to doubt does lie latent there. In what is not included in the realms, the underlying tendency to conceit does not lie latent there, ^6-7-48b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-48c]]
 
-And wherever the underlying tendency to doubt does not lie latent, does the underlying tendency to conceit not lie latent there? Yes. ^6-7-48c
+and the underlying tendency to doubt does not lie latent there either.
+And wherever the underlying tendency to doubt does not lie latent, does the underlying tendency to conceit not lie latent there? ^6-7-48c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-48d]]
 
+Yes.
 (a) Wherever the underlying tendency to conceit does not lie latent, does the underlying tendency to desire for existence not lie latent there? Yes. ^6-7-48d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-48e]]
@@ -26091,10 +26241,11 @@ In what is not included in the realms, the underlying tendencies to sensual desi
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-51j]]
 
-And wherever the underlying tendency to doubt does not lie latent, do the underlying tendencies to sensual desire and aversion not lie latent there? Yes. ^6-7-51j
+And wherever the underlying tendency to doubt does not lie latent, do the underlying tendencies to sensual desire and aversion not lie latent there? ^6-7-51j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-51k]]
 
+Yes.
 (a) Wherever the underlying tendencies to sensual desire and aversion do not lie latent, does the underlying tendency to desire for existence not lie latent there? ^6-7-51k
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-51l]]
@@ -26547,10 +26698,11 @@ For an ordinary person, in painful feeling, the underlying tendency to conceit d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-58c]]
 
-For that same person, in what is not included in the realms, the underlying tendency to conceit does not lie latent there, and the underlying tendency to doubt does not lie latent there either. For an arahant, everywhere, the underlying tendency to conceit does not lie latent, and the underlying tendency to doubt does not lie latent either. ^6-7-58c
+For that same person, in what is not included in the realms, the underlying tendency to conceit does not lie latent there, and the underlying tendency to doubt does not lie latent there either. For an arahant, everywhere, the underlying tendency to conceit does not lie latent, ^6-7-58c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-58d]]
 
+and the underlying tendency to doubt does not lie latent either.
 And for whomever and wherever the underlying tendency to doubt does not lie latent, does the underlying tendency to conceit not lie latent for them there? ^6-7-58d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-58e]]
@@ -26592,10 +26744,11 @@ For four kinds of person, in painful feeling, the underlying tendency to conceit
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-58n]]
 
-For those same persons, in what is not included in the realms, the underlying tendency to conceit does not lie latent there, and the underlying tendency to ignorance does not lie latent there either. For an arahant, everywhere, the underlying tendency to conceit does not lie latent, and the underlying tendency to ignorance does not lie latent either. ^6-7-58n
+For those same persons, in what is not included in the realms, the underlying tendency to conceit does not lie latent there, and the underlying tendency to ignorance does not lie latent there either. For an arahant, everywhere, the underlying tendency to conceit does not lie latent, ^6-7-58n
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-58o]]
 
+and the underlying tendency to ignorance does not lie latent either.
 (b) And for whomever and wherever the underlying tendency to ignorance does not lie latent, does the underlying tendency to conceit not lie latent for them there? Yes. ^6-7-58o
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-59a]]
@@ -26833,10 +26986,11 @@ and the underlying tendency to ignorance does not lie latent there either. For a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-62a]]
 
-For whomever and wherever the underlying tendencies to sensual desire, aversion and conceit do not lie latent, does the underlying tendency to wrong view…pe… to doubt not lie latent for them there? Yes. ^6-7-62a
+For whomever and wherever the underlying tendencies to sensual desire, aversion and conceit do not lie latent, does the underlying tendency to wrong view…pe… to doubt not lie latent for them there? ^6-7-62a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-62b]]
 
+Yes.
 And for whomever and wherever the underlying tendency to doubt does not lie latent, do the underlying tendencies to sensual desire, aversion and conceit not lie latent for them there? ^6-7-62b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-62c]]
@@ -26938,10 +27092,11 @@ aversion and conceit do not lie latent there, and the underlying tendency to ign
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-63b]]
 
 Yes.
-(b) And for whomever and wherever the underlying tendency to doubt does not lie latent, do the underlying tendencies to sensual desire, aversion, conceit and wrong view not lie latent for them there? ^6-7-63b
+(b) And for whomever and wherever the underlying tendency to doubt does not lie latent, do the underlying tendencies to sensual desire, ^6-7-63b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-63c]]
 
+aversion, conceit and wrong view not lie latent for them there?
 For two kinds of person, in painful feeling, the underlying tendencies to doubt, sensual desire, ^6-7-63c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-63d]]
@@ -27050,10 +27205,11 @@ For an arahant, everywhere…pe… (Based on five.) ^6-7-64p
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-65a]]
 
-(a) For whomever and wherever the underlying tendencies to sensual desire, aversion, conceit, wrong view, doubt and desire for existence do not lie latent, does the underlying tendency to ignorance not lie latent for them there? ^6-7-65a
+(a) For whomever and wherever the underlying tendencies to sensual desire, aversion, conceit, wrong view, doubt and desire for existence do not lie latent, ^6-7-65a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-65b]]
 
+does the underlying tendency to ignorance not lie latent for them there?
 For a non-returner, in painful feeling, the underlying tendencies to sensual desire, aversion, conceit, ^6-7-65b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-65c]]
@@ -27245,10 +27401,11 @@ And whoever has the underlying tendency to doubt – does that person have the u
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-72i]]
 
-Whoever has the underlying tendencies to sensual desire and aversion – does that person have the underlying tendency to desire for existence…pe… to ignorance? Yes. ^6-7-72i
+Whoever has the underlying tendencies to sensual desire and aversion – does that person have the underlying tendency to desire for existence…pe… to ignorance? ^6-7-72i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-72j]]
 
+Yes.
 And whoever has the underlying tendency to ignorance – does that person have the underlying tendencies to sensual desire and aversion? ^6-7-72j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-72k]]
@@ -27372,10 +27529,11 @@ and has the underlying tendencies to sensual desire, aversion, conceit, wrong vi
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-77b]]
 
 (b) And wherever one has the underlying tendency to aversion, does one have the underlying tendency to sensual desire there? No.
-(a) Wherever one has the underlying tendency to sensual desire, does one have the underlying tendency to conceit there? Yes. ^6-7-77b
+(a) Wherever one has the underlying tendency to sensual desire, does one have the underlying tendency to conceit there? ^6-7-77b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-77c]]
 
+Yes.
 (b) And wherever one has the underlying tendency to conceit, does one have the underlying tendency to sensual desire there? ^6-7-77c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-77d]]
@@ -27388,10 +27546,11 @@ In the sense-pleasure element, in two kinds of feeling, one has the underlying t
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-77f]]
 
-Wherever one has the underlying tendency to sensual desire, does one have the underlying tendency to wrong view…pe… to doubt there? Yes. ^6-7-77f
+Wherever one has the underlying tendency to sensual desire, does one have the underlying tendency to wrong view…pe… to doubt there? ^6-7-77f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-77g]]
 
+Yes.
 And wherever one has the underlying tendency to doubt, does one have the underlying tendency to sensual desire there? ^6-7-77g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-77h]]
@@ -27410,10 +27569,11 @@ In the sense-pleasure element, in two kinds of feeling, one has the underlying t
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-77k]]
 
 No.
-(a) Wherever one has the underlying tendency to sensual desire, does one have the underlying tendency to ignorance there? Yes. ^6-7-77k
+(a) Wherever one has the underlying tendency to sensual desire, does one have the underlying tendency to ignorance there? ^6-7-77k
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-77l]]
 
+Yes.
 (b) And wherever one has the underlying tendency to ignorance, does one have the underlying tendency to sensual desire there? ^6-7-77l
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-77m]]
@@ -27454,10 +27614,11 @@ In painful feeling, one has the underlying tendency to doubt there, and one has 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-78g]]
 
 No.
-(a) Wherever one has the underlying tendency to aversion, does one have the underlying tendency to ignorance there? Yes. ^6-7-78g
+(a) Wherever one has the underlying tendency to aversion, does one have the underlying tendency to ignorance there? ^6-7-78g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-78h]]
 
+Yes.
 (b) And wherever one has the underlying tendency to ignorance, does one have the underlying tendency to aversion there? ^6-7-78h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-78i]]
@@ -27479,10 +27640,11 @@ In painful feeling, one has the underlying tendency to doubt there, but one does
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-79c]]
 
-In the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, one has the underlying tendency to doubt there, and one has the underlying tendency to conceit there too. ^6-7-79c
+In the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, one has the underlying tendency to doubt there, ^6-7-79c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-79d]]
 
+and one has the underlying tendency to conceit there too.
 (a) Wherever one has the underlying tendency to conceit, does one have the underlying tendency to desire for existence there? ^6-7-79d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-79e]]
@@ -27496,10 +27658,11 @@ In the material-form element and in the immaterial element, one has the underlyi
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-79g]]
 
 (b) And wherever one has the underlying tendency to desire for existence, does one have the underlying tendency to conceit there? Yes.
-(a) Wherever one has the underlying tendency to conceit, does one have the underlying tendency to ignorance there? Yes. ^6-7-79g
+(a) Wherever one has the underlying tendency to conceit, does one have the underlying tendency to ignorance there? ^6-7-79g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-79h]]
 
+Yes.
 (b) And wherever one has the underlying tendency to ignorance, does one have the underlying tendency to conceit there? ^6-7-79h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-79i]]
@@ -27590,10 +27753,11 @@ In painful feeling, one has the underlying tendencies to doubt and aversion ther
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-83k]]
 
-(b) And wherever one has the underlying tendency to desire for existence, does one have the underlying tendencies to sensual desire and aversion there? No. ^6-7-83k
+(b) And wherever one has the underlying tendency to desire for existence, does one have the underlying tendencies to sensual desire and aversion there? ^6-7-83k
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-83l]]
 
+No.
 (a) Wherever one has the underlying tendencies to sensual desire and aversion, does one have the underlying tendency to ignorance there? There is no such case. ^6-7-83l
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-83m]]
@@ -27642,14 +27806,16 @@ In painful feeling, one has the underlying tendencies to doubt and aversion ther
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-84h]]
 
-(b) And wherever one has the underlying tendency to desire for existence, does one have the underlying tendencies to sensual desire, aversion and conceit there? One has the underlying tendency to conceit. ^6-7-84h
+(b) And wherever one has the underlying tendency to desire for existence, does one have the underlying tendencies to sensual desire, aversion and conceit there? ^6-7-84h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-84i]]
 
-(a) Wherever one has the underlying tendencies to sensual desire, aversion and conceit, does one have the underlying tendency to ignorance there? There is no such case. ^6-7-84i
+One has the underlying tendency to conceit.
+(a) Wherever one has the underlying tendencies to sensual desire, aversion and conceit, does one have the underlying tendency to ignorance there? ^6-7-84i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-84j]]
 
+There is no such case.
 (b) And wherever one has the underlying tendency to ignorance, does one have the underlying tendencies to sensual desire, aversion and conceit there? ^6-7-84j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-84k]]
@@ -27670,14 +27836,16 @@ In painful feeling, one has the underlying tendencies to ignorance and aversion 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-85a]]
 
-(a) Wherever one has the underlying tendencies to sensual desire, aversion, conceit and wrong view, does one have the underlying tendency to doubt there? There is no such case. ^6-7-85a
+(a) Wherever one has the underlying tendencies to sensual desire, aversion, conceit and wrong view, does one have the underlying tendency to doubt there? ^6-7-85a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-85b]]
 
-(b) And wherever one has the underlying tendency to doubt, does one have the underlying tendencies to sensual desire, aversion, conceit and wrong view there? ^6-7-85b
+There is no such case.
+(b) And wherever one has the underlying tendency to doubt, does one have the underlying tendencies to sensual desire, aversion, ^6-7-85b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-85c]]
 
+conceit and wrong view there?
 In the material-form element and in the immaterial element, one has the underlying tendencies to doubt, conceit and wrong view there, ^6-7-85c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-85d]]
@@ -27694,14 +27862,16 @@ In painful feeling, one has the underlying tendencies to doubt, aversion and wro
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-85g]]
 
-(a) Wherever one has the underlying tendencies to sensual desire, aversion, conceit and wrong view, does one have the underlying tendency to desire for existence there? There is no such case. ^6-7-85g
+(a) Wherever one has the underlying tendencies to sensual desire, aversion, conceit and wrong view, does one have the underlying tendency to desire for existence there? ^6-7-85g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-85h]]
 
-(b) And wherever one has the underlying tendency to desire for existence, does one have the underlying tendencies to sensual desire, aversion, conceit and wrong view there? ^6-7-85h
+There is no such case.
+(b) And wherever one has the underlying tendency to desire for existence, does one have the underlying tendencies to sensual desire, ^6-7-85h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-85i]]
 
+aversion, conceit and wrong view there?
 One has the underlying tendencies to conceit and wrong view. ^6-7-85i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-85j]]
@@ -27750,10 +27920,11 @@ One has the underlying tendencies to conceit, wrong view and doubt. ^6-7-86d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-86f]]
 
-(b) And wherever one has the underlying tendency to ignorance, does one have the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt there? ^6-7-86f
+(b) And wherever one has the underlying tendency to ignorance, does one have the underlying tendencies to sensual desire, ^6-7-86f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-86g]]
 
+aversion, conceit, wrong view and doubt there?
 In the material-form element and in the immaterial element, one has the underlying tendencies to ignorance, ^6-7-86g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-86h]]
@@ -27868,10 +28039,11 @@ That same person, in the sense-pleasure element, in two kinds of feeling, has th
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-88n]]
 
-(b) And whoever has the underlying tendency to desire for existence in a given place – does that person have the underlying tendency to sensual desire there? No. ^6-7-88n
+(b) And whoever has the underlying tendency to desire for existence in a given place – does that person have the underlying tendency to sensual desire there? ^6-7-88n
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-88o]]
 
+No.
 (a) Whoever has the underlying tendency to sensual desire in a given place – does that person have the underlying tendency to ignorance there? Yes. ^6-7-88o
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-88p]]
@@ -27920,18 +28092,21 @@ An ordinary person, in the sense-pleasure element, in two kinds of feeling, in t
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-89h]]
 
-That same person, in painful feeling, has the underlying tendency to doubt there, and has the underlying tendency to aversion there too. ^6-7-89h
+That same person, in painful feeling, has the underlying tendency to doubt there, ^6-7-89h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-89i]]
 
-(a) Whoever has the underlying tendency to aversion in a given place – does that person have the underlying tendency to desire for existence there? No. ^6-7-89i
+and has the underlying tendency to aversion there too.
+(a) Whoever has the underlying tendency to aversion in a given place – does that person have the underlying tendency to desire for existence there? ^6-7-89i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-89j]]
 
-(b) And whoever has the underlying tendency to desire for existence in a given place – does that person have the underlying tendency to aversion there? No. ^6-7-89j
+No.
+(b) And whoever has the underlying tendency to desire for existence in a given place – does that person have the underlying tendency to aversion there? ^6-7-89j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-89k]]
 
+No.
 (a) Whoever has the underlying tendency to aversion in a given place – does that person have the underlying tendency to ignorance there? Yes. ^6-7-89k
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-89l]]
@@ -27960,10 +28135,11 @@ Three kinds of person, in the sense-pleasure element, in two kinds of feeling, i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-90c]]
 
-An ordinary person, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, has the underlying tendency to conceit there, and has the underlying tendency to doubt there too. ^6-7-90c
+An ordinary person, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, has the underlying tendency to conceit there, ^6-7-90c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-90d]]
 
+and has the underlying tendency to doubt there too.
 And whoever has the underlying tendency to doubt in a given place – does that person have the underlying tendency to conceit there? ^6-7-90d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-90e]]
@@ -28109,14 +28285,16 @@ That same person, in the sense-pleasure element, in two kinds of feeling, has th
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-94j]]
 
-That same person, in painful feeling, has the underlying tendencies to doubt and aversion there, but does not have the underlying tendency to sensual desire there. ^6-7-94j
+That same person, in painful feeling, has the underlying tendencies to doubt and aversion there, ^6-7-94j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-94k]]
 
-(a) Whoever has the underlying tendencies to sensual desire and aversion in a given place – does that person have the underlying tendency to desire for existence there? There is no such case. ^6-7-94k
+but does not have the underlying tendency to sensual desire there.
+(a) Whoever has the underlying tendencies to sensual desire and aversion in a given place – does that person have the underlying tendency to desire for existence there? ^6-7-94k
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-94l]]
 
+There is no such case.
 (b) And whoever has the underlying tendency to desire for existence in a given place – does that person have the underlying tendencies to sensual desire and aversion there? No. ^6-7-94l
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-94m]]
@@ -28149,10 +28327,11 @@ Those same persons, in painful feeling, have the underlying tendencies to ignora
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-95a]]
 
-Whoever has the underlying tendencies to sensual desire, aversion and conceit in a given place – does that person have the underlying tendency to wrong view…pe… to doubt there? There is no such case. ^6-7-95a
+Whoever has the underlying tendencies to sensual desire, aversion and conceit in a given place – does that person have the underlying tendency to wrong view…pe… to doubt there? ^6-7-95a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-95b]]
 
+There is no such case.
 And whoever has the underlying tendency to doubt in a given place – does that person have the underlying tendencies to sensual desire, aversion and conceit there? ^6-7-95b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-95c]]
@@ -28652,10 +28831,11 @@ And whoever is free of the underlying tendency to ignorance – is that person f
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-107b]]
 
 Yes.
-(b) And whoever is free of the underlying tendency to doubt – is that person free of the underlying tendencies to sensual desire, aversion, conceit and wrong view? ^6-7-107b
+(b) And whoever is free of the underlying tendency to doubt – is that person free of the underlying tendencies to sensual desire, ^6-7-107b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-107c]]
 
+aversion, conceit and wrong view?
 Two kinds of person are free of the underlying tendencies to doubt and wrong view, ^6-7-107c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-107d]]
@@ -28705,10 +28885,11 @@ In painful feeling, one is free of the underlying tendency to sensual desire the
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-110b]]
 
-In the material-form element, in the immaterial element and in what is not included in the realms, one is free of the underlying tendency to sensual desire there, and one is free of the underlying tendency to aversion there too. ^6-7-110b
+In the material-form element, in the immaterial element and in what is not included in the realms, one is free of the underlying tendency to sensual desire there, ^6-7-110b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-110c]]
 
+and one is free of the underlying tendency to aversion there too.
 (b) And wherever one is free of the underlying tendency to aversion, is one free of the underlying tendency to sensual desire there? ^6-7-110c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-110d]]
@@ -28745,10 +28926,11 @@ In what is not included in the realms, one is free of the underlying tendency to
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-110l]]
 
-And wherever one is free of the underlying tendency to doubt, is one free of the underlying tendency to sensual desire there? Yes. ^6-7-110l
+And wherever one is free of the underlying tendency to doubt, is one free of the underlying tendency to sensual desire there? ^6-7-110l
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-110m]]
 
+Yes.
 (a) Wherever one is free of the underlying tendency to sensual desire, is one free of the underlying tendency to desire for existence there? ^6-7-110m
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-110n]]
@@ -28822,10 +29004,11 @@ In what is not included in the realms, one is free of the underlying tendency to
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-111i]]
 
-And wherever one is free of the underlying tendency to doubt, is one free of the underlying tendency to aversion there? Yes. ^6-7-111i
+And wherever one is free of the underlying tendency to doubt, is one free of the underlying tendency to aversion there? ^6-7-111i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-111j]]
 
+Yes.
 (a) Wherever one is free of the underlying tendency to aversion, is one free of the underlying tendency to desire for existence there? ^6-7-111j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-111k]]
@@ -28870,14 +29053,16 @@ Wherever one is free of the underlying tendency to conceit, is one free of the u
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-112b]]
 
-In painful feeling, one is free of the underlying tendency to conceit there, but one is not free of the underlying tendency to doubt there. In what is not included in the realms, one is free of the underlying tendency to conceit there, and one is free of the underlying tendency to doubt there too. ^6-7-112b
+In painful feeling, one is free of the underlying tendency to conceit there, but one is not free of the underlying tendency to doubt there. In what is not included in the realms, one is free of the underlying tendency to conceit there, ^6-7-112b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-112c]]
 
-And wherever one is free of the underlying tendency to doubt, is one free of the underlying tendency to conceit there? Yes. ^6-7-112c
+and one is free of the underlying tendency to doubt there too.
+And wherever one is free of the underlying tendency to doubt, is one free of the underlying tendency to conceit there? ^6-7-112c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-112d]]
 
+Yes.
 (a) Wherever one is free of the underlying tendency to conceit, is one free of the underlying tendency to desire for existence there? Yes. ^6-7-112d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-112e]]
@@ -28991,10 +29176,11 @@ In what is not included in the realms, one is free of the underlying tendencies 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-116j]]
 
-And wherever one is free of the underlying tendency to doubt, is one free of the underlying tendencies to sensual desire and aversion there? Yes. ^6-7-116j
+And wherever one is free of the underlying tendency to doubt, is one free of the underlying tendencies to sensual desire and aversion there? ^6-7-116j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-116k]]
 
+Yes.
 (a) Wherever one is free of the underlying tendencies to sensual desire and aversion, is one free of the underlying tendency to desire for existence there? ^6-7-116k
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-116l]]
@@ -29039,10 +29225,11 @@ In what is not included in the realms, one is free of the underlying tendencies 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-117a]]
 
-Wherever one is free of the underlying tendencies to sensual desire, aversion and conceit, is one free of the underlying tendency to wrong view…pe… to doubt there? Yes. ^6-7-117a
+Wherever one is free of the underlying tendencies to sensual desire, aversion and conceit, is one free of the underlying tendency to wrong view…pe… to doubt there? ^6-7-117a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-117b]]
 
+Yes.
 And wherever one is free of the underlying tendency to doubt, is one free of the underlying tendencies to sensual desire, aversion and conceit there? Yes. ^6-7-117b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-117c]]
@@ -29441,10 +29628,11 @@ An ordinary person, in painful feeling, is free of the underlying tendency to co
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-123c]]
 
-That same person, in what is not included in the realms, is free of the underlying tendency to conceit there, and is free of the underlying tendency to doubt there too. An arahant, everywhere, is free of the underlying tendency to conceit, and is free of the underlying tendency to doubt too. ^6-7-123c
+That same person, in what is not included in the realms, is free of the underlying tendency to conceit there, and is free of the underlying tendency to doubt there too. An arahant, everywhere, is free of the underlying tendency to conceit, ^6-7-123c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-123d]]
 
+and is free of the underlying tendency to doubt too.
 And whoever is free of the underlying tendency to doubt wherever – is that person free of the underlying tendency to conceit there? ^6-7-123d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-123e]]
@@ -29734,10 +29922,11 @@ An arahant, everywhere, is free of the underlying tendencies to sensual desire a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-128a]]
 
-Whoever is free of the underlying tendencies to sensual desire, aversion and conceit wherever – is that person free of the underlying tendency to wrong view…pe… to doubt there? Yes. ^6-7-128a
+Whoever is free of the underlying tendencies to sensual desire, aversion and conceit wherever – is that person free of the underlying tendency to wrong view…pe… to doubt there? ^6-7-128a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-128b]]
 
+Yes.
 And whoever is free of the underlying tendency to doubt wherever – is that person free of the underlying tendencies to sensual desire, aversion and conceit there? ^6-7-128b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-128c]]
@@ -29843,10 +30032,11 @@ An arahant, everywhere, is free of the underlying tendencies to sensual desire, 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-129b]]
 
 Yes.
-(b) And whoever is free of the underlying tendency to doubt wherever – is that person free of the underlying tendencies to sensual desire, aversion, conceit and wrong view there? ^6-7-129b
+(b) And whoever is free of the underlying tendency to doubt wherever – is that person free of the underlying tendencies to sensual desire, ^6-7-129b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-129c]]
 
+aversion, conceit and wrong view there?
 Two kinds of person, in painful feeling, are free of the underlying tendencies to doubt, sensual desire, ^6-7-129c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-129d]]
@@ -29995,10 +30185,11 @@ Yes. (Based on five.) ^6-7-130z
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-131a]]
 
-(a) Whoever is free of the underlying tendencies to sensual desire, aversion, conceit, wrong view, doubt and desire for existence wherever – is that person free of the underlying tendency to ignorance there? ^6-7-131a
+(a) Whoever is free of the underlying tendencies to sensual desire, aversion, conceit, wrong view, doubt and desire for existence wherever – ^6-7-131a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-131b]]
 
+is that person free of the underlying tendency to ignorance there?
 A non-returner, in painful feeling, is free of the underlying tendencies to sensual desire, ^6-7-131b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-131c]]
@@ -30221,10 +30412,11 @@ One abandons the underlying tendencies to conceit and desire for existence. (Bas
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-143b]]
 
 (b) And wherever one abandons the underlying tendency to aversion, does one abandon the underlying tendency to sensual desire there? No.
-(a) Wherever one abandons the underlying tendency to sensual desire, does one abandon the underlying tendency to conceit there? Yes. ^6-7-143b
+(a) Wherever one abandons the underlying tendency to sensual desire, does one abandon the underlying tendency to conceit there? ^6-7-143b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-143c]]
 
+Yes.
 (b) And wherever one abandons the underlying tendency to conceit, does one abandon the underlying tendency to sensual desire there?
 In the material-form element and in the immaterial element, one abandons the underlying tendency to conceit there, but one does not abandon the underlying tendency to sensual desire there. ^6-7-143c
 
@@ -30256,10 +30448,11 @@ In the sense-pleasure element, in two kinds of feeling, one abandons the underly
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-143j]]
 
 (b) And wherever one abandons the underlying tendency to desire for existence, does one abandon the underlying tendency to sensual desire there? No.
-(a) Wherever one abandons the underlying tendency to sensual desire, does one abandon the underlying tendency to ignorance there? Yes. ^6-7-143j
+(a) Wherever one abandons the underlying tendency to sensual desire, does one abandon the underlying tendency to ignorance there? ^6-7-143j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-143k]]
 
+Yes.
 (b) And wherever one abandons the underlying tendency to ignorance, does one abandon the underlying tendency to sensual desire there? ^6-7-143k
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-143l]]
@@ -30299,10 +30492,11 @@ In painful feeling, one abandons the underlying tendency to doubt there, and one
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-144g]]
 
 (b) And wherever one abandons the underlying tendency to desire for existence, does one abandon the underlying tendency to aversion there? No.
-(a) Wherever one abandons the underlying tendency to aversion, does one abandon the underlying tendency to ignorance there? Yes. ^6-7-144g
+(a) Wherever one abandons the underlying tendency to aversion, does one abandon the underlying tendency to ignorance there? ^6-7-144g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-144h]]
 
+Yes.
 (b) And wherever one abandons the underlying tendency to ignorance, does one abandon the underlying tendency to aversion there? ^6-7-144h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-144i]]
@@ -30315,10 +30509,11 @@ In painful feeling, one abandons the underlying tendency to ignorance there, and
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-145a]]
 
-Wherever one abandons the underlying tendency to conceit, does one abandon the underlying tendency to wrong view…pe… to doubt there? Yes. ^6-7-145a
+Wherever one abandons the underlying tendency to conceit, does one abandon the underlying tendency to wrong view…pe… to doubt there? ^6-7-145a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-145b]]
 
+Yes.
 And wherever one abandons the underlying tendency to doubt, does one abandon the underlying tendency to conceit there? ^6-7-145b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-145c]]
@@ -30341,10 +30536,11 @@ In the material-form element and in the immaterial element, one abandons the und
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-145g]]
 
 (b) And wherever one abandons the underlying tendency to desire for existence, does one abandon the underlying tendency to conceit there? Yes.
-(a) Wherever one abandons the underlying tendency to conceit, does one abandon the underlying tendency to ignorance there? Yes. ^6-7-145g
+(a) Wherever one abandons the underlying tendency to conceit, does one abandon the underlying tendency to ignorance there? ^6-7-145g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-145h]]
 
+Yes.
 (b) And wherever one abandons the underlying tendency to ignorance, does one abandon the underlying tendency to conceit there?
 In painful feeling, one abandons the underlying tendency to ignorance there, but one does not abandon the underlying tendency to conceit there. ^6-7-145h
 
@@ -30438,10 +30634,11 @@ In painful feeling, one abandons the underlying tendencies to doubt and aversion
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-149k]]
 
-(b) And wherever one abandons the underlying tendency to desire for existence, does one abandon the underlying tendencies to sensual desire and aversion there? No. ^6-7-149k
+(b) And wherever one abandons the underlying tendency to desire for existence, does one abandon the underlying tendencies to sensual desire and aversion there? ^6-7-149k
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-149l]]
 
+No.
 (a) Wherever one abandons the underlying tendencies to sensual desire and aversion, does one abandon the underlying tendency to ignorance there? There is no such case. ^6-7-149l
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-149m]]
@@ -30684,14 +30881,16 @@ One at the eighth stage, in the sense-pleasure element, in two kinds of feeling,
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-155e]]
 
-but does not abandon the underlying tendency to aversion there. That same person, in painful feeling, abandons the underlying tendency to doubt there, and abandons the underlying tendency to aversion there, which is conjoined with it. ^6-7-155e
+but does not abandon the underlying tendency to aversion there. That same person, in painful feeling, abandons the underlying tendency to doubt there, ^6-7-155e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-155f]]
 
-(a) Whoever abandons the underlying tendency to aversion in a given place – does that person abandon the underlying tendency to desire for existence there? No. ^6-7-155f
+and abandons the underlying tendency to aversion there, which is conjoined with it.
+(a) Whoever abandons the underlying tendency to aversion in a given place – does that person abandon the underlying tendency to desire for existence there? ^6-7-155f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-155g]]
 
+No.
 (b) And whoever abandons the underlying tendency to desire for existence in a given place – does that person abandon the underlying tendency to aversion there? No. ^6-7-155g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-155h]]
@@ -30705,10 +30904,11 @@ One abandons what is conjoined with it. ^6-7-155h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-156a]]
 
-Whoever abandons the underlying tendency to conceit in a given place – does that person abandon the underlying tendency to wrong view…pe… to doubt there? No. ^6-7-156a
+Whoever abandons the underlying tendency to conceit in a given place – does that person abandon the underlying tendency to wrong view…pe… to doubt there? ^6-7-156a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-156b]]
 
+No.
 And whoever abandons the underlying tendency to doubt in a given place – does that person abandon the underlying tendency to conceit there? ^6-7-156b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-156c]]
@@ -30717,10 +30917,11 @@ One at the eighth stage, in painful feeling, abandons the underlying tendency to
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-156d]]
 
-That same person, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, abandons the underlying tendency to doubt there, and abandons the underlying tendency to conceit there, which is conjoined with it. ^6-7-156d
+That same person, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, abandons the underlying tendency to doubt there, ^6-7-156d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-156e]]
 
+and abandons the underlying tendency to conceit there, which is conjoined with it.
 (a) Whoever abandons the underlying tendency to conceit in a given place – does that person abandon the underlying tendency to desire for existence there? ^6-7-156e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-156f]]
@@ -30825,10 +31026,11 @@ That same person, in the sense-pleasure element, in two kinds of feeling, abando
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-160g]]
 
-That same person, in painful feeling, abandons the underlying tendency to doubt there, and abandons the underlying tendency to aversion there, which is conjoined with it, but does not abandon the underlying tendency to sensual desire there. ^6-7-160g
+That same person, in painful feeling, abandons the underlying tendency to doubt there, and abandons the underlying tendency to aversion there, which is conjoined with it, ^6-7-160g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-160h]]
 
+but does not abandon the underlying tendency to sensual desire there.
 (a) Whoever abandons the underlying tendencies to sensual desire and aversion in a given place – does that person abandon the underlying tendency to desire for existence there? ^6-7-160h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-160i]]
@@ -30934,10 +31136,11 @@ which is conjoined with it, but does not abandon the underlying tendencies to se
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-163b]]
 
 There is no such case.
-(b) And whoever abandons the underlying tendency to desire for existence in a given place – does that person abandon the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt there? ^6-7-163b
+(b) And whoever abandons the underlying tendency to desire for existence in a given place – does that person abandon the underlying tendencies to sensual desire, ^6-7-163b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-163c]]
 
+aversion, conceit, wrong view and doubt there?
 One abandons the underlying tendency to conceit. ^6-7-163c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-163d]]
@@ -30946,10 +31149,11 @@ One abandons the underlying tendency to conceit. ^6-7-163c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-163e]]
 
-(b) And whoever abandons the underlying tendency to ignorance in a given place – does that person abandon the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt there? ^6-7-163e
+(b) And whoever abandons the underlying tendency to ignorance in a given place – does that person abandon the underlying tendencies to sensual desire, ^6-7-163e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-163f]]
 
+aversion, conceit, wrong view and doubt there?
 One who possesses the highest path, in painful feeling, ^6-7-163f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-163g]]
@@ -30974,10 +31178,11 @@ does that person abandon the underlying tendency to ignorance there? There is no
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-164c]]
 
-(b) And whoever abandons the underlying tendency to ignorance in a given place – does that person abandon the underlying tendencies to sensual desire, aversion, conceit, wrong view, doubt and desire for existence there? ^6-7-164c
+(b) And whoever abandons the underlying tendency to ignorance in a given place – does that person abandon the underlying tendencies to sensual desire, ^6-7-164c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-164d]]
 
+aversion, conceit, wrong view, doubt and desire for existence there?
 One who possesses the highest path, in painful feeling, abandons the underlying tendency to ignorance there, ^6-7-164d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-164e]]
@@ -31089,10 +31294,11 @@ Apart from those possessing the two paths, the remaining persons do not abandon 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-166b]]
 
-One who possesses the highest path does not abandon the underlying tendency to aversion, but does abandon the underlying tendency to conceit. Apart from those possessing the two paths, the remaining persons do not abandon the underlying tendency to aversion, and do not abandon the underlying tendency to conceit either. ^6-7-166b
+One who possesses the highest path does not abandon the underlying tendency to aversion, but does abandon the underlying tendency to conceit. Apart from those possessing the two paths, the remaining persons do not abandon the underlying tendency to aversion, ^6-7-166b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-166c]]
 
+and do not abandon the underlying tendency to conceit either.
 (b) And whoever does not abandon the underlying tendency to conceit – does that person not abandon the underlying tendency to aversion? ^6-7-166c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-166d]]
@@ -31255,10 +31461,11 @@ One at the eighth stage does not abandon the underlying tendencies to sensual de
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-171i]]
 
-Apart from one who possesses the path of non-returning and one at the eighth stage, the remaining persons do not abandon the underlying tendencies to sensual desire and aversion, and do not abandon the underlying tendency to doubt either. ^6-7-171i
+Apart from one who possesses the path of non-returning and one at the eighth stage, the remaining persons do not abandon the underlying tendencies to sensual desire and aversion, ^6-7-171i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-171j]]
 
+and do not abandon the underlying tendency to doubt either.
 And whoever does not abandon the underlying tendency to doubt – does that person not abandon the underlying tendencies to sensual desire and aversion? ^6-7-171j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-171k]]
@@ -31267,10 +31474,11 @@ One who possesses the path of non-returning does not abandon the underlying tend
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-171l]]
 
-Apart from one who possesses the path of non-returning and one at the eighth stage, the remaining persons do not abandon the underlying tendency to doubt, and do not abandon the underlying tendencies to sensual desire and aversion either. ^6-7-171l
+Apart from one who possesses the path of non-returning and one at the eighth stage, the remaining persons do not abandon the underlying tendency to doubt, and do not abandon the underlying tendencies to sensual desire ^6-7-171l
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-171m]]
 
+and aversion either.
 Whoever does not abandon the underlying tendencies to sensual desire and aversion – does that person not abandon the underlying tendency to desire for existence…pe… to ignorance? ^6-7-171m
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-171n]]
@@ -31491,10 +31699,11 @@ In what is not included in the realms, one does not abandon the underlying tende
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-176m]]
 
-And wherever one does not abandon the underlying tendency to doubt, does one not abandon the underlying tendency to sensual desire there? Yes. ^6-7-176m
+And wherever one does not abandon the underlying tendency to doubt, does one not abandon the underlying tendency to sensual desire there? ^6-7-176m
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-176n]]
 
+Yes.
 (a) Wherever one does not abandon the underlying tendency to sensual desire, does one not abandon the underlying tendency to desire for existence there? ^6-7-176n
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-176o]]
@@ -31568,10 +31777,11 @@ In what is not included in the realms, one does not abandon the underlying tende
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-177i]]
 
-And wherever one does not abandon the underlying tendency to doubt, does one not abandon the underlying tendency to aversion there? Yes. ^6-7-177i
+And wherever one does not abandon the underlying tendency to doubt, does one not abandon the underlying tendency to aversion there? ^6-7-177i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-177j]]
 
+Yes.
 (a) Wherever one does not abandon the underlying tendency to aversion, does one not abandon the underlying tendency to desire for existence there? ^6-7-177j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-177k]]
@@ -31741,10 +31951,11 @@ In what is not included in the realms, one does not abandon the underlying tende
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-182j]]
 
-And wherever one does not abandon the underlying tendency to doubt, does one not abandon the underlying tendencies to sensual desire and aversion there? Yes. ^6-7-182j
+And wherever one does not abandon the underlying tendency to doubt, does one not abandon the underlying tendencies to sensual desire and aversion there? ^6-7-182j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-182k]]
 
+Yes.
 (a) Wherever one does not abandon the underlying tendencies to sensual desire and aversion, does one not abandon the underlying tendency to desire for existence there? ^6-7-182k
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-182l]]
@@ -31973,10 +32184,11 @@ That same person, in what is not included in the realms, does not abandon the un
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-187t]]
 
-Apart from one who possesses the path of non-returning and one at the eighth stage, the remaining persons, everywhere, do not abandon the underlying tendency to sensual desire, and do not abandon the underlying tendency to doubt either. ^6-7-187t
+Apart from one who possesses the path of non-returning and one at the eighth stage, the remaining persons, everywhere, do not abandon the underlying tendency to sensual desire, ^6-7-187t
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-187u]]
 
+and do not abandon the underlying tendency to doubt either.
 And whoever does not abandon the underlying tendency to doubt in a given place – does that person not abandon the underlying tendency to sensual desire there? ^6-7-187u
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-187v]]
@@ -31989,10 +32201,11 @@ That same person, in painful feeling, in the material-form element, in the immat
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-187x]]
 
-Apart from one who possesses the path of non-returning and one at the eighth stage, the remaining persons, everywhere, do not abandon the underlying tendency to doubt, and do not abandon the underlying tendency to sensual desire either. ^6-7-187x
+Apart from one who possesses the path of non-returning and one at the eighth stage, the remaining persons, everywhere, do not abandon the underlying tendency to doubt, ^6-7-187x
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-187y]]
 
+and do not abandon the underlying tendency to sensual desire either.
 (a) Whoever does not abandon the underlying tendency to sensual desire in a given place – does that person not abandon the underlying tendency to desire for existence there? ^6-7-187y
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-187z]]
@@ -32105,10 +32318,11 @@ That same person, in what is not included in the realms, does not abandon the un
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-188l]]
 
-Apart from one who possesses the path of non-returning and one at the eighth stage, the remaining persons, everywhere, do not abandon the underlying tendency to aversion, and do not abandon the underlying tendency to doubt either. ^6-7-188l
+Apart from one who possesses the path of non-returning and one at the eighth stage, the remaining persons, everywhere, do not abandon the underlying tendency to aversion, ^6-7-188l
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-188m]]
 
+and do not abandon the underlying tendency to doubt either.
 And whoever does not abandon the underlying tendency to doubt in a given place – does that person not abandon the underlying tendency to aversion there? ^6-7-188m
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-188n]]
@@ -32121,10 +32335,11 @@ That same person, in the sense-pleasure element, in two kinds of feeling, in the
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-188p]]
 
-Apart from one who possesses the path of non-returning and one at the eighth stage, the remaining persons, everywhere, do not abandon the underlying tendency to doubt, and do not abandon the underlying tendency to aversion either. ^6-7-188p
+Apart from one who possesses the path of non-returning and one at the eighth stage, the remaining persons, everywhere, do not abandon the underlying tendency to doubt, ^6-7-188p
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-188q]]
 
+and do not abandon the underlying tendency to aversion either.
 (a) Whoever does not abandon the underlying tendency to aversion in a given place – does that person not abandon the underlying tendency to desire for existence there? ^6-7-188q
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-188r]]
@@ -32153,10 +32368,11 @@ That same person, in the sense-pleasure element, in two kinds of feeling, in the
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-188x]]
 
-Apart from those possessing the two paths, the remaining persons, everywhere, do not abandon the underlying tendency to desire for existence, and do not abandon the underlying tendency to aversion either. ^6-7-188x
+Apart from those possessing the two paths, the remaining persons, everywhere, do not abandon the underlying tendency to desire for existence, ^6-7-188x
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-188y]]
 
+and do not abandon the underlying tendency to aversion either.
 (a) Whoever does not abandon the underlying tendency to aversion in a given place – does that person not abandon the underlying tendency to ignorance there? ^6-7-188y
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-188z]]
@@ -32281,10 +32497,11 @@ That same person, in the sense-pleasure element, in three kinds of feeling and i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-191d]]
 
-Apart from one who possesses the highest path and one at the eighth stage, the remaining persons, everywhere, do not abandon the underlying tendency to doubt, and do not abandon the underlying tendency to desire for existence either. ^6-7-191d
+Apart from one who possesses the highest path and one at the eighth stage, the remaining persons, everywhere, do not abandon the underlying tendency to doubt, ^6-7-191d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-191e]]
 
+and do not abandon the underlying tendency to desire for existence either.
 (b) And whoever does not abandon the underlying tendency to desire for existence in a given place – does that person not abandon the underlying tendency to doubt there? ^6-7-191e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-191f]]
@@ -32297,10 +32514,11 @@ That same person, in what is not included in the realms, does not abandon the un
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-191h]]
 
-Apart from one who possesses the highest path and one at the eighth stage, the remaining persons, everywhere, do not abandon the underlying tendency to desire for existence, and do not abandon the underlying tendency to doubt either. ^6-7-191h
+Apart from one who possesses the highest path and one at the eighth stage, the remaining persons, everywhere, do not abandon the underlying tendency to desire for existence, ^6-7-191h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-191i]]
 
+and do not abandon the underlying tendency to doubt either.
 (a) Whoever does not abandon the underlying tendency to doubt in a given place – does that person not abandon the underlying tendency to ignorance there? ^6-7-191i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-191j]]
@@ -32313,10 +32531,11 @@ That same person, in what is not included in the realms, does not abandon the un
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-191l]]
 
-Apart from one who possesses the highest path and one at the eighth stage, the remaining persons, everywhere, do not abandon the underlying tendency to doubt, and do not abandon the underlying tendency to ignorance either. ^6-7-191l
+Apart from one who possesses the highest path and one at the eighth stage, the remaining persons, everywhere, do not abandon the underlying tendency to doubt, ^6-7-191l
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-191m]]
 
+and do not abandon the underlying tendency to ignorance either.
 (b) And whoever does not abandon the underlying tendency to ignorance in a given place – does that person not abandon the underlying tendency to doubt there? ^6-7-191m
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-191n]]
@@ -32366,10 +32585,11 @@ That same person, in painful feeling and in what is not included in the realms, 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-193d]]
 
-Apart from those possessing the two paths, the remaining persons, everywhere, do not abandon the underlying tendencies to sensual desire and aversion, and do not abandon the underlying tendency to conceit either. ^6-7-193d
+Apart from those possessing the two paths, the remaining persons, everywhere, do not abandon the underlying tendencies to sensual desire and aversion, ^6-7-193d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-193e]]
 
+and do not abandon the underlying tendency to conceit either.
 (b) And whoever does not abandon the underlying tendency to conceit in a given place – does that person not abandon the underlying tendencies to sensual desire and aversion there? ^6-7-193e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-193f]]
@@ -32676,10 +32896,11 @@ and do not abandon the underlying tendencies to sensual desire, aversion and con
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-195b]]
 
 Yes.
-(b) And whoever does not abandon the underlying tendency to doubt in a given place – does that person not abandon the underlying tendencies to sensual desire, aversion, conceit and wrong view there? ^6-7-195b
+(b) And whoever does not abandon the underlying tendency to doubt in a given place – does that person not abandon the underlying tendencies to sensual desire, ^6-7-195b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-195c]]
 
+aversion, conceit and wrong view there?
 One who possesses the path of non-returning, in painful feeling, does not abandon the underlying tendencies to doubt, ^6-7-195c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-195d]]
@@ -32780,10 +33001,11 @@ That same person, in painful feeling and in what is not included in the realms, 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-196p]]
 
-Apart from those possessing the two paths and one at the eighth stage, the remaining persons, everywhere, do not abandon the underlying tendency to desire for existence, and do not abandon the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt either. ^6-7-196p
+Apart from those possessing the two paths and one at the eighth stage, the remaining persons, everywhere, do not abandon the underlying tendency to desire for existence, ^6-7-196p
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-196q]]
 
+and do not abandon the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt either.
 (a) Whoever does not abandon the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt in a given place – ^6-7-196q
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-196r]]
@@ -32804,10 +33026,11 @@ That same person, in what is not included in the realms, does not abandon the un
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-196v]]
 
-Apart from those possessing the two paths and one at the eighth stage, the remaining persons, everywhere, do not abandon the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt, and do not abandon the underlying tendency to ignorance either. ^6-7-196v
+Apart from those possessing the two paths and one at the eighth stage, the remaining persons, everywhere, do not abandon the underlying tendencies to sensual desire, ^6-7-196v
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-196w]]
 
+aversion, conceit, wrong view and doubt, and do not abandon the underlying tendency to ignorance either.
 (b) And whoever does not abandon the underlying tendency to ignorance in a given place – ^6-7-196w
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-196x]]
@@ -32884,10 +33107,11 @@ wrong view, doubt and desire for existence, and do not abandon the underlying te
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-197h]]
 
-(b) And whoever does not abandon the underlying tendency to ignorance in a given place – does that person not abandon the underlying tendencies to sensual desire, aversion, conceit, wrong view, doubt and desire for existence there? ^6-7-197h
+(b) And whoever does not abandon the underlying tendency to ignorance in a given place – does that person not abandon the underlying tendencies to sensual desire, ^6-7-197h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-197i]]
 
+aversion, conceit, wrong view, doubt and desire for existence there?
 One at the eighth stage, in the sense-pleasure element, in three kinds of feeling, in the material-form element and in the immaterial element, ^6-7-197i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-197j]]
@@ -33180,10 +33404,11 @@ In the sense-pleasure element, in two kinds of feeling, one fully understands th
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-209j]]
 
 No.
-(a) Wherever one fully understands the underlying tendency to sensual desire, does one fully understand the underlying tendency to ignorance there? Yes. ^6-7-209j
+(a) Wherever one fully understands the underlying tendency to sensual desire, does one fully understand the underlying tendency to ignorance there? ^6-7-209j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-209k]]
 
+Yes.
 (b) And wherever one fully understands the underlying tendency to ignorance, does one fully understand the underlying tendency to sensual desire there? ^6-7-209k
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-209l]]
@@ -33224,10 +33449,11 @@ In painful feeling, one fully understands the underlying tendency to doubt there
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-210g]]
 
 No.
-(a) Wherever one fully understands the underlying tendency to aversion, does one fully understand the underlying tendency to ignorance there? Yes. ^6-7-210g
+(a) Wherever one fully understands the underlying tendency to aversion, does one fully understand the underlying tendency to ignorance there? ^6-7-210g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-210h]]
 
+Yes.
 (b) And wherever one fully understands the underlying tendency to ignorance, does one fully understand the underlying tendency to aversion there? ^6-7-210h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-210i]]
@@ -33240,10 +33466,11 @@ In painful feeling, one fully understands the underlying tendency to ignorance t
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-211a]]
 
-Wherever one fully understands the underlying tendency to conceit, does one fully understand the underlying tendency to wrong view…pe… to doubt there? Yes. ^6-7-211a
+Wherever one fully understands the underlying tendency to conceit, does one fully understand the underlying tendency to wrong view…pe… to doubt there? ^6-7-211a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-211b]]
 
+Yes.
 And wherever one fully understands the underlying tendency to doubt, does one fully understand the underlying tendency to conceit there? ^6-7-211b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-211c]]
@@ -33270,10 +33497,11 @@ In the material-form element and in the immaterial element, one fully understand
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-211h]]
 
 (a) Wherever one fully understands the underlying tendency to conceit, does one fully understand the underlying tendency to ignorance there? Yes.
-(b) And wherever one fully understands the underlying tendency to ignorance, does one fully understand the underlying tendency to conceit there? ^6-7-211h
+(b) And wherever one fully understands the underlying tendency to ignorance, ^6-7-211h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-211i]]
 
+does one fully understand the underlying tendency to conceit there?
 In painful feeling, one fully understands the underlying tendency to ignorance there, but one does not fully understand the underlying tendency to conceit there. ^6-7-211i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-211j]]
@@ -33372,10 +33600,11 @@ In painful feeling, one fully understands the underlying tendencies to doubt and
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-215k]]
 
-(b) And wherever one fully understands the underlying tendency to desire for existence, does one fully understand the underlying tendencies to sensual desire and aversion there? No. ^6-7-215k
+(b) And wherever one fully understands the underlying tendency to desire for existence, does one fully understand the underlying tendencies to sensual desire and aversion there? ^6-7-215k
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-215l]]
 
+No.
 (a) Wherever one fully understands the underlying tendencies to sensual desire and aversion, does one fully understand the underlying tendency to ignorance there? There is no such case. ^6-7-215l
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-215m]]
@@ -33636,14 +33865,16 @@ One at the eighth stage, in the sense-pleasure element, in two kinds of feeling,
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-221e]]
 
-That same person, in painful feeling, fully understands the underlying tendency to doubt there, and fully understands the underlying tendency to aversion there, which is conjoined with it. ^6-7-221e
+That same person, in painful feeling, fully understands the underlying tendency to doubt there, and fully understands the underlying tendency to aversion there, ^6-7-221e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-221f]]
 
-(a) Whoever fully understands the underlying tendency to aversion in a given place – does that person fully understand the underlying tendency to desire for existence there? No. ^6-7-221f
+which is conjoined with it.
+(a) Whoever fully understands the underlying tendency to aversion in a given place – does that person fully understand the underlying tendency to desire for existence there? ^6-7-221f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-221g]]
 
+No.
 (b) And whoever fully understands the underlying tendency to desire for existence in a given place – does that person fully understand the underlying tendency to aversion there? No. ^6-7-221g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-221h]]
@@ -33657,10 +33888,11 @@ One fully understands what is conjoined with it. ^6-7-221h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-222a]]
 
-Whoever fully understands the underlying tendency to conceit in a given place – does that person fully understand the underlying tendency to wrong view…pe… to doubt there? No. ^6-7-222a
+Whoever fully understands the underlying tendency to conceit in a given place – does that person fully understand the underlying tendency to wrong view…pe… to doubt there? ^6-7-222a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-222b]]
 
+No.
 And whoever fully understands the underlying tendency to doubt in a given place – does that person fully understand the underlying tendency to conceit there? ^6-7-222b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-222c]]
@@ -33669,10 +33901,11 @@ One at the eighth stage, in painful feeling, fully understands the underlying te
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-222d]]
 
-That same person, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, fully understands the underlying tendency to doubt there, and fully understands the underlying tendency to conceit there, which is conjoined with it. ^6-7-222d
+That same person, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, fully understands the underlying tendency to doubt there, ^6-7-222d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-222e]]
 
+and fully understands the underlying tendency to conceit there, which is conjoined with it.
 (a) Whoever fully understands the underlying tendency to conceit in a given place – does that person fully understand the underlying tendency to desire for existence there? ^6-7-222e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-222f]]
@@ -33803,10 +34036,11 @@ That same person, in painful feeling, fully understands the underlying tendency 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-227a]]
 
-Whoever fully understands the underlying tendencies to sensual desire, aversion and conceit in a given place – does that person fully understand the underlying tendency to wrong view…pe… to doubt there? There is no such case. ^6-7-227a
+Whoever fully understands the underlying tendencies to sensual desire, aversion and conceit in a given place – does that person fully understand the underlying tendency to wrong view…pe… to doubt there? ^6-7-227a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-227b]]
 
+There is no such case.
 And whoever fully understands the underlying tendency to doubt in a given place – does that person fully understand the underlying tendencies to sensual desire, aversion and conceit there? ^6-7-227b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-227c]]
@@ -33861,14 +34095,16 @@ but does not fully understand the underlying tendencies to sensual desire and av
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-228a]]
 
-(a) Whoever fully understands the underlying tendencies to sensual desire, aversion, conceit and wrong view in a given place – does that person fully understand the underlying tendency to doubt there? There is no such case. ^6-7-228a
+(a) Whoever fully understands the underlying tendencies to sensual desire, aversion, conceit and wrong view in a given place – does that person fully understand the underlying tendency to doubt there? ^6-7-228a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-228b]]
 
-(b) And whoever fully understands the underlying tendency to doubt in a given place – does that person fully understand the underlying tendencies to sensual desire, aversion, conceit and wrong view there? ^6-7-228b
+There is no such case.
+(b) And whoever fully understands the underlying tendency to doubt in a given place – does that person fully understand the underlying tendencies to sensual desire, ^6-7-228b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-228c]]
 
+aversion, conceit and wrong view there?
 One at the eighth stage, in the material-form element and in the immaterial element, fully understands the underlying tendencies to doubt and wrong view there, ^6-7-228c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-228d]]
@@ -33911,10 +34147,11 @@ One fully understands the underlying tendency to conceit. ^6-7-229c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-229e]]
 
-(b) And whoever fully understands the underlying tendency to ignorance in a given place – does that person fully understand the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt there? ^6-7-229e
+(b) And whoever fully understands the underlying tendency to ignorance in a given place – does that person fully understand the underlying tendencies to sensual desire, ^6-7-229e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-229f]]
 
+aversion, conceit, wrong view and doubt there?
 One who possesses the highest path, in painful feeling, ^6-7-229f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-229g]]
@@ -33939,10 +34176,11 @@ does that person fully understand the underlying tendency to ignorance there? Th
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-230c]]
 
-(b) And whoever fully understands the underlying tendency to ignorance in a given place – does that person fully understand the underlying tendencies to sensual desire, aversion, conceit, wrong view, doubt and desire for existence there? ^6-7-230c
+(b) And whoever fully understands the underlying tendency to ignorance in a given place – does that person fully understand the underlying tendencies to sensual desire, ^6-7-230c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-230d]]
 
+aversion, conceit, wrong view, doubt and desire for existence there?
 One who possesses the highest path, in painful feeling, fully understands the underlying tendency to ignorance there, ^6-7-230d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-230e]]
@@ -34053,10 +34291,11 @@ Apart from those possessing the two paths, the remaining persons do not fully un
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-232b]]
 
-One who possesses the highest path does not fully understand the underlying tendency to aversion, but does fully understand the underlying tendency to conceit. Apart from those possessing the two paths, the remaining persons do not fully understand the underlying tendency to aversion, and do not fully understand the underlying tendency to conceit either. ^6-7-232b
+One who possesses the highest path does not fully understand the underlying tendency to aversion, but does fully understand the underlying tendency to conceit. Apart from those possessing the two paths, the remaining persons do not fully understand the underlying tendency to aversion, ^6-7-232b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-232c]]
 
+and do not fully understand the underlying tendency to conceit either.
 (b) And whoever does not fully understand the underlying tendency to conceit – does that person not fully understand the underlying tendency to aversion? ^6-7-232c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-232d]]
@@ -34141,10 +34380,11 @@ Apart from one who possesses the highest path and one at the eighth stage, the r
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-233g]]
 
-Whoever does not fully understand the underlying tendency to conceit – does that person not fully understand the underlying tendency to desire for existence…pe… to ignorance? Yes. ^6-7-233g
+Whoever does not fully understand the underlying tendency to conceit – does that person not fully understand the underlying tendency to desire for existence…pe… ^6-7-233g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-233h]]
 
+to ignorance? Yes.
 And whoever does not fully understand the underlying tendency to ignorance – does that person not fully understand the underlying tendency to conceit? Yes. ^6-7-233h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-234a]]
@@ -34221,10 +34461,11 @@ One at the eighth stage does not fully understand the underlying tendencies to s
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-237i]]
 
-Apart from one who possesses the path of non-returning and one at the eighth stage, the remaining persons do not fully understand the underlying tendencies to sensual desire and aversion, and do not fully understand the underlying tendency to doubt either. ^6-7-237i
+Apart from one who possesses the path of non-returning and one at the eighth stage, the remaining persons do not fully understand the underlying tendencies to sensual desire and aversion, ^6-7-237i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-237j]]
 
+and do not fully understand the underlying tendency to doubt either.
 And whoever does not fully understand the underlying tendency to doubt – does that person not fully understand the underlying tendencies to sensual desire and aversion? ^6-7-237j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-237k]]
@@ -34461,10 +34702,11 @@ In what is not included in the realms, one does not fully understand the underly
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-242m]]
 
-And wherever one does not fully understand the underlying tendency to doubt, does one not fully understand the underlying tendency to sensual desire there? Yes. ^6-7-242m
+And wherever one does not fully understand the underlying tendency to doubt, does one not fully understand the underlying tendency to sensual desire there? ^6-7-242m
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-242n]]
 
+Yes.
 (a) Wherever one does not fully understand the underlying tendency to sensual desire, does one not fully understand the underlying tendency to desire for existence there? ^6-7-242n
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-242o]]
@@ -34537,10 +34779,11 @@ In what is not included in the realms, one does not fully understand the underly
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-243i]]
 
-And wherever one does not fully understand the underlying tendency to doubt, does one not fully understand the underlying tendency to aversion there? Yes. ^6-7-243i
+And wherever one does not fully understand the underlying tendency to doubt, does one not fully understand the underlying tendency to aversion there? ^6-7-243i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-243j]]
 
+Yes.
 (a) Wherever one does not fully understand the underlying tendency to aversion, does one not fully understand the underlying tendency to desire for existence there? ^6-7-243j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-243k]]
@@ -34710,10 +34953,11 @@ In what is not included in the realms, one does not fully understand the underly
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-248j]]
 
-And wherever one does not fully understand the underlying tendency to doubt, does one not fully understand the underlying tendencies to sensual desire and aversion there? Yes. ^6-7-248j
+And wherever one does not fully understand the underlying tendency to doubt, does one not fully understand the underlying tendencies to sensual desire and aversion there? ^6-7-248j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-248k]]
 
+Yes.
 (a) Wherever one does not fully understand the underlying tendencies to sensual desire and aversion, does one not fully understand the underlying tendency to desire for existence there? ^6-7-248k
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-248l]]
@@ -34758,10 +35002,11 @@ In what is not included in the realms, one does not fully understand the underly
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-249a]]
 
-Wherever one does not fully understand the underlying tendencies to sensual desire, aversion and conceit, does one not fully understand the underlying tendency to wrong view…pe… to doubt there? Yes. ^6-7-249a
+Wherever one does not fully understand the underlying tendencies to sensual desire, aversion and conceit, does one not fully understand the underlying tendency to wrong view…pe… to doubt there? ^6-7-249a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-249b]]
 
+Yes.
 And wherever one does not fully understand the underlying tendency to doubt, does one not fully understand the underlying tendencies to sensual desire, aversion and conceit there? Yes. ^6-7-249b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-249c]]
@@ -34942,10 +35187,11 @@ That same person, in what is not included in the realms, does not fully understa
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-253t]]
 
-Apart from one who possesses the path of non-returning and one at the eighth stage, the remaining persons, everywhere, do not fully understand the underlying tendency to sensual desire, and do not fully understand the underlying tendency to doubt either. ^6-7-253t
+Apart from one who possesses the path of non-returning and one at the eighth stage, the remaining persons, everywhere, do not fully understand the underlying tendency to sensual desire, ^6-7-253t
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-253u]]
 
+and do not fully understand the underlying tendency to doubt either.
 And whoever does not fully understand the underlying tendency to doubt in a given place – does that person not fully understand the underlying tendency to sensual desire there? ^6-7-253u
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-253v]]
@@ -34958,10 +35204,11 @@ That same person, in painful feeling, in the material-form element, in the immat
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-253x]]
 
-Apart from one who possesses the path of non-returning and one at the eighth stage, the remaining persons, everywhere, do not fully understand the underlying tendency to doubt, and do not fully understand the underlying tendency to sensual desire either. ^6-7-253x
+Apart from one who possesses the path of non-returning and one at the eighth stage, the remaining persons, everywhere, do not fully understand the underlying tendency to doubt, ^6-7-253x
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-253y]]
 
+and do not fully understand the underlying tendency to sensual desire either.
 (a) Whoever does not fully understand the underlying tendency to sensual desire in a given place – does that person not fully understand the underlying tendency to desire for existence there? ^6-7-253y
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-253z]]
@@ -35078,10 +35325,11 @@ That same person, in what is not included in the realms, does not fully understa
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-254l]]
 
-Apart from one who possesses the path of non-returning and one at the eighth stage, the remaining persons, everywhere, do not fully understand the underlying tendency to aversion, and do not fully understand the underlying tendency to doubt either. ^6-7-254l
+Apart from one who possesses the path of non-returning and one at the eighth stage, the remaining persons, everywhere, do not fully understand the underlying tendency to aversion, ^6-7-254l
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-254m]]
 
+and do not fully understand the underlying tendency to doubt either.
 And whoever does not fully understand the underlying tendency to doubt in a given place – does that person not fully understand the underlying tendency to aversion there? ^6-7-254m
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-254n]]
@@ -35094,10 +35342,11 @@ That same person, in the sense-pleasure element, in two kinds of feeling, in the
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-254p]]
 
-Apart from one who possesses the path of non-returning and one at the eighth stage, the remaining persons, everywhere, do not fully understand the underlying tendency to doubt, and do not fully understand the underlying tendency to aversion either. ^6-7-254p
+Apart from one who possesses the path of non-returning and one at the eighth stage, the remaining persons, everywhere, do not fully understand the underlying tendency to doubt, ^6-7-254p
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-254q]]
 
+and do not fully understand the underlying tendency to aversion either.
 (a) Whoever does not fully understand the underlying tendency to aversion in a given place – does that person not fully understand the underlying tendency to desire for existence there? ^6-7-254q
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-254r]]
@@ -35198,14 +35447,16 @@ That same person, in painful feeling and in what is not included in the realms, 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-255h]]
 
-Apart from one who possesses the highest path and one at the eighth stage, the remaining persons, everywhere, do not fully understand the underlying tendency to doubt, and do not fully understand the underlying tendency to conceit either. ^6-7-255h
+Apart from one who possesses the highest path and one at the eighth stage, the remaining persons, everywhere, do not fully understand the underlying tendency to doubt, ^6-7-255h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-255i]]
 
-(a) Whoever does not fully understand the underlying tendency to conceit in a given place – does that person not fully understand the underlying tendency to desire for existence there? Yes. ^6-7-255i
+and do not fully understand the underlying tendency to conceit either.
+(a) Whoever does not fully understand the underlying tendency to conceit in a given place – does that person not fully understand the underlying tendency to desire for existence there? ^6-7-255i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-255j]]
 
+Yes.
 (b) And whoever does not fully understand the underlying tendency to desire for existence in a given place – does that person not fully understand the underlying tendency to conceit there? ^6-7-255j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-255k]]
@@ -35262,10 +35513,11 @@ That same person, in the sense-pleasure element, in three kinds of feeling and i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-257d]]
 
-Apart from one who possesses the highest path and one at the eighth stage, the remaining persons, everywhere, do not fully understand the underlying tendency to doubt, and do not fully understand the underlying tendency to desire for existence either. ^6-7-257d
+Apart from one who possesses the highest path and one at the eighth stage, the remaining persons, everywhere, do not fully understand the underlying tendency to doubt, ^6-7-257d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-257e]]
 
+and do not fully understand the underlying tendency to desire for existence either.
 (b) And whoever does not fully understand the underlying tendency to desire for existence in a given place – does that person not fully understand the underlying tendency to doubt there? ^6-7-257e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-257f]]
@@ -35346,10 +35598,11 @@ That same person, in painful feeling and in what is not included in the realms, 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-259d]]
 
-Apart from those possessing the two paths, the remaining persons, everywhere, do not fully understand the underlying tendencies to sensual desire and aversion, and do not fully understand the underlying tendency to conceit either. ^6-7-259d
+Apart from those possessing the two paths, the remaining persons, everywhere, do not fully understand the underlying tendencies to sensual desire and aversion, ^6-7-259d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-259e]]
 
+and do not fully understand the underlying tendency to conceit either.
 (b) And whoever does not fully understand the underlying tendency to conceit in a given place – does that person not fully understand the underlying tendencies to sensual desire and aversion there? ^6-7-259e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-259f]]
@@ -35474,10 +35727,11 @@ That same person, in what is not included in the realms, does not fully understa
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-259aj]]
 
-Apart from those possessing the two paths, the remaining persons, everywhere, do not fully understand the underlying tendencies to sensual desire and aversion, and do not fully understand the underlying tendency to ignorance either. ^6-7-259aj
+Apart from those possessing the two paths, the remaining persons, everywhere, do not fully understand the underlying tendencies to sensual desire and aversion, ^6-7-259aj
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-259ak]]
 
+and do not fully understand the underlying tendency to ignorance either.
 (b) And whoever does not fully understand the underlying tendency to ignorance in a given place – does that person not fully understand the underlying tendencies to sensual desire and aversion there? ^6-7-259ak
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-259al]]
@@ -35655,10 +35909,11 @@ and do not fully understand the underlying tendencies to sensual desire, aversio
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-261b]]
 
 Yes.
-(b) And whoever does not fully understand the underlying tendency to doubt in a given place – does that person not fully understand the underlying tendencies to sensual desire, aversion, conceit and wrong view there? ^6-7-261b
+(b) And whoever does not fully understand the underlying tendency to doubt in a given place – does that person not fully understand the underlying tendencies to sensual desire, ^6-7-261b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-261c]]
 
+aversion, conceit and wrong view there?
 One who possesses the path of non-returning, in painful feeling, does not fully understand the underlying tendencies to doubt, ^6-7-261c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-261d]]
@@ -35759,10 +36014,11 @@ That same person, in painful feeling and in what is not included in the realms, 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-262p]]
 
-Apart from those possessing the two paths and one at the eighth stage, the remaining persons, everywhere, do not fully understand the underlying tendency to desire for existence, and do not fully understand the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt either. ^6-7-262p
+Apart from those possessing the two paths and one at the eighth stage, the remaining persons, everywhere, do not fully understand the underlying tendency to desire for existence, ^6-7-262p
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-262q]]
 
+and do not fully understand the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt either.
 (a) Whoever does not fully understand the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt in a given place – ^6-7-262q
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-262r]]
@@ -35783,10 +36039,11 @@ That same person, in what is not included in the realms, does not fully understa
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-262v]]
 
-Apart from those possessing the two paths and one at the eighth stage, the remaining persons, everywhere, do not fully understand the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt, and do not fully understand the underlying tendency to ignorance either. ^6-7-262v
+Apart from those possessing the two paths and one at the eighth stage, the remaining persons, everywhere, do not fully understand the underlying tendencies to sensual desire, ^6-7-262v
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-262w]]
 
+aversion, conceit, wrong view and doubt, and do not fully understand the underlying tendency to ignorance either.
 (b) And whoever does not fully understand the underlying tendency to ignorance in a given place – ^6-7-262w
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-262x]]
@@ -35863,10 +36120,11 @@ wrong view, doubt and desire for existence, and do not fully understand the unde
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-263h]]
 
-(b) And whoever does not fully understand the underlying tendency to ignorance in a given place – does that person not fully understand the underlying tendencies to sensual desire, aversion, conceit, wrong view, doubt and desire for existence there? ^6-7-263h
+(b) And whoever does not fully understand the underlying tendency to ignorance in a given place – does that person not fully understand the underlying tendencies to sensual desire, ^6-7-263h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-263i]]
 
+aversion, conceit, wrong view, doubt and desire for existence there?
 One at the eighth stage, in the sense-pleasure element, in three kinds of feeling, in the material-form element and in the immaterial element, ^6-7-263i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-263j]]
@@ -36179,10 +36437,11 @@ It is not to be called either "abandoned" or "not abandoned". ^6-7-275a
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-275c]]
 
 It is not to be called either "abandoned" or "not abandoned".
-(a) Wherever the underlying tendency to sensual desire is abandoned, is the underlying tendency to conceit abandoned there? Yes. ^6-7-275c
+(a) Wherever the underlying tendency to sensual desire is abandoned, is the underlying tendency to conceit abandoned there? ^6-7-275c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-275d]]
 
+Yes.
 (b) And wherever the underlying tendency to conceit is abandoned, is the underlying tendency to sensual desire abandoned there? ^6-7-275d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-275e]]
@@ -36219,10 +36478,11 @@ It is not to be called either "abandoned" or "not abandoned". ^6-7-275j
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-275l]]
 
 It is not to be called either "abandoned" or "not abandoned".
-(a) Wherever the underlying tendency to sensual desire is abandoned, is the underlying tendency to ignorance abandoned there? Yes. ^6-7-275l
+(a) Wherever the underlying tendency to sensual desire is abandoned, is the underlying tendency to ignorance abandoned there? ^6-7-275l
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-275m]]
 
+Yes.
 (b) And wherever the underlying tendency to ignorance is abandoned, is the underlying tendency to sensual desire abandoned there? ^6-7-275m
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-275n]]
@@ -36245,10 +36505,11 @@ It is not to be called either "abandoned" or "not abandoned". ^6-7-276b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-276c]]
 
-Wherever the underlying tendency to aversion is abandoned, is the underlying tendency to wrong view…pe… to doubt abandoned there? Yes. ^6-7-276c
+Wherever the underlying tendency to aversion is abandoned, is the underlying tendency to wrong view…pe… to doubt abandoned there? ^6-7-276c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-276d]]
 
+Yes.
 And wherever the underlying tendency to doubt is abandoned, is the underlying tendency to aversion abandoned there? ^6-7-276d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-276e]]
@@ -36272,10 +36533,11 @@ It is not to be called either "abandoned" or "not abandoned". ^6-7-276h
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-276i]]
 
 (a) Wherever the underlying tendency to aversion is abandoned, is the underlying tendency to ignorance abandoned there? Yes.
-(b) And wherever the underlying tendency to ignorance is abandoned, is the underlying tendency to aversion abandoned there? ^6-7-276i
+(b) And wherever the underlying tendency to ignorance is abandoned, ^6-7-276i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-276j]]
 
+is the underlying tendency to aversion abandoned there?
 In the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, the underlying tendency to ignorance is abandoned there; ^6-7-276j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-276k]]
@@ -36284,10 +36546,11 @@ the underlying tendency to aversion is not to be called either "abandoned" or "n
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-277a]]
 
-Wherever the underlying tendency to conceit is abandoned, is the underlying tendency to wrong view…pe… to doubt abandoned there? Yes. ^6-7-277a
+Wherever the underlying tendency to conceit is abandoned, is the underlying tendency to wrong view…pe… to doubt abandoned there? ^6-7-277a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-277b]]
 
+Yes.
 And wherever the underlying tendency to doubt is abandoned, is the underlying tendency to conceit abandoned there? ^6-7-277b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-277c]]
@@ -36305,10 +36568,11 @@ In the sense-pleasure element, in two kinds of feeling, the underlying tendency 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-277f]]
 
-the underlying tendency to desire for existence is not to be called either "abandoned" or "not abandoned". In the material-form element and in the immaterial element, the underlying tendency to conceit is abandoned there, and the underlying tendency to desire for existence is abandoned there too. ^6-7-277f
+the underlying tendency to desire for existence is not to be called either "abandoned" or "not abandoned". In the material-form element and in the immaterial element, the underlying tendency to conceit is abandoned there, ^6-7-277f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-277g]]
 
+and the underlying tendency to desire for existence is abandoned there too.
 (b) And wherever the underlying tendency to desire for existence is abandoned, is the underlying tendency to conceit abandoned there? Yes. ^6-7-277g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-277h]]
@@ -36537,10 +36801,11 @@ the underlying tendencies to sensual desire and conceit are not to be called eit
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-284b]]
 
 There is no such case.
-(b) And wherever the underlying tendency to desire for existence is abandoned, are the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt abandoned there? ^6-7-284b
+(b) And wherever the underlying tendency to desire for existence is abandoned, are the underlying tendencies to sensual desire, ^6-7-284b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-284c]]
 
+aversion, conceit, wrong view and doubt abandoned there?
 In the material-form element and in the immaterial element, the underlying tendencies to desire for existence, conceit, wrong view and doubt are abandoned there; ^6-7-284c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-284d]]
@@ -36554,10 +36819,11 @@ the underlying tendencies to sensual desire and aversion are not to be called ei
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-284f]]
 
 There is no such case.
-(b) And wherever the underlying tendency to ignorance is abandoned, are the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt abandoned there? ^6-7-284f
+(b) And wherever the underlying tendency to ignorance is abandoned, are the underlying tendencies to sensual desire, aversion, conceit, ^6-7-284f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-284g]]
 
+wrong view and doubt abandoned there?
 In the material-form element and in the immaterial element, the underlying tendencies to ignorance, conceit, wrong view and doubt are abandoned there; ^6-7-284g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-284h]]
@@ -36671,10 +36937,11 @@ For two kinds of person, in painful feeling, in the material-form element and in
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-286n]]
 
-the underlying tendency to sensual desire is not to be called either "abandoned" or "not abandoned". For those same persons, in the sense-pleasure element, in two kinds of feeling, the underlying tendency to wrong view is abandoned there, and the underlying tendency to sensual desire is abandoned there too. ^6-7-286n
+the underlying tendency to sensual desire is not to be called either "abandoned" or "not abandoned". For those same persons, in the sense-pleasure element, in two kinds of feeling, the underlying tendency to wrong view is abandoned there, ^6-7-286n
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-286o]]
 
+and the underlying tendency to sensual desire is abandoned there too.
 (a) For whomever and wherever the underlying tendency to sensual desire is abandoned, is the underlying tendency to doubt abandoned for them there? Yes. ^6-7-286o
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-286p]]
@@ -36695,10 +36962,11 @@ For two kinds of person, in painful feeling, in the material-form element and in
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-286t]]
 
-the underlying tendency to sensual desire is not to be called either "abandoned" or "not abandoned". For those same persons, in the sense-pleasure element, in two kinds of feeling, the underlying tendency to doubt is abandoned there, and the underlying tendency to sensual desire is abandoned there too. ^6-7-286t
+the underlying tendency to sensual desire is not to be called either "abandoned" or "not abandoned". For those same persons, in the sense-pleasure element, in two kinds of feeling, the underlying tendency to doubt is abandoned there, ^6-7-286t
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-286u]]
 
+and the underlying tendency to sensual desire is abandoned there too.
 (a) For whomever and wherever the underlying tendency to sensual desire is abandoned, is the underlying tendency to desire for existence abandoned for them there? ^6-7-286u
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-286v]]
@@ -36763,10 +37031,11 @@ For two kinds of person, in the sense-pleasure element, in two kinds of feeling,
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-287h]]
 
-the underlying tendency to aversion is not to be called either "abandoned" or "not abandoned". For those same persons, in painful feeling, the underlying tendency to doubt is abandoned there, and the underlying tendency to aversion is abandoned there too. ^6-7-287h
+the underlying tendency to aversion is not to be called either "abandoned" or "not abandoned". For those same persons, in painful feeling, the underlying tendency to doubt is abandoned there, ^6-7-287h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-287i]]
 
+and the underlying tendency to aversion is abandoned there too.
 (a) For whomever and wherever the underlying tendency to aversion is abandoned, is the underlying tendency to desire for existence abandoned for them there? ^6-7-287i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-287j]]
@@ -36801,10 +37070,11 @@ For that same person, in painful feeling, the underlying tendency to ignorance i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-288a]]
 
-For whomever and wherever the underlying tendency to conceit is abandoned, is the underlying tendency to wrong view…pe… to doubt abandoned for them there? Yes. ^6-7-288a
+For whomever and wherever the underlying tendency to conceit is abandoned, is the underlying tendency to wrong view…pe… to doubt abandoned for them there? ^6-7-288a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-288b]]
 
+Yes.
 And for whomever and wherever the underlying tendency to doubt is abandoned, is the underlying tendency to conceit abandoned for them there? ^6-7-288b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-288c]]
@@ -36821,10 +37091,11 @@ For an arahant, in painful feeling, the underlying tendency to doubt is abandone
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-288f]]
 
-the underlying tendency to conceit is not to be called either "abandoned" or "not abandoned". For that same person, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, the underlying tendency to doubt is abandoned there, and the underlying tendency to conceit is abandoned there too. ^6-7-288f
+the underlying tendency to conceit is not to be called either "abandoned" or "not abandoned". For that same person, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, ^6-7-288f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-288g]]
 
+the underlying tendency to doubt is abandoned there, and the underlying tendency to conceit is abandoned there too.
 (a) For whomever and wherever the underlying tendency to conceit is abandoned, is the underlying tendency to desire for existence abandoned for them there? ^6-7-288g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-288h]]
@@ -36837,14 +37108,16 @@ For that same person, in the material-form element and in the immaterial element
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-288j]]
 
-(b) And for whomever and wherever the underlying tendency to desire for existence is abandoned, is the underlying tendency to conceit abandoned for them there? Yes. ^6-7-288j
+(b) And for whomever and wherever the underlying tendency to desire for existence is abandoned, is the underlying tendency to conceit abandoned for them there? ^6-7-288j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-288k]]
 
-(a) For whomever and wherever the underlying tendency to conceit is abandoned, is the underlying tendency to ignorance abandoned for them there? Yes. ^6-7-288k
+Yes.
+(a) For whomever and wherever the underlying tendency to conceit is abandoned, is the underlying tendency to ignorance abandoned for them there? ^6-7-288k
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-288l]]
 
+Yes.
 (b) And for whomever and wherever the underlying tendency to ignorance is abandoned, is the underlying tendency to conceit abandoned for them there? ^6-7-288l
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-288m]]
@@ -36885,10 +37158,11 @@ For that same person, in the material-form element and in the immaterial element
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-290f]]
 
-(b) And for whomever and wherever the underlying tendency to desire for existence is abandoned, is the underlying tendency to doubt abandoned for them there? Yes. ^6-7-290f
+(b) And for whomever and wherever the underlying tendency to desire for existence is abandoned, is the underlying tendency to doubt abandoned for them there? ^6-7-290f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-290g]]
 
+Yes.
 (a) For whomever and wherever the underlying tendency to doubt is abandoned, is the underlying tendency to ignorance abandoned for them there? ^6-7-290g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-290h]]
@@ -36897,10 +37171,11 @@ For three kinds of person, in the sense-pleasure element, in three kinds of feel
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-290i]]
 
-For an arahant, in the sense-pleasure element, in three kinds of feeling, in the material-form element and in the immaterial element, the underlying tendency to doubt is abandoned there, and the underlying tendency to ignorance is abandoned there too. ^6-7-290i
+For an arahant, in the sense-pleasure element, in three kinds of feeling, in the material-form element and in the immaterial element, the underlying tendency to doubt is abandoned there, ^6-7-290i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-290j]]
 
+and the underlying tendency to ignorance is abandoned there too.
 (b) And for whomever and wherever the underlying tendency to ignorance is abandoned, is the underlying tendency to doubt abandoned for them there? Yes. ^6-7-290j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-291a]]
@@ -37135,10 +37410,11 @@ For that same person, in painful feeling, the underlying tendencies to ignorance
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-294b]]
 
 There is no such case.
-(b) And for whomever and wherever the underlying tendency to doubt is abandoned, are the underlying tendencies to sensual desire, aversion, conceit and wrong view abandoned for them there? ^6-7-294b
+(b) And for whomever and wherever the underlying tendency to doubt is abandoned, are the underlying tendencies to sensual desire, aversion, ^6-7-294b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-294c]]
 
+conceit and wrong view abandoned for them there?
 For two kinds of person, in the material-form element and in the immaterial element, the underlying tendencies to doubt and wrong view are abandoned there, ^6-7-294c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-294d]]
@@ -37232,10 +37508,11 @@ the underlying tendencies to sensual desire and aversion are not to be called ei
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-295g]]
 
-(b) And for whomever and wherever the underlying tendency to ignorance is abandoned, are the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt abandoned for them there? ^6-7-295g
+(b) And for whomever and wherever the underlying tendency to ignorance is abandoned, are the underlying tendencies to sensual desire, aversion, conceit, ^6-7-295g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-295h]]
 
+wrong view and doubt abandoned for them there?
 For an arahant, in the material-form element and in the immaterial element, the underlying tendencies to ignorance, conceit, wrong view and doubt are abandoned there; ^6-7-295h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-295i]]
@@ -37464,10 +37741,11 @@ And for whomever the underlying tendency to doubt is not abandoned, are the unde
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-303i]]
 
-For whomever the underlying tendencies to sensual desire and aversion are not abandoned, is the underlying tendency to desire for existence…pe… to ignorance not abandoned for them? Yes. ^6-7-303i
+For whomever the underlying tendencies to sensual desire and aversion are not abandoned, is the underlying tendency to desire for existence…pe… to ignorance not abandoned for them? ^6-7-303i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-303j]]
 
+Yes.
 And for whomever the underlying tendency to ignorance is not abandoned, are the underlying tendencies to sensual desire and aversion not abandoned for them? ^6-7-303j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-303k]]
@@ -37605,14 +37883,16 @@ In the material-form element and in the immaterial element, the underlying tende
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-308e]]
 
-the underlying tendency to sensual desire is not to be called either "abandoned" or "not abandoned". In the sense-pleasure element, in two kinds of feeling, the underlying tendency to conceit is not abandoned there, and the underlying tendency to sensual desire is not abandoned there either. ^6-7-308e
+the underlying tendency to sensual desire is not to be called either "abandoned" or "not abandoned". In the sense-pleasure element, in two kinds of feeling, the underlying tendency to conceit is not abandoned there, ^6-7-308e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-308f]]
 
-Wherever the underlying tendency to sensual desire is not abandoned, is the underlying tendency to wrong view…pe… to doubt not abandoned there? Yes. ^6-7-308f
+and the underlying tendency to sensual desire is not abandoned there either.
+Wherever the underlying tendency to sensual desire is not abandoned, is the underlying tendency to wrong view…pe… to doubt not abandoned there? ^6-7-308f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-308g]]
 
+Yes.
 And wherever the underlying tendency to doubt is not abandoned, is the underlying tendency to sensual desire not abandoned there? ^6-7-308g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-308h]]
@@ -37635,10 +37915,11 @@ It is not to be called either "abandoned" or "not abandoned". ^6-7-308j
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-308l]]
 
 It is not to be called either "abandoned" or "not abandoned".
-(a) Wherever the underlying tendency to sensual desire is not abandoned, is the underlying tendency to ignorance not abandoned there? Yes. ^6-7-308l
+(a) Wherever the underlying tendency to sensual desire is not abandoned, is the underlying tendency to ignorance not abandoned there? ^6-7-308l
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-308m]]
 
+Yes.
 (b) And wherever the underlying tendency to ignorance is not abandoned, is the underlying tendency to sensual desire not abandoned there? ^6-7-308m
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-308n]]
@@ -37661,10 +37942,11 @@ It is not to be called either "abandoned" or "not abandoned". ^6-7-309b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-309c]]
 
-Wherever the underlying tendency to aversion is not abandoned, is the underlying tendency to wrong view…pe… to doubt not abandoned there? Yes. ^6-7-309c
+Wherever the underlying tendency to aversion is not abandoned, is the underlying tendency to wrong view…pe… to doubt not abandoned there? ^6-7-309c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-309d]]
 
+Yes.
 And wherever the underlying tendency to doubt is not abandoned, is the underlying tendency to aversion not abandoned there? ^6-7-309d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-309e]]
@@ -37673,10 +37955,11 @@ In the sense-pleasure element, in two kinds of feeling, in the material-form ele
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-309f]]
 
-the underlying tendency to aversion is not to be called either "abandoned" or "not abandoned". In painful feeling, the underlying tendency to doubt is not abandoned there, and the underlying tendency to aversion is not abandoned there either. ^6-7-309f
+the underlying tendency to aversion is not to be called either "abandoned" or "not abandoned". In painful feeling, the underlying tendency to doubt is not abandoned there, ^6-7-309f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-309g]]
 
+and the underlying tendency to aversion is not abandoned there either.
 (a) Wherever the underlying tendency to aversion is not abandoned, is the underlying tendency to desire for existence not abandoned there? ^6-7-309g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-309h]]
@@ -37687,10 +37970,11 @@ It is not to be called either "abandoned" or "not abandoned".
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-309i]]
 
 It is not to be called either "abandoned" or "not abandoned".
-(a) Wherever the underlying tendency to aversion is not abandoned, is the underlying tendency to ignorance not abandoned there? Yes. ^6-7-309i
+(a) Wherever the underlying tendency to aversion is not abandoned, is the underlying tendency to ignorance not abandoned there? ^6-7-309i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-309j]]
 
+Yes.
 (b) And wherever the underlying tendency to ignorance is not abandoned, is the underlying tendency to aversion not abandoned there? ^6-7-309j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-309k]]
@@ -37712,10 +37996,11 @@ In painful feeling, the underlying tendency to doubt is not abandoned there; ^6-
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-310c]]
 
-the underlying tendency to conceit is not to be called either "abandoned" or "not abandoned". In the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, the underlying tendency to doubt is not abandoned there, and the underlying tendency to conceit is not abandoned there either. ^6-7-310c
+the underlying tendency to conceit is not to be called either "abandoned" or "not abandoned". In the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, the underlying tendency to doubt is not abandoned there, ^6-7-310c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-310d]]
 
+and the underlying tendency to conceit is not abandoned there either.
 (a) Wherever the underlying tendency to conceit is not abandoned, is the underlying tendency to desire for existence not abandoned there? ^6-7-310d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-310e]]
@@ -37729,10 +38014,11 @@ In the material-form element and in the immaterial element, the underlying tende
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-310g]]
 
 (b) And wherever the underlying tendency to desire for existence is not abandoned, is the underlying tendency to conceit not abandoned there? Yes.
-(a) Wherever the underlying tendency to conceit is not abandoned, is the underlying tendency to ignorance not abandoned there? Yes. ^6-7-310g
+(a) Wherever the underlying tendency to conceit is not abandoned, is the underlying tendency to ignorance not abandoned there? ^6-7-310g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-310h]]
 
+Yes.
 (b) And wherever the underlying tendency to ignorance is not abandoned, is the underlying tendency to conceit not abandoned there? ^6-7-310h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-310i]]
@@ -37900,10 +38186,11 @@ In painful feeling, the underlying tendencies to doubt and aversion are not aban
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-315i]]
 
-In the material-form element and in the immaterial element, the underlying tendencies to desire for existence and conceit are not abandoned there; the underlying tendencies to sensual desire and aversion are not to be called either "abandoned" or "not abandoned". ^6-7-315i
+In the material-form element and in the immaterial element, the underlying tendencies to desire for existence and conceit are not abandoned there; the underlying tendencies to sensual desire and aversion are not to be called either "abandoned" ^6-7-315i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-315j]]
 
+or "not abandoned".
 (a) Wherever the underlying tendencies to sensual desire, aversion and conceit are not abandoned, is the underlying tendency to ignorance not abandoned there? There is no such case. ^6-7-315j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-315k]]
@@ -38168,10 +38455,11 @@ For an ordinary person, in the sense-pleasure element, in two kinds of feeling, 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-320h]]
 
-the underlying tendency to aversion is not to be called either "abandoned" or "not abandoned". For that same person, in painful feeling, the underlying tendency to doubt is not abandoned there, and the underlying tendency to aversion is not abandoned there either. ^6-7-320h
+the underlying tendency to aversion is not to be called either "abandoned" or "not abandoned". For that same person, in painful feeling, the underlying tendency to doubt is not abandoned there, ^6-7-320h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-320i]]
 
+and the underlying tendency to aversion is not abandoned there either.
 (a) For whomever and wherever the underlying tendency to aversion is not abandoned, is the underlying tendency to desire for existence not abandoned for them there? ^6-7-320i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-320j]]
@@ -38182,10 +38470,11 @@ It is not to be called either "abandoned" or "not abandoned".
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-320k]]
 
 It is not to be called either "abandoned" or "not abandoned".
-(a) For whomever and wherever the underlying tendency to aversion is not abandoned, is the underlying tendency to ignorance not abandoned for them there? Yes. ^6-7-320k
+(a) For whomever and wherever the underlying tendency to aversion is not abandoned, is the underlying tendency to ignorance not abandoned for them there? ^6-7-320k
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-320l]]
 
+Yes.
 (b) And for whomever and wherever the underlying tendency to ignorance is not abandoned, is the underlying tendency to aversion not abandoned for them there? ^6-7-320l
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-320m]]
@@ -38218,10 +38507,11 @@ For three kinds of person, in the sense-pleasure element, in two kinds of feelin
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-321c]]
 
-For an ordinary person, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, the underlying tendency to conceit is not abandoned there, and the underlying tendency to doubt is not abandoned there either. ^6-7-321c
+For an ordinary person, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, the underlying tendency to conceit is not abandoned there, ^6-7-321c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-321d]]
 
+and the underlying tendency to doubt is not abandoned there either.
 And for whomever and wherever the underlying tendency to doubt is not abandoned, is the underlying tendency to conceit not abandoned for them there? ^6-7-321d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-321e]]
@@ -38230,10 +38520,11 @@ For an ordinary person, in painful feeling, the underlying tendency to doubt is 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-321f]]
 
-For that same person, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, the underlying tendency to doubt is not abandoned there, and the underlying tendency to conceit is not abandoned there either. ^6-7-321f
+For that same person, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, the underlying tendency to doubt is not abandoned there, ^6-7-321f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-321g]]
 
+and the underlying tendency to conceit is not abandoned there either.
 (a) For whomever and wherever the underlying tendency to conceit is not abandoned, is the underlying tendency to desire for existence not abandoned for them there? ^6-7-321g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-321h]]
@@ -38445,10 +38736,11 @@ For those same persons, in painful feeling, the underlying tendencies to ignoran
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-326a]]
 
-For whomever and wherever the underlying tendencies to sensual desire, aversion and conceit are not abandoned, is the underlying tendency to wrong view…pe… to doubt not abandoned for them there? There is no such case. ^6-7-326a
+For whomever and wherever the underlying tendencies to sensual desire, aversion and conceit are not abandoned, is the underlying tendency to wrong view…pe… to doubt not abandoned for them there? ^6-7-326a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-326b]]
 
+There is no such case.
 And for whomever and wherever the underlying tendency to doubt is not abandoned, are the underlying tendencies to sensual desire, aversion and conceit not abandoned for them there? ^6-7-326b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-326c]]
@@ -38538,10 +38830,11 @@ For those same persons, in painful feeling, the underlying tendencies to ignoran
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-327b]]
 
 There is no such case.
-(b) And for whomever and wherever the underlying tendency to doubt is not abandoned, are the underlying tendencies to sensual desire, aversion, conceit and wrong view not abandoned for them there? ^6-7-327b
+(b) And for whomever and wherever the underlying tendency to doubt is not abandoned, are the underlying tendencies to sensual desire, aversion, ^6-7-327b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-327c]]
 
+conceit and wrong view not abandoned for them there?
 For an ordinary person, in the material-form element and in the immaterial element, the underlying tendencies to doubt, conceit and wrong view are not abandoned there; ^6-7-327c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-327d]]
@@ -38771,10 +39064,11 @@ The section on what is abandoned. ^6-7-329v
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-330b]]
 
-(b) And for whomever the underlying tendency to aversion arises, does the underlying tendency to sensual desire arise for them? Yes. ^6-7-330b
+(b) And for whomever the underlying tendency to aversion arises, does the underlying tendency to sensual desire arise for them? ^6-7-330b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-330c]]
 
+Yes.
 (a) For whomever the underlying tendency to sensual desire arises, does the underlying tendency to conceit arise for them? Yes. ^6-7-330c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-330d]]
@@ -39187,10 +39481,11 @@ in some cases five underlying tendencies lie latent, in some cases three underly
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-341d]]
 
-For one who has passed away from the sense-pleasure element and is being reborn in the immaterial element, in some cases seven underlying tendencies lie latent, in some cases five underlying tendencies lie latent, in some cases three underlying tendencies lie latent; none are to be divided. ^6-7-341d
+For one who has passed away from the sense-pleasure element and is being reborn in the immaterial element, in some cases seven underlying tendencies lie latent, in some cases five underlying tendencies lie latent, ^6-7-341d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-341e]]
 
+in some cases three underlying tendencies lie latent; none are to be divided.
 For one who has passed away from the sense-pleasure element and is being reborn in what is not the sense-pleasure element, in some cases seven underlying tendencies lie latent, ^6-7-341e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-341f]]
@@ -39239,10 +39534,11 @@ For one who has passed away from the material-form element and is being reborn i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-342c]]
 
-none are to be divided. For one who has passed away from the material-form element and is being reborn in the immaterial element, in some cases seven underlying tendencies lie latent, in some cases five underlying tendencies lie latent, in some cases three underlying tendencies lie latent; none are to be divided. ^6-7-342c
+none are to be divided. For one who has passed away from the material-form element and is being reborn in the immaterial element, in some cases seven underlying tendencies lie latent, in some cases five underlying tendencies lie latent, ^6-7-342c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-342d]]
 
+in some cases three underlying tendencies lie latent; none are to be divided.
 For one who has passed away from the material-form element and is being reborn in what is not the sense-pleasure element, in some cases seven underlying tendencies lie latent, ^6-7-342d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-342e]]
@@ -39291,10 +39587,11 @@ For one who has passed away from the immaterial element and is being reborn in t
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-343c]]
 
-none are to be divided. For one who has passed away from the immaterial element, there is no such thing as rebirth in the material-form element. Being reborn lower, one is reborn only in the sense-pleasure element; exactly seven underlying tendencies lie latent; none are to be divided. ^6-7-343c
+none are to be divided. For one who has passed away from the immaterial element, there is no such thing as rebirth in the material-form element. Being reborn lower, one is reborn only in the sense-pleasure element; ^6-7-343c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-343d]]
 
+exactly seven underlying tendencies lie latent; none are to be divided.
 For one who has passed away from the immaterial element and is being reborn in what is not the sense-pleasure element, in some cases seven underlying tendencies lie latent, ^6-7-343d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-7-343e]]
@@ -39941,14 +40238,16 @@ Homage to the Blessed One, the arahant, the Fully Awakened Buddha ^6-7-349p
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-8-20a]]
 
-(a) For whomever consciousness in arising has passed its moment, with its time gone, and in ceasing has passed its moment, with its time gone – is it so for them? ^6-8-20a
+(a) For whomever consciousness in arising has passed its moment, with its time gone, and in ceasing has passed its moment, with its time gone – ^6-8-20a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-8-20b]]
 
-(b) And for whomever consciousness in ceasing has passed its moment, with its time gone, and in arising has passed its moment, with its time gone – is it so for them? ^6-8-20b
+is it so for them?
+(b) And for whomever consciousness in ceasing has passed its moment, with its time gone, and in arising has passed its moment, ^6-8-20b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-8-20c]]
 
+with its time gone – is it so for them?
 (a) For whomever consciousness in arising has not passed its moment, with its time not gone, ^6-8-20c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-8-20d]]
@@ -40198,10 +40497,11 @@ has that consciousness arisen?
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-8-40a]]
 
-(a) Whatever consciousness in arising has passed its moment, with its time gone, and in ceasing has passed its moment, with its time gone – is it so of that consciousness? ^6-8-40a
+(a) Whatever consciousness in arising has passed its moment, with its time gone, and in ceasing has passed its moment, with its time gone – ^6-8-40a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-8-40b]]
 
+is it so of that consciousness?
 (b) And whatever consciousness in ceasing has passed its moment, with its time gone, and in arising has passed its moment, with its time gone – ^6-8-40b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-8-40c]]
@@ -40494,10 +40794,11 @@ with its time not gone, and in arising has not passed its moment, with its time 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-8-60a]]
 
-(a) For whomever a given consciousness in arising has passed its moment, with its time gone, and in ceasing has passed its moment, with its time gone – is it so of that consciousness for them? ^6-8-60a
+(a) For whomever a given consciousness in arising has passed its moment, with its time gone, and in ceasing has passed its moment, with its time gone – ^6-8-60a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-8-60b]]
 
+is it so of that consciousness for them?
 (b) And for whomever a given consciousness in ceasing has passed its moment, with its time gone, ^6-8-60b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-8-60c]]
@@ -40580,10 +40881,11 @@ For the others, at the moment of arising of consciousness, consciousness arises 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-8-63d]]
 
-(b) And for whomever consciousness will cease but will not arise, does consciousness arise and not cease for them? Yes. ^6-8-63d
+(b) And for whomever consciousness will cease but will not arise, does consciousness arise and not cease for them? ^6-8-63d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-8-63e]]
 
+Yes.
 (a) For whomever consciousness does not arise but ceases, will consciousness not cease and arise for them? No. ^6-8-63e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-8-63f]]
@@ -40632,10 +40934,11 @@ At the moment of dissolution of consciousness, consciousness both is arisen and 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-8-65d]]
 
-At the moment of arising of consciousness, consciousness does not cease, but is arisen. For those in the attainment of cessation and non-percipient beings, consciousness neither ceases nor is arisen. ^6-8-65d
+At the moment of arising of consciousness, consciousness does not cease, but is arisen. For those in the attainment of cessation and non-percipient beings, ^6-8-65d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-8-65e]]
 
+consciousness neither ceases nor is arisen.
 (b) And for whomever consciousness is not arisen, does consciousness not cease for them? Yes. ^6-8-65e
 
 ##### (4) Arising ^6-8-10-4-0
@@ -41035,10 +41338,11 @@ Consciousness at the moment of arising and future consciousness is neither ceasi
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-8-83a]]
 
-(a) For whomever consciousness in arising has passed its moment, with its time gone, and in ceasing has passed its moment, with its time gone – is it so for them? ^6-8-83a
+(a) For whomever consciousness in arising has passed its moment, with its time gone, and in ceasing has passed its moment, ^6-8-83a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-8-83b]]
 
+with its time gone – is it so for them?
 Consciousness at the moment of dissolution has passed the moment of arising but has not passed the moment of dissolution; ^6-8-83b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-8-83c]]
@@ -41084,10 +41388,11 @@ consciousness at the moment of arising and future consciousness have passed neit
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-8-84b]]
 
-(b) And whatever consciousness will cease but will not arise, does that consciousness arise and not cease? Yes. ^6-8-84b
+(b) And whatever consciousness will cease but will not arise, does that consciousness arise and not cease? ^6-8-84b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-8-84c]]
 
+Yes.
 (a) Whatever consciousness does not arise but ceases, will that consciousness not cease and arise? No. ^6-8-84c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-8-84d]]
@@ -41487,10 +41792,11 @@ Past consciousness is not ceasing, but is ceased. Consciousness at the moment of
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-8-104a]]
 
-(a) Whatever consciousness in arising has passed its moment, with its time gone, and in ceasing has passed its moment, with its time gone – is it so of that consciousness? ^6-8-104a
+(a) Whatever consciousness in arising has passed its moment, with its time gone, and in ceasing has passed its moment, with its time gone – ^6-8-104a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-8-104b]]
 
+is it so of that consciousness?
 Consciousness at the moment of dissolution has passed the moment of arising but has not passed the moment of dissolution; ^6-8-104b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-8-104c]]
@@ -41536,10 +41842,11 @@ consciousness at the moment of arising and future consciousness have passed neit
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-8-105b]]
 
-(b) And for whomever a given consciousness will cease but will not arise, does that consciousness arise and not cease for them? Yes. ^6-8-105b
+(b) And for whomever a given consciousness will cease but will not arise, does that consciousness arise and not cease for them? ^6-8-105b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-8-105c]]
 
+Yes.
 (a) For whomever a given consciousness does not arise but ceases, will that consciousness not cease and arise for them? No. ^6-8-105c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-8-105d]]
@@ -42155,10 +42462,11 @@ Unwholesome phenomena are both phenomena and unwholesome phenomena. The remainin
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-30a]]
 
 (a) Is what is not wholesome not a phenomenon?
-Apart from what is wholesome, the remaining phenomena are not what is wholesome, but they are phenomena. Apart from what is wholesome and phenomena, the rest are neither what is wholesome nor phenomena. ^6-9-30a
+Apart from what is wholesome, the remaining phenomena are not what is wholesome, but they are phenomena. Apart from what is wholesome and phenomena, ^6-9-30a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-30b]]
 
+the rest are neither what is wholesome nor phenomena.
 (b) Is what is not a phenomenon not an unwholesome phenomenon? Yes.
 (a) Is what is not wholesome not a phenomenon?
 Apart from what is wholesome, the remaining phenomena are not what is wholesome, but they are phenomena. ^6-9-30b
@@ -42171,10 +42479,11 @@ Apart from what is wholesome and phenomena, the rest are neither what is wholeso
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-31a]]
 
 (a) Is what is not unwholesome not a phenomenon?
-Apart from what is unwholesome, the remaining phenomena are not what is unwholesome, but they are phenomena. Apart from what is unwholesome and phenomena, the rest are neither what is unwholesome nor phenomena. ^6-9-31a
+Apart from what is unwholesome, the remaining phenomena are not what is unwholesome, but they are phenomena. Apart from what is unwholesome and phenomena, ^6-9-31a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-31b]]
 
+the rest are neither what is unwholesome nor phenomena.
 (b) Is what is not a phenomenon not an unwholesome phenomenon? Yes.
 (a) Is what is not unwholesome not a phenomenon?
 Apart from what is unwholesome, the remaining phenomena are not what is unwholesome, but they are phenomena. ^6-9-31b
@@ -42251,10 +42560,11 @@ In the formless sphere, at the moment of arising of unwholesome phenomena, unwho
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-34b]]
 
-but indeterminate phenomena do not arise. In five-aggregate existence, at the moment of arising of unwholesome phenomena, unwholesome phenomena arise, and indeterminate phenomena arise too. ^6-9-34b
+but indeterminate phenomena do not arise. In five-aggregate existence, at the moment of arising of unwholesome phenomena, unwholesome phenomena arise, ^6-9-34b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-34c]]
 
+and indeterminate phenomena arise too.
 (b) And for whomever indeterminate phenomena arise, do unwholesome phenomena arise for them? ^6-9-34c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-34d]]
@@ -42309,10 +42619,11 @@ In four-aggregate existence and in five-aggregate existence, indeterminate pheno
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-37b]]
 
-(b) And for whomever and wherever unwholesome phenomena arise, do wholesome phenomena arise for them there? No. ^6-9-37b
+(b) And for whomever and wherever unwholesome phenomena arise, do wholesome phenomena arise for them there? ^6-9-37b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-37c]]
 
+No.
 (a) For whomever and wherever wholesome phenomena arise, do indeterminate phenomena arise for them there? ^6-9-37c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-37d]]
@@ -42400,10 +42711,11 @@ For all those being reborn, during life, at the moment of arising of consciousne
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-39j]]
 
-For all those passing away, during life, at the moment of dissolution of consciousness, in the formless sphere, at the moment of arising of unwholesome phenomena, wholesome phenomena do not arise, and indeterminate phenomena do not arise either. ^6-9-39j
+For all those passing away, during life, at the moment of dissolution of consciousness, in the formless sphere, at the moment of arising of unwholesome phenomena, wholesome phenomena do not arise, ^6-9-39j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-39k]]
 
+and indeterminate phenomena do not arise either.
 (b) And for whomever indeterminate phenomena do not arise, do wholesome phenomena not arise for them? ^6-9-39k
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-39l]]
@@ -42424,10 +42736,11 @@ For all those being reborn, during life, at the moment of arising of consciousne
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-40c]]
 
-For all those passing away, during life, at the moment of dissolution of consciousness, in the formless sphere, at the moment of arising of wholesome phenomena, unwholesome phenomena do not arise, and indeterminate phenomena do not arise either. ^6-9-40c
+For all those passing away, during life, at the moment of dissolution of consciousness, in the formless sphere, at the moment of arising of wholesome phenomena, unwholesome phenomena do not arise, ^6-9-40c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-40d]]
 
+and indeterminate phenomena do not arise either.
 (b) And for whomever indeterminate phenomena do not arise, do unwholesome phenomena not arise for them? ^6-9-40d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-40e]]
@@ -42758,10 +43071,11 @@ For those in the Pure Abodes while the second consciousness is occurring, and fo
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-55g]]
 
-wholesome phenomena have not arisen there, but indeterminate phenomena have arisen there. For those being reborn in the Pure Abodes, wholesome phenomena have not arisen there, and indeterminate phenomena have not arisen there either. ^6-9-55g
+wholesome phenomena have not arisen there, but indeterminate phenomena have arisen there. For those being reborn in the Pure Abodes, wholesome phenomena have not arisen there, ^6-9-55g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-55h]]
 
+and indeterminate phenomena have not arisen there either.
 (b) And for whomever and wherever indeterminate phenomena have not arisen, have wholesome phenomena not arisen for them there? Yes. ^6-9-55h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-56a]]
@@ -42774,10 +43088,11 @@ For those in the Pure Abodes while the second consciousness is occurring, and fo
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-56c]]
 
-unwholesome phenomena have not arisen there, but indeterminate phenomena have arisen there. For those being reborn in the Pure Abodes, unwholesome phenomena have not arisen there, and indeterminate phenomena have not arisen there either. ^6-9-56c
+unwholesome phenomena have not arisen there, but indeterminate phenomena have arisen there. For those being reborn in the Pure Abodes, unwholesome phenomena have not arisen there, ^6-9-56c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-56d]]
 
+and indeterminate phenomena have not arisen there either.
 (b) And for whomever and wherever indeterminate phenomena have not arisen, have unwholesome phenomena not arisen for them there? Yes. ^6-9-56d
 
 #### (3) Future ^6-9-14-0
@@ -43233,10 +43548,11 @@ For everyone, at the moment of dissolution of consciousness, at the moment of ar
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-77g]]
 
-wholesome phenomena do not arise there, but indeterminate phenomena have arisen there. For those being reborn in the Pure Abodes, wholesome phenomena do not arise there, and indeterminate phenomena have not arisen there either. ^6-9-77g
+wholesome phenomena do not arise there, but indeterminate phenomena have arisen there. For those being reborn in the Pure Abodes, wholesome phenomena do not arise there, ^6-9-77g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-77h]]
 
+and indeterminate phenomena have not arisen there either.
 (b) And for whomever and wherever indeterminate phenomena have not arisen, do wholesome phenomena not arise for them there? Yes. ^6-9-77h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-78a]]
@@ -43425,10 +43741,11 @@ at the moment of arising of that consciousness, unwholesome phenomena will not a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-84h]]
 
-At the moment of dissolution of the highest path, for arahants, for those who will attain the highest path immediately after a given consciousness, at the moment of dissolution of that consciousness, unwholesome phenomena will not arise, and wholesome phenomena do not arise either. ^6-9-84h
+At the moment of dissolution of the highest path, for arahants, for those who will attain the highest path immediately after a given consciousness, at the moment of dissolution of that consciousness, ^6-9-84h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-84i]]
 
+unwholesome phenomena will not arise, and wholesome phenomena do not arise either.
 (a) For whomever wholesome phenomena do not arise, will indeterminate phenomena not arise for them? ^6-9-84i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-84j]]
@@ -43489,10 +43806,11 @@ but unwholesome phenomena will arise there. ^6-9-87c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-87d]]
 
-At the moment of dissolution of the highest path, for arahants, for those who will attain the highest path immediately after a given consciousness, at the moment of dissolution of that consciousness, for non-percipient beings, wholesome phenomena do not arise there, and unwholesome phenomena will not arise there either. ^6-9-87d
+At the moment of dissolution of the highest path, for arahants, for those who will attain the highest path immediately after a given consciousness, at the moment of dissolution of that consciousness, for non-percipient beings, wholesome phenomena do not arise there, ^6-9-87d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-87e]]
 
+and unwholesome phenomena will not arise there either.
 (b) And for whomever and wherever unwholesome phenomena will not arise, do wholesome phenomena not arise for them there? ^6-9-87e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-87f]]
@@ -43521,10 +43839,11 @@ For everyone, at the moment of dissolution of consciousness, at the moment of ar
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-87l]]
 
-wholesome phenomena do not arise there, but indeterminate phenomena will arise there. For those possessing the final consciousness, wholesome phenomena do not arise there, and indeterminate phenomena will not arise there either. ^6-9-87l
+wholesome phenomena do not arise there, but indeterminate phenomena will arise there. For those possessing the final consciousness, wholesome phenomena do not arise there, ^6-9-87l
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-87m]]
 
+and indeterminate phenomena will not arise there either.
 (b) And for whomever and wherever indeterminate phenomena will not arise, do wholesome phenomena not arise for them there? Yes. ^6-9-87m
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-88a]]
@@ -43853,10 +44172,11 @@ In four-aggregate existence and in five-aggregate existence, indeterminate pheno
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-103b]]
 
-(b) And for whomever and wherever unwholesome phenomena cease, do wholesome phenomena cease for them there? No. ^6-9-103b
+(b) And for whomever and wherever unwholesome phenomena cease, do wholesome phenomena cease for them there? ^6-9-103b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-103c]]
 
+No.
 (a) For whomever and wherever wholesome phenomena cease, do indeterminate phenomena cease for them there? ^6-9-103c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-103d]]
@@ -43947,10 +44267,11 @@ For all those passing away, during life, at the moment of dissolution of conscio
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-105k]]
 
-For all those being reborn, during life, at the moment of arising of consciousness, in the formless sphere, at the moment of dissolution of unwholesome phenomena, wholesome phenomena do not cease, and indeterminate phenomena do not cease either. ^6-9-105k
+For all those being reborn, during life, at the moment of arising of consciousness, in the formless sphere, at the moment of dissolution of unwholesome phenomena, wholesome phenomena do not cease, ^6-9-105k
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-105l]]
 
+and indeterminate phenomena do not cease either.
 (b) And for whomever indeterminate phenomena do not cease, do wholesome phenomena not cease for them? ^6-9-105l
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-105m]]
@@ -43971,10 +44292,11 @@ For all those passing away, during life, at the moment of dissolution of conscio
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-106c]]
 
-For all those being reborn, during life, at the moment of arising of consciousness, in the formless sphere, at the moment of dissolution of wholesome phenomena, unwholesome phenomena do not cease, and indeterminate phenomena do not cease either. ^6-9-106c
+For all those being reborn, during life, at the moment of arising of consciousness, in the formless sphere, at the moment of dissolution of wholesome phenomena, unwholesome phenomena do not cease, ^6-9-106c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-106d]]
 
+and indeterminate phenomena do not cease either.
 (b) And for whomever indeterminate phenomena do not cease, do unwholesome phenomena not cease for them? ^6-9-106d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-106e]]
@@ -44307,10 +44629,11 @@ For those in the Pure Abodes while the second consciousness is occurring, and fo
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-121g]]
 
-wholesome phenomena have not ceased there, but indeterminate phenomena have ceased there. For those being reborn in the Pure Abodes, wholesome phenomena have not ceased there, and indeterminate phenomena have not ceased there either. ^6-9-121g
+wholesome phenomena have not ceased there, but indeterminate phenomena have ceased there. For those being reborn in the Pure Abodes, wholesome phenomena have not ceased there, ^6-9-121g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-121h]]
 
+and indeterminate phenomena have not ceased there either.
 (b) And for whomever and wherever indeterminate phenomena have not ceased, have wholesome phenomena not ceased for them there? Yes. ^6-9-121h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-122a]]
@@ -44458,10 +44781,11 @@ At the moment of arising of the highest path, for those who will attain the high
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-128d]]
 
-but wholesome phenomena will cease. At the moment of dissolution of the highest path, for arahants, unwholesome phenomena will not cease, and wholesome phenomena will not cease either. ^6-9-128d
+but wholesome phenomena will cease. At the moment of dissolution of the highest path, for arahants, unwholesome phenomena will not cease, ^6-9-128d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-128e]]
 
+and wholesome phenomena will not cease either.
 (a) For whomever wholesome phenomena will not cease, will indeterminate phenomena not cease for them? ^6-9-128e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-128f]]
@@ -44734,10 +45058,11 @@ For everyone, at the moment of arising of consciousness, at the moment of dissol
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-141g]]
 
-wholesome phenomena do not cease there, but indeterminate phenomena have ceased there. For those being reborn in the Pure Abodes, wholesome phenomena do not cease there, and indeterminate phenomena have not ceased there either. ^6-9-141g
+wholesome phenomena do not cease there, but indeterminate phenomena have ceased there. For those being reborn in the Pure Abodes, wholesome phenomena do not cease there, ^6-9-141g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-141h]]
 
+and indeterminate phenomena have not ceased there either.
 (b) And for whomever and wherever indeterminate phenomena have not ceased, do wholesome phenomena not cease for them there? Yes. ^6-9-141h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-142a]]
@@ -44852,14 +45177,16 @@ For everyone, at the moment of arising of consciousness, at the moment of dissol
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-146g]]
 
-At the moment of dissolution of wholesome phenomena, unwholesome phenomena will cease there, and wholesome phenomena cease there too. ^6-9-146g
+At the moment of dissolution of wholesome phenomena, unwholesome phenomena will cease there, ^6-9-146g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-146h]]
 
-(a) For whomever and wherever wholesome phenomena cease, will indeterminate phenomena cease for them there? Yes. ^6-9-146h
+and wholesome phenomena cease there too.
+(a) For whomever and wherever wholesome phenomena cease, will indeterminate phenomena cease for them there? ^6-9-146h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-146i]]
 
+Yes.
 (b) And for whomever and wherever indeterminate phenomena will cease, do wholesome phenomena cease for them there? ^6-9-146i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-146j]]
@@ -44990,10 +45317,11 @@ but unwholesome phenomena will cease there. ^6-9-151c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-151d]]
 
-At the moment of arising of the highest path, for arahants, for those who will attain the highest path immediately after a given consciousness, at the moment of arising of that consciousness, for non-percipient beings, wholesome phenomena do not cease there, and unwholesome phenomena will not cease there either. ^6-9-151d
+At the moment of arising of the highest path, for arahants, for those who will attain the highest path immediately after a given consciousness, at the moment of arising of that consciousness, for non-percipient beings, wholesome phenomena do not cease there, ^6-9-151d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-151e]]
 
+and unwholesome phenomena will not cease there either.
 (b) And for whomever and wherever unwholesome phenomena will not cease, do wholesome phenomena not cease for them there? ^6-9-151e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-151f]]
@@ -45241,10 +45569,11 @@ For those possessing the highest path, arahants and those who will attain the hi
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-161f]]
 
-but wholesome phenomena have ceased there. For non-percipient beings, unwholesome phenomena will not cease there, and wholesome phenomena have not ceased there either. ^6-9-161f
+but wholesome phenomena have ceased there. For non-percipient beings, unwholesome phenomena will not cease there, ^6-9-161f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-161g]]
 
+and wholesome phenomena have not ceased there either.
 (a) For whomever and wherever wholesome phenomena have not ceased, will indeterminate phenomena not cease for them there? ^6-9-161g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-161h]]
@@ -45378,10 +45707,11 @@ At the moment of arising of wholesome phenomena, unwholesome phenomena do not ce
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-169f]]
 
-At the moment of dissolution of consciousness not associated with what is unwholesome, at the moment of arising of consciousness not associated with what is wholesome, for those in the attainment of cessation, for non-percipient beings, unwholesome phenomena do not cease, and wholesome phenomena do not arise either. ^6-9-169f
+At the moment of dissolution of consciousness not associated with what is unwholesome, at the moment of arising of consciousness not associated with what is wholesome, for those in the attainment of cessation, for non-percipient beings, ^6-9-169f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-169g]]
 
+unwholesome phenomena do not cease, and wholesome phenomena do not arise either.
 (a) For whomever wholesome phenomena do not arise, do indeterminate phenomena not cease for them? ^6-9-169g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-169h]]
@@ -45390,10 +45720,11 @@ For all those passing away, during life, at the moment of dissolution of conscio
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-169i]]
 
-For all those being reborn, during life, at the moment of arising of consciousness not associated with what is wholesome, in the formless sphere, at the moment of dissolution of wholesome and unwholesome phenomena, wholesome phenomena do not arise, and indeterminate phenomena do not cease either. ^6-9-169i
+For all those being reborn, during life, at the moment of arising of consciousness not associated with what is wholesome, in the formless sphere, at the moment of dissolution of wholesome and unwholesome phenomena, ^6-9-169i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-169j]]
 
+wholesome phenomena do not arise, and indeterminate phenomena do not cease either.
 (b) And for whomever indeterminate phenomena do not cease, do wholesome phenomena not arise for them? ^6-9-169j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-169k]]
@@ -45418,10 +45749,11 @@ For all those passing away, during life, at the moment of dissolution of conscio
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-170c]]
 
-For all those being reborn, during life, at the moment of arising of consciousness not associated with what is unwholesome, in the formless sphere, at the moment of dissolution of wholesome and unwholesome phenomena, unwholesome phenomena do not arise, and indeterminate phenomena do not cease either. ^6-9-170c
+For all those being reborn, during life, at the moment of arising of consciousness not associated with what is unwholesome, in the formless sphere, at the moment of dissolution of wholesome and unwholesome phenomena, ^6-9-170c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-170d]]
 
+unwholesome phenomena do not arise, and indeterminate phenomena do not cease either.
 (b) And for whomever indeterminate phenomena do not cease, do unwholesome phenomena not arise for them? ^6-9-170d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-170e]]
@@ -45490,10 +45822,11 @@ At the moment of arising of wholesome phenomena, unwholesome phenomena do not ce
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-173g]]
 
-At the moment of dissolution of consciousness not associated with what is unwholesome, at the moment of arising of consciousness not associated with what is wholesome, for non-percipient beings, unwholesome phenomena do not cease there, and wholesome phenomena do not arise there either. ^6-9-173g
+At the moment of dissolution of consciousness not associated with what is unwholesome, at the moment of arising of consciousness not associated with what is wholesome, for non-percipient beings, ^6-9-173g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-173h]]
 
+unwholesome phenomena do not cease there, and wholesome phenomena do not arise there either.
 (a) For whomever and wherever wholesome phenomena do not arise, do indeterminate phenomena not cease for them there? ^6-9-173h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-173i]]
@@ -45752,10 +46085,11 @@ For those in the Pure Abodes while the second consciousness is occurring, and fo
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-185g]]
 
-wholesome phenomena have not arisen there, but indeterminate phenomena have ceased there. For those being reborn in the Pure Abodes, wholesome phenomena have not arisen there, and indeterminate phenomena have not ceased there either. ^6-9-185g
+wholesome phenomena have not arisen there, but indeterminate phenomena have ceased there. For those being reborn in the Pure Abodes, wholesome phenomena have not arisen there, ^6-9-185g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-185h]]
 
+and indeterminate phenomena have not ceased there either.
 (b) And for whomever and wherever indeterminate phenomena have not ceased, have wholesome phenomena not arisen for them there? Yes. ^6-9-185h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-186a]]
@@ -46228,10 +46562,11 @@ For everyone, at the moment of dissolution of consciousness, at the moment of ar
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-207g]]
 
-wholesome phenomena do not arise there, but indeterminate phenomena have ceased there. For those being reborn in the Pure Abodes, wholesome phenomena do not arise there, and indeterminate phenomena have not ceased there either. ^6-9-207g
+wholesome phenomena do not arise there, but indeterminate phenomena have ceased there. For those being reborn in the Pure Abodes, wholesome phenomena do not arise there, ^6-9-207g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-207h]]
 
+and indeterminate phenomena have not ceased there either.
 (b) And for whomever and wherever indeterminate phenomena have not ceased, do wholesome phenomena not arise for them there? Yes. ^6-9-207h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-208a]]
@@ -46420,10 +46755,11 @@ at the moment of arising of that consciousness, unwholesome phenomena will not c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-214h]]
 
-At the moment of dissolution of the highest path, for arahants, for those who will attain the highest path immediately after a given consciousness, at the moment of dissolution of that consciousness, unwholesome phenomena will not cease, and wholesome phenomena do not arise either. ^6-9-214h
+At the moment of dissolution of the highest path, for arahants, for those who will attain the highest path immediately after a given consciousness, at the moment of dissolution of that consciousness, ^6-9-214h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-214i]]
 
+unwholesome phenomena will not cease, and wholesome phenomena do not arise either.
 (a) For whomever wholesome phenomena do not arise, will indeterminate phenomena not cease for them? ^6-9-214i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-214j]]
@@ -46484,10 +46820,11 @@ but unwholesome phenomena will cease there. ^6-9-217c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-217d]]
 
-At the moment of dissolution of the highest path, for arahants, for those who will attain the highest path immediately after a given consciousness, at the moment of dissolution of that consciousness, for non-percipient beings, wholesome phenomena do not arise there, and unwholesome phenomena will not cease there either. ^6-9-217d
+At the moment of dissolution of the highest path, for arahants, for those who will attain the highest path immediately after a given consciousness, at the moment of dissolution of that consciousness, for non-percipient beings, wholesome phenomena do not arise there, ^6-9-217d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-217e]]
 
+and unwholesome phenomena will not cease there either.
 (b) And for whomever and wherever unwholesome phenomena will not cease, do wholesome phenomena not arise for them there? ^6-9-217e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-217f]]
@@ -46516,10 +46853,11 @@ For everyone, at the moment of dissolution of consciousness, at the moment of ar
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-217l]]
 
-At the moment of dissolution of the final consciousness, wholesome phenomena do not arise there, and indeterminate phenomena will not cease there either. ^6-9-217l
+At the moment of dissolution of the final consciousness, wholesome phenomena do not arise there, ^6-9-217l
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-217m]]
 
+and indeterminate phenomena will not cease there either.
 (b) And for whomever and wherever indeterminate phenomena will not cease, do wholesome phenomena not arise for them there? Yes. ^6-9-217m
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-218a]]
@@ -46731,10 +47069,11 @@ For those possessing the highest path, arahants and those who will attain the hi
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-227f]]
 
-but wholesome phenomena have arisen there. For non-percipient beings, unwholesome phenomena will not cease there, and wholesome phenomena have not arisen there either. ^6-9-227f
+but wholesome phenomena have arisen there. For non-percipient beings, unwholesome phenomena will not cease there, ^6-9-227f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-227g]]
 
+and wholesome phenomena have not arisen there either.
 (a) For whomever and wherever wholesome phenomena have not arisen, will indeterminate phenomena not cease for them there? They will cease. ^6-9-227g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-227h]]
@@ -46747,10 +47086,11 @@ but wholesome phenomena have arisen there. For non-percipient beings, unwholesom
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-228b]]
 
-(b) And for whomever and wherever indeterminate phenomena will not cease, have unwholesome phenomena not arisen for them there? They have arisen. ^6-9-228b
+(b) And for whomever and wherever indeterminate phenomena will not cease, have unwholesome phenomena not arisen for them there? ^6-9-228b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-9-228c]]
 
+They have arisen.
 The section on arising and ending.
 The section on occurrence is complete. ^6-9-228c
 
@@ -48034,10 +48374,11 @@ A man is not the masculine faculty, but is a man. Apart from a man and the mascu
 
 (a) Is what is not life not the life faculty? Yes.
 (b) Is what is not the life faculty not life? Yes.
-(a) Is what is not pleasure not the pleasure faculty? Yes. ^6-10-95m
+(a) Is what is not pleasure not the pleasure faculty? ^6-10-95m
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-95n]]
 
+Yes.
 (b) Is what is not the pleasure faculty not pleasure? Yes.
 (a) Is what is not pain not the pain faculty? Yes. ^6-10-95n
 
@@ -48592,10 +48933,11 @@ The remaining faculties are not the eye faculty…pe…
 
 (a) Is what is not the eye not the eye faculty? Yes.
 (b) Is what is not a faculty not the pain faculty? Yes.
-(a) Is what is not the eye not the eye faculty? Yes. ^6-10-118g
+(a) Is what is not the eye not the eye faculty? ^6-10-118g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-118h]]
 
+Yes.
 (b) Is what is not a faculty not the joy faculty? Yes.
 (a) Is what is not the eye not the eye faculty? Yes. ^6-10-118h
 
@@ -48615,10 +48957,11 @@ The remaining faculties are not the eye faculty…pe…
 
 (b) Is what is not a faculty not the energy faculty? Yes.
 (a) Is what is not the eye not the eye faculty? Yes.
-(b) Is what is not a faculty not the mindfulness faculty? Yes. ^6-10-118k
+(b) Is what is not a faculty not the mindfulness faculty? ^6-10-118k
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-118l]]
 
+Yes.
 (a) Is what is not the eye not the eye faculty? Yes.
 (b) Is what is not a faculty not the concentration faculty? Yes. ^6-10-118l
 
@@ -48626,10 +48969,11 @@ The remaining faculties are not the eye faculty…pe…
 
 (a) Is what is not the eye not the eye faculty? Yes.
 (b) Is what is not a faculty not the wisdom faculty? Yes.
-(a) Is what is not the eye not the eye faculty? Yes. ^6-10-118m
+(a) Is what is not the eye not the eye faculty? ^6-10-118m
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-118n]]
 
+Yes.
 (b) Is what is not a faculty not the faculty "I shall know what is yet unknown"? Yes.
 (a) Is what is not the eye not the eye faculty? Yes. ^6-10-118n
 
@@ -48692,10 +49036,11 @@ The remaining faculties are not the eye faculty…pe…
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-124a]]
 
 (a) Is what is not a woman not the feminine faculty?
-The feminine faculty is not a woman, but it is the feminine faculty. Apart from a woman and the feminine faculty, the rest are neither a woman nor the feminine faculty. ^6-10-124a
+The feminine faculty is not a woman, but it is the feminine faculty. Apart from a woman and the feminine faculty, ^6-10-124a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-124b]]
 
+the rest are neither a woman nor the feminine faculty.
 (b) Is what is not a faculty not the eye faculty? Yes…pe…
 (a) Is what is not a woman not the feminine faculty?
 The feminine faculty is not a woman, but it is the feminine faculty. ^6-10-124b
@@ -49134,20 +49479,22 @@ Apart from joy, the remaining faculties are not joy, but they are faculties. ^6-
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-141s]]
 
 Apart from joy and the faculties, the rest are neither joy nor faculties.
-(b) Is what is not a faculty not the joy faculty? Yes. ^6-10-141s
+(b) Is what is not a faculty not the joy faculty? ^6-10-141s
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-141t]]
 
+Yes.
 (a) Is what is not displeasure not a faculty?
 Apart from displeasure, the remaining faculties are not displeasure, but they are faculties. ^6-10-141t
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-141u]]
 
 Apart from displeasure and the faculties, the rest are neither displeasure nor faculties.
-(b) Is what is not a faculty not the faculty of displeasure? Yes. ^6-10-141u
+(b) Is what is not a faculty not the faculty of displeasure? ^6-10-141u
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-141v]]
 
+Yes.
 (a) Is what is not equanimity not a faculty?
 Apart from equanimity, the remaining faculties are not equanimity, but they are faculties. ^6-10-141v
 
@@ -49646,10 +49993,11 @@ Apart from the eye and the faculties, the rest are neither the eye nor faculties
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-165a]]
 
 (a) Is what is not the ear not a faculty?
-Apart from the ear, the remaining faculties are not the ear, but they are faculties. Apart from the ear and the faculties, the rest are neither the ear nor faculties. ^6-10-165a
+Apart from the ear, the remaining faculties are not the ear, but they are faculties. Apart from the ear and the faculties, ^6-10-165a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-165b]]
 
+the rest are neither the ear nor faculties.
 (b) Is what is not a faculty not the eye faculty? Yes…pe…
 (a) Is what is not the ear not a faculty?
 Apart from the ear, the remaining faculties are not the ear, but they are faculties. ^6-10-165b
@@ -49683,10 +50031,11 @@ Apart from the nose and the faculties, the rest are neither the nose nor faculti
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-167a]]
 
 (a) Is what is not the tongue not a faculty?
-Apart from the tongue, the remaining faculties are not the tongue, but they are faculties. Apart from the tongue and the faculties, the rest are neither the tongue nor faculties. ^6-10-167a
+Apart from the tongue, the remaining faculties are not the tongue, but they are faculties. Apart from the tongue and the faculties, ^6-10-167a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-167b]]
 
+the rest are neither the tongue nor faculties.
 (b) Is what is not a faculty not the eye faculty? Yes…pe…
 (a) Is what is not the tongue not a faculty?
 Apart from the tongue, the remaining faculties are not the tongue, but they are faculties. ^6-10-167b
@@ -49724,10 +50073,11 @@ Apart from the mind and the faculties, the rest are neither the mind nor faculti
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-170a]]
 
 (a) Is what is not a woman not a faculty?
-Apart from a woman, the remaining faculties are not a woman, but they are faculties. Apart from a woman and the faculties, the rest are neither a woman nor faculties. ^6-10-170a
+Apart from a woman, the remaining faculties are not a woman, but they are faculties. Apart from a woman and the faculties, ^6-10-170a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-170b]]
 
+the rest are neither a woman nor faculties.
 (b) Is what is not a faculty not the eye faculty? Yes…pe…
 (a) Is what is not a woman not a faculty?
 Apart from a woman, the remaining faculties are not a woman, but they are faculties. ^6-10-170b
@@ -49965,10 +50315,11 @@ Apart from concentration and the faculties, the rest are neither concentration n
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-182a]]
 
 (a) Is what is not wisdom not a faculty?
-Apart from wisdom, the remaining faculties are not wisdom, but they are faculties. Apart from wisdom and the faculties, the rest are neither wisdom nor faculties. ^6-10-182a
+Apart from wisdom, the remaining faculties are not wisdom, but they are faculties. Apart from wisdom and the faculties, ^6-10-182a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-182b]]
 
+the rest are neither wisdom nor faculties.
 (b) Is what is not a faculty not the eye faculty? Yes…pe…
 (a) Is what is not wisdom not a faculty?
 Apart from wisdom, the remaining faculties are not wisdom, but they are faculties. ^6-10-182b
@@ -50004,10 +50355,11 @@ Apart from "I shall know what is yet unknown" and the faculties, the rest are ne
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-184a]]
 
 (a) Is what is not final knowledge not a faculty?
-Apart from final knowledge, the remaining faculties are not final knowledge, but they are faculties. Apart from final knowledge and the faculties, the rest are neither final knowledge nor faculties. ^6-10-184a
+Apart from final knowledge, the remaining faculties are not final knowledge, but they are faculties. Apart from final knowledge and the faculties, ^6-10-184a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-184b]]
 
+the rest are neither final knowledge nor faculties.
 (b) Is what is not a faculty not the eye faculty? Yes…pe…
 (a) Is what is not final knowledge not a faculty?
 Apart from final knowledge, the remaining faculties are not final knowledge, but they are faculties. ^6-10-184b
@@ -50170,10 +50522,11 @@ For those being reborn with eyes, with joy, the eye faculty arises, and the joy 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-186ae]]
 
-(b) And for whomever the joy faculty arises, does the eye faculty arise for them? Yes. ^6-10-186ae
+(b) And for whomever the joy faculty arises, does the eye faculty arise for them? ^6-10-186ae
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-186af]]
 
+Yes.
 (a) For whomever the eye faculty arises, does the equanimity faculty arise for them? ^6-10-186af
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-186ag]]
@@ -50692,14 +51045,16 @@ For those being reborn without joy, during life, at the moment of arising of con
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-190c]]
 
-For those being reborn with joy, during life, at the moment of arising of consciousness associated with joy, the life faculty arises, and the joy faculty arises too. ^6-10-190c
+For those being reborn with joy, during life, at the moment of arising of consciousness associated with joy, the life faculty arises, ^6-10-190c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-190d]]
 
-(b) And for whomever the joy faculty arises, does the life faculty arise for them? Yes. ^6-10-190d
+and the joy faculty arises too.
+(b) And for whomever the joy faculty arises, does the life faculty arise for them? ^6-10-190d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-190e]]
 
+Yes.
 (a) For whomever the life faculty arises, does the equanimity faculty arise for them? ^6-10-190e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-190f]]
@@ -50708,10 +51063,11 @@ For those being reborn without equanimity, during life, at the moment of arising
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-190g]]
 
-For those being reborn with equanimity, during life, at the moment of arising of consciousness associated with equanimity, the life faculty arises, and the equanimity faculty arises too. ^6-10-190g
+For those being reborn with equanimity, during life, at the moment of arising of consciousness associated with equanimity, the life faculty arises, ^6-10-190g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-190h]]
 
+and the equanimity faculty arises too.
 (b) And for whomever the equanimity faculty arises, does the life faculty arise for them? ^6-10-190h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-190i]]
@@ -50725,10 +51081,11 @@ For those being reborn without roots, during life, at the moment of arising of c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-190k]]
 
-For those being reborn with roots, during life, at the moment of arising of consciousness associated with faith, the life faculty arises, and the faith faculty arises too. ^6-10-190k
+For those being reborn with roots, during life, at the moment of arising of consciousness associated with faith, the life faculty arises, ^6-10-190k
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-190l]]
 
+and the faith faculty arises too.
 (b) And for whomever the faith faculty arises, does the life faculty arise for them? ^6-10-190l
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-190m]]
@@ -50742,10 +51099,11 @@ For those being reborn without knowledge, during life, at the moment of arising 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-190o]]
 
-For those being reborn with knowledge, during life, at the moment of arising of consciousness associated with knowledge, the life faculty arises, and the wisdom faculty arises too. ^6-10-190o
+For those being reborn with knowledge, during life, at the moment of arising of consciousness associated with knowledge, ^6-10-190o
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-190p]]
 
+the life faculty arises, and the wisdom faculty arises too.
 (b) And for whomever the wisdom faculty arises, does the life faculty arise for them? ^6-10-190p
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-190q]]
@@ -50795,10 +51153,11 @@ For those being reborn with roots, without joy, during life, at the moment of ar
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-191h]]
 
-For those being reborn with joy, during life, at the moment of arising of consciousness associated with faith and associated with joy, the faith faculty arises, and the joy faculty arises too. ^6-10-191h
+For those being reborn with joy, during life, at the moment of arising of consciousness associated with faith and associated with joy, the faith faculty arises, ^6-10-191h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-191i]]
 
+and the joy faculty arises too.
 (a) For whomever the joy faculty arises, does the wisdom faculty arise for them? ^6-10-191i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-191j]]
@@ -50827,10 +51186,11 @@ at the moment of arising of consciousness associated with knowledge and not asso
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-191p]]
 
-For those being reborn with knowledge, with joy, during life, at the moment of arising of consciousness associated with knowledge and associated with joy, the wisdom faculty arises, and the joy faculty arises too. ^6-10-191p
+For those being reborn with knowledge, with joy, during life, at the moment of arising of consciousness associated with knowledge and associated with joy, ^6-10-191p
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-191q]]
 
+the wisdom faculty arises, and the joy faculty arises too.
 (a) For whomever the joy faculty arises, does the mind faculty arise for them? ^6-10-191q
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-191r]]
@@ -50860,10 +51220,11 @@ For those being reborn with equanimity, without roots, during life, at the momen
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-192c]]
 
-For those being reborn with equanimity, with roots, during life, at the moment of arising of consciousness associated with equanimity and associated with faith, the equanimity faculty arises, and the faith faculty arises too. ^6-10-192c
+For those being reborn with equanimity, with roots, during life, at the moment of arising of consciousness associated with equanimity and associated with faith, ^6-10-192c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-192d]]
 
+the equanimity faculty arises, and the faith faculty arises too.
 (b) And for whomever the faith faculty arises, does the equanimity faculty arise for them? ^6-10-192d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-192e]]
@@ -50876,10 +51237,11 @@ the faith faculty arises, but the equanimity faculty does not arise. ^6-10-192f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-192g]]
 
-For those being reborn with roots, with equanimity, during life, at the moment of arising of consciousness associated with faith and associated with equanimity, the faith faculty arises, and the equanimity faculty arises too. ^6-10-192g
+For those being reborn with roots, with equanimity, during life, at the moment of arising of consciousness associated with faith and associated with equanimity, ^6-10-192g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-192h]]
 
+the faith faculty arises, and the equanimity faculty arises too.
 (a) For whomever the equanimity faculty arises, does the wisdom faculty arise for them? ^6-10-192h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-192i]]
@@ -50904,10 +51266,11 @@ For those being reborn with knowledge, without equanimity, during life, at the m
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-192n]]
 
-For those being reborn with knowledge, with equanimity, during life, at the moment of arising of consciousness associated with knowledge and associated with equanimity, the wisdom faculty arises, and the equanimity faculty arises too. ^6-10-192n
+For those being reborn with knowledge, with equanimity, during life, at the moment of arising of consciousness associated with knowledge and associated with equanimity, ^6-10-192n
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-192o]]
 
+the wisdom faculty arises, and the equanimity faculty arises too.
 (a) For whomever the equanimity faculty arises, does the mind faculty arise for them? ^6-10-192o
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-192p]]
@@ -50937,10 +51300,11 @@ For those being reborn with roots, without knowledge, during life, at the moment
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-193c]]
 
-For those being reborn with roots, with knowledge, during life, at the moment of arising of consciousness associated with faith and associated with knowledge, the faith faculty arises, and the wisdom faculty arises too. ^6-10-193c
+For those being reborn with roots, with knowledge, during life, at the moment of arising of consciousness associated with faith and associated with knowledge, ^6-10-193c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-193d]]
 
+the faith faculty arises, and the wisdom faculty arises too.
 (b) And for whomever the wisdom faculty arises, does the faith faculty arise for them? ^6-10-193d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-193e]]
@@ -51039,10 +51403,11 @@ In five-aggregate existence, the life faculty arises there, and the eye faculty 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-195m]]
 
-(b) And wherever the joy faculty arises, does the eye faculty arise there? Yes. ^6-10-195m
+(b) And wherever the joy faculty arises, does the eye faculty arise there? ^6-10-195m
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-195n]]
 
+Yes.
 (a) Wherever the eye faculty arises, does the equanimity faculty arise there? Yes. ^6-10-195n
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-195o]]
@@ -51074,10 +51439,11 @@ Wherever the nose faculty arises, does the feminine faculty…pe… the masculin
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-196b]]
 
 Yes.
-And wherever the masculine faculty arises, does the nose faculty arise there? Yes. ^6-10-196b
+And wherever the masculine faculty arises, does the nose faculty arise there? ^6-10-196b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-196c]]
 
+Yes.
 (a) Wherever the nose faculty arises, does the life faculty arise there? Yes. ^6-10-196c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-196d]]
@@ -51390,10 +51756,11 @@ For those being reborn with eyes, with joy, the eye faculty arises there, and th
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-204af]]
 
-(b) And for whomever and wherever the joy faculty arises, does the eye faculty arise for them there? Yes. ^6-10-204af
+(b) And for whomever and wherever the joy faculty arises, does the eye faculty arise for them there? ^6-10-204af
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-204ag]]
 
+Yes.
 (a) For whomever and wherever the eye faculty arises, does the equanimity faculty arise for them there? ^6-10-204ag
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-204ah]]
@@ -51938,10 +52305,11 @@ the life faculty arises there, and the joy faculty arises there too. ^6-10-208d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-208e]]
 
-(b) And for whomever and wherever the joy faculty arises, does the life faculty arise for them there? Yes. ^6-10-208e
+(b) And for whomever and wherever the joy faculty arises, does the life faculty arise for them there? ^6-10-208e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-208f]]
 
+Yes.
 (a) For whomever and wherever the life faculty arises, does the equanimity faculty arise for them there? ^6-10-208f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-208g]]
@@ -52058,10 +52426,11 @@ the faith faculty arises there, but the joy faculty does not arise there. ^6-10-
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-209j]]
 
-For those being reborn with joy, during life, at the moment of arising of consciousness associated with faith and associated with joy, the faith faculty arises there, and the joy faculty arises there too. ^6-10-209j
+For those being reborn with joy, during life, at the moment of arising of consciousness associated with faith and associated with joy, the faith faculty arises there, ^6-10-209j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-209k]]
 
+and the joy faculty arises there too.
 (a) For whomever and wherever the joy faculty arises, does the wisdom faculty arise for them there? ^6-10-209k
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-209l]]
@@ -52142,10 +52511,11 @@ the faith faculty arises there, but the equanimity faculty does not arise there.
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-210h]]
 
-For those being reborn with roots, with equanimity, during life, at the moment of arising of consciousness associated with faith and associated with equanimity, the faith faculty arises there, and the equanimity faculty arises there too. ^6-10-210h
+For those being reborn with roots, with equanimity, during life, at the moment of arising of consciousness associated with faith and associated with equanimity, the faith faculty arises there, ^6-10-210h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-210i]]
 
+and the equanimity faculty arises there too.
 (a) For whomever and wherever the equanimity faculty arises, does the wisdom faculty arise for them there? ^6-10-210i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-210j]]
@@ -53647,10 +54017,11 @@ For those being reborn without eyes, with equanimity, the eye faculty does not a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-231aj]]
 
-For all those passing away and those being reborn without eyes, without equanimity, the eye faculty does not arise there, and the equanimity faculty does not arise there either. ^6-10-231aj
+For all those passing away and those being reborn without eyes, without equanimity, the eye faculty does not arise there, ^6-10-231aj
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-231ak]]
 
+and the equanimity faculty does not arise there either.
 (b) And for whomever and wherever the equanimity faculty does not arise, does the eye faculty not arise for them there? ^6-10-231ak
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-231al]]
@@ -53659,10 +54030,11 @@ For those being reborn without equanimity, with eyes, the equanimity faculty doe
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-231am]]
 
-For all those passing away and those being reborn without equanimity, without eyes, the equanimity faculty does not arise there, and the eye faculty does not arise there either. ^6-10-231am
+For all those passing away and those being reborn without equanimity, without eyes, the equanimity faculty does not arise there, ^6-10-231am
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-231an]]
 
+and the eye faculty does not arise there either.
 (a) For whomever and wherever the eye faculty does not arise, does the faith faculty not arise for them there? ^6-10-231an
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-231ao]]
@@ -53695,10 +54067,11 @@ For those being reborn without eyes, with knowledge, the eye faculty does not ar
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-231av]]
 
-For all those passing away and those being reborn without eyes, without knowledge, the eye faculty does not arise there, and the wisdom faculty does not arise there either. ^6-10-231av
+For all those passing away and those being reborn without eyes, without knowledge, the eye faculty does not arise there, ^6-10-231av
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-231aw]]
 
+and the wisdom faculty does not arise there either.
 (b) And for whomever and wherever the wisdom faculty does not arise, does the eye faculty not arise for them there? ^6-10-231aw
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-231ax]]
@@ -53707,10 +54080,11 @@ For those being reborn without knowledge, with eyes, the wisdom faculty does not
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-231ay]]
 
-For all those passing away and those being reborn without knowledge, without eyes, the wisdom faculty does not arise there, and the eye faculty does not arise there either. ^6-10-231ay
+For all those passing away and those being reborn without knowledge, without eyes, the wisdom faculty does not arise there, ^6-10-231ay
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-231az]]
 
+and the eye faculty does not arise there either.
 (a) For whomever and wherever the eye faculty does not arise, does the mind faculty not arise for them there? ^6-10-231az
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-231ba]]
@@ -53800,10 +54174,11 @@ For those being reborn without a nose, with joy, the nose faculty does not arise
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-232s]]
 
-For all those passing away and those being reborn without a nose, without joy, the nose faculty does not arise there, and the joy faculty does not arise there either. ^6-10-232s
+For all those passing away and those being reborn without a nose, without joy, the nose faculty does not arise there, ^6-10-232s
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-232t]]
 
+and the joy faculty does not arise there either.
 (b) And for whomever and wherever the joy faculty does not arise, does the nose faculty not arise for them there? ^6-10-232t
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-232u]]
@@ -53812,10 +54187,11 @@ For those being reborn without joy, with a nose, the joy faculty does not arise 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-232v]]
 
-For all those passing away and those being reborn without joy, without a nose, the joy faculty does not arise there, and the nose faculty does not arise there either. ^6-10-232v
+For all those passing away and those being reborn without joy, without a nose, the joy faculty does not arise there, ^6-10-232v
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-232w]]
 
+and the nose faculty does not arise there either.
 (a) For whomever and wherever the nose faculty does not arise, does the equanimity faculty not arise for them there? ^6-10-232w
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-232x]]
@@ -53872,10 +54248,11 @@ For those being reborn without a nose, with knowledge, the nose faculty does not
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-232ak]]
 
-For all those passing away and those being reborn without a nose, without knowledge, the nose faculty does not arise there, and the wisdom faculty does not arise there either. ^6-10-232ak
+For all those passing away and those being reborn without a nose, without knowledge, the nose faculty does not arise there, ^6-10-232ak
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-232al]]
 
+and the wisdom faculty does not arise there either.
 (b) And for whomever and wherever the wisdom faculty does not arise, does the nose faculty not arise for them there? ^6-10-232al
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-232am]]
@@ -53884,10 +54261,11 @@ For those being reborn without knowledge, with a nose, the wisdom faculty does n
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-232an]]
 
-For all those passing away and those being reborn without knowledge, without a nose, the wisdom faculty does not arise there, and the nose faculty does not arise there either. ^6-10-232an
+For all those passing away and those being reborn without knowledge, without a nose, the wisdom faculty does not arise there, ^6-10-232an
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-232ao]]
 
+and the nose faculty does not arise there either.
 (a) For whomever and wherever the nose faculty does not arise, does the mind faculty not arise for them there? ^6-10-232ao
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-232ap]]
@@ -53953,10 +54331,11 @@ For those being reborn not as women, with joy, the feminine faculty does not ari
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-233m]]
 
-For all those passing away and those being reborn not as women, without joy, the feminine faculty does not arise there, and the joy faculty does not arise there either. ^6-10-233m
+For all those passing away and those being reborn not as women, without joy, the feminine faculty does not arise there, ^6-10-233m
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-233n]]
 
+and the joy faculty does not arise there either.
 (b) And for whomever and wherever the joy faculty does not arise, does the feminine faculty not arise for them there? ^6-10-233n
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-233o]]
@@ -53965,10 +54344,11 @@ For those being reborn without joy, as women, the joy faculty does not arise the
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-233p]]
 
-For all those passing away and those being reborn without joy, not as women, the joy faculty does not arise there, and the feminine faculty does not arise there either. ^6-10-233p
+For all those passing away and those being reborn without joy, not as women, the joy faculty does not arise there, ^6-10-233p
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-233q]]
 
+and the feminine faculty does not arise there either.
 (a) For whomever and wherever the feminine faculty does not arise, does the equanimity faculty not arise for them there? ^6-10-233q
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-233r]]
@@ -54025,10 +54405,11 @@ For those being reborn not as women, with knowledge, the feminine faculty does n
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-233ae]]
 
-For all those passing away and those being reborn not as women, without knowledge, the feminine faculty does not arise there, and the wisdom faculty does not arise there either. ^6-10-233ae
+For all those passing away and those being reborn not as women, without knowledge, the feminine faculty does not arise there, ^6-10-233ae
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-233af]]
 
+and the wisdom faculty does not arise there either.
 (b) And for whomever and wherever the wisdom faculty does not arise, does the feminine faculty not arise for them there? ^6-10-233af
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-233ag]]
@@ -54037,10 +54418,11 @@ For those being reborn without knowledge, as women, the wisdom faculty does not 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-233ah]]
 
-For all those passing away and those being reborn without knowledge, not as women, the wisdom faculty does not arise there, and the feminine faculty does not arise there either. ^6-10-233ah
+For all those passing away and those being reborn without knowledge, not as women, the wisdom faculty does not arise there, ^6-10-233ah
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-233ai]]
 
+and the feminine faculty does not arise there either.
 (a) For whomever and wherever the feminine faculty does not arise, does the mind faculty not arise for them there? ^6-10-233ai
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-233aj]]
@@ -54082,10 +54464,11 @@ For those being reborn not as men, with joy, the masculine faculty does not aris
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-234g]]
 
-For all those passing away and those being reborn not as men, without joy, the masculine faculty does not arise there, and the joy faculty does not arise there either. ^6-10-234g
+For all those passing away and those being reborn not as men, without joy, the masculine faculty does not arise there, ^6-10-234g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-234h]]
 
+and the joy faculty does not arise there either.
 (b) And for whomever and wherever the joy faculty does not arise, does the masculine faculty not arise for them there? ^6-10-234h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-234i]]
@@ -54094,10 +54477,11 @@ For those being reborn without joy, as men, the joy faculty does not arise there
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-234j]]
 
-For all those passing away and those being reborn without joy, not as men, the joy faculty does not arise there, and the masculine faculty does not arise there either. ^6-10-234j
+For all those passing away and those being reborn without joy, not as men, the joy faculty does not arise there, ^6-10-234j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-234k]]
 
+and the masculine faculty does not arise there either.
 (a) For whomever and wherever the masculine faculty does not arise, does the equanimity faculty not arise for them there? ^6-10-234k
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-234l]]
@@ -54106,10 +54490,11 @@ For those being reborn not as men, with equanimity, the masculine faculty does n
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-234m]]
 
-For all those passing away and those being reborn not as men, without equanimity, the masculine faculty does not arise there, and the equanimity faculty does not arise there either. ^6-10-234m
+For all those passing away and those being reborn not as men, without equanimity, the masculine faculty does not arise there, ^6-10-234m
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-234n]]
 
+and the equanimity faculty does not arise there either.
 (b) And for whomever and wherever the equanimity faculty does not arise, does the masculine faculty not arise for them there? ^6-10-234n
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-234o]]
@@ -54118,10 +54503,11 @@ For those being reborn without equanimity, as men, the equanimity faculty does n
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-234p]]
 
-For all those passing away and those being reborn without equanimity, not as men, the equanimity faculty does not arise there, and the masculine faculty does not arise there either. ^6-10-234p
+For all those passing away and those being reborn without equanimity, not as men, the equanimity faculty does not arise there, ^6-10-234p
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-234q]]
 
+and the masculine faculty does not arise there either.
 (a) For whomever and wherever the masculine faculty does not arise, does the faith faculty not arise for them there? ^6-10-234q
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-234r]]
@@ -54154,10 +54540,11 @@ For those being reborn not as men, with knowledge, the masculine faculty does no
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-234y]]
 
-For all those passing away and those being reborn not as men, without knowledge, the masculine faculty does not arise there, and the wisdom faculty does not arise there either. ^6-10-234y
+For all those passing away and those being reborn not as men, without knowledge, the masculine faculty does not arise there, ^6-10-234y
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-234z]]
 
+and the wisdom faculty does not arise there either.
 (b) And for whomever and wherever the wisdom faculty does not arise, does the masculine faculty not arise for them there? ^6-10-234z
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-234aa]]
@@ -54166,10 +54553,11 @@ For those being reborn without knowledge, as men, the wisdom faculty does not ar
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-234ab]]
 
-For all those passing away and those being reborn without knowledge, not as men, the wisdom faculty does not arise there, and the masculine faculty does not arise there either. ^6-10-234ab
+For all those passing away and those being reborn without knowledge, not as men, the wisdom faculty does not arise there, ^6-10-234ab
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-234ac]]
 
+and the masculine faculty does not arise there either.
 (a) For whomever and wherever the masculine faculty does not arise, does the mind faculty not arise for them there? ^6-10-234ac
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-234ad]]
@@ -54362,10 +54750,11 @@ at the moment of arising of consciousness not associated with knowledge and asso
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-236x]]
 
-For everyone, at the moment of dissolution of consciousness, at the moment of arising of consciousness not associated with knowledge and not associated with joy, for non-percipient beings, the wisdom faculty does not arise there, and the joy faculty does not arise there either. ^6-10-236x
+For everyone, at the moment of dissolution of consciousness, at the moment of arising of consciousness not associated with knowledge and not associated with joy, for non-percipient beings, ^6-10-236x
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-236y]]
 
+the wisdom faculty does not arise there, and the joy faculty does not arise there either.
 (a) For whomever and wherever the joy faculty does not arise, does the mind faculty not arise for them there? ^6-10-236y
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-236z]]
@@ -54558,10 +54947,11 @@ Yes.
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-240i]]
 
-(b) And for whomever the joy faculty has arisen, has the eye faculty arisen for them? Yes. ^6-10-240i
+(b) And for whomever the joy faculty has arisen, has the eye faculty arisen for them? ^6-10-240i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-240j]]
 
+Yes.
 (a) For whomever the eye faculty has arisen, has the equanimity faculty arisen for them? Yes. ^6-10-240j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-240k]]
@@ -54644,10 +55034,11 @@ In five-aggregate existence, the life faculty has arisen there, and the eye facu
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-242m]]
 
-(b) And wherever the joy faculty has arisen, has the eye faculty arisen there? Yes. ^6-10-242m
+(b) And wherever the joy faculty has arisen, has the eye faculty arisen there? ^6-10-242m
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-242n]]
 
+Yes.
 (a) Wherever the eye faculty has arisen, has the equanimity faculty arisen there? Yes. ^6-10-242n
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-242o]]
@@ -54880,10 +55271,11 @@ And wherever the mind faculty has arisen, has the faith faculty arisen there? Ye
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-251b]]
 
-(b) And for whomever and wherever the ear faculty has arisen, has the eye faculty arisen for them there? Yes. ^6-10-251b
+(b) And for whomever and wherever the ear faculty has arisen, has the eye faculty arisen for them there? ^6-10-251b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-251c]]
 
+Yes.
 (a) For whomever and wherever the eye faculty has arisen, has the nose faculty arisen for them there? ^6-10-251c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-251d]]
@@ -54936,10 +55328,11 @@ For those in five-aggregate existence, the life faculty has arisen there, and th
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-251p]]
 
-(b) And for whomever and wherever the joy faculty has arisen, has the eye faculty arisen for them there? Yes. ^6-10-251p
+(b) And for whomever and wherever the joy faculty has arisen, has the eye faculty arisen for them there? ^6-10-251p
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-251q]]
 
+Yes.
 (a) For whomever and wherever the eye faculty has arisen, has the equanimity faculty arisen for them there? Yes. ^6-10-251q
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-251r]]
@@ -54956,10 +55349,11 @@ For those in five-aggregate existence, the equanimity faculty has arisen there, 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-251u]]
 
-For whomever and wherever the eye faculty has arisen, has the faith faculty…pe… the wisdom faculty…pe… the mind faculty arisen for them there? Yes. ^6-10-251u
+For whomever and wherever the eye faculty has arisen, has the faith faculty…pe… the wisdom faculty…pe… the mind faculty arisen for them there? ^6-10-251u
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-251v]]
 
+Yes.
 And for whomever and wherever the mind faculty has arisen, has the eye faculty arisen for them there? ^6-10-251v
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-251w]]
@@ -55046,10 +55440,11 @@ For those in the sense sphere, the faith faculty has arisen there, and the nose 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-252s]]
 
-For whomever and wherever the nose faculty has arisen, has the wisdom faculty…pe… the mind faculty arisen for them there? Yes. ^6-10-252s
+For whomever and wherever the nose faculty has arisen, has the wisdom faculty…pe… the mind faculty arisen for them there? ^6-10-252s
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-252t]]
 
+Yes.
 And for whomever and wherever the mind faculty has arisen, has the nose faculty arisen for them there? ^6-10-252t
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-252u]]
@@ -55282,10 +55677,11 @@ There is no such case.
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-260j]]
 
-(b) And for whomever the joy faculty has not arisen, has the eye faculty not arisen for them? There is no such case. ^6-10-260j
+(b) And for whomever the joy faculty has not arisen, has the eye faculty not arisen for them? ^6-10-260j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-260k]]
 
+There is no such case.
 (a) For whomever the eye faculty has not arisen, has the equanimity faculty not arisen for them? There is no such case. ^6-10-260k
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-260l]]
@@ -55417,10 +55813,11 @@ And wherever the masculine faculty has not arisen, has the nose faculty not aris
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-264d]]
 
-(b) And wherever the life faculty has not arisen, has the nose faculty not arisen there? There is no such case. ^6-10-264d
+(b) And wherever the life faculty has not arisen, has the nose faculty not arisen there? ^6-10-264d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-264e]]
 
+There is no such case.
 (a) Wherever the nose faculty has not arisen, has the joy faculty not arisen there? ^6-10-264e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-264f]]
@@ -55433,10 +55830,11 @@ Among non-percipient beings and in the formless sphere, the nose faculty has not
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-264h]]
 
-(b) And wherever the joy faculty has not arisen, has the nose faculty not arisen there? Yes. ^6-10-264h
+(b) And wherever the joy faculty has not arisen, has the nose faculty not arisen there? ^6-10-264h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-264i]]
 
+Yes.
 (a) Wherever the nose faculty has not arisen, has the equanimity faculty not arisen there? ^6-10-264i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-264j]]
@@ -55481,10 +55879,11 @@ And wherever the mind faculty has not arisen, has the nose faculty not arisen th
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-266b]]
 
-(b) And wherever the life faculty has not arisen, has the masculine faculty not arisen there? There is no such case. ^6-10-266b
+(b) And wherever the life faculty has not arisen, has the masculine faculty not arisen there? ^6-10-266b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-266c]]
 
+There is no such case.
 (a) Wherever the masculine faculty has not arisen, has the joy faculty not arisen there? ^6-10-266c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-266d]]
@@ -55497,10 +55896,11 @@ Among non-percipient beings and in the formless sphere, the masculine faculty ha
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-266f]]
 
-(b) And wherever the joy faculty has not arisen, has the masculine faculty not arisen there? Yes. ^6-10-266f
+(b) And wherever the joy faculty has not arisen, has the masculine faculty not arisen there? ^6-10-266f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-266g]]
 
+Yes.
 (a) Wherever the masculine faculty has not arisen, has the equanimity faculty not arisen there? ^6-10-266g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-266h]]
@@ -55653,10 +56053,11 @@ For those in the Pure Abodes, the eye faculty has not arisen there, and the life
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-272p]]
 
-(b) And for whomever and wherever the joy faculty has not arisen, has the eye faculty not arisen for them there? Yes. ^6-10-272p
+(b) And for whomever and wherever the joy faculty has not arisen, has the eye faculty not arisen for them there? ^6-10-272p
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-272q]]
 
+Yes.
 (a) For whomever and wherever the eye faculty has not arisen, has the equanimity faculty not arisen for them there? ^6-10-272q
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-272r]]
@@ -55711,10 +56112,11 @@ For those in the Pure Abodes, the nose faculty has not arisen there, and the lif
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-273f]]
 
-(b) And for whomever and wherever the life faculty has not arisen, has the nose faculty not arisen for them there? Yes. ^6-10-273f
+(b) And for whomever and wherever the life faculty has not arisen, has the nose faculty not arisen for them there? ^6-10-273f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-273g]]
 
+Yes.
 (a) For whomever and wherever the nose faculty has not arisen, has the joy faculty not arisen for them there? ^6-10-273g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-273h]]
@@ -55727,10 +56129,11 @@ For those in the Pure Abodes, non-percipient beings and those in the formless sp
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-273j]]
 
-(b) And for whomever and wherever the joy faculty has not arisen, has the nose faculty not arisen for them there? Yes. ^6-10-273j
+(b) And for whomever and wherever the joy faculty has not arisen, has the nose faculty not arisen for them there? ^6-10-273j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-273k]]
 
+Yes.
 (a) For whomever and wherever the nose faculty has not arisen, has the equanimity faculty not arisen for them there? ^6-10-273k
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-273l]]
@@ -55783,10 +56186,11 @@ For those in the Pure Abodes, the masculine faculty has not arisen there, and th
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-275d]]
 
-(b) And for whomever and wherever the life faculty has not arisen, has the masculine faculty not arisen for them there? Yes. ^6-10-275d
+(b) And for whomever and wherever the life faculty has not arisen, has the masculine faculty not arisen for them there? ^6-10-275d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-275e]]
 
+Yes.
 (a) For whomever and wherever the masculine faculty has not arisen, has the joy faculty not arisen for them there? ^6-10-275e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-275f]]
@@ -55799,10 +56203,11 @@ For those in the Pure Abodes, non-percipient beings and those in the formless sp
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-275h]]
 
-(b) And for whomever and wherever the joy faculty has not arisen, has the masculine faculty not arisen for them there? Yes. ^6-10-275h
+(b) And for whomever and wherever the joy faculty has not arisen, has the masculine faculty not arisen for them there? ^6-10-275h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-275i]]
 
+Yes.
 (a) For whomever and wherever the masculine faculty has not arisen, has the equanimity faculty not arisen for them there? ^6-10-275i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-275j]]
@@ -55920,10 +56325,11 @@ And for whomever and wherever the mind faculty has not arisen, has the faith fac
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-281b]]
 
-(b) And for whomever the ear faculty will arise, will the eye faculty arise for them? Yes. ^6-10-281b
+(b) And for whomever the ear faculty will arise, will the eye faculty arise for them? ^6-10-281b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-281c]]
 
+Yes.
 (a) For whomever the eye faculty will arise, will the nose faculty arise for them? ^6-10-281c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-281d]]
@@ -56000,10 +56406,11 @@ For the others, the eye faculty will arise, and the joy faculty will arise too. 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-281v]]
 
-(b) And for whomever the joy faculty will arise, will the eye faculty arise for them? Yes. ^6-10-281v
+(b) And for whomever the joy faculty will arise, will the eye faculty arise for them? ^6-10-281v
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-281w]]
 
+Yes.
 (a) For whomever the eye faculty will arise, will the equanimity faculty arise for them? ^6-10-281w
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-281x]]
@@ -56028,10 +56435,11 @@ For the others, the equanimity faculty will arise, and the eye faculty will aris
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-281ac]]
 
-For whomever the eye faculty will arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them? Yes. ^6-10-281ac
+For whomever the eye faculty will arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them? ^6-10-281ac
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-281ad]]
 
+Yes.
 And for whomever the mind faculty will arise, will the eye faculty arise for them? ^6-10-281ad
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-281ae]]
@@ -56323,10 +56731,11 @@ For the others, the equanimity faculty will arise, and the masculine faculty wil
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-284q]]
 
-For whomever the masculine faculty will arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them? Yes. ^6-10-284q
+For whomever the masculine faculty will arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them? ^6-10-284q
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-284r]]
 
+Yes.
 And for whomever the mind faculty will arise, will the masculine faculty arise for them? ^6-10-284r
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-284s]]
@@ -56355,10 +56764,11 @@ the life faculty will arise, but the joy faculty will not arise. For the others,
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-285d]]
 
-(b) And for whomever the joy faculty will arise, will the life faculty arise for them? Yes. ^6-10-285d
+(b) And for whomever the joy faculty will arise, will the life faculty arise for them? ^6-10-285d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-285e]]
 
+Yes.
 (a) For whomever the life faculty will arise, will the equanimity faculty arise for them? ^6-10-285e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-285f]]
@@ -56423,10 +56833,11 @@ For the others, the mind faculty will arise, and the joy faculty will arise too.
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-287a]]
 
-For whomever the equanimity faculty will arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them? Yes. ^6-10-287a
+For whomever the equanimity faculty will arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them? ^6-10-287a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-287b]]
 
+Yes.
 And for whomever the mind faculty will arise, will the equanimity faculty arise for them? ^6-10-287b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-287c]]
@@ -56514,10 +56925,11 @@ In five-aggregate existence, the life faculty will arise there, and the eye facu
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-290o]]
 
-(b) And wherever the joy faculty will arise, will the eye faculty arise there? Yes. ^6-10-290o
+(b) And wherever the joy faculty will arise, will the eye faculty arise there? ^6-10-290o
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-290p]]
 
+Yes.
 (a) Wherever the eye faculty will arise, will the equanimity faculty arise there? Yes. ^6-10-290p
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-290q]]
@@ -56531,10 +56943,11 @@ In five-aggregate existence, the equanimity faculty will arise there, and the ey
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-290s]]
 
-Wherever the eye faculty will arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise there? Yes. ^6-10-290s
+Wherever the eye faculty will arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise there? ^6-10-290s
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-290t]]
 
+Yes.
 And wherever the mind faculty will arise, will the eye faculty arise there? ^6-10-290t
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-290u]]
@@ -56552,10 +56965,11 @@ Wherever the nose faculty will arise, will the feminine faculty…pe… the masc
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-291b]]
 
 Yes.
-And wherever the masculine faculty will arise, will the nose faculty arise there? Yes. ^6-10-291b
+And wherever the masculine faculty will arise, will the nose faculty arise there? ^6-10-291b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-291c]]
 
+Yes.
 (a) Wherever the nose faculty will arise, will the life faculty arise there? Yes. ^6-10-291c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-291d]]
@@ -56604,10 +57018,11 @@ In the sense sphere, the equanimity faculty will arise there, and the nose facul
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-291o]]
 
-Wherever the nose faculty will arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise there? Yes. ^6-10-291o
+Wherever the nose faculty will arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise there? ^6-10-291o
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-291p]]
 
+Yes.
 And wherever the mind faculty will arise, will the nose faculty arise there? ^6-10-291p
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-291q]]
@@ -56676,10 +57091,11 @@ In the sense sphere, the equanimity faculty will arise there, and the masculine 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-293m]]
 
-Wherever the masculine faculty will arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise there? Yes. ^6-10-293m
+Wherever the masculine faculty will arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise there? ^6-10-293m
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-293n]]
 
+Yes.
 And wherever the mind faculty will arise, will the masculine faculty arise there? ^6-10-293n
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-293o]]
@@ -56763,10 +57179,11 @@ And wherever the mind faculty will arise, will the faith faculty arise there? Ye
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-299b]]
 
-(b) And for whomever and wherever the ear faculty will arise, will the eye faculty arise for them there? Yes. ^6-10-299b
+(b) And for whomever and wherever the ear faculty will arise, will the eye faculty arise for them there? ^6-10-299b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-299c]]
 
+Yes.
 (a) For whomever and wherever the eye faculty will arise, will the nose faculty arise for them there? ^6-10-299c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-299d]]
@@ -56871,10 +57288,11 @@ For those in five-aggregate existence, the equanimity faculty will arise there, 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-299ac]]
 
-For whomever and wherever the eye faculty will arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them there? Yes. ^6-10-299ac
+For whomever and wherever the eye faculty will arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them there? ^6-10-299ac
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-299ad]]
 
+Yes.
 And for whomever and wherever the mind faculty will arise, will the eye faculty arise for them there? ^6-10-299ad
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-299ae]]
@@ -56983,10 +57401,11 @@ For those in the sense sphere, the equanimity faculty will arise there, and the 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-300y]]
 
-For whomever and wherever the nose faculty will arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them there? Yes. ^6-10-300y
+For whomever and wherever the nose faculty will arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them there? ^6-10-300y
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-300z]]
 
+Yes.
 And for whomever and wherever the mind faculty will arise, will the nose faculty arise for them there? ^6-10-300z
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-300aa]]
@@ -57082,10 +57501,11 @@ For women who, remaining women, will pass through several more existences, be re
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-301u]]
 
-but the equanimity faculty will not arise there. For the others in the sense sphere, the feminine faculty will arise there, and the equanimity faculty will arise there too. ^6-10-301u
+but the equanimity faculty will not arise there. For the others in the sense sphere, the feminine faculty will arise there, ^6-10-301u
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-301v]]
 
+and the equanimity faculty will arise there too.
 (b) And for whomever and wherever the equanimity faculty will arise, will the feminine faculty arise for them there? ^6-10-301v
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-301w]]
@@ -57180,10 +57600,11 @@ For men who, remaining men, will pass through several more existences, be reborn
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-302o]]
 
-but the equanimity faculty will not arise there. For the others in the sense sphere, the masculine faculty will arise there, and the equanimity faculty will arise there too. ^6-10-302o
+but the equanimity faculty will not arise there. For the others in the sense sphere, the masculine faculty will arise there, ^6-10-302o
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-302p]]
 
+and the equanimity faculty will arise there too.
 (b) And for whomever and wherever the equanimity faculty will arise, will the masculine faculty arise for them there? ^6-10-302p
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-302q]]
@@ -57229,14 +57650,16 @@ For those whose final consciousness associated with equanimity will arise immedi
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-303c]]
 
-the life faculty will arise there, but the joy faculty will not arise there. For the others in four- or five-aggregate existence, the life faculty will arise there, and the joy faculty will arise there too. ^6-10-303c
+the life faculty will arise there, but the joy faculty will not arise there. For the others in four- or five-aggregate existence, the life faculty will arise there, ^6-10-303c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-303d]]
 
-(b) And for whomever and wherever the joy faculty will arise, will the life faculty arise for them there? Yes. ^6-10-303d
+and the joy faculty will arise there too.
+(b) And for whomever and wherever the joy faculty will arise, will the life faculty arise for them there? ^6-10-303d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-303e]]
 
+Yes.
 (a) For whomever and wherever the life faculty will arise, will the equanimity faculty arise for them there? ^6-10-303e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-303f]]
@@ -57245,10 +57668,11 @@ For those whose final consciousness associated with joy will arise immediately a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-303g]]
 
-but the equanimity faculty will not arise there. For the others in four- or five-aggregate existence, the life faculty will arise there, and the equanimity faculty will arise there too. ^6-10-303g
+but the equanimity faculty will not arise there. For the others in four- or five-aggregate existence, the life faculty will arise there, ^6-10-303g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-303h]]
 
+and the equanimity faculty will arise there too.
 (b) And for whomever and wherever the equanimity faculty will arise, will the life faculty arise for them there? ^6-10-303h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-303i]]
@@ -57278,10 +57702,11 @@ For those whose final consciousness associated with joy will arise immediately a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-304c]]
 
-but the equanimity faculty will not arise there. For the others in four- or five-aggregate existence, the joy faculty will arise there, and the equanimity faculty will arise there too. ^6-10-304c
+but the equanimity faculty will not arise there. For the others in four- or five-aggregate existence, the joy faculty will arise there, ^6-10-304c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-304d]]
 
+and the equanimity faculty will arise there too.
 (b) And for whomever and wherever the equanimity faculty will arise, will the joy faculty arise for them there? ^6-10-304d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-304e]]
@@ -57290,10 +57715,11 @@ For those whose final consciousness associated with equanimity will arise immedi
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-304f]]
 
-the equanimity faculty will arise there, but the joy faculty will not arise there. For the others in four- or five-aggregate existence, the equanimity faculty will arise there, and the joy faculty will arise there too. ^6-10-304f
+the equanimity faculty will arise there, but the joy faculty will not arise there. For the others in four- or five-aggregate existence, the equanimity faculty will arise there, ^6-10-304f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-304g]]
 
+and the joy faculty will arise there too.
 For whomever and wherever the joy faculty will arise, will the faith faculty…pe… the wisdom faculty…pe… ^6-10-304g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-304h]]
@@ -57446,10 +57872,11 @@ For those with eyes who will be reborn with equanimity and attain final nibbāna
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-308x]]
 
-For those in their final existence and those who will be reborn in the formless sphere and attain final nibbāna, the joy faculty will not arise, and the eye faculty will not arise either. ^6-10-308x
+For those in their final existence and those who will be reborn in the formless sphere and attain final nibbāna, the joy faculty will not arise, ^6-10-308x
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-308y]]
 
+and the eye faculty will not arise either.
 (a) For whomever the eye faculty will not arise, will the equanimity faculty not arise for them? ^6-10-308y
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-308z]]
@@ -57547,10 +57974,11 @@ For those who will be reborn in the fine-material sphere and attain final nibbā
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-309o]]
 
-For those in their final existence and those who will be reborn in the formless sphere and attain final nibbāna, the nose faculty will not arise, and the joy faculty will not arise either. ^6-10-309o
+For those in their final existence and those who will be reborn in the formless sphere and attain final nibbāna, the nose faculty will not arise, ^6-10-309o
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-309p]]
 
+and the joy faculty will not arise either.
 (b) And for whomever the joy faculty will not arise, will the nose faculty not arise for them? ^6-10-309p
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-309q]]
@@ -57559,10 +57987,11 @@ For those with a nose who will be reborn with equanimity and attain final nibbā
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-309r]]
 
-For those in their final existence and those who will be reborn in the formless sphere and attain final nibbāna, the joy faculty will not arise, and the nose faculty will not arise either. ^6-10-309r
+For those in their final existence and those who will be reborn in the formless sphere and attain final nibbāna, the joy faculty will not arise, ^6-10-309r
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-309s]]
 
+and the nose faculty will not arise either.
 (a) For whomever the nose faculty will not arise, will the equanimity faculty not arise for them? ^6-10-309s
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-309t]]
@@ -57587,10 +58016,11 @@ For those with a nose who will be reborn with joy and attain final nibbāna, the
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-309y]]
 
-For those in their final existence and those who will be reborn with joy in the fine-material sphere and attain final nibbāna, the equanimity faculty will not arise, and the nose faculty will not arise either. ^6-10-309y
+For those in their final existence and those who will be reborn with joy in the fine-material sphere and attain final nibbāna, the equanimity faculty will not arise, ^6-10-309y
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-309z]]
 
+and the nose faculty will not arise either.
 For whomever the nose faculty will not arise, will the faith faculty…pe… ^6-10-309z
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-309aa]]
@@ -57660,10 +58090,11 @@ but the joy faculty will arise. ^6-10-310m
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-310n]]
 
-For those in their final existence, those who will be reborn in the formless sphere and attain final nibbāna and men who, remaining men, will pass through several more existences, be reborn with equanimity and attain final nibbāna, the feminine faculty will not arise, and the joy faculty will not arise either. ^6-10-310n
+For those in their final existence, those who will be reborn in the formless sphere and attain final nibbāna and men who, remaining men, will pass through several more existences, be reborn with equanimity and attain final nibbāna, ^6-10-310n
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-310o]]
 
+the feminine faculty will not arise, and the joy faculty will not arise either.
 (b) And for whomever the joy faculty will not arise, will the feminine faculty not arise for them? ^6-10-310o
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-310p]]
@@ -57676,10 +58107,11 @@ but the feminine faculty will arise. ^6-10-310q
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-310r]]
 
-For those in their final existence, those who will be reborn in the formless sphere and attain final nibbāna and men who, remaining men, will pass through several more existences, be reborn with equanimity and attain final nibbāna, the joy faculty will not arise, and the feminine faculty will not arise either. ^6-10-310r
+For those in their final existence, those who will be reborn in the formless sphere and attain final nibbāna and men who, remaining men, will pass through several more existences, be reborn with equanimity and attain final nibbāna, the joy faculty will not arise, ^6-10-310r
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-310s]]
 
+and the feminine faculty will not arise either.
 (a) For whomever the feminine faculty will not arise, will the equanimity faculty not arise for them? ^6-10-310s
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-310t]]
@@ -57764,10 +58196,11 @@ but the joy faculty will arise. ^6-10-311g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-311h]]
 
-For those in their final existence, those who will be reborn in the formless sphere and attain final nibbāna and women who, remaining women, will pass through several more existences, be reborn with equanimity and attain final nibbāna, the masculine faculty will not arise, and the joy faculty will not arise either. ^6-10-311h
+For those in their final existence, those who will be reborn in the formless sphere and attain final nibbāna and women who, remaining women, will pass through several more existences, be reborn with equanimity and attain final nibbāna, ^6-10-311h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-311i]]
 
+the masculine faculty will not arise, and the joy faculty will not arise either.
 (b) And for whomever the joy faculty will not arise, will the masculine faculty not arise for them? ^6-10-311i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-311j]]
@@ -57780,10 +58213,11 @@ but the masculine faculty will arise. ^6-10-311k
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-311l]]
 
-For those in their final existence, those who will be reborn in the formless sphere and attain final nibbāna and women who, remaining women, will pass through several more existences, be reborn with equanimity and attain final nibbāna, the joy faculty will not arise, and the masculine faculty will not arise either. ^6-10-311l
+For those in their final existence, those who will be reborn in the formless sphere and attain final nibbāna and women who, remaining women, will pass through several more existences, be reborn with equanimity and attain final nibbāna, ^6-10-311l
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-311m]]
 
+the joy faculty will not arise, and the masculine faculty will not arise either.
 (a) For whomever the masculine faculty will not arise, will the equanimity faculty not arise for them? ^6-10-311m
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-311n]]
@@ -58049,10 +58483,11 @@ And wherever the masculine faculty will not arise, will the nose faculty not ari
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-318d]]
 
-(b) And wherever the life faculty will not arise, will the nose faculty not arise there? There is no such case. ^6-10-318d
+(b) And wherever the life faculty will not arise, will the nose faculty not arise there? ^6-10-318d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-318e]]
 
+There is no such case.
 (a) Wherever the nose faculty will not arise, will the joy faculty not arise there? ^6-10-318e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-318f]]
@@ -58065,10 +58500,11 @@ Among non-percipient beings and in the formless sphere, the nose faculty will no
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-318h]]
 
-(b) And wherever the joy faculty will not arise, will the nose faculty not arise there? Yes. ^6-10-318h
+(b) And wherever the joy faculty will not arise, will the nose faculty not arise there? ^6-10-318h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-318i]]
 
+Yes.
 (a) Wherever the nose faculty will not arise, will the equanimity faculty not arise there? ^6-10-318i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-318j]]
@@ -58113,10 +58549,11 @@ And wherever the mind faculty will not arise, will the nose faculty not arise th
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-320b]]
 
-(b) And wherever the life faculty will not arise, will the masculine faculty not arise there? There is no such case. ^6-10-320b
+(b) And wherever the life faculty will not arise, will the masculine faculty not arise there? ^6-10-320b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-320c]]
 
+There is no such case.
 (a) Wherever the masculine faculty will not arise, will the joy faculty not arise there? ^6-10-320c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-320d]]
@@ -58129,10 +58566,11 @@ Among non-percipient beings and in the formless sphere, the masculine faculty wi
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-320f]]
 
-(b) And wherever the joy faculty will not arise, will the masculine faculty not arise there? Yes. ^6-10-320f
+(b) And wherever the joy faculty will not arise, will the masculine faculty not arise there? ^6-10-320f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-320g]]
 
+Yes.
 (a) Wherever the masculine faculty will not arise, will the equanimity faculty not arise there? ^6-10-320g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-320h]]
@@ -58650,10 +59088,11 @@ and the life faculty will not arise there either. ^6-10-329d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-329e]]
 
-(b) And for whomever and wherever the life faculty will not arise, will the masculine faculty not arise for them there? Yes. ^6-10-329e
+(b) And for whomever and wherever the life faculty will not arise, will the masculine faculty not arise for them there? ^6-10-329e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-329f]]
 
+Yes.
 (a) For whomever and wherever the masculine faculty will not arise, will the joy faculty not arise for them there? ^6-10-329f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-329g]]
@@ -58686,10 +59125,11 @@ but the masculine faculty will arise there. ^6-10-329m
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-329n]]
 
-For those in their final existence in five-aggregate existence, non-percipient beings, those in the formless sphere and women who, remaining women, will pass through several more existences, be reborn with equanimity and attain final nibbāna, the joy faculty will not arise there, and the masculine faculty will not arise there either. ^6-10-329n
+For those in their final existence in five-aggregate existence, non-percipient beings, those in the formless sphere and women who, remaining women, will pass through several more existences, be reborn with equanimity and attain final nibbāna, the joy faculty will not arise there, ^6-10-329n
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-329o]]
 
+and the masculine faculty will not arise there either.
 (a) For whomever and wherever the masculine faculty will not arise, will the equanimity faculty not arise for them there? ^6-10-329o
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-329p]]
@@ -58827,10 +59267,11 @@ For those whose final consciousness associated with joy will arise immediately a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-331g]]
 
-For those possessing the final consciousness and non-percipient beings, the equanimity faculty will not arise there, and the joy faculty will not arise there either. ^6-10-331g
+For those possessing the final consciousness and non-percipient beings, the equanimity faculty will not arise there, ^6-10-331g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-331h]]
 
+and the joy faculty will not arise there either.
 For whomever and wherever the joy faculty will not arise, will the faith faculty…pe… ^6-10-331h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-331i]]
@@ -58924,10 +59365,11 @@ For those being reborn with eyes, the nose faculty has arisen, and the eye facul
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-335i]]
 
-For whomever the eye faculty arises, has the feminine faculty…pe… the masculine faculty arisen for them? Yes. ^6-10-335i
+For whomever the eye faculty arises, has the feminine faculty…pe… the masculine faculty arisen for them? ^6-10-335i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-335j]]
 
+Yes.
 And for whomever the masculine faculty has arisen, does the eye faculty arise for them? ^6-10-335j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-335k]]
@@ -58956,10 +59398,11 @@ For those being reborn with eyes, the life faculty has arisen, and the eye facul
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-335q]]
 
-For whomever the eye faculty arises, has the joy faculty…pe… the equanimity faculty arisen for them? Yes. ^6-10-335q
+For whomever the eye faculty arises, has the joy faculty…pe… the equanimity faculty arisen for them? ^6-10-335q
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-335r]]
 
+Yes.
 And for whomever the equanimity faculty has arisen, does the eye faculty arise for them? ^6-10-335r
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-335s]]
@@ -59022,10 +59465,11 @@ For those being reborn with a nose, the life faculty has arisen, and the nose fa
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-336i]]
 
-For whomever the nose faculty arises, has the joy faculty…pe… the equanimity faculty arisen for them? Yes. ^6-10-336i
+For whomever the nose faculty arises, has the joy faculty…pe… the equanimity faculty arisen for them? ^6-10-336i
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-336j]]
 
+Yes.
 And for whomever the equanimity faculty has arisen, does the nose faculty arise for them? ^6-10-336j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-336k]]
@@ -59220,10 +59664,11 @@ For everyone, at the moment of dissolution of consciousness, at the moment of ar
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-341d]]
 
-For those being reborn with equanimity, during life, at the moment of arising of consciousness associated with equanimity, the faith faculty has arisen, and the equanimity faculty arises too. ^6-10-341d
+For those being reborn with equanimity, during life, at the moment of arising of consciousness associated with equanimity, ^6-10-341d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-341e]]
 
+the faith faculty has arisen, and the equanimity faculty arises too.
 For whomever the equanimity faculty arises, has the wisdom faculty…pe… ^6-10-341e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-341f]]
@@ -59257,14 +59702,16 @@ For everyone, at the moment of dissolution of consciousness, at the moment of ar
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-342d]]
 
-the wisdom faculty has arisen, but the faith faculty does not arise. For those being reborn with roots, during life, at the moment of arising of consciousness associated with faith, the wisdom faculty has arisen, and the faith faculty arises too. ^6-10-342d
+the wisdom faculty has arisen, but the faith faculty does not arise. For those being reborn with roots, during life, at the moment of arising of consciousness associated with faith, ^6-10-342d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-342e]]
 
-(a) For whomever the faith faculty arises, has the mind faculty arisen for them? Yes. ^6-10-342e
+the wisdom faculty has arisen, and the faith faculty arises too.
+(a) For whomever the faith faculty arises, has the mind faculty arisen for them? ^6-10-342e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-342f]]
 
+Yes.
 (b) And for whomever the mind faculty has arisen, does the faith faculty arise for them? ^6-10-342f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-342g]]
@@ -59631,10 +60078,11 @@ For those being reborn as women, the joy faculty has arisen there, and the femin
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-347m]]
 
-For whomever and wherever the feminine faculty arises, has the equanimity faculty…pe… the faith faculty…pe… the wisdom faculty…pe… the mind faculty arisen for them there? Yes. ^6-10-347m
+For whomever and wherever the feminine faculty arises, has the equanimity faculty…pe… the faith faculty…pe… the wisdom faculty…pe… the mind faculty arisen for them there? ^6-10-347m
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-347n]]
 
+Yes.
 And for whomever and wherever the mind faculty has arisen, does the feminine faculty arise for them there? ^6-10-347n
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-347o]]
@@ -59663,14 +60111,16 @@ For those passing away from the sense sphere, those being reborn in the sense sp
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-348d]]
 
-For those being reborn as men, the life faculty has arisen there, and the masculine faculty arises there too. ^6-10-348d
+For those being reborn as men, the life faculty has arisen there, ^6-10-348d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-348e]]
 
-(a) For whomever and wherever the masculine faculty arises, has the joy faculty arisen for them there? Yes. ^6-10-348e
+and the masculine faculty arises there too.
+(a) For whomever and wherever the masculine faculty arises, has the joy faculty arisen for them there? ^6-10-348e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-348f]]
 
+Yes.
 (b) And for whomever and wherever the joy faculty has arisen, does the masculine faculty arise for them there? ^6-10-348f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-348g]]
@@ -59695,10 +60145,11 @@ For those passing away from the sense sphere, those being reborn in the sense sp
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-348l]]
 
-For those being reborn as men, the equanimity faculty has arisen there, and the masculine faculty arises there too. ^6-10-348l
+For those being reborn as men, the equanimity faculty has arisen there, ^6-10-348l
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-348m]]
 
+and the masculine faculty arises there too.
 For whomever and wherever the masculine faculty arises, has the faith faculty…pe… the wisdom faculty…pe… the mind faculty arisen for them there? Yes. ^6-10-348m
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-348n]]
@@ -59840,10 +60291,11 @@ For those being reborn in the Pure Abodes, the equanimity faculty arises there, 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-351c]]
 
-For the others being reborn with equanimity, during life, at the moment of arising of consciousness associated with equanimity, the equanimity faculty arises there, and the faith faculty has arisen there too. ^6-10-351c
+For the others being reborn with equanimity, during life, at the moment of arising of consciousness associated with equanimity, the equanimity faculty arises there, ^6-10-351c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-351d]]
 
+and the faith faculty has arisen there too.
 (b) And for whomever and wherever the faith faculty has arisen, does the equanimity faculty arise for them there? ^6-10-351d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-351e]]
@@ -59868,10 +60320,11 @@ For those being reborn in the Pure Abodes, the equanimity faculty arises there, 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-351j]]
 
-For the others being reborn with equanimity, during life, at the moment of arising of consciousness associated with equanimity, the equanimity faculty arises there, and the mind faculty has arisen there too. ^6-10-351j
+For the others being reborn with equanimity, during life, at the moment of arising of consciousness associated with equanimity, the equanimity faculty arises there, ^6-10-351j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-351k]]
 
+and the mind faculty has arisen there too.
 And for whomever and wherever the mind faculty has arisen, does the equanimity faculty arise for them there? ^6-10-351k
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-351l]]
@@ -59896,10 +60349,11 @@ For those being reborn in the Pure Abodes, the faith faculty arises there, but t
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-352c]]
 
-For the others being reborn with roots, during life, at the moment of arising of consciousness associated with faith, the faith faculty arises there, and the wisdom faculty has arisen there too. ^6-10-352c
+For the others being reborn with roots, during life, at the moment of arising of consciousness associated with faith, the faith faculty arises there, ^6-10-352c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-352d]]
 
+and the wisdom faculty has arisen there too.
 (b) And for whomever and wherever the wisdom faculty has arisen, does the faith faculty arise for them there? ^6-10-352d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-352e]]
@@ -59924,10 +60378,11 @@ For those being reborn in the Pure Abodes, the faith faculty arises there, but t
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-352j]]
 
-For the others being reborn with roots, during life, at the moment of arising of consciousness associated with faith, the faith faculty arises there, and the mind faculty has arisen there too. ^6-10-352j
+For the others being reborn with roots, during life, at the moment of arising of consciousness associated with faith, the faith faculty arises there, ^6-10-352j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-352k]]
 
+and the mind faculty has arisen there too.
 (b) And for whomever and wherever the mind faculty has arisen, does the faith faculty arise for them there? ^6-10-352k
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-352l]]
@@ -59952,10 +60407,11 @@ For those being reborn in the Pure Abodes, the wisdom faculty arises there, but 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-353c]]
 
-For the others being reborn with knowledge, during life, at the moment of arising of consciousness associated with knowledge, the wisdom faculty arises there, and the mind faculty has arisen there too. ^6-10-353c
+For the others being reborn with knowledge, during life, at the moment of arising of consciousness associated with knowledge, the wisdom faculty arises there, ^6-10-353c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-353d]]
 
+and the mind faculty has arisen there too.
 (b) And for whomever and wherever the mind faculty has arisen, does the wisdom faculty arise for them there? ^6-10-353d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-353e]]
@@ -60194,10 +60650,11 @@ For those passing away from five-aggregate existence, those being reborn in the 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-357am]]
 
-For those attaining final nibbāna in the Pure Abodes and non-percipient beings, the eye faculty does not arise there, and the mind faculty has not arisen there either. ^6-10-357am
+For those attaining final nibbāna in the Pure Abodes and non-percipient beings, the eye faculty does not arise there, ^6-10-357am
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-357an]]
 
+and the mind faculty has not arisen there either.
 And for whomever and wherever the mind faculty has not arisen, does the eye faculty not arise for them there? ^6-10-357an
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-357ao]]
@@ -60356,10 +60813,11 @@ For those passing away from the sense sphere, those being reborn in the sense sp
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-360c]]
 
-For those in the Pure Abodes, the masculine faculty does not arise there, and the life faculty has not arisen there either. ^6-10-360c
+For those in the Pure Abodes, the masculine faculty does not arise there, ^6-10-360c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-360d]]
 
+and the life faculty has not arisen there either.
 (b) And for whomever and wherever the life faculty has not arisen, does the masculine faculty not arise for them there? Yes. ^6-10-360d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-360e]]
@@ -60444,10 +60902,11 @@ For those passing away from four- or five-aggregate existence, during life, at t
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-361l]]
 
-For those in the Pure Abodes, at the moment of dissolution of the rebirth consciousness, for those passing away from among non-percipient beings, the life faculty does not arise there, and the mind faculty has not arisen there either. ^6-10-361l
+For those in the Pure Abodes, at the moment of dissolution of the rebirth consciousness, for those passing away from among non-percipient beings, the life faculty does not arise there, ^6-10-361l
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-361m]]
 
+and the mind faculty has not arisen there either.
 And for whomever and wherever the mind faculty has not arisen, does the life faculty not arise for them there? ^6-10-361m
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-361n]]
@@ -60736,10 +61195,11 @@ For those in their final existence being reborn in five-aggregate existence, tho
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-366ah]]
 
-For the others being reborn with eyes, the eye faculty arises, and the equanimity faculty will arise too. ^6-10-366ah
+For the others being reborn with eyes, the eye faculty arises, ^6-10-366ah
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-366ai]]
 
+and the equanimity faculty will arise too.
 (b) And for whomever the equanimity faculty will arise, does the eye faculty arise for them? ^6-10-366ai
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-366aj]]
@@ -60888,10 +61348,11 @@ For those in their final existence being reborn in the sense sphere, those with 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-367ac]]
 
-For the others being reborn with a nose, the nose faculty arises, and the equanimity faculty will arise too. ^6-10-367ac
+For the others being reborn with a nose, the nose faculty arises, ^6-10-367ac
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-367ad]]
 
+and the equanimity faculty will arise too.
 (b) And for whomever the equanimity faculty will arise, does the nose faculty arise for them? ^6-10-367ad
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-367ae]]
@@ -61108,10 +61569,11 @@ For men in their final existence being reborn, men who will be reborn with joy a
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-369o]]
 
-For the others being reborn as men, the masculine faculty arises, and the equanimity faculty will arise too. ^6-10-369o
+For the others being reborn as men, the masculine faculty arises, ^6-10-369o
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-369p]]
 
+and the equanimity faculty will arise too.
 (b) And for whomever the equanimity faculty will arise, does the masculine faculty arise for them? ^6-10-369p
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-369q]]
@@ -61240,10 +61702,11 @@ at the moment of arising of that consciousness, the joy faculty arises, but the 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-371d]]
 
-For the others being reborn with joy, during life, at the moment of arising of consciousness associated with joy, the joy faculty arises, and the equanimity faculty will arise too. ^6-10-371d
+For the others being reborn with joy, during life, at the moment of arising of consciousness associated with joy, the joy faculty arises, ^6-10-371d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-371e]]
 
+and the equanimity faculty will arise too.
 (b) And for whomever the equanimity faculty will arise, does the joy faculty arise for them? ^6-10-371e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-371f]]
@@ -61268,10 +61731,11 @@ At the moment of arising of the final consciousness associated with joy, the joy
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-371k]]
 
-For the others being reborn with joy, during life, at the moment of arising of consciousness associated with joy, the joy faculty arises, and the mind faculty will arise too. ^6-10-371k
+For the others being reborn with joy, during life, at the moment of arising of consciousness associated with joy, the joy faculty arises, ^6-10-371k
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-371l]]
 
+and the mind faculty will arise too.
 And for whomever the mind faculty will arise, does the joy faculty arise for them? ^6-10-371l
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-371m]]
@@ -61296,10 +61760,11 @@ At the moment of arising of the final consciousness associated with equanimity, 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-372c]]
 
-For the others being reborn with equanimity, during life, at the moment of arising of consciousness associated with equanimity, the equanimity faculty arises, and the mind faculty will arise too. ^6-10-372c
+For the others being reborn with equanimity, during life, at the moment of arising of consciousness associated with equanimity, the equanimity faculty arises, ^6-10-372c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-372d]]
 
+and the mind faculty will arise too.
 And for whomever the mind faculty will arise, does the equanimity faculty arise for them? ^6-10-372d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-372e]]
@@ -61324,10 +61789,11 @@ At the moment of arising of the final consciousness, the faith faculty arises, b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-373c]]
 
-For the others being reborn with roots, during life, at the moment of arising of consciousness associated with faith, the faith faculty arises, and the mind faculty will arise too. ^6-10-373c
+For the others being reborn with roots, during life, at the moment of arising of consciousness associated with faith, the faith faculty arises, ^6-10-373c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-373d]]
 
+and the mind faculty will arise too.
 And for whomever the mind faculty will arise, does the faith faculty arise for them? ^6-10-373d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-373e]]
@@ -61349,10 +61815,11 @@ At the moment of arising of the final consciousness, the wisdom faculty arises, 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-374b]]
 
-For the others being reborn with knowledge, during life, at the moment of arising of consciousness associated with knowledge, the wisdom faculty arises, and the mind faculty will arise too. ^6-10-374b
+For the others being reborn with knowledge, during life, at the moment of arising of consciousness associated with knowledge, ^6-10-374b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-374c]]
 
+the wisdom faculty arises, and the mind faculty will arise too.
 (b) And for whomever the mind faculty will arise, does the wisdom faculty arise for them? ^6-10-374c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-374d]]
@@ -61857,10 +62324,11 @@ For those passing away from the sense sphere, those being reborn in the sense sp
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-378aa]]
 
-the equanimity faculty will arise there, and the feminine faculty arises there too. ^6-10-378aa
+the equanimity faculty will arise there, ^6-10-378aa
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-378ab]]
 
+and the feminine faculty arises there too.
 For whomever and wherever the feminine faculty arises, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them there? ^6-10-378ab
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-378ac]]
@@ -62006,10 +62474,11 @@ at the moment of arising of that consciousness, for those being reborn as non-pe
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-380d]]
 
-For the others being reborn in four- or five-aggregate existence, during life, at the moment of arising of consciousness, the life faculty arises there, and the joy faculty will arise there too. ^6-10-380d
+For the others being reborn in four- or five-aggregate existence, during life, at the moment of arising of consciousness, the life faculty arises there, ^6-10-380d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-380e]]
 
+and the joy faculty will arise there too.
 (b) And for whomever and wherever the joy faculty will arise, does the life faculty arise for them there? ^6-10-380e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-380f]]
@@ -62038,10 +62507,11 @@ for those being reborn as non-percipient beings, the life faculty arises there, 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-380l]]
 
-For the others being reborn in four- or five-aggregate existence, during life, at the moment of arising of consciousness, the life faculty arises there, and the equanimity faculty will arise there too. ^6-10-380l
+For the others being reborn in four- or five-aggregate existence, during life, at the moment of arising of consciousness, the life faculty arises there, ^6-10-380l
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-380m]]
 
+and the equanimity faculty will arise there too.
 (b) And for whomever and wherever the equanimity faculty will arise, does the life faculty arise for them there? ^6-10-380m
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-380n]]
@@ -62102,10 +62572,11 @@ at the moment of arising of that consciousness, the joy faculty arises there, bu
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-381d]]
 
-For the others being reborn with joy, during life, at the moment of arising of consciousness associated with joy, the joy faculty arises there, and the equanimity faculty will arise there too. ^6-10-381d
+For the others being reborn with joy, during life, at the moment of arising of consciousness associated with joy, the joy faculty arises there, ^6-10-381d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-381e]]
 
+and the equanimity faculty will arise there too.
 (b) And for whomever and wherever the equanimity faculty will arise, does the joy faculty arise for them there? ^6-10-381e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-381f]]
@@ -62162,10 +62633,11 @@ At the moment of arising of the final consciousness associated with equanimity, 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-382c]]
 
-For the others being reborn with equanimity, during life, at the moment of arising of consciousness associated with equanimity, the equanimity faculty arises there, and the mind faculty will arise there too. ^6-10-382c
+For the others being reborn with equanimity, during life, at the moment of arising of consciousness associated with equanimity, the equanimity faculty arises there, ^6-10-382c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-382d]]
 
+and the mind faculty will arise there too.
 And for whomever and wherever the mind faculty will arise, does the equanimity faculty arise for them there? ^6-10-382d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-382e]]
@@ -62190,10 +62662,11 @@ At the moment of arising of the final consciousness, the faith faculty arises th
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-383c]]
 
-For the others being reborn with roots, during life, at the moment of arising of consciousness associated with faith, the faith faculty arises there, and the mind faculty will arise there too. ^6-10-383c
+For the others being reborn with roots, during life, at the moment of arising of consciousness associated with faith, the faith faculty arises there, ^6-10-383c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-383d]]
 
+and the mind faculty will arise there too.
 And for whomever and wherever the mind faculty will arise, does the faith faculty arise for them there? ^6-10-383d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-383e]]
@@ -62218,10 +62691,11 @@ At the moment of arising of the final consciousness, the wisdom faculty arises t
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-384c]]
 
-For the others being reborn with knowledge, during life, at the moment of arising of consciousness associated with knowledge, the wisdom faculty arises there, and the mind faculty will arise there too. ^6-10-384c
+For the others being reborn with knowledge, during life, at the moment of arising of consciousness associated with knowledge, the wisdom faculty arises there, ^6-10-384c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-384d]]
 
+and the mind faculty will arise there too.
 (b) And for whomever and wherever the mind faculty will arise, does the wisdom faculty arise for them there? ^6-10-384d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-384e]]
@@ -62264,10 +62738,11 @@ For those in their final existence being reborn in five-aggregate existence and 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-385g]]
 
-For those attaining final nibbāna in five-aggregate existence, those in their final existence in the formless sphere and those passing away who will be reborn in the formless sphere and attain final nibbāna, the ear faculty will not arise, and the eye faculty does not arise either. ^6-10-385g
+For those attaining final nibbāna in five-aggregate existence, those in their final existence in the formless sphere and those passing away who will be reborn in the formless sphere and attain final nibbāna, ^6-10-385g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-385h]]
 
+the ear faculty will not arise, and the eye faculty does not arise either.
 (a) For whomever the eye faculty does not arise, will the nose faculty not arise for them? ^6-10-385h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-385i]]
@@ -62312,10 +62787,11 @@ For those attaining final nibbāna in five-aggregate existence, those in their f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-385s]]
 
-men who, remaining men, will pass through several more existences and attain final nibbāna, when they are passing away, the eye faculty does not arise, and the feminine faculty will not arise either. ^6-10-385s
+men who, remaining men, will pass through several more existences and attain final nibbāna, when they are passing away, the eye faculty does not arise, ^6-10-385s
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-385t]]
 
+and the feminine faculty will not arise either.
 (b) And for whomever the feminine faculty will not arise, does the eye faculty not arise for them? ^6-10-385t
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-385u]]
@@ -62352,10 +62828,11 @@ For those attaining final nibbāna in five-aggregate existence, those in their f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-385ac]]
 
-those who will be reborn in the fine-material or formless sphere and attain final nibbāna, women who, remaining women, will pass through several more existences and attain final nibbāna, when they are passing away, the eye faculty does not arise, and the masculine faculty will not arise either. ^6-10-385ac
+those who will be reborn in the fine-material or formless sphere and attain final nibbāna, women who, remaining women, will pass through several more existences and attain final nibbāna, when they are passing away, the eye faculty does not arise, ^6-10-385ac
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-385ad]]
 
+and the masculine faculty will not arise either.
 (b) And for whomever the masculine faculty will not arise, does the eye faculty not arise for them? ^6-10-385ad
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-385ae]]
@@ -62505,10 +62982,11 @@ For those attaining final nibbāna in the sense sphere, those in their final exi
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-386d]]
 
-men who, remaining men, will pass through several more existences and attain final nibbāna, when they are passing away, the nose faculty does not arise, and the feminine faculty will not arise either. ^6-10-386d
+men who, remaining men, will pass through several more existences and attain final nibbāna, when they are passing away, the nose faculty does not arise, ^6-10-386d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-386e]]
 
+and the feminine faculty will not arise either.
 (b) And for whomever the feminine faculty will not arise, does the nose faculty not arise for them? ^6-10-386e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-386f]]
@@ -62672,10 +63150,11 @@ For all those passing away and those being reborn without a nose, the nose facul
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-386as]]
 
-For those attaining final nibbāna in the sense sphere and those in their final existence in the fine-material and formless spheres, the nose faculty does not arise, and the mind faculty will not arise either. ^6-10-386as
+For those attaining final nibbāna in the sense sphere and those in their final existence in the fine-material and formless spheres, the nose faculty does not arise, ^6-10-386as
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-386at]]
 
+and the mind faculty will not arise either.
 And for whomever the mind faculty will not arise, does the nose faculty not arise for them? ^6-10-386at
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-386au]]
@@ -62704,10 +63183,11 @@ For those attaining final nibbāna in the sense sphere, those in their final exi
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-387d]]
 
-women who, remaining women, will pass through several more existences and attain final nibbāna, when they are passing away, the feminine faculty does not arise, and the masculine faculty will not arise either. ^6-10-387d
+women who, remaining women, will pass through several more existences and attain final nibbāna, when they are passing away, the feminine faculty does not arise, ^6-10-387d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-387e]]
 
+and the masculine faculty will not arise either.
 (b) And for whomever the masculine faculty will not arise, does the feminine faculty not arise for them? ^6-10-387e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-387f]]
@@ -62740,10 +63220,11 @@ For all those passing away and those being reborn not as women, the feminine fac
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-387m]]
 
-For those attaining final nibbāna in the sense sphere and those in their final existence in the fine-material and formless spheres, the feminine faculty does not arise, and the life faculty will not arise either. ^6-10-387m
+For those attaining final nibbāna in the sense sphere and those in their final existence in the fine-material and formless spheres, the feminine faculty does not arise, ^6-10-387m
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-387n]]
 
+and the life faculty will not arise either.
 (b) And for whomever the life faculty will not arise, does the feminine faculty not arise for them? ^6-10-387n
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-387o]]
@@ -62752,10 +63233,11 @@ For women in their final existence being reborn, the life faculty will not arise
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-387p]]
 
-For those attaining final nibbāna in the sense sphere and those in their final existence in the fine-material and formless spheres, the life faculty will not arise, and the feminine faculty does not arise either. ^6-10-387p
+For those attaining final nibbāna in the sense sphere and those in their final existence in the fine-material and formless spheres, the life faculty will not arise, ^6-10-387p
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-387q]]
 
+and the feminine faculty does not arise either.
 (a) For whomever the feminine faculty does not arise, will the joy faculty not arise for them? ^6-10-387q
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-387r]]
@@ -62828,10 +63310,11 @@ For all those passing away and those being reborn not as women, the feminine fac
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-387ai]]
 
-For those attaining final nibbāna in the sense sphere and those in their final existence in the fine-material and formless spheres, the feminine faculty does not arise, and the mind faculty will not arise either. ^6-10-387ai
+For those attaining final nibbāna in the sense sphere and those in their final existence in the fine-material and formless spheres, the feminine faculty does not arise, ^6-10-387ai
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-387aj]]
 
+and the mind faculty will not arise either.
 And for whomever the mind faculty will not arise, does the feminine faculty not arise for them? ^6-10-387aj
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-387ak]]
@@ -62856,10 +63339,11 @@ For all those passing away and those being reborn not as men, the masculine facu
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-388c]]
 
-For those attaining final nibbāna in the sense sphere and those in their final existence in the fine-material and formless spheres, the masculine faculty does not arise, and the life faculty will not arise either. ^6-10-388c
+For those attaining final nibbāna in the sense sphere and those in their final existence in the fine-material and formless spheres, the masculine faculty does not arise, ^6-10-388c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-388d]]
 
+and the life faculty will not arise either.
 (b) And for whomever the life faculty will not arise, does the masculine faculty not arise for them? ^6-10-388d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-388e]]
@@ -62868,10 +63352,11 @@ For men in their final existence being reborn, the life faculty will not arise, 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-388f]]
 
-For those attaining final nibbāna in the sense sphere and those in their final existence in the fine-material and formless spheres, the life faculty will not arise, and the masculine faculty does not arise either. ^6-10-388f
+For those attaining final nibbāna in the sense sphere and those in their final existence in the fine-material and formless spheres, the life faculty will not arise, ^6-10-388f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-388g]]
 
+and the masculine faculty does not arise either.
 (a) For whomever the masculine faculty does not arise, will the joy faculty not arise for them? ^6-10-388g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-388h]]
@@ -62944,10 +63429,11 @@ For all those passing away and those being reborn not as men, the masculine facu
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-388y]]
 
-For those attaining final nibbāna in the sense sphere and those in their final existence in the fine-material and formless spheres, the masculine faculty does not arise, and the mind faculty will not arise either. ^6-10-388y
+For those attaining final nibbāna in the sense sphere and those in their final existence in the fine-material and formless spheres, the masculine faculty does not arise, ^6-10-388y
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-388z]]
 
+and the mind faculty will not arise either.
 And for whomever the mind faculty will not arise, does the masculine faculty not arise for them? ^6-10-388z
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-388aa]]
@@ -63072,10 +63558,11 @@ At the moment of dissolution of the final consciousness associated with joy, for
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-390e]]
 
-for those whose final consciousness associated with joy will arise immediately after a given consciousness, at the moment of dissolution of that consciousness, the joy faculty does not arise, and the equanimity faculty will not arise either. ^6-10-390e
+for those whose final consciousness associated with joy will arise immediately after a given consciousness, at the moment of dissolution of that consciousness, the joy faculty does not arise, ^6-10-390e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-390f]]
 
+and the equanimity faculty will not arise either.
 (b) And for whomever the equanimity faculty will not arise, does the joy faculty not arise for them? ^6-10-390f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-390g]]
@@ -63092,10 +63579,11 @@ At the moment of dissolution of the final consciousness associated with joy, for
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-390j]]
 
-for those whose final consciousness associated with joy will arise immediately after a given consciousness, at the moment of dissolution of that consciousness, the equanimity faculty will not arise, and the joy faculty does not arise either. ^6-10-390j
+for those whose final consciousness associated with joy will arise immediately after a given consciousness, at the moment of dissolution of that consciousness, the equanimity faculty will not arise, ^6-10-390j
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-390k]]
 
+and the joy faculty does not arise either.
 For whomever the joy faculty does not arise, will the faith faculty…pe… ^6-10-390k
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-390l]]
@@ -63108,10 +63596,11 @@ For everyone, at the moment of dissolution of consciousness, at the moment of ar
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-390n]]
 
-At the moment of dissolution of the final consciousness associated with joy, for those possessing the final consciousness associated with equanimity, the joy faculty does not arise, and the mind faculty will not arise either. ^6-10-390n
+At the moment of dissolution of the final consciousness associated with joy, for those possessing the final consciousness associated with equanimity, ^6-10-390n
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-390o]]
 
+the joy faculty does not arise, and the mind faculty will not arise either.
 And for whomever the mind faculty will not arise, does the joy faculty not arise for them? ^6-10-390o
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-390p]]
@@ -63140,10 +63629,11 @@ for those in the attainment of cessation, for non-percipient beings, the equanim
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-391d]]
 
-At the moment of dissolution of the final consciousness associated with equanimity, for those possessing the final consciousness associated with joy, the equanimity faculty does not arise, and the mind faculty will not arise either. ^6-10-391d
+At the moment of dissolution of the final consciousness associated with equanimity, for those possessing the final consciousness associated with joy, the equanimity faculty does not arise, ^6-10-391d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-391e]]
 
+and the mind faculty will not arise either.
 And for whomever the mind faculty will not arise, does the equanimity faculty not arise for them? ^6-10-391e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-391f]]
@@ -63288,10 +63778,11 @@ but the feminine faculty will arise there. ^6-10-395q
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-395r]]
 
-For those attaining final nibbāna in the sense sphere, those passing away from the fine-material sphere, non-percipient beings, those in the formless sphere, men who, remaining men, will pass through several more existences and attain final nibbāna, when they are passing away, the eye faculty does not arise there, and the feminine faculty will not arise there either. ^6-10-395r
+For those attaining final nibbāna in the sense sphere, those passing away from the fine-material sphere, non-percipient beings, those in the formless sphere, men who, remaining men, will pass through several more existences and attain final nibbāna, when they are passing away, ^6-10-395r
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-395s]]
 
+the eye faculty does not arise there, and the feminine faculty will not arise there either.
 (b) And for whomever and wherever the feminine faculty will not arise, does the eye faculty not arise for them there? ^6-10-395s
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-395t]]
@@ -63324,10 +63815,11 @@ the eye faculty does not arise there, but the masculine faculty will arise there
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-395aa]]
 
-For those attaining final nibbāna in the sense sphere, those passing away from the fine-material sphere, non-percipient beings, those in the formless sphere, women who, remaining women, will pass through several more existences and attain final nibbāna, when they are passing away, the eye faculty does not arise there, and the masculine faculty will not arise there either. ^6-10-395aa
+For those attaining final nibbāna in the sense sphere, those passing away from the fine-material sphere, non-percipient beings, those in the formless sphere, women who, remaining women, will pass through several more existences and attain final nibbāna, when they are passing away, ^6-10-395aa
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-395ab]]
 
+the eye faculty does not arise there, and the masculine faculty will not arise there either.
 (b) And for whomever and wherever the masculine faculty will not arise, does the eye faculty not arise for them there? ^6-10-395ab
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-395ac]]
@@ -63420,10 +63912,11 @@ but the equanimity faculty will arise there. ^6-10-395ax
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-395ay]]
 
-For those attaining final nibbāna in five-aggregate existence, those in their final existence in the formless sphere, non-percipient beings, those with eyes who will be reborn with joy and attain final nibbāna, when they are passing away, the eye faculty does not arise there, and the equanimity faculty will not arise there either. ^6-10-395ay
+For those attaining final nibbāna in five-aggregate existence, those in their final existence in the formless sphere, non-percipient beings, those with eyes who will be reborn with joy and attain final nibbāna, when they are passing away, the eye faculty does not arise there, ^6-10-395ay
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-395az]]
 
+and the equanimity faculty will not arise there either.
 (b) And for whomever and wherever the equanimity faculty will not arise, does the eye faculty not arise for them there? ^6-10-395az
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-395ba]]
@@ -63628,10 +64121,11 @@ the nose faculty does not arise there, but the equanimity faculty will arise the
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-396am]]
 
-For those attaining final nibbāna in the sense sphere, those in their final existence in the fine-material and formless spheres, non-percipient beings, those who will be reborn with joy and attain final nibbāna, when they are passing away, the nose faculty does not arise there, and the equanimity faculty will not arise there either. ^6-10-396am
+For those attaining final nibbāna in the sense sphere, those in their final existence in the fine-material and formless spheres, non-percipient beings, those who will be reborn with joy and attain final nibbāna, when they are passing away, the nose faculty does not arise there, ^6-10-396am
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-396an]]
 
+and the equanimity faculty will not arise there either.
 (b) And for whomever and wherever the equanimity faculty will not arise, does the nose faculty not arise for them there? ^6-10-396an
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-396ao]]
@@ -63744,10 +64238,11 @@ For women in their final existence being reborn, the life faculty will not arise
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-397p]]
 
-For those attaining final nibbāna in the sense sphere and those in their final existence in the fine-material and formless spheres, the life faculty will not arise there, and the feminine faculty does not arise there either. ^6-10-397p
+For those attaining final nibbāna in the sense sphere and those in their final existence in the fine-material and formless spheres, the life faculty will not arise there, ^6-10-397p
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-397q]]
 
+and the feminine faculty does not arise there either.
 (a) For whomever and wherever the feminine faculty does not arise, will the joy faculty not arise for them there? ^6-10-397q
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-397r]]
@@ -63800,10 +64295,11 @@ the feminine faculty does not arise there, but the equanimity faculty will arise
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-397ad]]
 
-For those attaining final nibbāna in the sense sphere, those in their final existence in the fine-material and formless spheres, non-percipient beings, women who will be reborn with joy and attain final nibbāna, when they are passing away, the feminine faculty does not arise there, and the equanimity faculty will not arise there either. ^6-10-397ad
+For those attaining final nibbāna in the sense sphere, those in their final existence in the fine-material and formless spheres, non-percipient beings, women who will be reborn with joy and attain final nibbāna, when they are passing away, the feminine faculty does not arise there, ^6-10-397ad
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-397ae]]
 
+and the equanimity faculty will not arise there either.
 (b) And for whomever and wherever the equanimity faculty will not arise, does the feminine faculty not arise for them there? ^6-10-397ae
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-397af]]
@@ -63880,10 +64376,11 @@ For men in their final existence being reborn, the life faculty will not arise t
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-398g]]
 
-For those attaining final nibbāna in the sense sphere and those in their final existence in the fine-material and formless spheres, the life faculty will not arise there, and the masculine faculty does not arise there either. ^6-10-398g
+For those attaining final nibbāna in the sense sphere and those in their final existence in the fine-material and formless spheres, the life faculty will not arise there, ^6-10-398g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-398h]]
 
+and the masculine faculty does not arise there either.
 (a) For whomever and wherever the masculine faculty does not arise, will the joy faculty not arise for them there? ^6-10-398h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-398i]]
@@ -64076,10 +64573,11 @@ For those passing away from four- or five-aggregate existence, during life, at t
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-399u]]
 
-At the moment of dissolution of the final consciousness, for those passing away from among non-percipient beings, the life faculty does not arise there, and the mind faculty will not arise there either. ^6-10-399u
+At the moment of dissolution of the final consciousness, for those passing away from among non-percipient beings, the life faculty does not arise there, ^6-10-399u
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-399v]]
 
+and the mind faculty will not arise there either.
 And for whomever and wherever the mind faculty will not arise, does the life faculty not arise for them there? ^6-10-399v
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-399w]]
@@ -64336,10 +64834,11 @@ but the life faculty will not arise. For the others, the eye faculty has arisen,
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-404s]]
 
-(b) And for whomever the life faculty will arise, has the eye faculty arisen for them? Yes. ^6-10-404s
+(b) And for whomever the life faculty will arise, has the eye faculty arisen for them? ^6-10-404s
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-404t]]
 
+Yes.
 (a) For whomever the eye faculty has arisen, will the joy faculty arise for them? ^6-10-404t
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-404u]]
@@ -64432,10 +64931,11 @@ but the life faculty will not arise. For the others, the nose faculty has arisen
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-405k]]
 
-(b) And for whomever the life faculty will arise, has the nose faculty arisen for them? Yes. ^6-10-405k
+(b) And for whomever the life faculty will arise, has the nose faculty arisen for them? ^6-10-405k
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-405l]]
 
+Yes.
 (a) For whomever the nose faculty has arisen, will the joy faculty arise for them? ^6-10-405l
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-405m]]
@@ -64572,10 +65072,11 @@ For the others, the masculine faculty has arisen, and the life faculty will aris
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-407c]]
 
-(b) And for whomever the life faculty will arise, has the masculine faculty arisen for them? Yes. ^6-10-407c
+(b) And for whomever the life faculty will arise, has the masculine faculty arisen for them? ^6-10-407c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-407d]]
 
+Yes.
 (a) For whomever the masculine faculty has arisen, will the joy faculty arise for them? ^6-10-407d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-407e]]
@@ -64588,10 +65089,11 @@ For the others, the masculine faculty has arisen, and the joy faculty will arise
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-407g]]
 
-(b) And for whomever the joy faculty will arise, has the masculine faculty arisen for them? Yes. ^6-10-407g
+(b) And for whomever the joy faculty will arise, has the masculine faculty arisen for them? ^6-10-407g
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-407h]]
 
+Yes.
 (a) For whomever the masculine faculty has arisen, will the equanimity faculty arise for them? ^6-10-407h
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-407i]]
@@ -64636,10 +65138,11 @@ the life faculty has arisen, but the joy faculty will not arise. For the others,
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-408d]]
 
-(b) And for whomever the joy faculty will arise, has the life faculty arisen for them? Yes. ^6-10-408d
+(b) And for whomever the joy faculty will arise, has the life faculty arisen for them? ^6-10-408d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-408e]]
 
+Yes.
 (a) For whomever the life faculty has arisen, will the equanimity faculty arise for them? ^6-10-408e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-408f]]
@@ -64769,10 +65272,11 @@ For the others in five-aggregate existence, the eye faculty has arisen there, an
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-414d]]
 
-(b) And for whomever and wherever the ear faculty will arise, has the eye faculty arisen for them there? Yes. ^6-10-414d
+(b) And for whomever and wherever the ear faculty will arise, has the eye faculty arisen for them there? ^6-10-414d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-414e]]
 
+Yes.
 (a) For whomever and wherever the eye faculty has arisen, will the nose faculty arise for them there? ^6-10-414e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-414f]]
@@ -64864,14 +65368,16 @@ For those in their final existence in five-aggregate existence and those with ey
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-414aa]]
 
-For the others in five-aggregate existence, the eye faculty has arisen there, and the joy faculty will arise there too. ^6-10-414aa
+For the others in five-aggregate existence, the eye faculty has arisen there, ^6-10-414aa
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-414ab]]
 
-(b) And for whomever and wherever the joy faculty will arise, has the eye faculty arisen for them there? Yes. ^6-10-414ab
+and the joy faculty will arise there too.
+(b) And for whomever and wherever the joy faculty will arise, has the eye faculty arisen for them there? ^6-10-414ab
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-414ac]]
 
+Yes.
 (a) For whomever and wherever the eye faculty has arisen, will the equanimity faculty arise for them there? ^6-10-414ac
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-414ad]]
@@ -64880,10 +65386,11 @@ For those in their final existence in five-aggregate existence and those with ey
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-414ae]]
 
-For the others in five-aggregate existence, the eye faculty has arisen there, and the equanimity faculty will arise there too. ^6-10-414ae
+For the others in five-aggregate existence, the eye faculty has arisen there, ^6-10-414ae
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-414af]]
 
+and the equanimity faculty will arise there too.
 (b) And for whomever and wherever the equanimity faculty will arise, has the eye faculty arisen for them there? ^6-10-414af
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-414ag]]
@@ -64990,10 +65497,11 @@ For those in their final existence in the sense sphere and those with a nose who
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-415r]]
 
-For the others in the sense sphere, the nose faculty has arisen there, and the joy faculty will arise there too. ^6-10-415r
+For the others in the sense sphere, the nose faculty has arisen there, ^6-10-415r
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-415s]]
 
+and the joy faculty will arise there too.
 (b) And for whomever and wherever the joy faculty will arise, has the nose faculty arisen for them there? ^6-10-415s
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-415t]]
@@ -65070,10 +65578,11 @@ and the masculine faculty will arise there too. ^6-10-416d
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-416e]]
 
-(b) And for whomever and wherever the masculine faculty will arise, has the feminine faculty arisen for them there? Yes. ^6-10-416e
+(b) And for whomever and wherever the masculine faculty will arise, has the feminine faculty arisen for them there? ^6-10-416e
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-416f]]
 
+Yes.
 (a) For whomever and wherever the feminine faculty has arisen, will the life faculty arise for them there? ^6-10-416f
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-416g]]
@@ -65808,10 +66317,11 @@ For those in the fine-material sphere and those in the formless sphere, the nose
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-427z]]
 
-For those in their final existence in the fine-material and formless spheres and non-percipient beings, the nose faculty has not arisen there, and the equanimity faculty will not arise there either. ^6-10-427z
+For those in their final existence in the fine-material and formless spheres and non-percipient beings, the nose faculty has not arisen there, ^6-10-427z
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-427aa]]
 
+and the equanimity faculty will not arise there either.
 (b) And for whomever and wherever the equanimity faculty will not arise, has the nose faculty not arisen for them there? ^6-10-427aa
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-427ab]]
@@ -65936,10 +66446,11 @@ For those in the fine-material sphere and those in the formless sphere, the femi
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-428u]]
 
-For those in their final existence in the fine-material and formless spheres and non-percipient beings, the feminine faculty has not arisen there, and the equanimity faculty will not arise there either. ^6-10-428u
+For those in their final existence in the fine-material and formless spheres and non-percipient beings, the feminine faculty has not arisen there, ^6-10-428u
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-428v]]
 
+and the equanimity faculty will not arise there either.
 (b) And for whomever and wherever the equanimity faculty will not arise, has the feminine faculty not arisen for them there? ^6-10-428v
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-428w]]
@@ -66096,10 +66607,11 @@ For those in their final existence in the fine-material and formless spheres and
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-430b]]
 
-(b) And for whomever and wherever the joy faculty will not arise, has the life faculty not arisen for them there? It has arisen. ^6-10-430b
+(b) And for whomever and wherever the joy faculty will not arise, has the life faculty not arisen for them there? ^6-10-430b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-430c]]
 
+It has arisen.
 For whomever and wherever the life faculty has not arisen, will the equanimity faculty…pe… ^6-10-430c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-430d]]
@@ -66248,10 +66760,11 @@ The section on occurrence is complete. ^6-10-434f
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-435b]]
 
 (b) And whoever fully understands the ear faculty – does that person fully understand the eye faculty? Yes.
-(a) Whoever fully understands the eye faculty – does that person abandon the faculty of displeasure? No. ^6-10-435b
+(a) Whoever fully understands the eye faculty – does that person abandon the faculty of displeasure? ^6-10-435b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-435c]]
 
+No.
 (b) And whoever abandons the faculty of displeasure – does that person fully understand the eye faculty? No. ^6-10-435c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-435d]]
@@ -66530,10 +67043,11 @@ One who realizes the highest fruit does not cultivate the faculty of knowledge, 
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-442b]]
 
-but does realize the faculty of final knowledge. Apart from those possessing the three paths and an arahant, the remaining persons do not cultivate the faculty of knowledge and do not realize the faculty of final knowledge either. ^6-10-442b
+but does realize the faculty of final knowledge. Apart from those possessing the three paths and an arahant, the remaining persons do not cultivate the faculty of knowledge ^6-10-442b
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-442c]]
 
+and do not realize the faculty of final knowledge either.
 (b) And whoever does not realize the faculty of final knowledge – does that person not cultivate the faculty of knowledge? ^6-10-442c
 
 ![[1-SOURCES/Text/pi-6-subtitle.md#^6-10-442d]]
