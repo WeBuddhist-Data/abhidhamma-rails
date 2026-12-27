@@ -115,4 +115,4 @@ Thai out of step inside a block was also seen in ^6-3-138, ^6-3-139, ^6-6-57, ^6
 ## Files here
 
 - `off-pi-5.tsv`: every cut called really off in pi-5, with block, piece number and kind. The pi-6 list is gone: pi-6 was fixed on 2026-12-27, see `../../th-6-cuts/report.md`.
-- `check.py`, `final.py`, `drift.py`, `show.py`, `collect.py`, `thlib.py`: the programs, all read only.
+- The programs (`check.py`, `final.py`, `drift.py` and others) were deleted after the work was done. They are in git at d184e6e5.

@@ -25,9 +25,9 @@ In about 35 blocks of chapter 10 the Thai has a whole question pair (mostly р╕кр
 
 ## What is left (234 cuts)
 
-- 212: the Thai has no space at the right place (152 next sentence shown early, 57 "but" clause, 3 "not so"). A cut there would need a new space in the text.
+- 212: the Thai has no space at the right place (152 next sentence shown early, 57 "but" clause, 3 "not so"). A cut there would need a new space in the text. The user decided on 2026-12-27 to leave these as they are.
 - 22: the Thai itself differs from the Pali (a sentence left out or in another order: 6-5-114, 6-7-32, 6-7-329, 6-8-115, 6-10-302, 6-10-349 and others), or the check is wrong about the cut. These are listed in `left.txt`, with 8 more that only a count of the sentences points to (5 of those are in 6-10-293, which was read and is in step).
 
 ## Scripts
 
-`move.py` reads the files as they were before (git c10651e7) and writes `main.md` and `sub.md` here; `send.sh` is the upload. `recheck.py` counts, `verify.py` compares the files in `1-SOURCES` with those at c10651e7, `late.py` counts the "not so" pieces.
+The programs (`move.py` and its checks, `send.sh`) were deleted after the work was done. They are in git at d184e6e5.
