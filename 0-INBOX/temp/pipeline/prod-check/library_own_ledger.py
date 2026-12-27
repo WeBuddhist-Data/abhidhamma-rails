@@ -40,10 +40,16 @@ if 'replace' in sys.argv:   # a full replace sends the content as one REPLACE: n
         raise exc
     content,post,toc,ann=T._reseg_content,T._reseg_post,T._post_toc,T._post_annotations
     def content2(it,ctx):
+        sent=[]; patch=ctx.client.patch
+        def noted(*a,**k): sent.append(1); return patch(*a,**k)
+        ctx.client.patch=noted
         try: return content(it,ctx)
         except ApiError as x:
             if x.status not in LATE: raise
+            if not sent:   # only the reading before it failed: nothing was sent, so do it when prod can be read again
+                wait('reading the text',lambda:bool(ctx.client.get(f'/v2/editions/{it.edition_id}/content')),x); ctx.client.patch=patch; return content2(it,ctx)
             wait('content',lambda:ctx.client.get(f'/v2/editions/{it.edition_id}/content')==it.p['edition']['content'],x); return content(it,ctx)   # equal now: only records it
+        finally: ctx.client.patch=patch
     delete=T._reseg_delete
     def there(it,ctx):   # a resumed run: the new segments and content are already on prod
         return bool((ctx.ledger.get(it.key) or {}).get('resegmenting')) and ctx.client.get(f'/v2/editions/{it.edition_id}/content')==it.p['edition']['content'] and T._shape(T._segments(ctx.client,it.edition_id))==T._shape(it.p['edition']['segmentation']['segments'])
