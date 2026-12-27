@@ -23,7 +23,7 @@ status: draft
 translation_of: 3gh4i9ULcqFfNHsgeDBpN
 text_id: lHxuaabdvHiQ4OUiRWGmp
 edition_id: zoVCGPlWCWYZ6LVpyxsyy
-toc_id: hrI9wN4NKQBlXSslQwjyc
+toc_id: vLL287ULCLXSiB6A3ijHL
 aligned_to_edition_id: D7yUTUbDvx3juv8IJ2uiq
 ---
 
@@ -93,11 +93,11 @@ Acknowledge the counter-refutation. If a person is not found as a real and ultim
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-2d]]
 
-"The person is not found as a real and ultimate fact in the same way as a real fact, an ultimate fact, is found." ^5-2d
+"The person is not found as a real and ultimate fact in the same way as a real fact, an ultimate fact, is found." What you say here — ^5-2d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-2e]]
 
-What you say here — that "a person is not found as a real and ultimate fact" should be said but "the person is not found as a real and ultimate fact in the same way as a real fact, ^5-2e
+that "a person is not found as a real and ultimate fact" should be said but "the person is not found as a real and ultimate fact in the same way as a real fact, ^5-2e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-2f]]
 
@@ -110,20 +110,20 @@ an ultimate fact, is found" should not be said, then surely "a person is not fou
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-2h]]
 
-What you say here — that "a person is not found as a real and ultimate fact" should be said but "the person is not found as a real and ultimate fact in the same way as a real fact, ^5-2h
+What you say here — that "a person is not found as a real and ultimate fact" should be said ^5-2h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-2i]]
 
-an ultimate fact, is found" should not be said — is wrong.
+but "the person is not found as a real and ultimate fact in the same way as a real fact, an ultimate fact, is found" should not be said — is wrong.
 The counter-refutation set of four. ^5-2i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-3a]]
 
-But if you think that "a person is not found as a real and ultimate fact" should be said but "the person is not found as a real and ultimate fact in the same way as a real fact, ^5-3a
+But if you think that "a person is not found as a real and ultimate fact" should be said ^5-3a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-3b]]
 
-an ultimate fact, ^5-3b
+but "the person is not found as a real and ultimate fact in the same way as a real fact, an ultimate fact, ^5-3b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-3c]]
 
@@ -145,19 +145,19 @@ that "a person is not found as a real and ultimate fact" should be said but "the
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-3g]]
 
 is found" should not be said — is wrong.
-But if "the person is not found as a real and ultimate fact in the same way as a real fact, an ultimate fact, is found" should not be said, ^5-3g
+But if "the person is not found as a real and ultimate fact in the same way as a real fact, ^5-3g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-3h]]
 
-then surely "a person is not found as a real and ultimate fact" should not be said either. ^5-3h
+an ultimate fact, is found" should not be said, then surely "a person is not found as a real and ultimate fact" should not be said either. ^5-3h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-3i]]
 
-What you say here — that "a person is not found as a real and ultimate fact" should be said but "the person is not found as a real and ultimate fact in the same way as a real fact, ^5-3i
+What you say here — that "a person is not found as a real and ultimate fact" should be said ^5-3i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-3j]]
 
-an ultimate fact, is found" should not be said — is wrong on your part.
+but "the person is not found as a real and ultimate fact in the same way as a real fact, an ultimate fact, is found" should not be said — is wrong on your part.
 The refutation set of four. ^5-3j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-4a]]
@@ -166,15 +166,15 @@ If this refutation is a wrong one, then see the matter there in just the same wa
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-4b]]
 
-but "the person is found as a real and ultimate fact in the same way as a real fact, an ultimate fact, is found" should not be said. ^5-4b
+but "the person is found as a real and ultimate fact in the same way as a real fact, ^5-4b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-4c]]
 
-Yet we, admitting this, should not be refuted by you in this way on the grounds of that assertion. And still you refute me, ^5-4c
+an ultimate fact, is found" should not be said. Yet we, admitting this, should not be refuted by you in this way on the grounds of that assertion. ^5-4c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-4d]]
 
-and we are wrongly refuted.
+And still you refute me, and we are wrongly refuted.
 If a person is found as a real and ultimate fact, then surely you must also say: ^5-4d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-4e]]
@@ -188,19 +188,19 @@ that "a person is found as a real and ultimate fact" should be said but "the per
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-4g]]
 
 is found" should not be said — is wrong.
-But if "the person is found as a real and ultimate fact in the same way as a real fact, an ultimate fact, is found" should not be said, ^5-4g
+But if "the person is found as a real and ultimate fact in the same way as a real fact, ^5-4g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-4h]]
 
-then surely "a person is found as a real and ultimate fact" should not be said either. ^5-4h
+an ultimate fact, is found" should not be said, then surely "a person is found as a real and ultimate fact" should not be said either. ^5-4h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-4i]]
 
-What you say here — ^5-4i
+What you say here — that "a person is found as a real and ultimate fact" should be said ^5-4i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-4j]]
 
-that "a person is found as a real and ultimate fact" should be said but "the person is found as a real and ultimate fact in the same way as a real fact, an ultimate fact, is found" should not be said — is wrong on your part.
+but "the person is found as a real and ultimate fact in the same way as a real fact, an ultimate fact, is found" should not be said — is wrong on your part.
 The application set of four. ^5-4j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-5a]]
@@ -209,11 +209,11 @@ One should not be refuted in this way. So, as for the refutation you made: "If a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-5b]]
 
-‘The person is found as a real and ultimate fact in the same way as a real fact, an ultimate fact, is found.’ ^5-5b
+‘The person is found as a real and ultimate fact in the same way as a real fact, an ultimate fact, is found.’ What you say here — ^5-5b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-5c]]
 
-What you say here — that ‘a person is found as a real and ultimate fact’ should be said but ‘the person is found as a real and ultimate fact in the same way as a real fact, ^5-5c
+that ‘a person is found as a real and ultimate fact’ should be said but ‘the person is found as a real and ultimate fact in the same way as a real fact, ^5-5c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-5d]]
 
@@ -226,15 +226,15 @@ an ultimate fact, is found" should not be said, then surely "a person is found a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-5f]]
 
-What you say here — that "a person is found as a real and ultimate fact" should be said but "the person is found as a real and ultimate fact in the same way as a real fact, ^5-5f
+What you say here — that "a person is found as a real and ultimate fact" should be said ^5-5f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-5g]]
 
-an ultimate fact, is found" should not be said — is wrong on your part. Therefore the refutation that was made is badly made. ^5-5g
+but "the person is found as a real and ultimate fact in the same way as a real fact, an ultimate fact, is found" should not be said — is wrong on your part. ^5-5g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-5h]]
 
-The counter-refutation is well made. The line of argument is well made.
+Therefore the refutation that was made is badly made. The counter-refutation is well made. The line of argument is well made.
 The conclusion set of four.
 The first refutation. ^5-5h
 
@@ -257,11 +257,11 @@ If a person is not found as a real and ultimate fact, then surely you must also 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-6d]]
 
-an ultimate fact, is found." ^5-6d
+an ultimate fact, is found." What you say here — ^5-6d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-6e]]
 
-What you say here — that "a person is not found as a real and ultimate fact" should be said but "the person is not found as a real and ultimate fact in the same way as a real fact, ^5-6e
+that "a person is not found as a real and ultimate fact" should be said but "the person is not found as a real and ultimate fact in the same way as a real fact, ^5-6e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-6f]]
 
@@ -274,11 +274,11 @@ an ultimate fact, is found" should not be said, then surely "a person is not fou
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-6h]]
 
-What you say here — that "a person is not found as a real and ultimate fact" should be said but "the person is not found as a real and ultimate fact in the same way as a real fact, ^5-6h
+What you say here — that "a person is not found as a real and ultimate fact" should be said ^5-6h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-6i]]
 
-an ultimate fact, is found" should not be said — is wrong.
+but "the person is not found as a real and ultimate fact in the same way as a real fact, an ultimate fact, is found" should not be said — is wrong.
 The reverse set of five. ^5-6i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-7a]]
@@ -296,11 +296,11 @@ If a person is found as a real and ultimate fact, then surely you must also say:
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-7d]]
 
-an ultimate fact, is found." ^5-7d
+an ultimate fact, is found." What you say here — ^5-7d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-7e]]
 
-What you say here — that "a person is found as a real and ultimate fact" should be said but "the person is found as a real and ultimate fact in the same way as a real fact, ^5-7e
+that "a person is found as a real and ultimate fact" should be said but "the person is found as a real and ultimate fact in the same way as a real fact, ^5-7e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-7f]]
 
@@ -313,11 +313,11 @@ an ultimate fact, is found" should not be said, then surely "a person is found a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-7h]]
 
-What you say here — that "a person is found as a real and ultimate fact" should be said but "the person is found as a real and ultimate fact in the same way as a real fact, ^5-7h
+What you say here — that "a person is found as a real and ultimate fact" should be said ^5-7h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-7i]]
 
-an ultimate fact, is found" should not be said — is wrong.
+but "the person is found as a real and ultimate fact in the same way as a real fact, an ultimate fact, is found" should not be said — is wrong.
 The counter-refutation set of four. ^5-7i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-8a]]
@@ -326,20 +326,20 @@ But if you think that "a person is found as a real and ultimate fact" should be 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-8b]]
 
-an ultimate fact, is found" should not be said, then on the grounds of that assertion of yours, you, admitting this, must be refuted in this way. ^5-8b
+an ultimate fact, is found" should not be said, then on the grounds of that assertion of yours, you, admitting this, ^5-8b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-8c]]
 
-So we refute you, and you are rightly refuted.
+must be refuted in this way. So we refute you, and you are rightly refuted.
 If a person is found as a real and ultimate fact, then surely you must also say: ^5-8c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-8d]]
 
-"The person is found as a real and ultimate fact in the same way as a real fact, an ultimate fact, is found." ^5-8d
+"The person is found as a real and ultimate fact in the same way as a real fact, an ultimate fact, is found." What you say here — ^5-8d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-8e]]
 
-What you say here — that "a person is found as a real and ultimate fact" should be said but "the person is found as a real and ultimate fact in the same way as a real fact, ^5-8e
+that "a person is found as a real and ultimate fact" should be said but "the person is found as a real and ultimate fact in the same way as a real fact, ^5-8e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-8f]]
 
@@ -352,11 +352,11 @@ an ultimate fact, is found" should not be said, then surely "a person is found a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-8h]]
 
-What you say here — that "a person is found as a real and ultimate fact" should be said but "the person is found as a real and ultimate fact in the same way as a real fact, ^5-8h
+What you say here — that "a person is found as a real and ultimate fact" should be said ^5-8h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-8i]]
 
-an ultimate fact, is found" should not be said — is wrong on your part. ^5-8i
+but "the person is found as a real and ultimate fact in the same way as a real fact, an ultimate fact, is found" should not be said — is wrong on your part. ^5-8i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-9a]]
 
@@ -364,11 +364,11 @@ If this refutation is a wrong one, then see the matter there in just the same wa
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-9b]]
 
-but "the person is not found as a real and ultimate fact in the same way as a real fact, an ultimate fact, is found" should not be said. ^5-9b
+but "the person is not found as a real and ultimate fact in the same way as a real fact, ^5-9b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-9c]]
 
-Yet we, admitting this, should not be refuted by you in this way on the grounds of that assertion. ^5-9c
+an ultimate fact, is found" should not be said. Yet we, admitting this, should not be refuted by you in this way on the grounds of that assertion. ^5-9c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-9d]]
 
@@ -377,27 +377,28 @@ If a person is not found as a real and ultimate fact, then surely you must also 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-9e]]
 
-"The person is not found as a real and ultimate fact in the same way as a real fact, an ultimate fact, is found." ^5-9e
+"The person is not found as a real and ultimate fact in the same way as a real fact, an ultimate fact, is found." What you say here — ^5-9e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-9f]]
 
-What you say here — that "a person is not found as a real and ultimate fact" should be said but "the person is not found as a real and ultimate fact in the same way as a real fact, ^5-9f
+that "a person is not found as a real and ultimate fact" should be said but "the person is not found as a real and ultimate fact in the same way as a real fact, ^5-9f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-9g]]
 
-an ultimate fact, is found" should not be said — is wrong. ^5-9g
+an ultimate fact, is found" should not be said — is wrong.
+But if "the person is not found as a real and ultimate fact in the same way as a real fact, ^5-9g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-9h]]
 
-But if "the person is not found as a real and ultimate fact in the same way as a real fact, an ultimate fact, is found" should not be said, then surely "a person is not found as a real and ultimate fact" should not be said either. ^5-9h
+an ultimate fact, is found" should not be said, then surely "a person is not found as a real and ultimate fact" should not be said either. ^5-9h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-9i]]
 
-What you say here — that "a person is not found as a real and ultimate fact" should be said but "the person is not found as a real and ultimate fact in the same way as a real fact, ^5-9i
+What you say here — that "a person is not found as a real and ultimate fact" should be said ^5-9i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-9j]]
 
-an ultimate fact, is found" should not be said — is wrong on your part.
+but "the person is not found as a real and ultimate fact in the same way as a real fact, an ultimate fact, is found" should not be said — is wrong on your part.
 The application set of four. ^5-9j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-10a]]
@@ -406,11 +407,11 @@ One should not be refuted in this way. So, as for the refutation you made: "If a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-10b]]
 
-‘The person is not found as a real and ultimate fact in the same way as a real fact, an ultimate fact, is found.’ ^5-10b
+‘The person is not found as a real and ultimate fact in the same way as a real fact, an ultimate fact, is found.’ What you say here — ^5-10b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-10c]]
 
-What you say here — that ‘a person is not found as a real and ultimate fact’ should be said but ‘the person is not found as a real and ultimate fact in the same way as a real fact, ^5-10c
+that ‘a person is not found as a real and ultimate fact’ should be said but ‘the person is not found as a real and ultimate fact in the same way as a real fact, ^5-10c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-10d]]
 
@@ -423,15 +424,15 @@ an ultimate fact, is found" should not be said, then surely "a person is not fou
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-10f]]
 
-What you say here — that "a person is not found as a real and ultimate fact" should be said but "the person is not found as a real and ultimate fact in the same way as a real fact, ^5-10f
+What you say here — that "a person is not found as a real and ultimate fact" should be said ^5-10f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-10g]]
 
-an ultimate fact, is found" should not be said — is wrong on your part. Therefore the refutation that was made is badly made. ^5-10g
+but "the person is not found as a real and ultimate fact in the same way as a real fact, an ultimate fact, is found" should not be said — is wrong on your part. ^5-10g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-10h]]
 
-The counter-refutation is well made. The line of argument is well made.
+Therefore the refutation that was made is badly made. The counter-refutation is well made. The line of argument is well made.
 The conclusion set of four.
 The second refutation. ^5-10h
 
@@ -441,10 +442,11 @@ The second refutation. ^5-10h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-11a]]
 
-Is a person found as a real and ultimate fact? Yes. Is a person found everywhere as a real and ultimate fact? That should not be said. ^5-11a
+Is a person found as a real and ultimate fact? Yes. Is a person found everywhere as a real and ultimate fact? ^5-11a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-11b]]
 
+That should not be said.
 Acknowledge the refutation. If a person is found as a real and ultimate fact, ^5-11b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-11c]]
@@ -453,22 +455,23 @@ then surely you must also say: "A person is found everywhere as a real and ultim
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-11d]]
 
-What you say here — that "a person is found as a real and ultimate fact" should be said but "a person is found everywhere as a real and ultimate fact" should not be said — is wrong. ^5-11d
+What you say here — that "a person is found as a real and ultimate fact" should be said ^5-11d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-11e]]
 
-But if "a person is found everywhere as a real and ultimate fact" should not be said, ^5-11e
+but "a person is found everywhere as a real and ultimate fact" should not be said — is wrong. ^5-11e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-11f]]
 
-then surely "a person is found as a real and ultimate fact" should not be said either. ^5-11f
+But if "a person is found everywhere as a real and ultimate fact" should not be said, then surely "a person is found as a real and ultimate fact" should not be said either. ^5-11f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-11g]]
 
-What you say here — that "a person is found as a real and ultimate fact" should be said but "a person is found everywhere as a real and ultimate fact" should not be said — is wrong…pe… ^5-11g
+What you say here — that "a person is found as a real and ultimate fact" should be said ^5-11g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-11h]]
 
+but "a person is found everywhere as a real and ultimate fact" should not be said — is wrong…pe…
 The third refutation. ^5-11h
 
 #### (a) Real Fact with Regard to Time ^5-1-4-0
@@ -477,10 +480,11 @@ The third refutation. ^5-11h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-12a]]
 
-Is a person found as a real and ultimate fact? Yes. Is a person found at all times as a real and ultimate fact? That should not be said. ^5-12a
+Is a person found as a real and ultimate fact? Yes. Is a person found at all times as a real and ultimate fact? ^5-12a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-12b]]
 
+That should not be said.
 Acknowledge the refutation. If a person is found as a real and ultimate fact, ^5-12b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-12c]]
@@ -489,22 +493,23 @@ then surely you must also say: "A person is found at all times as a real and ult
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-12d]]
 
-What you say here — that "a person is found as a real and ultimate fact" should be said but "a person is found at all times as a real and ultimate fact" should not be said — is wrong. ^5-12d
+What you say here — that "a person is found as a real and ultimate fact" should be said ^5-12d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-12e]]
 
-But if "a person is found at all times as a real and ultimate fact" should not be said, ^5-12e
+but "a person is found at all times as a real and ultimate fact" should not be said — is wrong. ^5-12e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-12f]]
 
-then surely "a person is found as a real and ultimate fact" should not be said either. ^5-12f
+But if "a person is found at all times as a real and ultimate fact" should not be said, then surely "a person is found as a real and ultimate fact" should not be said either. ^5-12f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-12g]]
 
-What you say here — that "a person is found as a real and ultimate fact" should be said but "a person is found at all times as a real and ultimate fact" should not be said — is wrong…pe… ^5-12g
+What you say here — that "a person is found as a real and ultimate fact" should be said ^5-12g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-12h]]
 
+but "a person is found at all times as a real and ultimate fact" should not be said — is wrong…pe…
 The fourth refutation. ^5-12h
 
 #### (a) Real Fact with Regard to Parts ^5-1-5-0
@@ -513,10 +518,11 @@ The fourth refutation. ^5-12h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-13a]]
 
-Is a person found as a real and ultimate fact? Yes. Is a person found in all things as a real and ultimate fact? That should not be said. ^5-13a
+Is a person found as a real and ultimate fact? Yes. Is a person found in all things as a real and ultimate fact? ^5-13a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-13b]]
 
+That should not be said.
 Acknowledge the refutation. If a person is found as a real and ultimate fact, ^5-13b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-13c]]
@@ -525,22 +531,23 @@ then surely you must also say: "A person is found in all things as a real and ul
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-13d]]
 
-What you say here — that "a person is found as a real and ultimate fact" should be said but "a person is found in all things as a real and ultimate fact" should not be said — is wrong. ^5-13d
+What you say here — that "a person is found as a real and ultimate fact" should be said ^5-13d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-13e]]
 
-But if "a person is found in all things as a real and ultimate fact" should not be said, ^5-13e
+but "a person is found in all things as a real and ultimate fact" should not be said — is wrong. ^5-13e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-13f]]
 
-then surely "a person is found as a real and ultimate fact" should not be said either. ^5-13f
+But if "a person is found in all things as a real and ultimate fact" should not be said, then surely "a person is found as a real and ultimate fact" should not be said either. ^5-13f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-13g]]
 
-What you say here — that "a person is found as a real and ultimate fact" should be said but "a person is found in all things as a real and ultimate fact" should not be said — is wrong…pe… ^5-13g
+What you say here — that "a person is found as a real and ultimate fact" should be said ^5-13g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-13h]]
 
+but "a person is found in all things as a real and ultimate fact" should not be said — is wrong…pe…
 The fifth refutation. ^5-13h
 
 #### (b) Real Fact with Regard to Place ^5-1-6-0
@@ -549,10 +556,11 @@ The fifth refutation. ^5-13h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-14a]]
 
-Is a person not found as a real and ultimate fact? Yes. Is a person not found anywhere as a real and ultimate fact? That should not be said. ^5-14a
+Is a person not found as a real and ultimate fact? Yes. Is a person not found anywhere as a real and ultimate fact? ^5-14a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-14b]]
 
+That should not be said.
 Acknowledge the refutation. If a person is not found as a real and ultimate fact, ^5-14b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-14c]]
@@ -561,22 +569,23 @@ then surely you must also say: "A person is not found anywhere as a real and ult
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-14d]]
 
-What you say here — that "a person is not found as a real and ultimate fact" should be said but "a person is not found anywhere as a real and ultimate fact" should not be said — is wrong. ^5-14d
+What you say here — that "a person is not found as a real and ultimate fact" should be said ^5-14d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-14e]]
 
-But if "a person is not found anywhere as a real and ultimate fact" should not be said, ^5-14e
+but "a person is not found anywhere as a real and ultimate fact" should not be said — is wrong. ^5-14e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-14f]]
 
-then surely "a person is not found as a real and ultimate fact" should not be said either. ^5-14f
+But if "a person is not found anywhere as a real and ultimate fact" should not be said, then surely "a person is not found as a real and ultimate fact" should not be said either. ^5-14f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-14g]]
 
-What you say here — that "a person is not found as a real and ultimate fact" should be said but "a person is not found anywhere as a real and ultimate fact" should not be said — is wrong…pe… ^5-14g
+What you say here — that "a person is not found as a real and ultimate fact" should be said ^5-14g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-14h]]
 
+but "a person is not found anywhere as a real and ultimate fact" should not be said — is wrong…pe…
 The sixth refutation. ^5-14h
 
 #### (b) Real Fact with Regard to Time ^5-1-7-0
@@ -585,10 +594,11 @@ The sixth refutation. ^5-14h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-15a]]
 
-Is a person not found as a real and ultimate fact? Yes. Is a person not found at any time as a real and ultimate fact? That should not be said. ^5-15a
+Is a person not found as a real and ultimate fact? Yes. Is a person not found at any time as a real and ultimate fact? ^5-15a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-15b]]
 
+That should not be said.
 Acknowledge the refutation. If a person is not found as a real and ultimate fact, ^5-15b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-15c]]
@@ -597,22 +607,23 @@ then surely you must also say: "A person is not found at any time as a real and 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-15d]]
 
-What you say here — that "a person is not found as a real and ultimate fact" should be said but "a person is not found at any time as a real and ultimate fact" should not be said — is wrong. ^5-15d
+What you say here — that "a person is not found as a real and ultimate fact" should be said ^5-15d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-15e]]
 
-But if "a person is not found at any time as a real and ultimate fact" should not be said, ^5-15e
+but "a person is not found at any time as a real and ultimate fact" should not be said — is wrong. ^5-15e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-15f]]
 
-then surely "a person is not found as a real and ultimate fact" should not be said either. ^5-15f
+But if "a person is not found at any time as a real and ultimate fact" should not be said, then surely "a person is not found as a real and ultimate fact" should not be said either. ^5-15f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-15g]]
 
-What you say here — that "a person is not found as a real and ultimate fact" should be said but "a person is not found at any time as a real and ultimate fact" should not be said — is wrong…pe… ^5-15g
+What you say here — that "a person is not found as a real and ultimate fact" should be said ^5-15g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-15h]]
 
+but "a person is not found at any time as a real and ultimate fact" should not be said — is wrong…pe…
 The seventh refutation. ^5-15h
 
 #### (b) Real Fact with Regard to Parts ^5-1-8-0
@@ -621,10 +632,11 @@ The seventh refutation. ^5-15h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-16a]]
 
-Is a person not found as a real and ultimate fact? Yes. Is a person not found in anything as a real and ultimate fact? That should not be said. ^5-16a
+Is a person not found as a real and ultimate fact? Yes. Is a person not found in anything as a real and ultimate fact? ^5-16a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-16b]]
 
+That should not be said.
 Acknowledge the refutation. If a person is not found as a real and ultimate fact, ^5-16b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-16c]]
@@ -633,22 +645,23 @@ then surely you must also say: "A person is not found in anything as a real and 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-16d]]
 
-What you say here — that "a person is not found as a real and ultimate fact" should be said but "a person is not found in anything as a real and ultimate fact" should not be said — is wrong. ^5-16d
+What you say here — that "a person is not found as a real and ultimate fact" should be said ^5-16d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-16e]]
 
-But if "a person is not found in anything as a real and ultimate fact" should not be said, ^5-16e
+but "a person is not found in anything as a real and ultimate fact" should not be said — is wrong. ^5-16e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-16f]]
 
-then surely "a person is not found as a real and ultimate fact" should not be said either. ^5-16f
+But if "a person is not found in anything as a real and ultimate fact" should not be said, then surely "a person is not found as a real and ultimate fact" should not be said either. ^5-16f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-16g]]
 
-What you say here — that "a person is not found as a real and ultimate fact" should be said but "a person is not found in anything as a real and ultimate fact" should not be said — is wrong…pe… ^5-16g
+What you say here — that "a person is not found as a real and ultimate fact" should be said ^5-16g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-16h]]
 
+but "a person is not found in anything as a real and ultimate fact" should not be said — is wrong…pe…
 The eightfold refutation. ^5-16h
 
 #### Plain Comparison ^5-1-9-0
@@ -664,19 +677,20 @@ Acknowledge the refutation. If a person is found as a real and ultimate fact, ^5
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-17c]]
 
-and material form is found as a real and ultimate fact, then surely you must also say: "Material form is one thing, the person another." ^5-17c
+and material form is found as a real and ultimate fact, then surely you must also say: "Material form is one thing, the person another." What you say here — ^5-17c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-17d]]
 
-What you say here — that "a person is found as a real and ultimate fact, and material form is found as a real and ultimate fact" should be said but "material form is one thing, the person another" should not be said — is wrong. ^5-17d
+that "a person is found as a real and ultimate fact, and material form is found as a real and ultimate fact" should be said ^5-17d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-17e]]
 
-But if "material form is one thing, the person another" should not be said, ^5-17e
+but "material form is one thing, the person another" should not be said — is wrong.
+But if "material form is one thing, the person another" should not be said, then surely ^5-17e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-17f]]
 
-then surely "a person is found as a real and ultimate fact, and material form is found as a real and ultimate fact" should not be said either. ^5-17f
+"a person is found as a real and ultimate fact, and material form is found as a real and ultimate fact" should not be said either. ^5-17f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-17g]]
 
@@ -688,32 +702,33 @@ and material form is found as a real and ultimate fact" should be said but "mate
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-18a]]
 
-Is a person found as a real and ultimate fact, and is feeling found as a real and ultimate fact …pe… is perception found …pe… ^5-18a
+Is a person found as a real and ultimate fact, and is feeling found as a real and ultimate fact …pe… ^5-18a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-18b]]
 
-are formations found …pe… is consciousness found as a real and ultimate fact? Yes. Is consciousness one thing, the person another? ^5-18b
+is perception found …pe… are formations found …pe… is consciousness found as a real and ultimate fact? Yes. ^5-18b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-18c]]
 
-That should not be said.
-Acknowledge the refutation. If a person is found as a real and ultimate fact, and consciousness is found as a real and ultimate fact, ^5-18c
+Is consciousness one thing, the person another? That should not be said.
+Acknowledge the refutation. If a person is found as a real and ultimate fact, ^5-18c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-18d]]
 
-then surely you must also say: "Consciousness is one thing, the person another." ^5-18d
+and consciousness is found as a real and ultimate fact, then surely you must also say: "Consciousness is one thing, the person another." What you say here — ^5-18d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-18e]]
 
-What you say here — that "a person is found as a real and ultimate fact, and consciousness is found as a real and ultimate fact" should be said but "consciousness is one thing, the person another" should not be said — is wrong. ^5-18e
+that "a person is found as a real and ultimate fact, and consciousness is found as a real and ultimate fact" should be said ^5-18e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-18f]]
 
-But if "consciousness is one thing, the person another" should not be said, ^5-18f
+but "consciousness is one thing, the person another" should not be said — is wrong.
+But if "consciousness is one thing, the person another" should not be said, then surely ^5-18f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-18g]]
 
-then surely "a person is found as a real and ultimate fact, and consciousness is found as a real and ultimate fact" should not be said either. ^5-18g
+"a person is found as a real and ultimate fact, and consciousness is found as a real and ultimate fact" should not be said either. ^5-18g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-18h]]
 
@@ -785,28 +800,28 @@ is the faculty of final knowledge found … ^5-21f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-21g]]
 
-is the faculty of one who has final knowledge found as a real and ultimate fact? Yes. Is the faculty of one who has final knowledge one thing, the person another? That should not be said.
-Acknowledge the refutation. ^5-21g
+is the faculty of one who has final knowledge found as a real and ultimate fact? Yes. Is the faculty of one who has final knowledge one thing, the person another? That should not be said. ^5-21g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-21h]]
 
-If a person is found as a real and ultimate fact, and the faculty of one who has final knowledge is found as a real and ultimate fact, then surely you must also say: "The faculty of one who has final knowledge is one thing, the person another." ^5-21h
+Acknowledge the refutation. If a person is found as a real and ultimate fact, and the faculty of one who has final knowledge is found as a real and ultimate fact, ^5-21h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-21i]]
 
-What you say here — that "a person is found as a real and ultimate fact, ^5-21i
+then surely you must also say: "The faculty of one who has final knowledge is one thing, the person another." What you say here — that "a person is found as a real and ultimate fact, ^5-21i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-21j]]
 
-and the faculty of one who has final knowledge is found as a real and ultimate fact" should be said but "the faculty of one who has final knowledge is one thing, the person another" should not be said — is wrong. ^5-21j
+and the faculty of one who has final knowledge is found as a real and ultimate fact" should be said ^5-21j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-21k]]
 
-But if "the faculty of one who has final knowledge is one thing, the person another" should not be said, then surely "a person is found as a real and ultimate fact, ^5-21k
+but "the faculty of one who has final knowledge is one thing, the person another" should not be said — is wrong.
+But if "the faculty of one who has final knowledge is one thing, the person another" should not be said, then surely ^5-21k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-21l]]
 
-and the faculty of one who has final knowledge is found as a real and ultimate fact" should not be said either. ^5-21l
+"a person is found as a real and ultimate fact, and the faculty of one who has final knowledge is found as a real and ultimate fact" should not be said either. ^5-21l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-21m]]
 
@@ -822,81 +837,83 @@ Is a person not found as a real and ultimate fact? Yes. ^5-22a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-22b]]
 
-Did the Blessed One say: "There is a person who is practising for their own welfare,"[^f4] and is material form found as a real and ultimate fact? Yes. Is material form one thing, the person another? ^5-22b
+Did the Blessed One say: "There is a person who is practising for their own welfare,"[^f4] and is material form found as a real and ultimate fact? ^5-22b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-22c]]
 
-That should not be said.
-Acknowledge the counter-refutation. ^5-22c
+Yes. Is material form one thing, the person another? That should not be said.
+Acknowledge the counter-refutation. If the Blessed One said: ^5-22c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-22d]]
 
-If the Blessed One said: "There is a person who is practising for their own welfare," and material form is found as a real and ultimate fact, then surely you must also say: "Material form is one thing, the person another." ^5-22d
+"There is a person who is practising for their own welfare," and material form is found as a real and ultimate fact, then surely you must also say: ^5-22d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-22e]]
 
-What you say here — that "the Blessed One said: ^5-22e
+"Material form is one thing, the person another." What you say here — that "the Blessed One said: ^5-22e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-22f]]
 
-‘There is a person who is practising for their own welfare,’ and material form is found as a real and ultimate fact" should be said but "material form is one thing, the person another" should not be said — is wrong. ^5-22f
+‘There is a person who is practising for their own welfare,’ and material form is found as a real and ultimate fact" should be said ^5-22f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-22g]]
 
-But if "material form is one thing, the person another" should not be said, then surely "the Blessed One said: ^5-22g
+but "material form is one thing, the person another" should not be said — is wrong.
+But if "material form is one thing, the person another" should not be said, then surely ^5-22g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-22h]]
 
-‘There is a person who is practising for their own welfare,’ and material form is found as a real and ultimate fact" should not be said either. ^5-22h
+"the Blessed One said: ‘There is a person who is practising for their own welfare,’ and material form is found as a real and ultimate fact" should not be said either. ^5-22h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-22i]]
 
-What you say here — that "the Blessed One said: ^5-22i
+What you say here — that "the Blessed One said: ‘There is a person who is practising for their own welfare,’ ^5-22i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-22j]]
 
-‘There is a person who is practising for their own welfare,’ and material form is found as a real and ultimate fact" should be said but "material form is one thing, the person another" should not be said — is wrong…pe… ^5-22j
+and material form is found as a real and ultimate fact" should be said but "material form is one thing, the person another" should not be said — is wrong…pe… ^5-22j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-23a]]
 
-Is a person not found as a real and ultimate fact? Yes. Did the Blessed One say: "There is a person who is practising for their own welfare," and is feeling found …pe… ^5-23a
+Is a person not found as a real and ultimate fact? Yes. Did the Blessed One say: "There is a person who is practising for their own welfare," ^5-23a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-23b]]
 
-is perception found …pe… are formations found …pe… is consciousness found as a real and ultimate fact? Yes. Is consciousness one thing, the person another? ^5-23b
+and is feeling found …pe… is perception found …pe… are formations found …pe… is consciousness found as a real and ultimate fact? ^5-23b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-23c]]
 
-That should not be said.
+Yes. Is consciousness one thing, the person another? That should not be said.
 Acknowledge the counter-refutation. If the Blessed One said: ^5-23c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-23d]]
 
-"There is a person who is practising for their own welfare," and consciousness is found as a real and ultimate fact, then surely you must also say: "Consciousness is one thing, the person another." ^5-23d
+"There is a person who is practising for their own welfare," and consciousness is found as a real and ultimate fact, then surely you must also say: ^5-23d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-23e]]
 
-What you say here — that "the Blessed One said: ^5-23e
+"Consciousness is one thing, the person another." What you say here — that "the Blessed One said: ^5-23e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-23f]]
 
-‘There is a person who is practising for their own welfare,’ and consciousness is found as a real and ultimate fact" should be said but "consciousness is one thing, the person another" should not be said — is wrong. ^5-23f
+‘There is a person who is practising for their own welfare,’ and consciousness is found as a real and ultimate fact" should be said ^5-23f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-23g]]
 
-But if "consciousness is one thing, the person another" should not be said, then surely "the Blessed One said: ^5-23g
+but "consciousness is one thing, the person another" should not be said — is wrong.
+But if "consciousness is one thing, the person another" should not be said, then surely ^5-23g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-23h]]
 
-‘There is a person who is practising for their own welfare,’ and consciousness is found as a real and ultimate fact" should not be said either. ^5-23h
+"the Blessed One said: ‘There is a person who is practising for their own welfare,’ and consciousness is found as a real and ultimate fact" should not be said either. ^5-23h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-23i]]
 
-What you say here — that "the Blessed One said: ^5-23i
+What you say here — that "the Blessed One said: ‘There is a person who is practising for their own welfare,’ ^5-23i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-23j]]
 
-‘There is a person who is practising for their own welfare,’ and consciousness is found as a real and ultimate fact" should be said but "consciousness is one thing, the person another" should not be said — is wrong…pe… ^5-23j
+and consciousness is found as a real and ultimate fact" should be said but "consciousness is one thing, the person another" should not be said — is wrong…pe… ^5-23j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-24a]]
 
@@ -932,28 +949,28 @@ and the ear faculty is found as a real and ultimate fact …pe… and the facult
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-27a]]
 
-Is a person not found as a real and ultimate fact? Yes. ^5-27a
+Is a person not found as a real and ultimate fact? Yes. Did the Blessed One say: ^5-27a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-27b]]
 
-Did the Blessed One say: "There is a person who is practising for their own welfare," and is the faculty of one who has final knowledge found as a real and ultimate fact? Yes. Is the faculty of one who has final knowledge one thing, the person another? ^5-27b
+"There is a person who is practising for their own welfare," and is the faculty of one who has final knowledge found as a real and ultimate fact? Yes. ^5-27b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-27c]]
 
-That should not be said.
-Acknowledge the counter-refutation. ^5-27c
+Is the faculty of one who has final knowledge one thing, the person another? That should not be said.
+Acknowledge the counter-refutation. If the Blessed One said: ^5-27c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-27d]]
 
-If the Blessed One said: "There is a person who is practising for their own welfare," and the faculty of one who has final knowledge is found as a real and ultimate fact, then surely you must also say: "The faculty of one who has final knowledge is one thing, the person another." ^5-27d
+"There is a person who is practising for their own welfare," and the faculty of one who has final knowledge is found as a real and ultimate fact, then surely you must also say: ^5-27d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-27e]]
 
-What you say here — that "the Blessed One said: ^5-27e
+"The faculty of one who has final knowledge is one thing, the person another." What you say here — that "the Blessed One said: ‘There is a person who is practising for their own welfare,’ ^5-27e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-27f]]
 
-‘There is a person who is practising for their own welfare,’ and the faculty of one who has final knowledge is found as a real and ultimate fact" should be said but "the faculty of one who has final knowledge is one thing, the person another" should not be said — is wrong. ^5-27f
+and the faculty of one who has final knowledge is found as a real and ultimate fact" should be said but "the faculty of one who has final knowledge is one thing, the person another" should not be said — is wrong. ^5-27f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-27g]]
 
@@ -961,14 +978,15 @@ But if "the faculty of one who has final knowledge is one thing, the person anot
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-27h]]
 
-‘There is a person who is practising for their own welfare,’ and the faculty of one who has final knowledge is found as a real and ultimate fact" should not be said either. ^5-27h
+‘There is a person who is practising for their own welfare,’ and the faculty of one who has final knowledge is found as a real and ultimate fact" should not be said either. What you say here — that ^5-27h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-27i]]
 
-What you say here — that "the Blessed One said: ‘There is a person who is practising for their own welfare,’ and the faculty of one who has final knowledge is found as a real and ultimate fact" should be said but "the faculty of one who has final knowledge is one thing, the person another" should not be said — is wrong…pe… ^5-27i
+"the Blessed One said: ‘There is a person who is practising for their own welfare,’ and the faculty of one who has final knowledge is found as a real and ultimate fact" should be said ^5-27i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-27j]]
 
+but "the faculty of one who has final knowledge is one thing, the person another" should not be said — is wrong…pe…
 The plain comparison. ^5-27j
 
 #### Comparison by Analogy ^5-1-10-0
@@ -988,11 +1006,11 @@ Acknowledge the refutation. If material form is found as a real and ultimate fac
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-28d]]
 
-feeling another; a person is found as a real and ultimate fact, and material form is found as a real and ultimate fact, then surely you must also say: ^5-28d
+feeling another; a person is found as a real and ultimate fact, and material form is found as a real and ultimate fact, ^5-28d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-28e]]
 
-"Material form is one thing, the person another." What you say here — that "material form is found as a real and ultimate fact, ^5-28e
+then surely you must also say: "Material form is one thing, the person another." What you say here — that "material form is found as a real and ultimate fact, ^5-28e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-28f]]
 
@@ -1028,11 +1046,11 @@ Is material form found as a real and ultimate fact, and is perception found …p
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-29b]]
 
-is consciousness found as a real and ultimate fact, and is material form one thing, consciousness another? Yes. Is a person found as a real and ultimate fact, and is material form found as a real and ultimate fact? ^5-29b
+is consciousness found as a real and ultimate fact, and is material form one thing, consciousness another? Yes. Is a person found as a real and ultimate fact, ^5-29b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-29c]]
 
-Yes. Is material form one thing, the person another? That should not be said.
+and is material form found as a real and ultimate fact? Yes. Is material form one thing, the person another? That should not be said.
 Acknowledge the refutation. ^5-29c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-29d]]
@@ -1041,11 +1059,11 @@ If material form is found as a real and ultimate fact, and consciousness is foun
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-29e]]
 
-consciousness another; a person is found as a real and ultimate fact, and material form is found as a real and ultimate fact, then surely you must also say: ^5-29e
+consciousness another; a person is found as a real and ultimate fact, and material form is found as a real and ultimate fact, ^5-29e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-29f]]
 
-"Material form is one thing, the person another." What you say here — that "material form is found as a real and ultimate fact, and consciousness is found as a real and ultimate fact; ^5-29f
+then surely you must also say: "Material form is one thing, the person another." What you say here — that "material form is found as a real and ultimate fact, and consciousness is found as a real and ultimate fact; ^5-29f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-29g]]
 
@@ -1061,11 +1079,11 @@ But if "material form is one thing, the person another" should not be said, then
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-29j]]
 
-and consciousness is found as a real and ultimate fact; material form is one thing, consciousness another; a person is found as a real and ultimate fact, and material form is found as a real and ultimate fact" should not be said either. ^5-29j
+and consciousness is found as a real and ultimate fact; material form is one thing, consciousness another; a person is found as a real and ultimate fact, ^5-29j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-29k]]
 
-What you say here — that "material form is found as a real and ultimate fact, ^5-29k
+and material form is found as a real and ultimate fact" should not be said either. What you say here — that "material form is found as a real and ultimate fact, ^5-29k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-29l]]
 
@@ -1101,28 +1119,28 @@ and feeling is found …pe… and perception is found as a real and ultimate fac
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-33a]]
 
-Is consciousness found as a real and ultimate fact, and is material form found …pe… is feeling found …pe… is perception found …pe… ^5-33a
+Is consciousness found as a real and ultimate fact, and is material form found …pe… is feeling found …pe… ^5-33a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-33b]]
 
-are formations found as a real and ultimate fact, and is consciousness one thing, formations another? Yes. ^5-33b
+is perception found …pe… are formations found as a real and ultimate fact, and is consciousness one thing, formations another? Yes. ^5-33b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-33c]]
 
-Is a person found as a real and ultimate fact, and is consciousness found as a real and ultimate fact? Yes. Is consciousness one thing, the person another? ^5-33c
+Is a person found as a real and ultimate fact, and is consciousness found as a real and ultimate fact? Yes. ^5-33c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-33d]]
 
-That should not be said.
+Is consciousness one thing, the person another? That should not be said.
 Acknowledge the refutation. If consciousness is found as a real and ultimate fact, and formations are found as a real and ultimate fact; ^5-33d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-33e]]
 
-consciousness is one thing, formations another; a person is found as a real and ultimate fact, and consciousness is found as a real and ultimate fact, ^5-33e
+consciousness is one thing, formations another; a person is found as a real and ultimate fact, ^5-33e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-33f]]
 
-then surely you must also say: "Consciousness is one thing, the person another." ^5-33f
+and consciousness is found as a real and ultimate fact, then surely you must also say: "Consciousness is one thing, the person another." ^5-33f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-33g]]
 
@@ -1130,15 +1148,16 @@ What you say here — that "consciousness is found as a real and ultimate fact, 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-33h]]
 
-a person is found as a real and ultimate fact, and consciousness is found as a real and ultimate fact" should be said but "consciousness is one thing, the person another" should not be said — is wrong. ^5-33h
+a person is found as a real and ultimate fact, ^5-33h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-33i]]
 
-But if "consciousness is one thing, the person another" should not be said, then surely "consciousness is found as a real and ultimate fact, and formations are found as a real and ultimate fact; ^5-33i
+and consciousness is found as a real and ultimate fact" should be said but "consciousness is one thing, the person another" should not be said — is wrong.
+But if "consciousness is one thing, the person another" should not be said, then surely ^5-33i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-33j]]
 
-consciousness is one thing, formations another; ^5-33j
+"consciousness is found as a real and ultimate fact, and formations are found as a real and ultimate fact; consciousness is one thing, formations another; ^5-33j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-33k]]
 
@@ -1158,11 +1177,11 @@ and consciousness is found as a real and ultimate fact" should be said but "cons
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-34a]]
 
-The eye base is found as a real and ultimate fact, and the ear base is found …pe… and the mind-object base is found as a real and ultimate fact …pe… ^5-34a
+The eye base is found as a real and ultimate fact, and the ear base is found …pe… ^5-34a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-34b]]
 
-the ear base is found …pe… the mind-object base is found as a real and ultimate fact, ^5-34b
+and the mind-object base is found as a real and ultimate fact …pe… the ear base is found …pe… the mind-object base is found as a real and ultimate fact, ^5-34b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-34c]]
 
@@ -1227,16 +1246,16 @@ and the faculty of final knowledge is found as a real and ultimate fact; the fac
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-36l]]
 
-a person is found as a real and ultimate fact, and the faculty of one who has final knowledge is found as a real and ultimate fact" should be said but "the faculty of one who has final knowledge is one thing, ^5-36l
+a person is found as a real and ultimate fact, and the faculty of one who has final knowledge is found as a real and ultimate fact" should be said ^5-36l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-36m]]
 
-the person another" should not be said — is wrong.
-But if "the faculty of one who has final knowledge is one thing, the person another" should not be said, ^5-36m
+but "the faculty of one who has final knowledge is one thing, the person another" should not be said — is wrong.
+But if "the faculty of one who has final knowledge is one thing, the person another" should not be said, then surely ^5-36m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-36n]]
 
-then surely "the faculty of one who has final knowledge is found as a real and ultimate fact, and the faculty of final knowledge is found as a real and ultimate fact; ^5-36n
+"the faculty of one who has final knowledge is found as a real and ultimate fact, and the faculty of final knowledge is found as a real and ultimate fact; ^5-36n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-36o]]
 
@@ -1244,11 +1263,11 @@ the faculty of one who has final knowledge is one thing, the faculty of final kn
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-36p]]
 
-and the faculty of one who has final knowledge is found as a real and ultimate fact" should not be said either. ^5-36p
+and the faculty of one who has final knowledge is found as a real and ultimate fact" should not be said either. What you say here — ^5-36p
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-36q]]
 
-What you say here — that "the faculty of one who has final knowledge is found as a real and ultimate fact, and the faculty of final knowledge is found as a real and ultimate fact; the faculty of one who has final knowledge is one thing, ^5-36q
+that "the faculty of one who has final knowledge is found as a real and ultimate fact, and the faculty of final knowledge is found as a real and ultimate fact; the faculty of one who has final knowledge is one thing, ^5-36q
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-36r]]
 
@@ -1269,19 +1288,19 @@ Did the Blessed One say: "There is a person who is practising for their own welf
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-37c]]
 
 Is material form one thing, the person another? That should not be said.
-Acknowledge the counter-refutation. ^5-37c
+Acknowledge the counter-refutation. If material form is found as a real and ultimate fact, ^5-37c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-37d]]
 
-If material form is found as a real and ultimate fact, and feeling is found as a real and ultimate fact; material form is one thing, feeling another; the Blessed One said: ^5-37d
+and feeling is found as a real and ultimate fact; material form is one thing, feeling another; the Blessed One said: ^5-37d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-37e]]
 
-"There is a person who is practising for their own welfare," and material form is found as a real and ultimate fact, then surely you must also say: "Material form is one thing, the person another." ^5-37e
+"There is a person who is practising for their own welfare," and material form is found as a real and ultimate fact, then surely you must also say: ^5-37e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-37f]]
 
-What you say here — that "material form is found as a real and ultimate fact, and feeling is found as a real and ultimate fact; ^5-37f
+"Material form is one thing, the person another." What you say here — that "material form is found as a real and ultimate fact, and feeling is found as a real and ultimate fact; ^5-37f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-37g]]
 
@@ -1289,19 +1308,20 @@ material form is one thing, feeling another; the Blessed One said: ^5-37g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-37h]]
 
-‘There is a person who is practising for their own welfare,’ and material form is found as a real and ultimate fact" should be said but "material form is one thing, the person another" should not be said — is wrong. ^5-37h
+‘There is a person who is practising for their own welfare,’ and material form is found as a real and ultimate fact" should be said ^5-37h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-37i]]
 
-But if "material form is one thing, the person another" should not be said, then surely "material form is found as a real and ultimate fact, and feeling is found as a real and ultimate fact; ^5-37i
+but "material form is one thing, the person another" should not be said — is wrong.
+But if "material form is one thing, the person another" should not be said, then surely ^5-37i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-37j]]
 
-material form is one thing, feeling another; the Blessed One said: ^5-37j
+"material form is found as a real and ultimate fact, and feeling is found as a real and ultimate fact; material form is one thing, feeling another; ^5-37j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-37k]]
 
-‘There is a person who is practising for their own welfare,’ and material form is found as a real and ultimate fact" should not be said either. ^5-37k
+the Blessed One said: ‘There is a person who is practising for their own welfare,’ and material form is found as a real and ultimate fact" should not be said either. ^5-37k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-37l]]
 
@@ -1309,11 +1329,11 @@ What you say here — that "material form is found as a real and ultimate fact, 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-37m]]
 
-and feeling is found as a real and ultimate fact; material form is one thing, feeling another; the Blessed One said: ^5-37m
+and feeling is found as a real and ultimate fact; material form is one thing, feeling another; the Blessed One said: ‘There is a person who is practising for their own welfare,’ ^5-37m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-37n]]
 
-‘There is a person who is practising for their own welfare,’ and material form is found as a real and ultimate fact" should be said but "material form is one thing, the person another" should not be said — is wrong…pe… ^5-37n
+and material form is found as a real and ultimate fact" should be said but "material form is one thing, the person another" should not be said — is wrong…pe… ^5-37n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-38a]]
 
@@ -1369,11 +1389,11 @@ the mind-object base is found as a real and ultimate fact, and the eye base is f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-44a]]
 
-The eye element is found as a real and ultimate fact, and the ear element is found …pe… and the element of mental objects is found as a real and ultimate fact …pe… ^5-44a
+The eye element is found as a real and ultimate fact, and the ear element is found …pe… ^5-44a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-44b]]
 
-the ear element is found as a real and ultimate fact …pe… the element of mental objects is found as a real and ultimate fact, ^5-44b
+and the element of mental objects is found as a real and ultimate fact …pe… the ear element is found as a real and ultimate fact …pe… the element of mental objects is found as a real and ultimate fact, ^5-44b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-44c]]
 
@@ -1397,65 +1417,65 @@ is the faculty of final knowledge found as a real and ultimate fact; and is the 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-45e]]
 
-Did the Blessed One say: "There is a person who is practising for their own welfare," and is the faculty of one who has final knowledge found as a real and ultimate fact? ^5-45e
+Did the Blessed One say: "There is a person who is practising for their own welfare," and is the faculty of one who has final knowledge found as a real and ultimate fact? Yes. ^5-45e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-45f]]
 
-Yes. Is the faculty of one who has final knowledge one thing, the person another? That should not be said.
+Is the faculty of one who has final knowledge one thing, the person another? That should not be said.
 Acknowledge the counter-refutation. If the faculty of one who has final knowledge is found as a real and ultimate fact, ^5-45f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-45g]]
 
-and the faculty of final knowledge is found as a real and ultimate fact; the faculty of one who has final knowledge is one thing, the faculty of final knowledge another; ^5-45g
+and the faculty of final knowledge is found as a real and ultimate fact; the faculty of one who has final knowledge is one thing, the faculty of final knowledge another; the Blessed One said: ^5-45g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-45h]]
 
-the Blessed One said: "There is a person who is practising for their own welfare," and the faculty of one who has final knowledge is found as a real and ultimate fact, ^5-45h
+"There is a person who is practising for their own welfare," and the faculty of one who has final knowledge is found as a real and ultimate fact, then surely you must also say: ^5-45h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-45i]]
 
-then surely you must also say: "The faculty of one who has final knowledge is one thing, the person another." What you say here — that "the faculty of one who has final knowledge is found as a real and ultimate fact, ^5-45i
+"The faculty of one who has final knowledge is one thing, the person another." What you say here — that "the faculty of one who has final knowledge is found as a real and ultimate fact, ^5-45i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-45j]]
 
-and the faculty of final knowledge is found as a real and ultimate fact; the faculty of one who has final knowledge is one thing, the faculty of final knowledge another; ^5-45j
+and the faculty of final knowledge is found as a real and ultimate fact; the faculty of one who has final knowledge is one thing, the faculty of final knowledge another; the Blessed One said: ^5-45j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-45k]]
 
-the Blessed One said: ‘There is a person who is practising for their own welfare,’ and the faculty of one who has final knowledge is found as a real and ultimate fact" should be said but "the faculty of one who has final knowledge is one thing, ^5-45k
+‘There is a person who is practising for their own welfare,’ and the faculty of one who has final knowledge is found as a real and ultimate fact" should be said ^5-45k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-45l]]
 
-the person another" should not be said — is wrong.
-But if "the faculty of one who has final knowledge is one thing, the person another" ^5-45l
+but "the faculty of one who has final knowledge is one thing, the person another" should not be said — is wrong.
+But if "the faculty of one who has final knowledge is one thing, the person another" should not be said, ^5-45l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-45m]]
 
-should not be said, then surely "the faculty of one who has final knowledge is found as a real and ultimate fact, ^5-45m
+then surely "the faculty of one who has final knowledge is found as a real and ultimate fact, ^5-45m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-45n]]
 
-and the faculty of final knowledge is found as a real and ultimate fact; the faculty of one who has final knowledge is one thing, the faculty of final knowledge another; ^5-45n
+and the faculty of final knowledge is found as a real and ultimate fact; the faculty of one who has final knowledge is one thing, the faculty of final knowledge another; the Blessed One said: ^5-45n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-45o]]
 
-the Blessed One said: ‘There is a person who is practising for their own welfare,’ and the faculty of one who has final knowledge is found as a real and ultimate fact" ^5-45o
+‘There is a person who is practising for their own welfare,’ and the faculty of one who has final knowledge is found as a real and ultimate fact" should not be said either. ^5-45o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-45p]]
 
-should not be said either. What you say here — that "the faculty of one who has final knowledge is found as a real and ultimate fact, and the faculty of final knowledge is found as a real and ultimate fact; ^5-45p
+What you say here — that "the faculty of one who has final knowledge is found as a real and ultimate fact, and the faculty of final knowledge is found as a real and ultimate fact; ^5-45p
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-45q]]
 
-the faculty of one who has final knowledge is one thing, the faculty of final knowledge another; the Blessed One said: ‘There is a person who is practising for their own welfare,’ ^5-45q
+the faculty of one who has final knowledge is one thing, the faculty of final knowledge another; the Blessed One said: ^5-45q
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-45r]]
 
-and the faculty of one who has final knowledge is found as a real and ultimate fact" should be said but "the faculty of one who has final knowledge is one thing, the person another" ^5-45r
+‘There is a person who is practising for their own welfare,’ and the faculty of one who has final knowledge is found as a real and ultimate fact" should be said ^5-45r
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-45s]]
 
-should not be said — is wrong…pe…
+but "the faculty of one who has final knowledge is one thing, the person another" should not be said — is wrong…pe…
 The comparison by analogy. ^5-45s
 
 #### Comparison by the Fourfold Method ^5-1-11-0
@@ -1504,10 +1524,11 @@ What you say here — that "a person is found as a real and ultimate fact" shoul
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-48a]]
 
-Is a person found as a real and ultimate fact? Yes. Is feeling the person …pe… is the person in feeling …pe… is the person apart from feeling …pe… is feeling in the person …pe… ^5-48a
+Is a person found as a real and ultimate fact? Yes. Is feeling the person …pe… is the person in feeling …pe… is the person apart from feeling …pe… ^5-48a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-48b]]
 
+is feeling in the person …pe…
 Is perception the person …pe… is the person in perception …pe… is the person apart from perception …pe… is perception in the person …pe… ^5-48b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-48c]]
@@ -1516,23 +1537,24 @@ Are formations the person …pe… is the person in formations …pe… is the p
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-48d]]
 
-Is consciousness the person …pe… is the person in consciousness …pe… is the person apart from consciousness …pe… is consciousness in the person? That should not be said. ^5-48d
+Is consciousness the person …pe… is the person in consciousness …pe… is the person apart from consciousness …pe… is consciousness in the person? That should not be said.
+Acknowledge the refutation. ^5-48d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-48e]]
 
-Acknowledge the refutation. If a person is found as a real and ultimate fact, then surely you must also say: "Consciousness is in the person." ^5-48e
+If a person is found as a real and ultimate fact, then surely you must also say: "Consciousness is in the person." What you say here — ^5-48e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-48f]]
 
-What you say here — that "a person is found as a real and ultimate fact" should be said but "consciousness is in the person" should not be said — is wrong. ^5-48f
+that "a person is found as a real and ultimate fact" should be said but "consciousness is in the person" should not be said — is wrong. ^5-48f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-48g]]
 
-But if "consciousness is in the person" should not be said, then surely "a person is found as a real and ultimate fact" should not be said either. ^5-48g
+But if "consciousness is in the person" should not be said, then surely "a person is found as a real and ultimate fact" should not be said either. What you say here — ^5-48g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-48h]]
 
-What you say here — that "a person is found as a real and ultimate fact" should be said but "consciousness is in the person" should not be said — is wrong…pe… ^5-48h
+that "a person is found as a real and ultimate fact" should be said but "consciousness is in the person" should not be said — is wrong…pe… ^5-48h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-49a]]
 
@@ -1565,41 +1587,41 @@ is the faculty of one who has final knowledge the person …pe… is the person 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-49h]]
 
 That should not be said.
-Acknowledge the refutation. If a person is found as a real and ultimate fact, ^5-49h
+Acknowledge the refutation. If a person is found as a real and ultimate fact, then surely you must also say: ^5-49h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-49i]]
 
-then surely you must also say: "The faculty of one who has final knowledge is in the person." What you say here — that "a person is found as a real and ultimate fact" should be said but "the faculty of one who has final knowledge is in the person" ^5-49i
+"The faculty of one who has final knowledge is in the person." What you say here — that "a person is found as a real and ultimate fact" should be said ^5-49i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-49j]]
 
-should not be said — is wrong.
-But if "the faculty of one who has final knowledge is in the person" ^5-49j
+but "the faculty of one who has final knowledge is in the person" should not be said — is wrong.
+But if "the faculty of one who has final knowledge is in the person" should not be said, ^5-49j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-49k]]
 
-should not be said, then surely "a person is found as a real and ultimate fact" should not be said either. What you say here — that "a person is found as a real and ultimate fact" ^5-49k
+then surely "a person is found as a real and ultimate fact" should not be said either. What you say here — ^5-49k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-49l]]
 
-should be said but "the faculty of one who has final knowledge is in the person" should not be said — is wrong…pe… ^5-49l
+that "a person is found as a real and ultimate fact" should be said but "the faculty of one who has final knowledge is in the person" should not be said — is wrong…pe… ^5-49l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-50a]]
 
-Is a person not found as a real and ultimate fact? Yes. Did the Blessed One say: "There is a person who is practising for their own welfare"? Yes. Is material form the person? ^5-50a
+Is a person not found as a real and ultimate fact? Yes. Did the Blessed One say: "There is a person who is practising for their own welfare"? ^5-50a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-50b]]
 
-That should not be said.
+Yes. Is material form the person? That should not be said.
 Acknowledge the counter-refutation. If the Blessed One said: ^5-50b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-50c]]
 
-"There is a person who is practising for their own welfare", then surely you must also say: "Material form is the person." What you say here — that "the Blessed One said: ^5-50c
+"There is a person who is practising for their own welfare", then surely you must also say: "Material form is the person." What you say here — that ^5-50c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-50d]]
 
-‘There is a person who is practising for their own welfare’" should be said but "material form is the person" should not be said — is wrong. ^5-50d
+"the Blessed One said: ‘There is a person who is practising for their own welfare’" should be said but "material form is the person" should not be said — is wrong. ^5-50d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-50e]]
 
@@ -1630,29 +1652,28 @@ Are formations the person …pe… is the person in formations …pe… is the p
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-51e]]
 
-Is consciousness the person …pe… is the person in consciousness …pe… is the person apart from consciousness …pe… is consciousness in the person? ^5-51e
+Is consciousness the person …pe… is the person in consciousness …pe… is the person apart from consciousness …pe… is consciousness in the person? That should not be said. ^5-51e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-51f]]
 
-That should not be said.
 Acknowledge the counter-refutation. If the Blessed One said: "There is a person who is practising for their own welfare", then surely you must also say: "Consciousness is in the person." ^5-51f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-51g]]
 
-What you say here — that "the Blessed One said: ‘There is a person who is practising for their own welfare’" should be said but "consciousness is in the person" ^5-51g
+What you say here — that "the Blessed One said: ‘There is a person who is practising for their own welfare’" should be said ^5-51g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-51h]]
 
-should not be said — is wrong.
-But if "consciousness is in the person" should not be said, ^5-51h
+but "consciousness is in the person" should not be said — is wrong.
+But if "consciousness is in the person" should not be said, then surely ^5-51h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-51i]]
 
-then surely "the Blessed One said: ‘There is a person who is practising for their own welfare’" should not be said either. ^5-51i
+"the Blessed One said: ‘There is a person who is practising for their own welfare’" should not be said either. What you say here — that ^5-51i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-51j]]
 
-What you say here — that "the Blessed One said: ‘There is a person who is practising for their own welfare’" should be said but "consciousness is in the person" should not be said — is wrong…pe… ^5-51j
+"the Blessed One said: ‘There is a person who is practising for their own welfare’" should be said but "consciousness is in the person" should not be said — is wrong…pe… ^5-51j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-52a]]
 
@@ -1693,20 +1714,20 @@ If the Blessed One said: "There is a person who is practising for their own welf
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-52j]]
 
-What you say here — that "the Blessed One said: ‘There is a person who is practising for their own welfare’" should be said but "the faculty of one who has final knowledge is in the person" ^5-52j
+What you say here — that "the Blessed One said: ‘There is a person who is practising for their own welfare’" should be said ^5-52j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-52k]]
 
-should not be said — is wrong.
-But if "the faculty of one who has final knowledge is in the person" should not be said, ^5-52k
+but "the faculty of one who has final knowledge is in the person" should not be said — is wrong.
+But if "the faculty of one who has final knowledge is in the person" should not be said, then surely ^5-52k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-52l]]
 
-then surely "the Blessed One said: ‘There is a person who is practising for their own welfare’" should not be said either. What you say here — that "the Blessed One said: ‘There is a person who is practising for their own welfare’" ^5-52l
+"the Blessed One said: ‘There is a person who is practising for their own welfare’" should not be said either. What you say here — that "the Blessed One said: ^5-52l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-52m]]
 
-should be said but "the faculty of one who has final knowledge is in the person" should not be said — is wrong…pe…
+‘There is a person who is practising for their own welfare’" should be said but "the faculty of one who has final knowledge is in the person" should not be said — is wrong…pe…
 The comparison by the fourfold method. ^5-52m
 
 #### Discussion of Reasoning by Characteristics ^5-1-12-0
@@ -1721,11 +1742,11 @@ is the person eternal … is the person not eternal … does the person have dis
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-54a]]
 
-Is a person not found as a real and ultimate fact? Yes. Did the Blessed One say: "There is a person who is practising for their own welfare"? Yes. ^5-54a
+Is a person not found as a real and ultimate fact? Yes. Did the Blessed One say: "There is a person who is practising for their own welfare"? ^5-54a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-54b]]
 
-Is the person dependent …pe… is the person independent … is the person conditioned … is the person unconditioned … is the person eternal … is the person not eternal … ^5-54b
+Yes. Is the person dependent …pe… is the person independent … is the person conditioned … is the person unconditioned … is the person eternal … is the person not eternal … ^5-54b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-54c]]
 
@@ -1823,11 +1844,11 @@ Whether one says "body" or "physical body," "physical body" or "body," treating 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-67b]]
 
-Whether one says "person" or "soul," "soul" or "person," treating the person as not distinct, are these just the same, one in meaning, equal, alike, of the same kind? Yes. ^5-67b
+Whether one says "person" or "soul," "soul" or "person," treating the person as not distinct, are these just the same, one in meaning, equal, alike, of the same kind? ^5-67b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-67c]]
 
-Is the body one thing, the person another? Yes. Is the soul one thing, the physical body another? That should not be said.
+Yes. Is the body one thing, the person another? Yes. Is the soul one thing, the physical body another? That should not be said.
 Acknowledge the refutation. ^5-67c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-67d]]
@@ -1836,11 +1857,11 @@ If whether one says "body" or "physical body," "physical body" or "body," treati
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-67e]]
 
-these are just the same, one in meaning, equal, alike, of the same kind; and the body is one thing, the person another, then surely you must also say: ^5-67e
+these are just the same, one in meaning, equal, alike, of the same kind; and the body is one thing, the person another, ^5-67e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-67f]]
 
-"The soul is one thing, the physical body another." What you say here — that "whether one says ‘body’ or ‘physical body,’ ‘physical body’ or ‘body,’ treating the body as not distinct, ^5-67f
+then surely you must also say: "The soul is one thing, the physical body another." What you say here — that "whether one says ‘body’ or ‘physical body,’ ‘physical body’ or ‘body,’ treating the body as not distinct, ^5-67f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-67g]]
 
@@ -1848,23 +1869,24 @@ these are just the same, one in meaning, equal, alike, of the same kind; whether
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-67h]]
 
-these are just the same, one in meaning, equal, alike, of the same kind; and the body is one thing, the person another" should be said but "the soul is one thing, the physical body another" should not be said — is wrong. ^5-67h
+these are just the same, one in meaning, equal, alike, of the same kind; and the body is one thing, the person another" should be said ^5-67h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-67i]]
 
-But if "the soul is one thing, the physical body another" should not be said, ^5-67i
+but "the soul is one thing, the physical body another" should not be said — is wrong.
+But if "the soul is one thing, the physical body another" should not be said, then surely ^5-67i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-67j]]
 
-then surely "whether one says ‘body’ or ‘physical body,’ ‘physical body’ or ‘body,’ treating the body as not distinct, these are just the same, one in meaning, equal, alike, of the same kind; whether one says ‘person’ or ‘soul,’ ‘soul’ or ‘person,’ treating the person as not distinct, ^5-67j
+"whether one says ‘body’ or ‘physical body,’ ‘physical body’ or ‘body,’ treating the body as not distinct, these are just the same, one in meaning, equal, alike, of the same kind; whether one says ‘person’ or ‘soul,’ ‘soul’ or ‘person,’ treating the person as not distinct, ^5-67j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-67k]]
 
-these are just the same, one in meaning, equal, alike, of the same kind; and the body is one thing, the person another" should not be said either. ^5-67k
+these are just the same, one in meaning, equal, alike, of the same kind; and the body is one thing, the person another" should not be said either. What you say here — ^5-67k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-67l]]
 
-What you say here — that "whether one says ‘body’ or ‘physical body,’ ‘physical body’ or ‘body,’ treating the body as not distinct, these are just the same, one in meaning, equal, alike, of the same kind; ^5-67l
+that "whether one says ‘body’ or ‘physical body,’ ‘physical body’ or ‘body,’ treating the body as not distinct, these are just the same, one in meaning, equal, alike, of the same kind; ^5-67l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-67m]]
 
@@ -1876,11 +1898,11 @@ the person another" should be said but "the soul is one thing, the physical body
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-68a]]
 
-Whether one says "body" or "physical body," "physical body" or "body," treating the body as not distinct, are these just the same, one in meaning, equal, alike, of the same kind? ^5-68a
+Whether one says "body" or "physical body," "physical body" or "body," treating the body as not distinct, are these just the same, one in meaning, equal, alike, of the same kind? Yes. ^5-68a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-68b]]
 
-Yes. Did the Blessed One say: "There is a person who is practising for their own welfare"? Yes. Is the body one thing, the person another? That should not be said.
+Did the Blessed One say: "There is a person who is practising for their own welfare"? Yes. Is the body one thing, the person another? That should not be said.
 Acknowledge the counter-refutation. ^5-68b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-68c]]
@@ -1889,11 +1911,11 @@ If whether one says "body" or "physical body," "physical body" or "body," treati
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-68d]]
 
-"There is a person who is practising for their own welfare", then surely you must also say: "The body is one thing, the person another." ^5-68d
+"There is a person who is practising for their own welfare", then surely you must also say: "The body is one thing, the person another." What you say here — ^5-68d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-68e]]
 
-What you say here — that "whether one says ‘body’ or ‘physical body,’ ‘physical body’ or ‘body,’ treating the body as not distinct, these are just the same, one in meaning, equal, alike, of the same kind; and the Blessed One said: ^5-68e
+that "whether one says ‘body’ or ‘physical body,’ ‘physical body’ or ‘body,’ treating the body as not distinct, these are just the same, one in meaning, equal, alike, of the same kind; and the Blessed One said: ^5-68e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-68f]]
 
@@ -1902,15 +1924,15 @@ But if "the body is one thing, the person another" should not be said, ^5-68f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-68g]]
 
-then surely "whether one says ‘body’ or ‘physical body,’ ‘physical body’ or ‘body,’ treating the body as not distinct, these are just the same, one in meaning, equal, alike, of the same kind; and the Blessed One said: ^5-68g
+then surely "whether one says ‘body’ or ‘physical body,’ ‘physical body’ or ‘body,’ treating the body as not distinct, these are just the same, one in meaning, equal, alike, of the same kind; ^5-68g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-68h]]
 
-‘There is a person who is practising for their own welfare’" should not be said either. ^5-68h
+and the Blessed One said: ‘There is a person who is practising for their own welfare’" should not be said either. What you say here — ^5-68h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-68i]]
 
-What you say here — that "whether one says ‘body’ or ‘physical body,’ ‘physical body’ or ‘body,’ treating the body as not distinct, these are just the same, one in meaning, equal, alike, of the same kind; and the Blessed One said: ^5-68i
+that "whether one says ‘body’ or ‘physical body,’ ‘physical body’ or ‘body,’ treating the body as not distinct, these are just the same, one in meaning, equal, alike, of the same kind; and the Blessed One said: ^5-68i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-68j]]
 
@@ -1945,11 +1967,11 @@ Do both that person and a different one pass on from this world to the other wor
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-72a]]
 
-Does the person pass on from this world to the other world, and from the other world to this world? Yes. ^5-72a
+Does the person pass on from this world to the other world, and from the other world to this world? Yes. Does neither that person pass on ^5-72a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-72b]]
 
-Does neither that person pass on nor a different one pass on from this world to the other world, and from the other world to this world? That should not be said…pe… ^5-72b
+nor a different one pass on from this world to the other world, and from the other world to this world? That should not be said…pe… ^5-72b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-73a]]
 
@@ -1994,19 +2016,19 @@ Does that very same person pass on from this world to the other world, and from 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-77a]]
 
-Does that very same person pass on from this world to the other world, and from the other world to this world? ^5-77a
+Does that very same person pass on from this world to the other world, and from the other world to this world? Yes. ^5-77a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-77b]]
 
-Yes. Is there someone who, having been a human, becomes a god? Yes. Is that very same human that god? That should not be said…pe… ^5-77b
+Is there someone who, having been a human, becomes a god? Yes. Is that very same human that god? That should not be said…pe… ^5-77b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-78a]]
 
-Is that very same human that god? Yes. Having been a human, one becomes a god; having been a god, one becomes a human. ^5-78a
+Is that very same human that god? Yes. Having been a human, one becomes a god; having been a god, one becomes a human. The one who was a human is different, the god is different; ^5-78a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-78b]]
 
-The one who was a human is different, the god is different; so to say that the one who was a human is this very same one who passes on is wrong…pe… ^5-78b
+so to say that the one who was a human is this very same one who passes on is wrong…pe… ^5-78b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-78c]]
 
@@ -2030,11 +2052,11 @@ becomes an ox, becomes a donkey, becomes a pig, becomes a buffalo? Yes. Is that 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-80a]]
 
-Is that very same human that buffalo? Yes. Having been a human, one becomes a buffalo; having been a buffalo, one becomes a human. ^5-80a
+Is that very same human that buffalo? Yes. Having been a human, one becomes a buffalo; having been a buffalo, one becomes a human. The one who was a human is different, the buffalo is different; ^5-80a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-80b]]
 
-The one who was a human is different, the buffalo is different; so to say that the one who was a human is this very same one who passes on is wrong…pe… ^5-80b
+so to say that the one who was a human is this very same one who passes on is wrong…pe… ^5-80b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-80c]]
 
@@ -2046,11 +2068,11 @@ There is action, there is the result of action, there is the result of actions t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-81a]]
 
-Does that very same person pass on from this world to the other world, and from the other world to this world? ^5-81a
+Does that very same person pass on from this world to the other world, and from the other world to this world? Yes. ^5-81a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-81b]]
 
-Yes. Is there someone who, having been a noble, becomes a brahmin? Yes. Is that very same noble that brahmin? That should not be said…pe… ^5-81b
+Is there someone who, having been a noble, becomes a brahmin? Yes. Is that very same noble that brahmin? That should not be said…pe… ^5-81b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-82]]
 
@@ -2213,11 +2235,11 @@ dependently arisen, subject to destruction, subject to passing, subject to fadin
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-96a]]
 
-On the basis of feeling … on the basis of perception … on the basis of formations … is the person designated on the basis of consciousness? ^5-96a
+On the basis of feeling … on the basis of perception … on the basis of formations … is the person designated on the basis of consciousness? Yes. ^5-96a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-96b]]
 
-Yes. Is consciousness impermanent, conditioned, dependently arisen, subject to destruction, subject to passing, subject to fading, subject to cessation, subject to change? ^5-96b
+Is consciousness impermanent, conditioned, dependently arisen, subject to destruction, subject to passing, subject to fading, subject to cessation, subject to change? ^5-96b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-96c]]
 
@@ -2281,11 +2303,11 @@ That should not be said…pe… Is an indeterminate person designated on the bas
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-100c]]
 
-Is indeterminate feeling impermanent, conditioned, dependently arisen, subject to destruction, subject to passing, subject to fading, subject to cessation, subject to change? Yes. ^5-100c
+Is indeterminate feeling impermanent, conditioned, dependently arisen, subject to destruction, subject to passing, subject to fading, subject to cessation, subject to change? ^5-100c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-100d]]
 
-Is the indeterminate person too impermanent, conditioned, dependently arisen, subject to destruction, ^5-100d
+Yes. Is the indeterminate person too impermanent, conditioned, dependently arisen, subject to destruction, ^5-100d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-100e]]
 
@@ -2293,11 +2315,11 @@ subject to passing, subject to fading, subject to cessation, subject to change? 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-101a]]
 
-On the basis of perception … on the basis of formations … is the person designated on the basis of consciousness? Yes. Is a wholesome person designated on the basis of wholesome consciousness? ^5-101a
+On the basis of perception … on the basis of formations … is the person designated on the basis of consciousness? Yes. ^5-101a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-101b]]
 
-That should not be said…pe… Is a wholesome person designated on the basis of wholesome consciousness? Yes. ^5-101b
+Is a wholesome person designated on the basis of wholesome consciousness? That should not be said…pe… Is a wholesome person designated on the basis of wholesome consciousness? Yes. ^5-101b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-101c]]
 
@@ -2365,11 +2387,11 @@ On the basis of wrong intention … on the basis of wrong speech … on the basi
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-105d]]
 
-on the basis of wrong mindfulness … on the basis of wrong concentration, should one say "a person of wrong concentration"? Yes. ^5-105d
+on the basis of wrong mindfulness … on the basis of wrong concentration, should one say "a person of wrong concentration"? ^5-105d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-105e]]
 
-When wrong concentration has ceased, should one say "the person of wrong concentration has ceased"? That should not be said. ^5-105e
+Yes. When wrong concentration has ceased, should one say "the person of wrong concentration has ceased"? That should not be said. ^5-105e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-106a]]
 
@@ -2377,11 +2399,11 @@ On the basis of right view, should one say "a person of right view"? Yes. ^5-106
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-106b]]
 
-When right view has ceased, should one say "the person of right view has ceased"? That should not be said…pe… on the basis of right intention … ^5-106b
+When right view has ceased, should one say "the person of right view has ceased"? That should not be said…pe… ^5-106b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-106c]]
 
-on the basis of right speech … on the basis of right action … on the basis of right livelihood … on the basis of right effort … ^5-106c
+on the basis of right intention … on the basis of right speech … on the basis of right action … on the basis of right livelihood … on the basis of right effort … ^5-106c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-106d]]
 
@@ -2518,11 +2540,11 @@ Acknowledge the refutation. If, when a second moment of consciousness has arisen
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-116d]]
 
-"When a second moment of consciousness has arisen, one should not say ‘a boy’ or ‘a girl.’" ^5-116d
+"When a second moment of consciousness has arisen, one should not say ‘a boy’ or ‘a girl.’" What you say here — ^5-116d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-116e]]
 
-What you say here — that it should be said that "when a second moment of consciousness has arisen, one should not say ‘the same one’ or ‘another’; when a second moment of consciousness has arisen, one should say ‘a boy’ or ‘a girl’" — is wrong. ^5-116e
+that it should be said that "when a second moment of consciousness has arisen, one should not say ‘the same one’ or ‘another’; when a second moment of consciousness has arisen, one should say ‘a boy’ or ‘a girl’" — is wrong. ^5-116e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-116f]]
 
@@ -2538,32 +2560,33 @@ when a second moment of consciousness has arisen, one should say ‘a boy’ or 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-117a]]
 
-When a second moment of consciousness has arisen, should one not say "the same one" or "another"? Yes. ^5-117a
+When a second moment of consciousness has arisen, should one not say "the same one" or "another"? Yes. When a second moment of consciousness has arisen, ^5-117a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-117b]]
 
-When a second moment of consciousness has arisen, should one not say "a woman" or "a man" or "a householder" or "one who has gone forth" or "a god" or "a human"? It should be said.
+should one not say "a woman" or "a man" or "a householder" or "one who has gone forth" or "a god" or "a human"? It should be said.
 Acknowledge the refutation. ^5-117b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-117c]]
 
-If, when a second moment of consciousness has arisen, one should not say "the same one" or "another," then surely you must also say: "When a second moment of consciousness has arisen, one should not say ‘a god’ or ‘a human.’" ^5-117c
+If, when a second moment of consciousness has arisen, one should not say "the same one" or "another," then surely you must also say: "When a second moment of consciousness has arisen, ^5-117c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-117d]]
 
-What you say here — that it should be said that "when a second moment of consciousness has arisen, one should not say ‘the same one’ or ‘another’; ^5-117d
+one should not say ‘a god’ or ‘a human.’" What you say here — that it should be said that "when a second moment of consciousness has arisen, one should not say ‘the same one’ or ‘another’; ^5-117d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-117e]]
 
-when a second moment of consciousness has arisen, one should say ‘a god’ or ‘a human’" — is wrong. ^5-117e
+when a second moment of consciousness has arisen, one should say ‘a god’ or ‘a human’" — is wrong.
+Or else, if, when a second moment of consciousness has arisen, ^5-117e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-117f]]
 
-Or else, if, when a second moment of consciousness has arisen, one should say "a god" or "a human," then surely you must also say: "When a second moment of consciousness has arisen, one should say ‘the same one’ or ‘another.’" ^5-117f
+one should say "a god" or "a human," then surely you must also say: "When a second moment of consciousness has arisen, one should say ‘the same one’ or ‘another.’" What you say here — ^5-117f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-117g]]
 
-What you say here — that it should be said that "when a second moment of consciousness has arisen, one should not say ‘the same one’ or ‘another’; when a second moment of consciousness has arisen, one should say ‘a god’ or ‘a human’" — is wrong…pe… ^5-117g
+that it should be said that "when a second moment of consciousness has arisen, one should not say ‘the same one’ or ‘another’; when a second moment of consciousness has arisen, one should say ‘a god’ or ‘a human’" — is wrong…pe… ^5-117g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-118a]]
 
@@ -2611,11 +2634,11 @@ whoever does not know, whatever they do not know, by whatever means they do not 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-120f]]
 
-Yes. If whoever does not know, whatever they do not know, by whatever means they do not know — that one does not know, that thing they do not know, by that means they do not know, then surely you must not say: ^5-120f
+Yes. If whoever does not know, whatever they do not know, by whatever means they do not know — that one does not know, that thing they do not know, by that means they do not know, ^5-120f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-120g]]
 
-"A person is found as a real and ultimate fact." ^5-120g
+then surely you must not say: "A person is found as a real and ultimate fact." ^5-120g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-121a]]
 
@@ -2639,27 +2662,26 @@ Since the Blessed One said: "With the divine eye, purified and surpassing the hu
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-122b]]
 
-I understand beings as faring according to their actions," is it for that very reason that a person is found as a real and ultimate fact? ^5-122b
+I understand beings as faring according to their actions," ^5-122b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-122c]]
 
-Yes. With the divine eye, purified and surpassing the human, does the Blessed One see material form or see the person? He sees material form. ^5-122c
+is it for that very reason that a person is found as a real and ultimate fact? Yes. With the divine eye, purified and surpassing the human, does the Blessed One see material form or see the person? ^5-122c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-122d]]
 
-Is material form the person, does material form pass away, is material form reborn, does material form fare according to its actions? That should not be said. ^5-122d
+He sees material form. Is material form the person, does material form pass away, is material form reborn, does material form fare according to its actions? That should not be said. ^5-122d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-122e]]
 
-With the divine eye, purified and surpassing the human, does the Blessed One see material form or see the person? He sees the person. ^5-122e
+With the divine eye, purified and surpassing the human, does the Blessed One see material form or see the person? He sees the person. Is the person material form, ^5-122e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-122f]]
 
-Is the person material form, the visible-form base, the visible-form element, blue, yellow, red, white, knowable through the eye; does the person strike the eye, does the person come into the range of the eye? ^5-122f
+the visible-form base, the visible-form element, blue, yellow, red, white, knowable through the eye; does the person strike the eye, does the person come into the range of the eye? That should not be said. ^5-122f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-122g]]
 
-That should not be said.
 With the divine eye, purified and surpassing the human, does the Blessed One see material form or see the person? He sees both. ^5-122g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-122h]]
@@ -2679,11 +2701,11 @@ Are good and bad actions found? Yes. Is a doer and instigator of good and bad ac
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-124a]]
 
-Are good and bad actions found, and is a doer and instigator of good and bad actions found? Yes. ^5-124a
+Are good and bad actions found, and is a doer and instigator of good and bad actions found? ^5-124a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-124b]]
 
-Is a doer and instigator of that one found? That should not be said…pe… ^5-124b
+Yes. Is a doer and instigator of that one found? That should not be said…pe… ^5-124b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-125a]]
 
@@ -2695,35 +2717,35 @@ no cutting off of the cycle of rebirth, no complete nibbāna without clinging? T
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-126a]]
 
-Are good and bad actions found, and is a doer and instigator of good and bad actions found? Yes. ^5-126a
+Are good and bad actions found, and is a doer and instigator of good and bad actions found? ^5-126a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-126b]]
 
-Is the person found, and is a doer and instigator of the person found? That should not be said…pe… ^5-126b
+Yes. Is the person found, and is a doer and instigator of the person found? That should not be said…pe… ^5-126b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-127a]]
 
-Are good and bad actions found, and is a doer and instigator of good and bad actions found? Yes. ^5-127a
+Are good and bad actions found, and is a doer and instigator of good and bad actions found? ^5-127a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-127b]]
 
-Is nibbāna found, and is a doer and instigator of nibbāna found? That should not be said…pe… ^5-127b
+Yes. Is nibbāna found, and is a doer and instigator of nibbāna found? That should not be said…pe… ^5-127b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-128a]]
 
-Are good and bad actions found, and is a doer and instigator of good and bad actions found? Yes. ^5-128a
+Are good and bad actions found, and is a doer and instigator of good and bad actions found? ^5-128a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-128b]]
 
-Is the great earth found, and is a doer and instigator of the great earth found? That should not be said…pe… ^5-128b
+Yes. Is the great earth found, and is a doer and instigator of the great earth found? That should not be said…pe… ^5-128b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-129a]]
 
-Are good and bad actions found, and is a doer and instigator of good and bad actions found? Yes. ^5-129a
+Are good and bad actions found, and is a doer and instigator of good and bad actions found? ^5-129a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-129b]]
 
-Is the great ocean found, and is a doer and instigator of the great ocean found? That should not be said…pe… ^5-129b
+Yes. Is the great ocean found, and is a doer and instigator of the great ocean found? That should not be said…pe… ^5-129b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-130a]]
 
@@ -2735,19 +2757,19 @@ Is Sineru, king of mountains, found, and is a doer and instigator of Sineru, kin
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-131a]]
 
-Are good and bad actions found, and is a doer and instigator of good and bad actions found? Yes. ^5-131a
+Are good and bad actions found, and is a doer and instigator of good and bad actions found? ^5-131a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-131b]]
 
-Is water found, and is a doer and instigator of water found? That should not be said…pe… ^5-131b
+Yes. Is water found, and is a doer and instigator of water found? That should not be said…pe… ^5-131b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-132a]]
 
-Are good and bad actions found, and is a doer and instigator of good and bad actions found? Yes. ^5-132a
+Are good and bad actions found, and is a doer and instigator of good and bad actions found? ^5-132a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-132b]]
 
-Is fire found, and is a doer and instigator of fire found? That should not be said…pe… ^5-132b
+Yes. Is fire found, and is a doer and instigator of fire found? That should not be said…pe… ^5-132b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-133a]]
 
@@ -2867,11 +2889,11 @@ Is the person found, and is one who experiences the person found? That should no
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-147a]]
 
-Is heavenly happiness found, and is one who experiences heavenly happiness found? ^5-147a
+Is heavenly happiness found, and is one who experiences heavenly happiness found? Yes. ^5-147a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-147b]]
 
-Yes. Is nibbāna found, and is one who experiences nibbāna found? That should not be said…pe… ^5-147b
+Is nibbāna found, and is one who experiences nibbāna found? That should not be said…pe… ^5-147b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-148a]]
 
@@ -2899,11 +2921,11 @@ Is human happiness found? Yes. Is one who experiences human happiness found? Tha
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-151a]]
 
-Is human happiness found, and is one who experiences human happiness found? Yes. ^5-151a
+Is human happiness found, and is one who experiences human happiness found? ^5-151a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-151b]]
 
-Is one who experiences that one found? That should not be said…pe… ^5-151b
+Yes. Is one who experiences that one found? That should not be said…pe… ^5-151b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-152a]]
 
@@ -2971,19 +2993,19 @@ no cutting off of the cycle of rebirth, no complete nibbāna without clinging? T
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-160a]]
 
-Is the suffering of the lower realms found, and is one who experiences the suffering of the lower realms found? ^5-160a
+Is the suffering of the lower realms found, and is one who experiences the suffering of the lower realms found? Yes. ^5-160a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-160b]]
 
-Yes. Is the person found, and is one who experiences the person found? That should not be said…pe… ^5-160b
+Is the person found, and is one who experiences the person found? That should not be said…pe… ^5-160b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-161a]]
 
-Is the suffering of the lower realms found, and is one who experiences the suffering of the lower realms found? ^5-161a
+Is the suffering of the lower realms found, and is one who experiences the suffering of the lower realms found? Yes. ^5-161a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-161b]]
 
-Yes. Is nibbāna found, and is one who experiences nibbāna found? That should not be said…pe… ^5-161b
+Is nibbāna found, and is one who experiences nibbāna found? That should not be said…pe… ^5-161b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-162a]]
 
@@ -3064,11 +3086,11 @@ Is the suffering of hell one thing, the one who experiences the suffering of hel
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-170a]]
 
-Are good and bad actions found, and is a doer and instigator of good and bad actions, one who experiences the result, found? Yes. ^5-170a
+Are good and bad actions found, and is a doer and instigator of good and bad actions, one who experiences the result, found? ^5-170a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-170b]]
 
-Does the same one act and the same one experience? That should not be said…pe… ^5-170b
+Yes. Does the same one act and the same one experience? That should not be said…pe… ^5-170b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-171]]
 
@@ -3076,11 +3098,11 @@ Does the same one act and the same one experience? Yes. Are pleasure and pain ma
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-172a]]
 
-Are good and bad actions found, and is a doer and instigator of good and bad actions, one who experiences the result, found? Yes. ^5-172a
+Are good and bad actions found, and is a doer and instigator of good and bad actions, one who experiences the result, found? ^5-172a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-172b]]
 
-Does one act and a different one experience? That should not be said…pe… ^5-172b
+Yes. Does one act and a different one experience? That should not be said…pe… ^5-172b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-173]]
 
@@ -3088,11 +3110,11 @@ Does one act and a different one experience? Yes. Are pleasure and pain made by 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-174a]]
 
-Are good and bad actions found, and is a doer and instigator of good and bad actions, one who experiences the result, found? Yes. ^5-174a
+Are good and bad actions found, and is a doer and instigator of good and bad actions, one who experiences the result, found? ^5-174a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-174b]]
 
-Do both that one and a different one act, and both that one and a different one experience? That should not be said…pe… ^5-174b
+Yes. Do both that one and a different one act, and both that one and a different one experience? That should not be said…pe… ^5-174b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-175]]
 
@@ -3100,19 +3122,19 @@ Do both that one and a different one act, and both that one and a different one 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-176a]]
 
-Are good and bad actions found, and is a doer and instigator of good and bad actions, one who experiences the result, found? Yes. ^5-176a
+Are good and bad actions found, and is a doer and instigator of good and bad actions, one who experiences the result, found? ^5-176a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-176b]]
 
-Does neither that one act nor that one experience, and neither a different one act nor a different one experience? That should not be said…pe… ^5-176b
+Yes. Does neither that one act nor that one experience, and neither a different one act nor a different one experience? That should not be said…pe… ^5-176b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-177a]]
 
-Does neither that one act nor that one experience, and neither a different one act nor a different one experience? ^5-177a
+Does neither that one act nor that one experience, and neither a different one act nor a different one experience? Yes. ^5-177a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-177b]]
 
-Yes. Are pleasure and pain not made by oneself, not made by another, but arisen by chance? That should not be said…pe… ^5-177b
+Are pleasure and pain not made by oneself, not made by another, but arisen by chance? That should not be said…pe… ^5-177b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-178a]]
 
@@ -3244,11 +3266,11 @@ If there is someone who realizes the destruction of the taints, then surely you 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-195a]]
 
-Since there is someone who performs feats of psychic power, is it for that reason that a person is found as a real and ultimate fact? Yes. ^5-195a
+Since there is someone who performs feats of psychic power, is it for that reason that a person is found as a real and ultimate fact? ^5-195a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-195b]]
 
-Is whoever performs feats of psychic power a person? Is whoever does not perform feats of psychic power not a person? That should not be said…pe… ^5-195b
+Yes. Is whoever performs feats of psychic power a person? Is whoever does not perform feats of psychic power not a person? That should not be said…pe… ^5-195b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-196a]]
 
@@ -3382,23 +3404,23 @@ The inquiry into realization. ^5-205d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-206a]]
 
-Should it not be said that "a person is found as a real and ultimate fact"? Yes. But isn't it the case that the four pairs of persons, the eight individuals, exist? ^5-206a
+Should it not be said that "a person is found as a real and ultimate fact"? Yes. But isn't it the case that the four pairs of persons, the eight individuals, exist? Yes. ^5-206a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-206b]]
 
-Yes. If the four pairs of persons, the eight individuals, exist, then surely you must also say: "A person is found as a real and ultimate fact." ^5-206b
+If the four pairs of persons, the eight individuals, exist, then surely you must also say: "A person is found as a real and ultimate fact." ^5-206b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-207a]]
 
-Since the four pairs of persons, the eight individuals, exist, is it for that reason that a person is found as a real and ultimate fact? Yes. ^5-207a
+Since the four pairs of persons, the eight individuals, exist, is it for that reason that a person is found as a real and ultimate fact? ^5-207a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-207b]]
 
-Do the four pairs of persons, the eight individuals, appear through the appearance of a Buddha? Yes. Does the person appear through the appearance of a Buddha? ^5-207b
+Yes. Do the four pairs of persons, the eight individuals, appear through the appearance of a Buddha? Yes. ^5-207b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-207c]]
 
-That should not be said…pe…
+Does the person appear through the appearance of a Buddha? That should not be said…pe…
 Does the person appear through the appearance of a Buddha? Yes. ^5-207c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-207d]]
@@ -3558,11 +3580,11 @@ and is the one who, feeling a neither-painful-nor-pleasant feeling, does not und
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-221a]]
 
-Since there is someone who, feeling a pleasant feeling, understands: "I feel a pleasant feeling", is it for that reason that a person is found as a real and ultimate fact? ^5-221a
+Since there is someone who, feeling a pleasant feeling, understands: "I feel a pleasant feeling", ^5-221a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-221b]]
 
-Yes. Is pleasant feeling one thing, and the one who, feeling a pleasant feeling, understands: "I feel a pleasant feeling", another? ^5-221b
+is it for that reason that a person is found as a real and ultimate fact? Yes. Is pleasant feeling one thing, and the one who, feeling a pleasant feeling, understands: "I feel a pleasant feeling", another? ^5-221b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-221c]]
 
@@ -3586,11 +3608,11 @@ Should it not be said that "a person is found as a real and ultimate fact"? Yes.
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-223b]]
 
-But isn't there someone who dwells contemplating feelings in feelings …pe… consciousness in consciousness … mental objects in mental objects? ^5-223b
+But isn't there someone who dwells contemplating feelings in feelings …pe… consciousness in consciousness … mental objects in mental objects? Yes. ^5-223b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-223c]]
 
-Yes. If there is someone who dwells contemplating mental objects in mental objects, then surely you must also say: "A person is found as a real and ultimate fact." ^5-223c
+If there is someone who dwells contemplating mental objects in mental objects, then surely you must also say: "A person is found as a real and ultimate fact." ^5-223c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-224a]]
 
@@ -3607,11 +3629,11 @@ consciousness in consciousness … mental objects in mental objects a person, an
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-225a]]
 
-Since there is someone who dwells contemplating the body in the body, is it for that reason that a person is found as a real and ultimate fact? Yes. ^5-225a
+Since there is someone who dwells contemplating the body in the body, is it for that reason that a person is found as a real and ultimate fact? ^5-225a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-225b]]
 
-Is the body one thing, and the one who dwells contemplating the body in the body another? That should not be said…pe… Is feeling one thing … is consciousness one thing … ^5-225b
+Yes. Is the body one thing, and the one who dwells contemplating the body in the body another? That should not be said…pe… Is feeling one thing … is consciousness one thing … ^5-225b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-225c]]
 
@@ -3644,11 +3666,11 @@ Is the soul the same as the physical body? That should not be said…pe… One l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-228a]]
 
-Does the person look? Yes. Does the person look from inside, or look by going outside? One looks from inside. Is the soul the same as the physical body? ^5-228a
+Does the person look? Yes. Does the person look from inside, or look by going outside? One looks from inside. ^5-228a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-228b]]
 
-That should not be said…pe… One looks by going outside. Is the soul one thing, the physical body another? That should not be said…pe… ^5-228b
+Is the soul the same as the physical body? That should not be said…pe… One looks by going outside. Is the soul one thing, the physical body another? That should not be said…pe… ^5-228b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-229a]]
 
@@ -3656,11 +3678,11 @@ Should it not be said that "a person is found as a real and ultimate fact"? Yes.
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-229b]]
 
-But isn't it the case that the Blessed One speaks the truth, speaks at the right time, speaks of what is real, speaks of things as they are, speaks without error, speaks without deviation? ^5-229b
+But isn't it the case that the Blessed One speaks the truth, speaks at the right time, speaks of what is real, speaks of things as they are, speaks without error, speaks without deviation? Yes. The Blessed One said: ^5-229b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-229c]]
 
-Yes. The Blessed One said: "There is a person who is practising for their own welfare." Is there really such a discourse? Yes. In that case, a person is found as a real and ultimate fact. ^5-229c
+"There is a person who is practising for their own welfare." Is there really such a discourse? Yes. In that case, a person is found as a real and ultimate fact. ^5-229c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-230a]]
 
@@ -3735,11 +3757,11 @@ Is there really such a discourse? Yes. In that case it should not be said that "
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-234a]]
 
-Is a person found as a real and ultimate fact? Yes. But did the venerable Ānanda not say this to the Blessed One: "‘The world is empty, the world is empty,’ it is said, sir. ^5-234a
+Is a person found as a real and ultimate fact? Yes. But did the venerable Ānanda not say this to the Blessed One: ^5-234a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-234b]]
 
-In what way, sir, is it said, ‘The world is empty’?" ^5-234b
+"‘The world is empty, the world is empty,’ it is said, sir. In what way, sir, is it said, ‘The world is empty’?" ^5-234b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-234c]]
 
@@ -3795,15 +3817,15 @@ Is there really such a discourse? Yes. In that case it should not be said that "
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-236a]]
 
-Is a person found as a real and ultimate fact? Yes. But isn't it the case that the Blessed One speaks the truth, speaks at the right time, speaks of what is real, speaks of things as they are, speaks without error, speaks without deviation? ^5-236a
+Is a person found as a real and ultimate fact? Yes. But isn't it the case that the Blessed One speaks the truth, speaks at the right time, speaks of what is real, speaks of things as they are, ^5-236a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-236b]]
 
-Yes. The Blessed One said: "There are, Seniya, these three teachers found existing in the world. ^5-236b
+speaks without error, speaks without deviation? Yes. The Blessed One said: "There are, Seniya, these three teachers found existing in the world. What three? ^5-236b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-236c]]
 
-What three? Here, Seniya, a certain teacher declares a self as real and lasting in this present life, and declares a self as real and lasting in the life to come. ^5-236c
+Here, Seniya, a certain teacher declares a self as real and lasting in this present life, and declares a self as real and lasting in the life to come. ^5-236c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-236d]]
 
@@ -3811,18 +3833,20 @@ What three? Here, Seniya, a certain teacher declares a self as real and lasting 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-236e]]
 
-but does not declare a self as real and lasting in the life to come. ^5-236e
+but does not declare a self as real and lasting in the life to come.
+"Here again, Seniya, ^5-236e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-236f]]
 
-"Here again, Seniya, a certain teacher does not declare a self as real and lasting in this present life, and does not declare a self as real and lasting in the life to come. ^5-236f
+a certain teacher does not declare a self as real and lasting in this present life, and does not declare a self as real and lasting in the life to come. ^5-236f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-236g]]
 
-"Among these, Seniya, the teacher who declares a self as real and lasting in this present life, and declares a self as real and lasting in the life to come — this one, Seniya, is called a teacher of eternalism. ^5-236g
+"Among these, Seniya, the teacher who declares a self as real and lasting in this present life, and declares a self as real and lasting in the life to come — ^5-236g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-236h]]
 
+this one, Seniya, is called a teacher of eternalism.
 "Among these, Seniya, the teacher who declares a self as real and lasting in this present life, ^5-236h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-236i]]
@@ -3859,11 +3883,11 @@ That should not be said…pe… In that case it should not be said that "a perso
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-238a]]
 
-Is a person found as a real and ultimate fact? Yes. But isn't it the case that the Blessed One speaks the truth, speaks at the right time, speaks of what is real, speaks of things as they are, speaks without error, speaks without deviation? ^5-238a
+Is a person found as a real and ultimate fact? Yes. But isn't it the case that the Blessed One speaks the truth, speaks at the right time, speaks of what is real, speaks of things as they are, ^5-238a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-238b]]
 
-Yes. Did the Blessed One say: "a pot of oil … a pot of honey … a pot of molasses … a pot of milk … a pot of water … a drinking-water bowl … a drinking-water cup … ^5-238b
+speaks without error, speaks without deviation? Yes. Did the Blessed One say: "a pot of oil … a pot of honey … a pot of molasses … a pot of milk … a pot of water … a drinking-water bowl … a drinking-water cup … ^5-238b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-238c]]
 
@@ -3872,10 +3896,11 @@ a drinking-water dish … permanent (that is, regular) meal … stable (that is,
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-238d]]
 
 That should not be said. …pe… In that case it should not be said that "a person is found as a real and ultimate fact." (Abbreviated.)
-The eightfold refutation and its repetitions, passing on, derived designation; ^5-238d
+The eightfold refutation and its repetitions, ^5-238d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-238e]]
 
+passing on, derived designation;
 With consciousness, the good as the fifth; with psychic power and the citing of discourses, the eighth.
 The inquiry into what shares the nature of a real fact.
 The Discussion of the Person is complete. ^5-238e
@@ -3895,11 +3920,11 @@ Does an arahant fall away from arahantship? ^5-239b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-239c]]
 
-Yes. Does an arahant fall away from arahantship at all times? That should not be said…pe… Does an arahant fall away from arahantship at all times? ^5-239c
+Yes. Does an arahant fall away from arahantship at all times? That should not be said…pe… Does an arahant fall away from arahantship at all times? Yes. ^5-239c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-239d]]
 
-Yes. Is there falling away for an arahant at all times? That should not be said…pe…
+Is there falling away for an arahant at all times? That should not be said…pe…
 Does an arahant fall away from arahantship? Yes. Do all arahants fall away from arahantship? ^5-239d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-239e]]
@@ -4019,23 +4044,24 @@ Does an arahant fall away from arahantship? Yes. Does a stream-enterer fall away
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-242b]]
 
-Who has abandoned more defilements, the arahant or the stream-enterer? The arahant. If the arahant has abandoned more defilements and an arahant falls away from arahantship, then surely you must also say: ^5-242b
+Who has abandoned more defilements, the arahant or the stream-enterer? The arahant. If the arahant has abandoned more defilements and an arahant falls away from arahantship, ^5-242b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-242c]]
 
-"A stream-enterer falls away from the fruit of stream-entry."
+then surely you must also say: "A stream-enterer falls away from the fruit of stream-entry."
 Does an arahant fall away from arahantship? Yes. ^5-242c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-242d]]
 
-Does a once-returner fall away from the fruit of once-returning? That should not be said…pe… Who has abandoned more defilements, the arahant or the once-returner? The arahant. ^5-242d
+Does a once-returner fall away from the fruit of once-returning? That should not be said…pe… Who has abandoned more defilements, the arahant or the once-returner? ^5-242d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-242e]]
 
-If the arahant has abandoned more defilements and an arahant falls away from arahantship, then surely you must also say: "A once-returner falls away from the fruit of once-returning." ^5-242e
+The arahant. If the arahant has abandoned more defilements and an arahant falls away from arahantship, then surely you must also say: ^5-242e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-242f]]
 
+"A once-returner falls away from the fruit of once-returning."
 Does an arahant fall away from arahantship? Yes. Does a non-returner fall away from the fruit of non-returning? ^5-242f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-242g]]
@@ -4052,11 +4078,11 @@ Does a non-returner fall away from the fruit of non-returning? Yes. Does a strea
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-242j]]
 
-That should not be said…pe… Who has abandoned more defilements, the non-returner or the stream-enterer? The non-returner. ^5-242j
+That should not be said…pe… Who has abandoned more defilements, the non-returner or the stream-enterer? The non-returner. If the non-returner has abandoned more defilements ^5-242j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-242k]]
 
-If the non-returner has abandoned more defilements and a non-returner falls away from the fruit of non-returning, then surely you must also say: "A stream-enterer falls away from the fruit of stream-entry." ^5-242k
+and a non-returner falls away from the fruit of non-returning, then surely you must also say: "A stream-enterer falls away from the fruit of stream-entry." ^5-242k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-243a]]
 
@@ -4064,11 +4090,11 @@ Does a non-returner fall away from the fruit of non-returning? Yes. Does a once-
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-243b]]
 
-Who has abandoned more defilements, the non-returner or the once-returner? The non-returner. ^5-243b
+Who has abandoned more defilements, the non-returner or the once-returner? The non-returner. If the non-returner has abandoned more defilements ^5-243b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-243c]]
 
-If the non-returner has abandoned more defilements and a non-returner falls away from the fruit of non-returning, then surely you must also say: "A once-returner falls away from the fruit of once-returning." ^5-243c
+and a non-returner falls away from the fruit of non-returning, then surely you must also say: "A once-returner falls away from the fruit of once-returning." ^5-243c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-243d]]
 
@@ -4076,11 +4102,11 @@ Does a once-returner fall away from the fruit of once-returning? Yes. Does a str
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-243e]]
 
-Who has abandoned more defilements, the once-returner or the stream-enterer? The once-returner. If the once-returner has abandoned more defilements and a once-returner falls away from the fruit of once-returning, ^5-243e
+Who has abandoned more defilements, the once-returner or the stream-enterer? The once-returner. If the once-returner has abandoned more defilements ^5-243e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-243f]]
 
-then surely you must also say: "A stream-enterer falls away from the fruit of stream-entry." ^5-243f
+and a once-returner falls away from the fruit of once-returning, then surely you must also say: "A stream-enterer falls away from the fruit of stream-entry." ^5-243f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-244a]]
 
@@ -4088,20 +4114,20 @@ Does an arahant fall away from arahantship? Yes. Does a stream-enterer fall away
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-244b]]
 
-Whose cultivation of the path is greater, the arahant's or the stream-enterer's? The arahant's. If the arahant's cultivation of the path is greater and an arahant falls away from arahantship, then surely you must also say: ^5-244b
+Whose cultivation of the path is greater, the arahant's or the stream-enterer's? The arahant's. If the arahant's cultivation of the path is greater and an arahant falls away from arahantship, ^5-244b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-244c]]
 
-"A stream-enterer falls away from the fruit of stream-entry."
+then surely you must also say: "A stream-enterer falls away from the fruit of stream-entry."
 Does an arahant fall away from arahantship? Yes. ^5-244c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-244d]]
 
-Does a stream-enterer fall away from the fruit of stream-entry? That should not be said…pe… Whose cultivation of the foundations of mindfulness…pe… cultivation of the right efforts… ^5-244d
+Does a stream-enterer fall away from the fruit of stream-entry? That should not be said…pe… Whose cultivation of the foundations of mindfulness…pe… ^5-244d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-244e]]
 
-cultivation of the bases of spiritual power… cultivation of the faculties… cultivation of the powers… cultivation of the awakening factors is greater, the arahant's or the stream-enterer's? ^5-244e
+cultivation of the right efforts… cultivation of the bases of spiritual power… cultivation of the faculties… cultivation of the powers… cultivation of the awakening factors is greater, the arahant's or the stream-enterer's? ^5-244e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-244f]]
 
@@ -4118,10 +4144,11 @@ That should not be said…pe… Whose cultivation of the path…pe… cultivatio
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-244i]]
 
-The arahant's. If the arahant's cultivation of the awakening factors is greater and an arahant falls away from arahantship, then surely you must also say: "A once-returner falls away from the fruit of once-returning." ^5-244i
+The arahant's. If the arahant's cultivation of the awakening factors is greater and an arahant falls away from arahantship, then surely you must also say: ^5-244i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-244j]]
 
+"A once-returner falls away from the fruit of once-returning."
 Does an arahant fall away from arahantship? Yes. Does a non-returner fall away from the fruit of non-returning? ^5-244j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-244k]]
@@ -4142,11 +4169,11 @@ That should not be said…pe… Whose cultivation of the path…pe… cultivatio
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-245c]]
 
-The non-returner's. If the non-returner's cultivation of the awakening factors is greater and a non-returner falls away from the fruit of non-returning, then surely you must also say: ^5-245c
+The non-returner's. If the non-returner's cultivation of the awakening factors is greater and a non-returner falls away from the fruit of non-returning, ^5-245c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-245d]]
 
-"A stream-enterer falls away from the fruit of stream-entry."
+then surely you must also say: "A stream-enterer falls away from the fruit of stream-entry."
 Does a non-returner fall away from the fruit of non-returning? ^5-245d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-245e]]
@@ -4155,11 +4182,11 @@ Yes. Does a once-returner fall away from the fruit of once-returning? That shoul
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-245f]]
 
-cultivation of the awakening factors is greater, the non-returner's or the once-returner's? The non-returner's. If the non-returner's cultivation of the awakening factors is greater and a non-returner falls away from the fruit of non-returning, ^5-245f
+cultivation of the awakening factors is greater, the non-returner's or the once-returner's? The non-returner's. If the non-returner's cultivation of the awakening factors is greater ^5-245f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-245g]]
 
-then surely you must also say: "A once-returner falls away from the fruit of once-returning." ^5-245g
+and a non-returner falls away from the fruit of non-returning, then surely you must also say: "A once-returner falls away from the fruit of once-returning." ^5-245g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-246a]]
 
@@ -4171,11 +4198,11 @@ That should not be said…pe… Whose cultivation of the path…pe… cultivatio
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-246c]]
 
-The once-returner's. If the once-returner's cultivation of the awakening factors is greater and a once-returner falls away from the fruit of once-returning, then surely you must also say: ^5-246c
+The once-returner's. If the once-returner's cultivation of the awakening factors is greater and a once-returner falls away from the fruit of once-returning, ^5-246c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-246d]]
 
-"A stream-enterer falls away from the fruit of stream-entry."…pe… ^5-246d
+then surely you must also say: "A stream-enterer falls away from the fruit of stream-entry."…pe… ^5-246d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-247a]]
 
@@ -4215,11 +4242,11 @@ Yes. The once-returner has seen suffering; does a once-returner fall away from t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-247i]]
 
-The arahant has seen the origin…pe… the cessation…pe… the path…pe… the four truths; does an arahant fall away from arahantship? ^5-247i
+The arahant has seen the origin…pe… the cessation…pe… the path…pe… the four truths; does an arahant fall away from arahantship? Yes. ^5-247i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-247j]]
 
-Yes. The once-returner has seen the four truths; does a once-returner fall away from the fruit of once-returning? That should not be said…pe…
+The once-returner has seen the four truths; does a once-returner fall away from the fruit of once-returning? That should not be said…pe…
 The arahant has seen suffering; ^5-247j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-247k]]
@@ -4228,11 +4255,11 @@ does an arahant fall away from arahantship? Yes. The non-returner has seen suffe
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-247l]]
 
-The arahant has seen the origin…pe… the cessation…pe… the path…pe… the four truths; does an arahant fall away from arahantship? Yes. ^5-247l
+The arahant has seen the origin…pe… the cessation…pe… the path…pe… the four truths; does an arahant fall away from arahantship? ^5-247l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-247m]]
 
-The non-returner has seen the four truths; does a non-returner fall away from the fruit of non-returning? That should not be said…pe… ^5-247m
+Yes. The non-returner has seen the four truths; does a non-returner fall away from the fruit of non-returning? That should not be said…pe… ^5-247m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-248a]]
 
@@ -4270,11 +4297,12 @@ The once-returner has seen suffering; does a once-returner fall away from the fr
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-249b]]
 
-does a stream-enterer fall away from the fruit of stream-entry? That should not be said…pe… ^5-249b
+does a stream-enterer fall away from the fruit of stream-entry? That should not be said…pe…
+The once-returner has seen the origin…pe… ^5-249b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-249c]]
 
-The once-returner has seen the origin…pe… the cessation…pe… the path…pe… the four truths; does a once-returner fall away from the fruit of once-returning? Yes. ^5-249c
+the cessation…pe… the path…pe… the four truths; does a once-returner fall away from the fruit of once-returning? Yes. ^5-249c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-249d]]
 
@@ -4282,11 +4310,11 @@ The stream-enterer has seen the four truths; does a stream-enterer fall away fro
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-250a]]
 
-The stream-enterer has seen suffering; does a stream-enterer not fall away from the fruit of stream-entry? ^5-250a
+The stream-enterer has seen suffering; does a stream-enterer not fall away from the fruit of stream-entry? Yes. ^5-250a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-250b]]
 
-Yes. The arahant has seen suffering; does an arahant not fall away from arahantship? That should not be said…pe…
+The arahant has seen suffering; does an arahant not fall away from arahantship? That should not be said…pe…
 The stream-enterer has seen the origin…pe… ^5-250b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-250c]]
@@ -4315,28 +4343,27 @@ Yes. The arahant has seen the four truths; does an arahant not fall away from ar
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-250i]]
 
-The stream-enterer has seen suffering…pe… the four truths; does a stream-enterer not fall away from the fruit of stream-entry? ^5-250i
+The stream-enterer has seen suffering…pe… the four truths; does a stream-enterer not fall away from the fruit of stream-entry? Yes. ^5-250i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-250j]]
 
-Yes.
 The non-returner has seen suffering…pe… the four truths; does a non-returner not fall away from the fruit of non-returning? That should not be said…pe… ^5-250j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-250k]]
 
-The once-returner has seen suffering…pe… the four truths; does a once-returner not fall away from the fruit of once-returning? ^5-250k
+The once-returner has seen suffering…pe… the four truths; does a once-returner not fall away from the fruit of once-returning? Yes. ^5-250k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-250l]]
 
-Yes. The non-returner has seen suffering…pe… the four truths; does a non-returner not fall away from the fruit of non-returning? That should not be said…pe… ^5-250l
+The non-returner has seen suffering…pe… the four truths; does a non-returner not fall away from the fruit of non-returning? That should not be said…pe… ^5-250l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-250m]]
 
-The stream-enterer has seen suffering…pe… the four truths; does a stream-enterer not fall away from the fruit of stream-entry? ^5-250m
+The stream-enterer has seen suffering…pe… the four truths; does a stream-enterer not fall away from the fruit of stream-entry? Yes. ^5-250m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-250n]]
 
-Yes. The once-returner has seen suffering…pe… the four truths; does a once-returner not fall away from the fruit of once-returning? That should not be said…pe… ^5-250n
+The once-returner has seen suffering…pe… the four truths; does a once-returner not fall away from the fruit of once-returning? That should not be said…pe… ^5-250n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-251a]]
 
@@ -4422,38 +4449,36 @@ The non-returner has abandoned identity view…pe… subtle ill will; does a non
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-252a]]
 
-The non-returner has abandoned identity view; does a non-returner fall away from the fruit of non-returning? Yes. ^5-252a
+The non-returner has abandoned identity view; does a non-returner fall away from the fruit of non-returning? Yes. The stream-enterer has abandoned identity view; ^5-252a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-252b]]
 
-The stream-enterer has abandoned identity view; does a stream-enterer fall away from the fruit of stream-entry? That should not be said.
+does a stream-enterer fall away from the fruit of stream-entry? That should not be said.
 The non-returner has abandoned identity view; does a non-returner fall away from the fruit of non-returning? ^5-252b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-252c]]
 
-Yes. The stream-enterer has abandoned doubt…pe… delusion that leads to the lower realms; does a stream-enterer fall away from the fruit of stream-entry? ^5-252c
+Yes. The stream-enterer has abandoned doubt…pe… delusion that leads to the lower realms; does a stream-enterer fall away from the fruit of stream-entry? That should not be said. ^5-252c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-252d]]
 
-That should not be said.
-The non-returner has abandoned doubt…pe… subtle ill will; does a non-returner fall away from the fruit of non-returning? ^5-252d
+The non-returner has abandoned doubt…pe… subtle ill will; does a non-returner fall away from the fruit of non-returning? Yes. ^5-252d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-252e]]
 
-Yes. The stream-enterer has abandoned identity view…pe… delusion that leads to the lower realms; does a stream-enterer fall away from the fruit of stream-entry? ^5-252e
+The stream-enterer has abandoned identity view…pe… delusion that leads to the lower realms; does a stream-enterer fall away from the fruit of stream-entry? ^5-252e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-252f]]
 
 That should not be said.
-The non-returner has abandoned identity view; does a non-returner fall away from the fruit of non-returning? ^5-252f
+The non-returner has abandoned identity view; does a non-returner fall away from the fruit of non-returning? Yes. ^5-252f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-252g]]
 
-Yes. The once-returner has abandoned identity view; does a once-returner fall away from the fruit of once-returning? ^5-252g
+The once-returner has abandoned identity view; does a once-returner fall away from the fruit of once-returning? That should not be said. ^5-252g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-252h]]
 
-That should not be said.
 The non-returner has abandoned identity view; does a non-returner fall away from the fruit of non-returning? Yes. The once-returner has abandoned doubt…pe… ^5-252h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-252i]]
@@ -4463,11 +4488,11 @@ clinging to rites and rituals… gross sensual lust… gross ill will; does a on
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-252j]]
 
 That should not be said.
-The non-returner has abandoned doubt…pe… subtle ill will; does a non-returner fall away from the fruit of non-returning? ^5-252j
+The non-returner has abandoned doubt…pe… subtle ill will; does a non-returner fall away from the fruit of non-returning? Yes. ^5-252j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-252k]]
 
-Yes. The once-returner has abandoned identity view…pe… gross ill will; does a once-returner fall away from the fruit of once-returning? That should not be said. ^5-252k
+The once-returner has abandoned identity view…pe… gross ill will; does a once-returner fall away from the fruit of once-returning? That should not be said. ^5-252k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-253a]]
 
@@ -4475,25 +4500,23 @@ The once-returner has abandoned identity view; does a once-returner fall away fr
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-253b]]
 
-The stream-enterer has abandoned identity view; does a stream-enterer fall away from the fruit of stream-entry? ^5-253b
+The stream-enterer has abandoned identity view; does a stream-enterer fall away from the fruit of stream-entry? That should not be said. ^5-253b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-253c]]
 
-That should not be said.
-The once-returner has abandoned identity view; does a once-returner fall away from the fruit of once-returning? ^5-253c
+The once-returner has abandoned identity view; does a once-returner fall away from the fruit of once-returning? Yes. ^5-253c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-253d]]
 
-Yes. The stream-enterer has abandoned doubt…pe… delusion that leads to the lower realms; does a stream-enterer fall away from the fruit of stream-entry? ^5-253d
+The stream-enterer has abandoned doubt…pe… delusion that leads to the lower realms; does a stream-enterer fall away from the fruit of stream-entry? That should not be said. ^5-253d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-253e]]
 
-That should not be said.
-The once-returner has abandoned doubt…pe… gross sensual lust… gross ill will; does a once-returner fall away from the fruit of once-returning? Yes. ^5-253e
+The once-returner has abandoned doubt…pe… gross sensual lust… gross ill will; does a once-returner fall away from the fruit of once-returning? ^5-253e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-253f]]
 
-The stream-enterer has abandoned identity view…pe… delusion that leads to the lower realms; does a stream-enterer fall away from the fruit of stream-entry? That should not be said. ^5-253f
+Yes. The stream-enterer has abandoned identity view…pe… delusion that leads to the lower realms; does a stream-enterer fall away from the fruit of stream-entry? That should not be said. ^5-253f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-254a]]
 
@@ -4518,32 +4541,30 @@ Yes. The arahant has abandoned lust…pe… fearlessness of wrongdoing; does an 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-255a]]
 
-The once-returner has abandoned identity view; does a once-returner not fall away from the fruit of once-returning? ^5-255a
+The once-returner has abandoned identity view; does a once-returner not fall away from the fruit of once-returning? Yes. ^5-255a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-255b]]
 
-Yes. The arahant has abandoned lust…pe… fearlessness of wrongdoing; does an arahant not fall away from arahantship? ^5-255b
+The arahant has abandoned lust…pe… fearlessness of wrongdoing; does an arahant not fall away from arahantship? That should not be said. ^5-255b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-255c]]
 
-That should not be said.
-The once-returner has abandoned doubt…pe… gross ill will; does a once-returner not fall away from the fruit of once-returning? Yes. ^5-255c
+The once-returner has abandoned doubt…pe… gross ill will; does a once-returner not fall away from the fruit of once-returning? ^5-255c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-255d]]
 
-The arahant has abandoned lust…pe… fearlessness of wrongdoing; does an arahant not fall away from arahantship? That should not be said. ^5-255d
+Yes. The arahant has abandoned lust…pe… fearlessness of wrongdoing; does an arahant not fall away from arahantship? That should not be said. ^5-255d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-256a]]
 
-The non-returner has abandoned identity view; does a non-returner not fall away from the fruit of non-returning? ^5-256a
+The non-returner has abandoned identity view; does a non-returner not fall away from the fruit of non-returning? Yes. ^5-256a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-256b]]
 
-Yes. The arahant has abandoned lust…pe… fearlessness of wrongdoing; does an arahant not fall away from arahantship? ^5-256b
+The arahant has abandoned lust…pe… fearlessness of wrongdoing; does an arahant not fall away from arahantship? That should not be said. ^5-256b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-256c]]
 
-That should not be said.
 The non-returner has abandoned doubt…pe… subtle ill will; does a non-returner not fall away from the fruit of non-returning? ^5-256c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-256d]]
@@ -4552,27 +4573,27 @@ Yes. The arahant has abandoned lust…pe… fearlessness of wrongdoing; does an 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-257a]]
 
-The stream-enterer has abandoned identity view; does a stream-enterer not fall away from the fruit of stream-entry? ^5-257a
+The stream-enterer has abandoned identity view; does a stream-enterer not fall away from the fruit of stream-entry? Yes. ^5-257a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-257b]]
 
-Yes. The non-returner has abandoned identity view… subtle ill will; does a non-returner not fall away from the fruit of non-returning? That should not be said. ^5-257b
+The non-returner has abandoned identity view… subtle ill will; does a non-returner not fall away from the fruit of non-returning? That should not be said. ^5-257b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-257c]]
 
-The stream-enterer has abandoned doubt…pe… delusion that leads to the lower realms; does a stream-enterer not fall away from the fruit of stream-entry? ^5-257c
+The stream-enterer has abandoned doubt…pe… delusion that leads to the lower realms; does a stream-enterer not fall away from the fruit of stream-entry? Yes. ^5-257c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-257d]]
 
-Yes. The non-returner has abandoned identity view…pe… subtle ill will; does a non-returner not fall away from the fruit of non-returning? That should not be said. ^5-257d
+The non-returner has abandoned identity view…pe… subtle ill will; does a non-returner not fall away from the fruit of non-returning? That should not be said. ^5-257d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-258a]]
 
-The once-returner has abandoned identity view; does a once-returner not fall away from the fruit of once-returning? ^5-258a
+The once-returner has abandoned identity view; does a once-returner not fall away from the fruit of once-returning? Yes. ^5-258a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-258b]]
 
-Yes. The non-returner has abandoned identity view…pe… subtle ill will; does a non-returner not fall away from the fruit of non-returning? That should not be said. ^5-258b
+The non-returner has abandoned identity view…pe… subtle ill will; does a non-returner not fall away from the fruit of non-returning? That should not be said. ^5-258b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-258c]]
 
@@ -4584,19 +4605,19 @@ The non-returner has abandoned identity view…pe… subtle ill will; does a non
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-259a]]
 
-The stream-enterer has abandoned identity view; does a stream-enterer not fall away from the fruit of stream-entry? ^5-259a
+The stream-enterer has abandoned identity view; does a stream-enterer not fall away from the fruit of stream-entry? Yes. ^5-259a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-259b]]
 
-Yes. The once-returner has abandoned identity view…pe… gross ill will; does a once-returner not fall away from the fruit of once-returning? That should not be said. ^5-259b
+The once-returner has abandoned identity view…pe… gross ill will; does a once-returner not fall away from the fruit of once-returning? That should not be said. ^5-259b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-259c]]
 
-The stream-enterer has abandoned doubt…pe… delusion that leads to the lower realms; does a stream-enterer not fall away from the fruit of stream-entry? ^5-259c
+The stream-enterer has abandoned doubt…pe… delusion that leads to the lower realms; does a stream-enterer not fall away from the fruit of stream-entry? Yes. ^5-259c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-259d]]
 
-Yes. The once-returner has abandoned identity view…pe… gross ill will; does a once-returner not fall away from the fruit of once-returning? That should not be said. ^5-259d
+The once-returner has abandoned identity view…pe… gross ill will; does a once-returner not fall away from the fruit of once-returning? That should not be said. ^5-259d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-260a]]
 
@@ -4609,11 +4630,11 @@ Yes. If the arahant has abandoned lust, cut it off at the root, made it like a p
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-260c]]
 
 "An arahant falls away from arahantship."
-Does an arahant fall away from arahantship? Yes. But isn't it the case that the arahant has abandoned hatred…pe… ^5-260c
+Does an arahant fall away from arahantship? Yes. But isn't it the case that the arahant has abandoned hatred…pe… delusion… conceit… ^5-260c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-260d]]
 
-delusion… conceit… views… doubt… sluggishness… restlessness… shamelessness… ^5-260d
+views… doubt… sluggishness… restlessness… shamelessness… ^5-260d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-260e]]
 
@@ -4663,11 +4684,11 @@ has put down the load, is unfettered, has won the victory well; that by that per
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-261d]]
 
-what is to be known directly has been known directly, what is to be fully understood has been fully understood, what is to be abandoned has been abandoned, what is to be cultivated has been cultivated, what is to be realized has been realized? ^5-261d
+what is to be known directly has been known directly, what is to be fully understood has been fully understood, what is to be abandoned has been abandoned, what is to be cultivated has been cultivated, what is to be realized has been realized? Yes. ^5-261d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-261e]]
 
-Yes. If an arahant is free of lust, free from hatred, free from delusion…pe… what is to be realized has been realized, then surely you must not say: "An arahant falls away from arahantship." ^5-261e
+If an arahant is free of lust, free from hatred, free from delusion…pe… what is to be realized has been realized, then surely you must not say: "An arahant falls away from arahantship." ^5-261e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-262a]]
 
@@ -4725,11 +4746,11 @@ The temporarily liberated arahant has cultivated the path for the abandoning of 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-262n]]
 
-cultivated the awakening factors; does a temporarily liberated arahant fall away from arahantship? Yes. The permanently liberated arahant has cultivated the path for the abandoning of fearlessness of wrongdoing…pe… cultivated the awakening factors; does a permanently liberated arahant fall away from arahantship? ^5-262n
+cultivated the awakening factors; does a temporarily liberated arahant fall away from arahantship? Yes. The permanently liberated arahant has cultivated the path for the abandoning of fearlessness of wrongdoing…pe… ^5-262n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-262o]]
 
-That should not be said…pe… ^5-262o
+cultivated the awakening factors; does a permanently liberated arahant fall away from arahantship? That should not be said…pe… ^5-262o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-262p]]
 
@@ -4773,15 +4794,15 @@ The temporarily liberated arahant has abandoned fearlessness of wrongdoing; does
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-263e]]
 
-The permanently liberated arahant has cultivated the path for the abandoning of lust…pe… cultivated the awakening factors; does a permanently liberated arahant not fall away from arahantship? Yes. ^5-263e
+The permanently liberated arahant has cultivated the path for the abandoning of lust…pe… cultivated the awakening factors; does a permanently liberated arahant not fall away from arahantship? ^5-263e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-263f]]
 
-The temporarily liberated arahant has cultivated the path for the abandoning of lust…pe… cultivated the awakening factors; does a temporarily liberated arahant not fall away from arahantship? ^5-263f
+Yes. The temporarily liberated arahant has cultivated the path for the abandoning of lust…pe… cultivated the awakening factors; ^5-263f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-263g]]
 
-That should not be said.
+does a temporarily liberated arahant not fall away from arahantship? That should not be said.
 The permanently liberated arahant has cultivated the path for the abandoning of hatred…pe… ^5-263g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-263h]]
@@ -4886,11 +4907,11 @@ Is there really such a discourse? Yes. In that case it should not be said that "
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-267a]]
 
-Should it not be said that "an arahant falls away from arahantship"? Yes. ^5-267a
+Should it not be said that "an arahant falls away from arahantship"? Yes. But did the Blessed One not say: ^5-267a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-267b]]
 
-But did the Blessed One not say: "Monks, these five things lead to the falling away of a temporarily liberated monk. What five? ^5-267b
+"Monks, these five things lead to the falling away of a temporarily liberated monk. What five? ^5-267b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-267c]]
 
@@ -4898,24 +4919,26 @@ Delight in work, delight in talk, delight in sleep, delight in company, and not 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-267d]]
 
-These, monks, are the five things that lead to the falling away of a temporarily liberated monk"?[^f24] Is there really such a discourse? Yes. In that case, an arahant falls away from arahantship. ^5-267d
+These, monks, are the five things that lead to the falling away of a temporarily liberated monk"?[^f24] Is there really such a discourse? Yes. ^5-267d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-267e]]
 
+In that case, an arahant falls away from arahantship.
 Does an arahant have delight in work? That should not be said.
 Does an arahant have delight in work? Yes. ^5-267e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-267f]]
 
-Does an arahant have lust, sensual lust, obsession by sensual lust, the fetter of sensual lust, the flood of sensuality, the yoke of sensuality, the hindrance of sensual desire? That should not be said. ^5-267f
+Does an arahant have lust, sensual lust, obsession by sensual lust, the fetter of sensual lust, the flood of sensuality, the yoke of sensuality, the hindrance of sensual desire? ^5-267f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-267g]]
 
-Does an arahant have delight in talk, does an arahant have delight in sleep, does an arahant have delight in company? ^5-267g
+That should not be said.
+Does an arahant have delight in talk, does an arahant have delight in sleep, ^5-267g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-267h]]
 
-That should not be said.
+does an arahant have delight in company? That should not be said.
 Does an arahant have delight in company? Yes. ^5-267h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-267i]]
@@ -4977,11 +5000,10 @@ Does an arahant tear down? That should not be said. Does an arahant abandon? Tha
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-268m]]
 
-That should not be said. Does an arahant bind? That should not be said. Does an arahant put out? That should not be said. Does an arahant kindle? ^5-268m
+That should not be said. Does an arahant bind? That should not be said. Does an arahant put out? That should not be said. Does an arahant kindle? That should not be said. ^5-268m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-268n]]
 
-That should not be said.
 But isn't it the case that an arahant neither builds up nor tears down, but remains established, having torn down? Yes. If an arahant neither builds up nor tears down, but remains established, having torn down, ^5-268n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-268o]]
@@ -5083,11 +5105,11 @@ do Fully Awakened Buddhas arise among the gods, do solitary Buddhas arise, does 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-270c]]
 
 That should not be said…pe…
-Since there is no going forth among the gods, is the holy life not lived among the gods? ^5-270c
+Since there is no going forth among the gods, is the holy life not lived among the gods? Yes. ^5-270c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-270d]]
 
-Yes. Is the holy life lived only where there is going forth, and not lived where there is no going forth? ^5-270d
+Is the holy life lived only where there is going forth, and not lived where there is no going forth? ^5-270d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-270e]]
 
@@ -5100,11 +5122,11 @@ Yes. Is the holy life lived only by whoever goes forth, and not by whoever does 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-270g]]
 
 That should not be said…pe…
-Since there is no shaving of the head among the gods, is the holy life not lived among the gods? ^5-270g
+Since there is no shaving of the head among the gods, is the holy life not lived among the gods? Yes. ^5-270g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-270h]]
 
-Yes. Is the holy life lived only where there is shaving of the head, and not lived where there is no shaving of the head? ^5-270h
+Is the holy life lived only where there is shaving of the head, and not lived where there is no shaving of the head? ^5-270h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-270i]]
 
@@ -5124,11 +5146,11 @@ and not lived where there is no wearing of the ochre robe? That should not be sa
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-270m]]
 
-Is the holy life lived only where there is wearing of the ochre robe, and not lived where there is no wearing of the ochre robe? ^5-270m
+Is the holy life lived only where there is wearing of the ochre robe, and not lived where there is no wearing of the ochre robe? Yes. ^5-270m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-270n]]
 
-Yes. Is the holy life lived only by whoever wears the ochre robe, and not by whoever does not wear the ochre robe? That should not be said…pe… ^5-270n
+Is the holy life lived only by whoever wears the ochre robe, and not by whoever does not wear the ochre robe? That should not be said…pe… ^5-270n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-270o]]
 
@@ -5149,11 +5171,11 @@ Yes? Is the holy life lived only by whoever carries a bowl, and not by whoever d
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-270s]]
 
 That should not be said…pe…
-Since Fully Awakened Buddhas do not arise among the gods, is the holy life not lived among the gods? ^5-270s
+Since Fully Awakened Buddhas do not arise among the gods, is the holy life not lived among the gods? Yes. ^5-270s
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-270t]]
 
-Yes. Is the holy life lived only where Fully Awakened Buddhas arise, and not lived where Fully Awakened Buddhas do not arise? ^5-270t
+Is the holy life lived only where Fully Awakened Buddhas arise, and not lived where Fully Awakened Buddhas do not arise? ^5-270t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-270u]]
 
@@ -5255,11 +5277,11 @@ Is the holy life lived among humans? In some places it is lived, in some places 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-271m]]
 
-among foreigners without understanding, where monks, nuns, male lay followers, and female lay followers do not go, is it lived in some places and not in others; and in the middle regions, is it lived in some places and not in others? ^5-271m
+among foreigners without understanding, where monks, nuns, male lay followers, and female lay followers do not go, is it lived in some places and not in others; ^5-271m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-271n]]
 
-That should not be said. ^5-271n
+and in the middle regions, is it lived in some places and not in others? That should not be said. ^5-271n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-271o]]
 
@@ -5416,11 +5438,11 @@ For the person practising for the realization of the fruit of stream-entry, ^5-2
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-273n]]
 
-is the path cultivated and are the defilements abandoned at one and the same time? Yes. For the person who reaches the goal after leaving here, is the path cultivated and are the defilements abandoned at one and the same time? ^5-273n
+is the path cultivated and are the defilements abandoned at one and the same time? Yes. For the person who reaches the goal after leaving here, is the path cultivated and are the defilements abandoned at one ^5-273n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-273o]]
 
-That should not be said.
+and the same time? That should not be said.
 For the person practising for the realization of the fruit of once-returning…pe… ^5-273o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-273p]]
@@ -5512,11 +5534,11 @@ By seeing the origin, what do they abandon? They abandon identity view, and part
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-274g]]
 
-Are they then partly a stream-enterer and partly not a stream-enterer…pe… partly possessing the virtues dear to the noble ones, and partly not possessing the virtues dear to the noble ones? ^5-274g
+Are they then partly a stream-enterer and partly not a stream-enterer…pe… partly possessing the virtues dear to the noble ones, ^5-274g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-274h]]
 
-That should not be said…pe…
+and partly not possessing the virtues dear to the noble ones? That should not be said…pe…
 By seeing the cessation, what do they abandon? ^5-274h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-274i]]
@@ -5870,11 +5892,11 @@ That should not be said. But isn't it the case that a path of the fine-material 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-279v]]
 
-Yes. If a path of the fine-material sphere does not lead out, does not lead to destruction…pe… is subject to defilement, ^5-279v
+Yes. If a path of the fine-material sphere does not lead out, does not lead to destruction…pe… is subject to defilement, then surely you must not say: ^5-279v
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-279w]]
 
-then surely you must not say: "An ordinary person abandons sensual lust and ill will by a path of the fine-material sphere."
+"An ordinary person abandons sensual lust and ill will by a path of the fine-material sphere."
 Does the person practising for the realization of the fruit of non-returning abandon sensual lust and ill will by the path of non-returning, ^5-279w
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-279x]]
@@ -5909,11 +5931,11 @@ Does an ordinary person who is free of lust for sensual pleasures come to stay i
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-280b]]
 
 That should not be said…pe…
-Does an ordinary person who is free of lust for sensual pleasures come to stay in the fruit of non-returning together with the breakthrough to the Dhamma? ^5-280b
+Does an ordinary person who is free of lust for sensual pleasures come to stay in the fruit of non-returning together with the breakthrough to the Dhamma? Yes. ^5-280b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-280c]]
 
-Yes. Do they cultivate three paths neither before nor after one another? That should not be said…pe…
+Do they cultivate three paths neither before nor after one another? That should not be said…pe…
 Do they cultivate three paths neither before nor after one another? Yes. ^5-280c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-280d]]
@@ -5932,11 +5954,11 @@ three faiths, three energies, three mindfulnesses, three concentrations, and thr
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-280g]]
 
 That should not be said…pe…
-Does an ordinary person who is free of lust for sensual pleasures come to stay in the fruit of non-returning together with the breakthrough to the Dhamma? ^5-280g
+Does an ordinary person who is free of lust for sensual pleasures come to stay in the fruit of non-returning together with the breakthrough to the Dhamma? Yes. ^5-280g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-280h]]
 
-Yes. By the path of stream-entry? That should not be said…pe…
+By the path of stream-entry? That should not be said…pe…
 By the path of once-returning? That should not be said. By which path, then? ^5-280h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-280i]]
@@ -5955,11 +5977,11 @@ But isn't it the case that the Blessed One spoke of the fruit of stream-entry as
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-281c]]
 
-If the Blessed One spoke of the fruit of stream-entry as coming from the abandoning of three fetters, then surely you must not say: ^5-281c
+If the Blessed One spoke of the fruit of stream-entry as coming from the abandoning of three fetters, then surely you must not say: "One abandons identity view, doubt, ^5-281c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-281d]]
 
-"One abandons identity view, doubt, and clinging to rites and rituals by the path of non-returning." Does one abandon gross sensual lust and gross ill will by the path of non-returning? ^5-281d
+and clinging to rites and rituals by the path of non-returning." Does one abandon gross sensual lust and gross ill will by the path of non-returning? ^5-281d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-281e]]
 
@@ -5972,11 +5994,11 @@ Yes. But isn't it the case that the Blessed One spoke of the fruit of once-retur
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-281g]]
 
-If the Blessed One spoke of the fruit of once-returning as coming from the weakening of sensual lust and ill will, then surely you must not say: ^5-281g
+If the Blessed One spoke of the fruit of once-returning as coming from the weakening of sensual lust and ill will, then surely you must not say: "One abandons gross sensual lust ^5-281g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-281h]]
 
-"One abandons gross sensual lust and gross ill will by the path of non-returning."
+and gross ill will by the path of non-returning."
 Does an ordinary person who is free of lust for sensual pleasures come to stay in the fruit of non-returning together with the breakthrough to the Dhamma? Yes. ^5-281h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-281i]]
@@ -6072,16 +6094,15 @@ Does the past exist? Yes. But isn't it the case that the past has ceased, gone, 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-283b]]
 
-If the past has ceased, gone, changed, vanished, completely vanished, then surely you must not say: "The past exists."
-Does the future exist? ^5-283b
+If the past has ceased, gone, changed, vanished, completely vanished, then surely you must not say: "The past exists." ^5-283b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-283c]]
 
-Yes. But isn't it the case that the future is unborn, has not come to be, has not arisen, has not been produced, has not been fully produced, has not become manifest? ^5-283c
+Does the future exist? Yes. But isn't it the case that the future is unborn, has not come to be, has not arisen, has not been produced, has not been fully produced, has not become manifest? Yes. ^5-283c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-283d]]
 
-Yes. If the future is unborn, has not come to be, has not arisen, has not been produced, has not been fully produced, has not become manifest, then surely you must not say: "The future exists." ^5-283d
+If the future is unborn, has not come to be, has not arisen, has not been produced, has not been fully produced, has not become manifest, then surely you must not say: "The future exists." ^5-283d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-283e]]
 
@@ -6134,50 +6155,48 @@ Yes. If future material form is unborn…pe… has not become manifest, then sur
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-284e]]
 
-Does present material form exist, and is present material form not ceased, not gone, not changed, not vanished, not completely vanished? ^5-284e
+Does present material form exist, and is present material form not ceased, not gone, not changed, not vanished, not completely vanished? Yes. ^5-284e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-284f]]
 
-Yes. Does past material form exist, and is past material form not ceased, not gone, not changed, not vanished, not completely vanished? ^5-284f
+Does past material form exist, and is past material form not ceased, not gone, not changed, not vanished, not completely vanished? That should not be said. ^5-284f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-284g]]
 
-That should not be said.
-Does present material form exist, and is present material form born, come to be, arisen, produced, fully produced, manifested? ^5-284g
+Does present material form exist, and is present material form born, come to be, arisen, produced, fully produced, manifested? Yes. ^5-284g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-284h]]
 
-Yes. Does future material form exist, and is future material form born, come to be, arisen, produced, fully produced, manifested? ^5-284h
+Does future material form exist, and is future material form born, come to be, arisen, produced, fully produced, manifested? That should not be said. ^5-284h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-284i]]
 
-That should not be said.
-Does past material form exist, and has past material form ceased, gone, changed, vanished, completely vanished? ^5-284i
+Does past material form exist, and has past material form ceased, gone, changed, vanished, completely vanished? Yes. ^5-284i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-284j]]
 
-Yes. Does present material form exist, and has present material form ceased, gone, changed, vanished, completely vanished? That should not be said. ^5-284j
+Does present material form exist, and has present material form ceased, gone, changed, vanished, completely vanished? That should not be said. ^5-284j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-284k]]
 
-Does future material form exist, and is future material form unborn, not come to be, not arisen, not produced, not fully produced, not manifested? ^5-284k
+Does future material form exist, and is future material form unborn, not come to be, not arisen, not produced, not fully produced, not manifested? Yes. ^5-284k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-284l]]
 
-Yes. Does present material form exist, and is present material form unborn, not come to be, not arisen, not produced, not fully produced, not manifested? ^5-284l
+Does present material form exist, and is present material form unborn, not come to be, not arisen, not produced, not fully produced, not manifested? ^5-284l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-284m]]
 
 That should not be said.
-Does past feeling exist…pe… does perception exist, do formations exist, does consciousness exist? ^5-284m
+Does past feeling exist…pe… does perception exist, do formations exist, does consciousness exist? Yes. ^5-284m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-284n]]
 
-Yes. But isn't it the case that past consciousness has ceased, gone, changed, vanished, completely vanished? ^5-284n
+But isn't it the case that past consciousness has ceased, gone, changed, vanished, completely vanished? Yes. ^5-284n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-284o]]
 
-Yes. If past consciousness has ceased…pe… completely vanished, then surely you must not say: "Past consciousness exists." ^5-284o
+If past consciousness has ceased…pe… completely vanished, then surely you must not say: "Past consciousness exists." ^5-284o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-284p]]
 
@@ -6189,15 +6208,14 @@ Yes. If future consciousness is unborn…pe… has not become manifest, then sur
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-284r]]
 
-Does present consciousness exist, and is present consciousness not ceased…pe… not completely vanished? ^5-284r
+Does present consciousness exist, and is present consciousness not ceased…pe… not completely vanished? Yes. ^5-284r
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-284s]]
 
-Yes. Does past consciousness exist, and is past consciousness not ceased…pe… not completely vanished? ^5-284s
+Does past consciousness exist, and is past consciousness not ceased…pe… not completely vanished? That should not be said. ^5-284s
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-284t]]
 
-That should not be said.
 Does present consciousness exist, and is present consciousness born…pe… manifested? Yes. Does future consciousness exist, and is future consciousness born…pe… ^5-284t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-284u]]
@@ -6211,36 +6229,35 @@ Yes. Does present consciousness exist, and has present consciousness ceased…pe
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-284w]]
 
-That should not be said. Does future consciousness exist, and is future consciousness unborn…pe… not manifested? ^5-284w
+That should not be said. Does future consciousness exist, and is future consciousness unborn…pe… not manifested? Yes. ^5-284w
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-284x]]
 
-Yes.
 Does present consciousness exist, and is present consciousness unborn…pe… not manifested? That should not be said. ^5-284x
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-285a]]
 
-Whether as "present" or as "material form," whether as "material form" or as "present" — treating present material form as not distinct, is it one and the same, one in meaning, equal, alike, of the same kind? ^5-285a
+Whether as "present" or as "material form," whether as "material form" or as "present" — treating present material form as not distinct, is it one and the same, ^5-285a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-285b]]
 
-Yes. When present material form is ceasing, does it abandon its state of being present? ^5-285b
+one in meaning, equal, alike, of the same kind? Yes. When present material form is ceasing, does it abandon its state of being present? ^5-285b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-285c]]
 
-Yes. Does it abandon its state of being material form? That should not be said…pe… ^5-285c
+Yes. Does it abandon its state of being material form? That should not be said…pe…
+Whether as "present" or as "material form," ^5-285c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-285d]]
 
-Whether as "present" or as "material form," whether as "material form" or as "present" — treating present material form as not distinct, is it one and the same, one in meaning, equal, alike, of the same kind? ^5-285d
+whether as "material form" or as "present" — treating present material form as not distinct, is it one and the same, one in meaning, equal, alike, of the same kind? Yes. ^5-285d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-285e]]
 
-Yes. When present material form is ceasing, does it not abandon its state of being material form? Yes. Does it not abandon its state of being present? ^5-285e
+When present material form is ceasing, does it not abandon its state of being material form? Yes. Does it not abandon its state of being present? That should not be said…pe… ^5-285e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-285f]]
 
-That should not be said…pe…
 Whether as "white" or as "cloth," whether as "cloth" or as "white" — treating white cloth as not distinct, is it one and the same, one in meaning, equal, alike, of the same kind? ^5-285f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-285g]]
@@ -6249,11 +6266,11 @@ Yes. When white cloth is being dyed, does it abandon its state of being white? Y
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-285h]]
 
-Whether as "white" or as "cloth," whether as "cloth" or as "white" — treating white cloth as not distinct, is it one and the same, one in meaning, equal, alike, of the same kind? ^5-285h
+Whether as "white" or as "cloth," whether as "cloth" or as "white" — treating white cloth as not distinct, is it one and the same, one in meaning, equal, alike, of the same kind? Yes. ^5-285h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-285i]]
 
-Yes. When white cloth is being dyed, does it not abandon its state of being cloth? Yes. Does it not abandon its state of being white? That should not be said. …pe… ^5-285i
+When white cloth is being dyed, does it not abandon its state of being cloth? Yes. Does it not abandon its state of being white? That should not be said. …pe… ^5-285i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-286a]]
 
@@ -6430,11 +6447,11 @@ then surely you must not say: "Past consciousness exists, and past consciousness
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-287y]]
 
-Nibbāna exists and nibbāna does not abandon its state of being nibbāna; is nibbāna permanent, stable, eternal, not subject to change? Yes. ^5-287y
+Nibbāna exists and nibbāna does not abandon its state of being nibbāna; is nibbāna permanent, stable, eternal, not subject to change? Yes. Past consciousness exists ^5-287y
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-287z]]
 
-Past consciousness exists and past consciousness does not abandon its state of being past; is past consciousness permanent, stable, eternal, not subject to change? That should not be said…pe… ^5-287z
+and past consciousness does not abandon its state of being past; is past consciousness permanent, stable, eternal, not subject to change? That should not be said…pe… ^5-287z
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-287aa]]
 
@@ -6469,16 +6486,16 @@ Having been present, does it become past? Yes. Is that very thing that was prese
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-288f]]
 
-That should not be said…pe… Is that very thing that was present the past? Yes. Does it exist having been, does it exist having been? That should not be said…pe… Does it exist having been, does it exist having been? Yes. ^5-288f
+That should not be said…pe… Is that very thing that was present the past? Yes. Does it exist having been, does it exist having been? That should not be said…pe… Does it exist having been, does it exist having been? ^5-288f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-288g]]
 
-Does it not exist not having been, does it not exist not having been? That should not be said…pe…
-Having been future, does it become present, and having been present, does it become past? Yes. ^5-288g
+Yes. Does it not exist not having been, does it not exist not having been? That should not be said…pe…
+Having been future, does it become present, and having been present, does it become past? ^5-288g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-288h]]
 
-Is that very thing that was future the present, and is that the past? That should not be said…pe… Is that very thing that was future the present, and is that the past? Yes. ^5-288h
+Yes. Is that very thing that was future the present, and is that the past? That should not be said…pe… Is that very thing that was future the present, and is that the past? Yes. ^5-288h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-288i]]
 
@@ -6492,11 +6509,11 @@ Does the past eye exist, do visible forms exist, does eye-consciousness exist, d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-289b]]
 
-That should not be said…pe… Does the past ear exist, do sounds exist, does ear-consciousness exist, does space exist, does attention exist? ^5-289b
+That should not be said…pe… Does the past ear exist, do sounds exist, does ear-consciousness exist, does space exist, does attention exist? Yes. ^5-289b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-289c]]
 
-Yes. Does one hear a past sound with the past ear? That should not be said…pe… Does the past nose exist, do smells exist, does nose-consciousness exist, ^5-289c
+Does one hear a past sound with the past ear? That should not be said…pe… Does the past nose exist, do smells exist, does nose-consciousness exist, ^5-289c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-289d]]
 
@@ -6521,11 +6538,11 @@ Does the past mind exist, do mind-objects exist, does mind-consciousness exist, 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-289i]]
 
 That should not be said…pe…
-Does the future eye exist, do visible forms exist, does eye-consciousness exist, does light exist, does attention exist? ^5-289i
+Does the future eye exist, do visible forms exist, does eye-consciousness exist, does light exist, does attention exist? Yes. ^5-289i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-289j]]
 
-Yes. Does one see a future visible form with the future eye? That should not be said…pe… Does the future ear exist… the nose… the tongue… the body… does the future mind exist, ^5-289j
+Does one see a future visible form with the future eye? That should not be said…pe… Does the future ear exist… the nose… the tongue… the body… does the future mind exist, ^5-289j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-289k]]
 
@@ -6626,11 +6643,11 @@ and yet does one not know a present mind-object with the present mind? That shou
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-290a]]
 
-Does past knowledge exist? Yes. Does one do with that knowledge what is to be done by knowledge? That should not be said…pe… Does one do with that knowledge what is to be done by knowledge? ^5-290a
+Does past knowledge exist? Yes. Does one do with that knowledge what is to be done by knowledge? That should not be said…pe… Does one do with that knowledge what is to be done by knowledge? Yes. ^5-290a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-290b]]
 
-Yes. With that knowledge does one fully understand suffering, abandon the origin, realize the cessation, cultivate the path? That should not be said…pe… ^5-290b
+With that knowledge does one fully understand suffering, abandon the origin, realize the cessation, cultivate the path? That should not be said…pe… ^5-290b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-290c]]
 
@@ -6643,19 +6660,19 @@ Yes. With that knowledge does one fully understand suffering, abandon the origin
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-290e]]
 
 That should not be said…pe…
-Present knowledge exists; does one do with that knowledge what is to be done by knowledge? ^5-290e
+Present knowledge exists; does one do with that knowledge what is to be done by knowledge? Yes. ^5-290e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-290f]]
 
-Yes. Past knowledge exists; does one do with that knowledge what is to be done by knowledge? That should not be said…pe… Present knowledge exists; ^5-290f
+Past knowledge exists; does one do with that knowledge what is to be done by knowledge? That should not be said…pe… Present knowledge exists; ^5-290f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-290g]]
 
-with that knowledge does one fully understand suffering, abandon the origin, realize the cessation, cultivate the path? ^5-290g
+with that knowledge does one fully understand suffering, abandon the origin, realize the cessation, cultivate the path? Yes. ^5-290g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-290h]]
 
-Yes. Past knowledge exists; with that knowledge does one fully understand suffering, abandon the origin, realize the cessation, cultivate the path? ^5-290h
+Past knowledge exists; with that knowledge does one fully understand suffering, abandon the origin, realize the cessation, cultivate the path? ^5-290h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-290i]]
 
@@ -6684,28 +6701,28 @@ Present knowledge exists, and yet does one not do with that knowledge what is to
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-290o]]
 
-and yet with that knowledge does one not fully understand suffering, abandon the origin, realize the cessation, cultivate the path? ^5-290o
+and yet with that knowledge does one not fully understand suffering, abandon the origin, realize the cessation, cultivate the path? Yes. ^5-290o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-290p]]
 
-Yes. Present knowledge exists, and yet with that knowledge does one not fully understand suffering, abandon the origin, realize the cessation, cultivate the path? ^5-290p
+Present knowledge exists, and yet with that knowledge does one not fully understand suffering, abandon the origin, realize the cessation, cultivate the path? ^5-290p
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-290q]]
 
 That should not be said…pe…
-Future knowledge exists, and yet does one not do with that knowledge what is to be done by knowledge? ^5-290q
+Future knowledge exists, and yet does one not do with that knowledge what is to be done by knowledge? Yes. ^5-290q
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-290r]]
 
-Yes. Present knowledge exists, and yet does one not do with that knowledge what is to be done by knowledge? That should not be said…pe… Future knowledge exists, ^5-290r
+Present knowledge exists, and yet does one not do with that knowledge what is to be done by knowledge? That should not be said…pe… Future knowledge exists, ^5-290r
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-290s]]
 
-and yet with that knowledge does one not fully understand suffering, abandon the origin, realize the cessation, cultivate the path? Yes. ^5-290s
+and yet with that knowledge does one not fully understand suffering, abandon the origin, realize the cessation, cultivate the path? Yes. Present knowledge exists, ^5-290s
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-290t]]
 
-Present knowledge exists, and yet with that knowledge does one not fully understand suffering, abandon the origin, realize the cessation, cultivate the path? That should not be said…pe… ^5-290t
+and yet with that knowledge does one not fully understand suffering, abandon the origin, realize the cessation, cultivate the path? That should not be said…pe… ^5-290t
 
 #### Discussion of the Arahant and So On ^5-5-6-0
 
@@ -6731,11 +6748,11 @@ Yes. Is the arahant doubtful through that doubt? That should not be said…pe…
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-291f]]
 
-Yes. Is the arahant sluggish through that sluggishness? That should not be said…pe… Does an arahant's past restlessness exist? ^5-291f
+Yes. Is the arahant sluggish through that sluggishness? That should not be said…pe… Does an arahant's past restlessness exist? Yes. ^5-291f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-291g]]
 
-Yes. Is the arahant restless through that restlessness? That should not be said…pe… Does an arahant's past shamelessness exist? Yes. Is the arahant shameless through that shamelessness? ^5-291g
+Is the arahant restless through that restlessness? That should not be said…pe… Does an arahant's past shamelessness exist? Yes. Is the arahant shameless through that shamelessness? ^5-291g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-291h]]
 
@@ -6752,11 +6769,11 @@ Does a non-returner's past doubt exist… past clinging to rites and rituals… 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-291k]]
 
 Yes. Does the non-returner have a mind full of ill will through that ill will? That should not be said…pe…
-Does a once-returner's past identity view exist? ^5-291k
+Does a once-returner's past identity view exist? Yes. ^5-291k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-291l]]
 
-Yes. Does the once-returner hold a view through that view? That should not be said…pe… Does a once-returner's past doubt exist… past clinging to rites and rituals… ^5-291l
+Does the once-returner hold a view through that view? That should not be said…pe… Does a once-returner's past doubt exist… past clinging to rites and rituals… ^5-291l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-291m]]
 
@@ -6814,28 +6831,28 @@ Yes. A once-returner's past identity view exists; does the once-returner hold a 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-292j]]
 
-That should not be said…pe… An ordinary person's past doubt exists… past gross ill will exists; does the ordinary person have a mind full of ill will through that ill will? Yes. ^5-292j
+That should not be said…pe… An ordinary person's past doubt exists… past gross ill will exists; does the ordinary person have a mind full of ill will through that ill will? ^5-292j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-292k]]
 
-A once-returner's past gross ill will exists; does the once-returner have a mind full of ill will through that ill will? ^5-292k
+Yes. A once-returner's past gross ill will exists; does the once-returner have a mind full of ill will through that ill will? ^5-292k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-292l]]
 
 That should not be said…pe…
-An ordinary person's past identity view exists; does the ordinary person hold a view through that view? Yes. ^5-292l
+An ordinary person's past identity view exists; does the ordinary person hold a view through that view? ^5-292l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-292m]]
 
-A stream-enterer's past identity view exists; does the stream-enterer hold a view through that view? ^5-292m
+Yes. A stream-enterer's past identity view exists; does the stream-enterer hold a view through that view? ^5-292m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-292n]]
 
-That should not be said…pe… An ordinary person's past doubt exists…pe… past delusion that leads to the lower realms exists; is the ordinary person deluded through that delusion? Yes. ^5-292n
+That should not be said…pe… An ordinary person's past doubt exists…pe… past delusion that leads to the lower realms exists; is the ordinary person deluded through that delusion? ^5-292n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-292o]]
 
-A stream-enterer's past delusion that leads to the lower realms exists; is the stream-enterer deluded through that delusion? That should not be said…pe… ^5-292o
+Yes. A stream-enterer's past delusion that leads to the lower realms exists; is the stream-enterer deluded through that delusion? That should not be said…pe… ^5-292o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-292p]]
 
@@ -6852,11 +6869,11 @@ Yes. An ordinary person's past fearlessness of wrongdoing exists, and yet is the
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-292s]]
 
 That should not be said…pe…
-A non-returner's past identity view exists, and yet does the non-returner not hold a view through that view? ^5-292s
+A non-returner's past identity view exists, and yet does the non-returner not hold a view through that view? Yes. ^5-292s
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-292t]]
 
-Yes. An ordinary person's past identity view exists, and yet does the ordinary person not hold a view through that view? That should not be said…pe… ^5-292t
+An ordinary person's past identity view exists, and yet does the ordinary person not hold a view through that view? That should not be said…pe… ^5-292t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-292u]]
 
@@ -6869,36 +6886,36 @@ Yes. An ordinary person's past subtle ill will exists, and yet does the ordinary
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-292w]]
 
 That should not be said…pe…
-A once-returner's past identity view exists, and yet does the once-returner not hold a view through that view? ^5-292w
+A once-returner's past identity view exists, and yet does the once-returner not hold a view through that view? Yes. ^5-292w
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-292x]]
 
-Yes. An ordinary person's past identity view exists, and yet does the ordinary person not hold a view through that view? That should not be said…pe… ^5-292x
+An ordinary person's past identity view exists, and yet does the ordinary person not hold a view through that view? That should not be said…pe… ^5-292x
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-292y]]
 
-A once-returner's past doubt exists…pe… past gross ill will exists, and yet does the once-returner not have a mind full of ill will through that ill will? Yes. ^5-292y
+A once-returner's past doubt exists…pe… past gross ill will exists, and yet does the once-returner not have a mind full of ill will through that ill will? ^5-292y
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-292z]]
 
-An ordinary person's past gross ill will exists, and yet does the ordinary person not have a mind full of ill will through that ill will? ^5-292z
+Yes. An ordinary person's past gross ill will exists, and yet does the ordinary person not have a mind full of ill will through that ill will? ^5-292z
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-292aa]]
 
 That should not be said…pe…
-A stream-enterer's past identity view exists, and yet does the stream-enterer not hold a view through that view? Yes. ^5-292aa
+A stream-enterer's past identity view exists, and yet does the stream-enterer not hold a view through that view? ^5-292aa
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-292ab]]
 
-An ordinary person's past identity view exists, and yet does the ordinary person not hold a view through that view? ^5-292ab
+Yes. An ordinary person's past identity view exists, and yet does the ordinary person not hold a view through that view? ^5-292ab
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-292ac]]
 
-That should not be said…pe… A stream-enterer's past doubt exists…pe… past delusion that leads to the lower realms exists, and yet is the stream-enterer not deluded through that delusion? Yes. ^5-292ac
+That should not be said…pe… A stream-enterer's past doubt exists…pe… past delusion that leads to the lower realms exists, and yet is the stream-enterer not deluded through that delusion? ^5-292ac
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-292ad]]
 
-An ordinary person's past delusion that leads to the lower realms exists, and yet is the ordinary person not deluded through that delusion? That should not be said…pe… ^5-292ad
+Yes. An ordinary person's past delusion that leads to the lower realms exists, and yet is the ordinary person not deluded through that delusion? That should not be said…pe… ^5-292ad
 
 #### Discussion of Past Hands and So On ^5-5-7-0
 
@@ -6948,11 +6965,11 @@ That should not be said…pe… Does past air exist? Yes. Does one do with that 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-294a]]
 
-The past aggregate of material form exists, the future aggregate of material form exists, the present aggregate of material form exists? ^5-294a
+The past aggregate of material form exists, the future aggregate of material form exists, the present aggregate of material form exists? Yes. ^5-294a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-294b]]
 
-Yes. Are there three aggregates of material form? That should not be said…pe… The past five aggregates exist, the future five aggregates exist, ^5-294b
+Are there three aggregates of material form? That should not be said…pe… The past five aggregates exist, the future five aggregates exist, ^5-294b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-294c]]
 
@@ -6985,11 +7002,11 @@ The past eye faculty exists, the future eye faculty exists, the present eye facu
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-294j]]
 
-That should not be said…pe… The past twenty-two faculties exist, the future twenty-two faculties exist, the present twenty-two faculties exist? Yes. ^5-294j
+That should not be said…pe… The past twenty-two faculties exist, the future twenty-two faculties exist, the present twenty-two faculties exist? ^5-294j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-294k]]
 
-Are there sixty-six faculties? That should not be said…pe…
+Yes. Are there sixty-six faculties? That should not be said…pe…
 A past wheel-turning king exists, a future wheel-turning king exists, ^5-294k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-294l]]
@@ -7309,20 +7326,20 @@ Is the past the aggregates? Yes. Does the past exist? That should not be said…
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-297b]]
 
-That should not be said…pe… Is the past an element? Yes. Does the past exist? That should not be said…pe… Is the past the aggregates, elements, and bases? Yes. ^5-297b
+That should not be said…pe… Is the past an element? Yes. Does the past exist? That should not be said…pe… Is the past the aggregates, elements, and bases? ^5-297b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-297c]]
 
-Does the past exist? That should not be said…pe…
+Yes. Does the past exist? That should not be said…pe…
 Is the future the aggregates? Yes. Does the future exist? ^5-297c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-297d]]
 
-That should not be said…pe… Is the future a base? Yes. Does the future exist? That should not be said…pe… Is the future an element? Yes. ^5-297d
+That should not be said…pe… Is the future a base? Yes. Does the future exist? That should not be said…pe… Is the future an element? ^5-297d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-297e]]
 
-Does the future exist? That should not be said…pe… Is the future the aggregates, elements, and bases? Yes. Does the future exist? ^5-297e
+Yes. Does the future exist? That should not be said…pe… Is the future the aggregates, elements, and bases? Yes. Does the future exist? ^5-297e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-297f]]
 
@@ -7335,11 +7352,11 @@ That should not be said…pe… Is the present a base, and does the present exis
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-297h]]
 
-That should not be said…pe… Is the present an element, and does the present exist? Yes. ^5-297h
+That should not be said…pe… Is the present an element, and does the present exist? Yes. Is the past an element, and does the past exist? ^5-297h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-297i]]
 
-Is the past an element, and does the past exist? That should not be said…pe… Is the present the aggregates, elements, and bases, and does the present exist? Yes. Is the past the aggregates, elements, and bases, and does the past exist? ^5-297i
+That should not be said…pe… Is the present the aggregates, elements, and bases, and does the present exist? Yes. Is the past the aggregates, elements, and bases, and does the past exist? ^5-297i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-297j]]
 
@@ -7369,11 +7386,11 @@ That should not be said…pe… Is the past a base, and does the past not exist?
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-297p]]
 
-That should not be said…pe… Is the past an element, and does the past not exist? Yes. ^5-297p
+That should not be said…pe… Is the past an element, and does the past not exist? Yes. Is the present an element, and does the present not exist? ^5-297p
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-297q]]
 
-Is the present an element, and does the present not exist? That should not be said…pe… Is the past the aggregates, elements, and bases, and does the past not exist? Yes. Is the present the aggregates, elements, and bases, and does the present not exist? ^5-297q
+That should not be said…pe… Is the past the aggregates, elements, and bases, and does the past not exist? Yes. Is the present the aggregates, elements, and bases, and does the present not exist? ^5-297q
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-297r]]
 
@@ -7391,11 +7408,11 @@ Is past material form an aggregate? ^5-297t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-297u]]
 
-Yes. Does past material form exist? That should not be said…pe… Is past material form a base? ^5-297u
+Yes. Does past material form exist? That should not be said…pe… Is past material form a base? Yes. Does past material form exist? ^5-297u
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-297v]]
 
-Yes. Does past material form exist? That should not be said…pe… Is past material form an element? Yes. Does past material form exist? That should not be said…pe… Is past material form an aggregate, an element, and a base? ^5-297v
+That should not be said…pe… Is past material form an element? Yes. Does past material form exist? That should not be said…pe… Is past material form an aggregate, an element, and a base? ^5-297v
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-297w]]
 
@@ -7466,20 +7483,20 @@ Is past feeling… past perception… are past formations… is past consciousne
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-297am]]
 
-That should not be said…pe… Is past consciousness a base…pe… an element…pe… is past consciousness an aggregate, an element, and a base? ^5-297am
+That should not be said…pe… Is past consciousness a base…pe… an element…pe… is past consciousness an aggregate, an element, and a base? Yes. ^5-297am
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-297an]]
 
-Yes. Does past consciousness exist? That should not be said…pe…
+Does past consciousness exist? That should not be said…pe…
 Is future consciousness an aggregate? Yes. Does future consciousness exist? ^5-297an
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-297ao]]
 
-That should not be said…pe… Is future consciousness a base…pe… an element…pe… is future consciousness an aggregate, an element, and a base? ^5-297ao
+That should not be said…pe… Is future consciousness a base…pe… an element…pe… is future consciousness an aggregate, an element, and a base? Yes. ^5-297ao
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-297ap]]
 
-Yes. Does future consciousness exist? That should not be said…pe…
+Does future consciousness exist? That should not be said…pe…
 Is present consciousness an aggregate, and does present consciousness exist? Yes. ^5-297ap
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-297aq]]
@@ -7516,11 +7533,11 @@ Is past consciousness an aggregate, and does past consciousness not exist? Yes. 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-297ay]]
 
-That should not be said…pe… Is past consciousness a base…pe… an element…pe… is past consciousness an aggregate, an element, and a base, and does past consciousness not exist? ^5-297ay
+That should not be said…pe… Is past consciousness a base…pe… an element…pe… is past consciousness an aggregate, an element, and a base, ^5-297ay
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-297az]]
 
-Yes. Is present consciousness an aggregate, an element, and a base, and does present consciousness not exist? ^5-297az
+and does past consciousness not exist? Yes. Is present consciousness an aggregate, an element, and a base, and does present consciousness not exist? ^5-297az
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-297ba]]
 
@@ -7542,11 +7559,11 @@ Is present consciousness an aggregate, an element, and a base, and does present 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-298a]]
 
-Should it not be said that "past and future aggregates, elements, and bases — these do not exist"? Yes. ^5-298a
+Should it not be said that "past and future aggregates, elements, and bases — these do not exist"? Yes. But did the Blessed One not say: ^5-298a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-298b]]
 
-But did the Blessed One not say: "Monks, there are these three pathways of language, pathways of naming, pathways of designation…pe… by the wise…pe…"? Is there really such a discourse? Yes. ^5-298b
+"Monks, there are these three pathways of language, pathways of naming, pathways of designation…pe… by the wise…pe…"? Is there really such a discourse? Yes. ^5-298b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-298c]]
 
@@ -7563,11 +7580,11 @@ internal or external, gross or subtle, inferior or superior, far or near — thi
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-298f]]
 
-Whatever feeling… whatever perception… whatever formations… whatever consciousness there is, whether past, future, or present…pe… this is called the aggregate of consciousness"? Is there really such a discourse? ^5-298f
+Whatever feeling… whatever perception… whatever formations… whatever consciousness there is, whether past, future, or present…pe… this is called the aggregate of consciousness"? ^5-298f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-298g]]
 
-Yes. In that case it should not be said that "past and future aggregates, elements, and bases — these do not exist."
+Is there really such a discourse? Yes. In that case it should not be said that "past and future aggregates, elements, and bases — these do not exist."
 The Discussion of Past Aggregates and So On is complete. ^5-298g
 
 ### Discussion of "Some of It Exists" ^5-7-0
@@ -7711,24 +7728,24 @@ which are unborn — these — exist? Yes. Do future states that are not bound t
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-300k]]
 
 Yes. Do future states that are bound to arise, which are unborn — these — not exist? That should not be said…pe…
-Should it not be said that "future states that are bound to arise — these exist"? ^5-300k
+Should it not be said that "future states that are bound to arise — these exist"? Yes. ^5-300k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-300l]]
 
-Yes. But isn't it the case that future states that are bound to arise will arise? Yes. If future states that are bound to arise will arise, ^5-300l
+But isn't it the case that future states that are bound to arise will arise? Yes. If future states that are bound to arise will arise, then surely you must also say: ^5-300l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-300m]]
 
-then surely you must also say: "Future states that are bound to arise — these exist."
-On the grounds that future states that are bound to arise will arise, do they exist? ^5-300m
+"Future states that are bound to arise — these exist."
+On the grounds that future states that are bound to arise will arise, do they exist? Yes. ^5-300m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-300n]]
 
-Yes. On the grounds that they will arise, are they present? That should not be said…pe… On the grounds that they will arise, are they present? ^5-300n
+On the grounds that they will arise, are they present? That should not be said…pe… On the grounds that they will arise, are they present? Yes. ^5-300n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-300o]]
 
-Yes. On the grounds that present states will cease, do they not exist? That should not be said…pe…
+On the grounds that present states will cease, do they not exist? That should not be said…pe…
 The Discussion of "Some of It Exists" is complete. ^5-300o
 
 ### Discussion of the Foundations of Mindfulness ^5-8-0
@@ -7829,11 +7846,11 @@ Yes. Since feeling is established… perception is established… volition is es
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-302g]]
 
 consciousness is established with regard to every phenomenon, are all phenomena foundations of consciousness? That should not be said…pe…
-Are all phenomena foundations of mindfulness? ^5-302g
+Are all phenomena foundations of mindfulness? Yes. ^5-302g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-302h]]
 
-Yes. Do all beings have mindfulness established, possess mindfulness, are they possessed of mindfulness; is mindfulness present in all beings? That should not be said…pe… ^5-302h
+Do all beings have mindfulness established, possess mindfulness, are they possessed of mindfulness; is mindfulness present in all beings? That should not be said…pe… ^5-302h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-303a]]
 
@@ -7927,20 +7944,20 @@ Does the future exist? It exists in a certain way, and in a certain way it does 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-304d]]
 
-Is the thing that exists the same thing that does not exist? That should not be said…pe… Is the thing that exists the same thing that does not exist? Yes. ^5-304d
+Is the thing that exists the same thing that does not exist? That should not be said…pe… Is the thing that exists the same thing that does not exist? Yes. Are the meaning of "exists" and the meaning of "does not exist," the meaning of "does not exist" ^5-304d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-304e]]
 
-Are the meaning of "exists" and the meaning of "does not exist," the meaning of "does not exist" and the meaning of "exists," the state of existing and the state of not existing, the state of not existing and the state of existing, whether as "exists" or as "does not exist," whether as "does not exist" or as "exists" — one and the same, one in meaning, equal, alike, of the same kind? ^5-304e
+and the meaning of "exists," the state of existing and the state of not existing, the state of not existing and the state of existing, whether as "exists" or as "does not exist," whether as "does not exist" or as "exists" — one and the same, one in meaning, equal, alike, of the same kind? ^5-304e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-304f]]
 
 That should not be said…pe…
-Does the present exist? It exists in a certain way, and in a certain way it does not exist. ^5-304f
+Does the present exist? It exists in a certain way, and in a certain way it does not exist. Is the thing that exists the same thing that does not exist? ^5-304f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-304g]]
 
-Is the thing that exists the same thing that does not exist? That should not be said…pe… Is the thing that exists the same thing that does not exist? Yes. Are the meaning of "exists" and the meaning of "does not exist"…pe… equal, alike, of the same kind? That should not be said…pe… ^5-304g
+That should not be said…pe… Is the thing that exists the same thing that does not exist? Yes. Are the meaning of "exists" and the meaning of "does not exist"…pe… equal, alike, of the same kind? That should not be said…pe… ^5-304g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-305a]]
 
@@ -7957,19 +7974,19 @@ Are the meaning of "exists" and the meaning of "does not exist," the meaning of 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-305d]]
 
 whether as "exists" or as "does not exist," whether as "does not exist" or as "exists" — one and the same, one in meaning, equal, alike, of the same kind? That should not be said…pe…
-Does the future exist in a certain way, and in a certain way not exist? ^5-305d
+Does the future exist in a certain way, and in a certain way not exist? Yes. ^5-305d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-305e]]
 
-Yes. How does it exist, and how does it not exist? The future exists in the sense that it is future; the future does not exist in the sense that it is past; the future does not exist in the sense that it is present. ^5-305e
+How does it exist, and how does it not exist? The future exists in the sense that it is future; the future does not exist in the sense that it is past; the future does not exist in the sense that it is present. ^5-305e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-305f]]
 
-Is the thing that exists the same thing that does not exist? That should not be said…pe… Is the thing that exists the same thing that does not exist? Yes. Are the meaning of "exists" and the meaning of "does not exist," the meaning of "does not exist" ^5-305f
+Is the thing that exists the same thing that does not exist? That should not be said…pe… Is the thing that exists the same thing that does not exist? Yes. Are the meaning of "exists" and the meaning of "does not exist," the meaning of "does not exist" and the meaning of "exists"…pe… ^5-305f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-305g]]
 
-and the meaning of "exists"…pe… equal, alike, of the same kind? That should not be said…pe…
+equal, alike, of the same kind? That should not be said…pe…
 Does the present exist in a certain way, and in a certain way not exist? Yes. How does it exist, and how does it not exist? ^5-305g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-305h]]
@@ -8011,11 +8028,11 @@ whether as "exists" or as "does not exist," whether as "does not exist" or as "e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-306d]]
 
-Does feeling… perception… do formations… does consciousness exist? It exists in a certain way, and in a certain way it does not exist. ^5-306d
+Does feeling… perception… do formations… does consciousness exist? It exists in a certain way, and in a certain way it does not exist. Is the thing that exists the same thing that does not exist? ^5-306d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-306e]]
 
-Is the thing that exists the same thing that does not exist? That should not be said…pe… Is the thing that exists the same thing that does not exist? Yes. Are the meaning of "exists" and the meaning of "does not exist"…pe… equal, alike, of the same kind? That should not be said…pe… ^5-306e
+That should not be said…pe… Is the thing that exists the same thing that does not exist? Yes. Are the meaning of "exists" and the meaning of "does not exist"…pe… equal, alike, of the same kind? That should not be said…pe… ^5-306e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-306f]]
 
@@ -8023,11 +8040,11 @@ Does material form exist in a certain way, and in a certain way not exist? Yes. 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-306g]]
 
-material form does not exist in the sense that it is perception…pe… material form does not exist in the sense that it is formations…pe… material form does not exist in the sense that it is consciousness. ^5-306g
+material form does not exist in the sense that it is perception…pe… material form does not exist in the sense that it is formations…pe… material form does not exist in the sense that it is consciousness. Is the thing that exists the same thing that does not exist? ^5-306g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-306h]]
 
-Is the thing that exists the same thing that does not exist? That should not be said…pe… Is the thing that exists the same thing that does not exist? Yes. Are the meaning of "exists" and the meaning of "does not exist"…pe… equal, alike, of the same kind? That should not be said…pe… ^5-306h
+That should not be said…pe… Is the thing that exists the same thing that does not exist? Yes. Are the meaning of "exists" and the meaning of "does not exist"…pe… equal, alike, of the same kind? That should not be said…pe… ^5-306h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-306i]]
 
@@ -8052,11 +8069,11 @@ Does material form exist in the sense that it is feeling…pe… does material f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-306n]]
 
-do formations… does consciousness exist in the sense that it is material form… ^5-306n
+do formations… does consciousness exist in the sense that it is material form… does consciousness exist in the sense that it is feeling… does consciousness exist in the sense that it is perception… does consciousness exist in the sense that it is formations? ^5-306n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-306o]]
 
-does consciousness exist in the sense that it is feeling… does consciousness exist in the sense that it is perception… does consciousness exist in the sense that it is formations? That should not be said…pe… In that case, material form exists in a certain way and in a certain way does not exist; feeling… perception… formations… consciousness exists in a certain way and in a certain way does not exist. ^5-306o
+That should not be said…pe… In that case, material form exists in a certain way and in a certain way does not exist; feeling… perception… formations… consciousness exists in a certain way and in a certain way does not exist. ^5-306o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-306p]]
 
@@ -8079,74 +8096,75 @@ The Great Chapter. ^5-306q
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-307a]]
 
-Does an arahant have impure emissions of semen? Yes. ^5-307a
+Does an arahant have impure emissions of semen? Yes. Does an arahant have lust, sensual lust, obsession by sensual lust, ^5-307a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-307b]]
 
-Does an arahant have lust, sensual lust, obsession by sensual lust, the fetter of sensual lust, the flood of sensuality, the bond of sensuality, the hindrance of sensual desire? ^5-307b
+the fetter of sensual lust, the flood of sensuality, the bond of sensuality, the hindrance of sensual desire? That should not be said. …pe… ^5-307b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-307c]]
 
-That should not be said. …pe…
-Does an arahant have no lust, sensual lust, obsession by sensual lust, the fetter of sensual lust, the flood of sensuality, the bond of sensuality, the hindrance of sensual desire? ^5-307c
+Does an arahant have no lust, sensual lust, obsession by sensual lust, the fetter of sensual lust, the flood of sensuality, the bond of sensuality, the hindrance of sensual desire? Yes. ^5-307c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-307d]]
 
-Yes. ^5-307d
+If an arahant has no lust, sensual lust, obsession by sensual lust, the fetter of sensual lust, the flood of sensuality, the bond of sensuality, the hindrance of sensual desire, ^5-307d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-307e]]
 
-If an arahant has no lust, sensual lust, obsession by sensual lust, the fetter of sensual lust, the flood of sensuality, the bond of sensuality, the hindrance of sensual desire, ^5-307e
+then surely you must not say: "An arahant has impure emissions of semen."
+Does an ordinary person have impure emissions of semen, ^5-307e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-307f]]
 
-then surely you must not say: "An arahant has impure emissions of semen." ^5-307f
+and does that person have lust, sensual lust, obsession by sensual lust, the fetter of sensual lust, the flood of sensuality, the bond of sensuality, the hindrance of sensual desire? Yes. ^5-307f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-307g]]
 
-Does an ordinary person have impure emissions of semen, and does that person have lust, sensual lust, obsession by sensual lust, the fetter of sensual lust, the flood of sensuality, the bond of sensuality, the hindrance of sensual desire? ^5-307g
+Does an arahant have impure emissions of semen, and does that person have lust, sensual lust, obsession by sensual lust …pe… the hindrance of sensual desire? ^5-307g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-307h]]
 
-Yes. Does an arahant have impure emissions of semen, and does that person have lust, sensual lust, obsession by sensual lust …pe… the hindrance of sensual desire? That should not be said. …pe… ^5-307h
+That should not be said. …pe…
+Does an arahant have impure emissions of semen, while that person has no lust, sensual lust, obsession by sensual lust …pe… ^5-307h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-307i]]
 
-Does an arahant have impure emissions of semen, while that person has no lust, sensual lust, obsession by sensual lust …pe… ^5-307i
+the hindrance of sensual desire? Yes. Does an ordinary person have impure emissions of semen, while that person has no lust, sensual lust, obsession by sensual lust …pe… ^5-307i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-307j]]
 
-the hindrance of sensual desire? Yes. ^5-307j
+the hindrance of sensual desire? That should not be said. …pe…
+Does an arahant have impure emissions of semen? Yes. ^5-307j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-307k]]
 
-Does an ordinary person have impure emissions of semen, while that person has no lust, sensual lust, obsession by sensual lust …pe… the hindrance of sensual desire? ^5-307k
+In what sense? Well, deities of Māra bring impure emissions of semen to an arahant. ^5-307k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-307l]]
 
-That should not be said. …pe…
-Does an arahant have impure emissions of semen? Yes. In what sense? Well, deities of Māra bring impure emissions of semen to an arahant. ^5-307l
+Do deities of Māra bring impure emissions of semen to an arahant? Yes. Do deities of Māra have impure emissions of semen? ^5-307l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-307m]]
 
-Do deities of Māra bring impure emissions of semen to an arahant? Yes. ^5-307m
+That should not be said. …pe…
+Do deities of Māra have no impure emissions of semen? Yes. ^5-307m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-307n]]
 
-Do deities of Māra have impure emissions of semen? That should not be said. …pe…
-Do deities of Māra have no impure emissions of semen? ^5-307n
+If deities of Māra have no impure emissions of semen, then surely you must not say: ^5-307n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-307o]]
 
-Yes. If deities of Māra have no impure emissions of semen, then surely you must not say: "Deities of Māra bring impure emissions of semen to an arahant." ^5-307o
+"Deities of Māra bring impure emissions of semen to an arahant." ^5-307o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-307p]]
 
-Do deities of Māra bring impure emissions of semen to an arahant? Yes. ^5-307p
+Do deities of Māra bring impure emissions of semen to an arahant? Yes. Do deities of Māra bring their own impure emissions of semen, ^5-307p
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-307q]]
 
-Do deities of Māra bring their own impure emissions of semen, do they bring the impure emissions of semen of others, do they bring that person's own impure emissions of semen? ^5-307q
+do they bring the impure emissions of semen of others, do they bring that person's own impure emissions of semen? ^5-307q
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-307r]]
 
@@ -8155,11 +8173,11 @@ Do deities of Māra bring the impure emissions of semen neither of themselves, n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-307s]]
 
-Yes. ^5-307s
+Yes. If deities of Māra bring the impure emissions of semen neither of themselves, nor of others, nor of that person, ^5-307s
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-307t]]
 
-If deities of Māra bring the impure emissions of semen neither of themselves, nor of others, nor of that person, then surely you must not say: "Deities of Māra bring impure emissions of semen to an arahant." ^5-307t
+then surely you must not say: "Deities of Māra bring impure emissions of semen to an arahant." ^5-307t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-307u]]
 
@@ -8204,11 +8222,11 @@ Does an arahant have perplexity, and does that person have perplexity about the 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-308j]]
 
-Does an arahant have perplexity, while that person has no perplexity about the teacher …pe… about things dependently arisen through specific conditionality? ^5-308j
+Does an arahant have perplexity, while that person has no perplexity about the teacher …pe… about things dependently arisen through specific conditionality? Yes. ^5-308j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-308k]]
 
-Yes. Does an ordinary person have perplexity, while that person has no perplexity about the teacher …pe… about things dependently arisen through specific conditionality? ^5-308k
+Does an ordinary person have perplexity, while that person has no perplexity about the teacher …pe… about things dependently arisen through specific conditionality? ^5-308k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-308l]]
 
@@ -8230,11 +8248,10 @@ Do all who eat, drink, chew and taste have impure emissions of semen? ^5-308o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-308p]]
 
-Yes. Children eat, drink, chew and taste — do children have impure emissions of semen? ^5-308p
+Yes. Children eat, drink, chew and taste — do children have impure emissions of semen? That should not be said. ^5-308p
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-308q]]
 
-That should not be said.
 Eunuchs eat, drink, chew and taste — do eunuchs have impure emissions of semen? That should not be said. …pe… ^5-308q
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-308r]]
@@ -8344,15 +8361,15 @@ If an arahant has developed the path for the abandoning of lust, then surely you
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-311c]]
 
-Does an arahant have impure emissions of semen? Yes. But isn't it the case that, for the abandoning of lust, an arahant has developed the foundations of mindfulness …pe… developed the right efforts … ^5-311c
+Does an arahant have impure emissions of semen? Yes. But isn't it the case that, for the abandoning of lust, an arahant has developed the foundations of mindfulness …pe… ^5-311c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-311d]]
 
-developed the bases of spiritual power … developed the faculties … developed the powers …pe… developed the awakening factors? Yes. If, ^5-311d
+developed the right efforts … developed the bases of spiritual power … developed the faculties … developed the powers …pe… developed the awakening factors? Yes. ^5-311d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-311e]]
 
-for the abandoning of lust, an arahant has developed the awakening factors, then surely you must not say: "An arahant has impure emissions of semen." ^5-311e
+If, for the abandoning of lust, an arahant has developed the awakening factors, then surely you must not say: "An arahant has impure emissions of semen." ^5-311e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-311f]]
 
@@ -8360,11 +8377,11 @@ Does an arahant have impure emissions of semen? Yes. But isn't it the case that,
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-311g]]
 
-developed the awakening factors? Yes. If, for the abandoning of fearlessness of wrongdoing, an arahant has developed the awakening factors, ^5-311g
+developed the awakening factors? Yes. If, for the abandoning of fearlessness of wrongdoing, an arahant has developed the awakening factors, then surely you must not say: ^5-311g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-311h]]
 
-then surely you must not say: "An arahant has impure emissions of semen."
+"An arahant has impure emissions of semen."
 Does an arahant have impure emissions of semen? Yes. ^5-311h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-311i]]
@@ -8397,11 +8414,11 @@ Does an arahant have impure emissions of semen? An arahant skilled in their own 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-312b]]
 
-an arahant skilled in others' fields has no impure emissions of semen. Does an arahant skilled in their own field have impure emissions of semen? Yes. ^5-312b
+an arahant skilled in others' fields has no impure emissions of semen. Does an arahant skilled in their own field have impure emissions of semen? ^5-312b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-312c]]
 
-Does an arahant skilled in others' fields have impure emissions of semen? That should not be said. …pe… ^5-312c
+Yes. Does an arahant skilled in others' fields have impure emissions of semen? That should not be said. …pe… ^5-312c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-312d]]
 
@@ -8410,11 +8427,11 @@ Does an arahant skilled in others' fields have no impure emissions of semen? Yes
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-312e]]
 
 That should not be said. …pe…
-An arahant skilled in their own field has abandoned lust — does that person have impure emissions of semen? ^5-312e
+An arahant skilled in their own field has abandoned lust — does that person have impure emissions of semen? Yes. ^5-312e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-312f]]
 
-Yes. An arahant skilled in others' fields has abandoned lust — does that person have impure emissions of semen? That should not be said. …pe… ^5-312f
+An arahant skilled in others' fields has abandoned lust — does that person have impure emissions of semen? That should not be said. …pe… ^5-312f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-312g]]
 
@@ -8447,11 +8464,11 @@ An arahant skilled in others' fields is free of lust, free from hatred, free fro
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-312n]]
 
 That should not be said. …pe…
-An arahant skilled in others' fields has abandoned lust — does that person have no impure emissions of semen? Yes. ^5-312n
+An arahant skilled in others' fields has abandoned lust — does that person have no impure emissions of semen? ^5-312n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-312o]]
 
-An arahant skilled in their own field has abandoned lust — does that person have no impure emissions of semen? That should not be said. …pe… ^5-312o
+Yes. An arahant skilled in their own field has abandoned lust — does that person have no impure emissions of semen? That should not be said. …pe… ^5-312o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-312p]]
 
@@ -8476,11 +8493,11 @@ An arahant skilled in their own field has developed the awakening factors for th
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-312u]]
 
 That should not be said. …pe…
-An arahant skilled in others' fields is free of lust, free from hatred, free from delusion …pe… ^5-312u
+An arahant skilled in others' fields is free of lust, free from hatred, free from delusion …pe… what is to be realized has been realized — ^5-312u
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-312v]]
 
-what is to be realized has been realized — does that person have no impure emissions of semen? Yes. An arahant skilled in their own field is free of lust, free from hatred, free from delusion …pe… ^5-312v
+does that person have no impure emissions of semen? Yes. An arahant skilled in their own field is free of lust, free from hatred, free from delusion …pe… ^5-312v
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-312w]]
 
@@ -8556,11 +8573,11 @@ Does an ordinary person have lack of knowledge, ^5-314e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-314f]]
 
-and does that person have ignorance, the flood of ignorance, the bond of ignorance, the tendency to ignorance, obsession by ignorance, the fetter of ignorance, the hindrance of ignorance? ^5-314f
+and does that person have ignorance, the flood of ignorance, the bond of ignorance, the tendency to ignorance, obsession by ignorance, the fetter of ignorance, the hindrance of ignorance? Yes. ^5-314f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-314g]]
 
-Yes. Does an arahant have lack of knowledge, and does that person have ignorance, the flood of ignorance, the bond of ignorance, the tendency to ignorance, obsession by ignorance, the fetter of ignorance, the hindrance of ignorance? ^5-314g
+Does an arahant have lack of knowledge, and does that person have ignorance, the flood of ignorance, the bond of ignorance, the tendency to ignorance, obsession by ignorance, the fetter of ignorance, the hindrance of ignorance? ^5-314g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-314h]]
 
@@ -8573,11 +8590,10 @@ no tendency to ignorance, no obsession by ignorance, no fetter of ignorance, no 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-314j]]
 
-while that person has no ignorance, no flood of ignorance, no bond of ignorance, no tendency to ignorance, no obsession by ignorance, no fetter of ignorance, no hindrance of ignorance? ^5-314j
+while that person has no ignorance, no flood of ignorance, no bond of ignorance, no tendency to ignorance, no obsession by ignorance, no fetter of ignorance, no hindrance of ignorance? That should not be said. ^5-314j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-314k]]
 
-That should not be said.
 Does an arahant have lack of knowledge? Yes. Would an arahant, overcome by lack of knowledge, kill living beings, take what is not given, ^5-314k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-314l]]
@@ -8591,11 +8607,11 @@ Does an ordinary person have lack of knowledge, ^5-314m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-314n]]
 
-and would an ordinary person, overcome by lack of knowledge, kill living beings, take what is not given, speak falsely …pe… raid villages, raid towns? ^5-314n
+and would an ordinary person, overcome by lack of knowledge, kill living beings, take what is not given, speak falsely …pe… raid villages, raid towns? Yes. ^5-314n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-314o]]
 
-Yes. Does an arahant have lack of knowledge, and would an arahant, overcome by lack of knowledge, kill living beings, take what is not given …pe… raid villages, raid towns? ^5-314o
+Does an arahant have lack of knowledge, and would an arahant, overcome by lack of knowledge, kill living beings, take what is not given …pe… raid villages, raid towns? ^5-314o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-314p]]
 
@@ -8663,10 +8679,11 @@ Does an arahant have lack of knowledge? Yes. But isn't it the case that an araha
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-315b]]
 
-If an arahant's lust is abandoned, cut off at the root, made like a palm stump, done away with, no longer subject to arising in the future, then surely you must not say: "An arahant has lack of knowledge." ^5-315b
+If an arahant's lust is abandoned, cut off at the root, made like a palm stump, done away with, no longer subject to arising in the future, then surely you must not say: ^5-315b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-315c]]
 
+"An arahant has lack of knowledge."
 Does an arahant have lack of knowledge? Yes. But isn't it the case that an arahant's hatred is abandoned …pe… delusion is abandoned …pe… ^5-315c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-315d]]
@@ -8675,10 +8692,11 @@ fearlessness of wrongdoing is abandoned, cut off at the root, made like a palm s
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-315e]]
 
-If an arahant's fearlessness of wrongdoing is abandoned, cut off at the root, made like a palm stump, done away with, no longer subject to arising in the future, then surely you must not say: "An arahant has lack of knowledge." ^5-315e
+If an arahant's fearlessness of wrongdoing is abandoned, cut off at the root, made like a palm stump, done away with, no longer subject to arising in the future, then surely you must not say: ^5-315e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-315f]]
 
+"An arahant has lack of knowledge."
 Does an arahant have lack of knowledge? Yes. But isn't it the case that an arahant has developed the path for the abandoning of lust …pe… developed the awakening factors? Yes. ^5-315f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-315g]]
@@ -8696,11 +8714,11 @@ Yes. If, for the abandoning of fearlessness of wrongdoing, an arahant has develo
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-315j]]
 
-Does an arahant have lack of knowledge? Yes. But isn't it the case that an arahant is free of lust, free from hatred, free from delusion …pe… what is to be realized has been realized? ^5-315j
+Does an arahant have lack of knowledge? Yes. But isn't it the case that an arahant is free of lust, free from hatred, free from delusion …pe… what is to be realized has been realized? Yes. ^5-315j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-315k]]
 
-Yes. If an arahant is free of lust …pe… what is to be realized has been realized, then surely you must not say: "An arahant has lack of knowledge." ^5-315k
+If an arahant is free of lust …pe… what is to be realized has been realized, then surely you must not say: "An arahant has lack of knowledge." ^5-315k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-316a]]
 
@@ -8737,11 +8755,11 @@ An arahant skilled in others' fields has developed the awakening factors for the
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-316i]]
 
-An arahant skilled in their own field, for the abandoning of hatred …pe… for the abandoning of delusion …pe… for the abandoning of fearlessness of wrongdoing, has developed the path …pe… ^5-316i
+An arahant skilled in their own field, for the abandoning of hatred …pe… for the abandoning of delusion …pe… for the abandoning of fearlessness of wrongdoing, has developed the path …pe… developed the awakening factors — ^5-316i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-316j]]
 
-developed the awakening factors — does that person have lack of knowledge? Yes. An arahant skilled in others' fields has developed the awakening factors for the abandoning of fearlessness of wrongdoing — does that person have lack of knowledge? ^5-316j
+does that person have lack of knowledge? Yes. An arahant skilled in others' fields has developed the awakening factors for the abandoning of fearlessness of wrongdoing — does that person have lack of knowledge? ^5-316j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-316k]]
 
@@ -8755,19 +8773,19 @@ An arahant skilled in others' fields is free of lust, free from hatred, free fro
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-316m]]
 
 That should not be said. …pe…
-An arahant skilled in others' fields has abandoned lust — does that person have no lack of knowledge? Yes. ^5-316m
+An arahant skilled in others' fields has abandoned lust — does that person have no lack of knowledge? ^5-316m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-316n]]
 
-An arahant skilled in their own field has abandoned lust — does that person have no lack of knowledge? That should not be said. …pe… ^5-316n
+Yes. An arahant skilled in their own field has abandoned lust — does that person have no lack of knowledge? That should not be said. …pe… ^5-316n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-316o]]
 
-An arahant skilled in others' fields has abandoned hatred …pe… abandoned delusion …pe… abandoned fearlessness of wrongdoing — does that person have no lack of knowledge? Yes. ^5-316o
+An arahant skilled in others' fields has abandoned hatred …pe… abandoned delusion …pe… abandoned fearlessness of wrongdoing — does that person have no lack of knowledge? ^5-316o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-316p]]
 
-An arahant skilled in their own field has abandoned fearlessness of wrongdoing — does that person have no lack of knowledge? That should not be said. …pe… ^5-316p
+Yes. An arahant skilled in their own field has abandoned fearlessness of wrongdoing — does that person have no lack of knowledge? That should not be said. …pe… ^5-316p
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-316q]]
 
@@ -8820,11 +8838,11 @@ Knowing and seeing ‘This is suffering,’ monks, the destruction of the taints
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-317h]]
 
-knowing and seeing ‘This is the cessation of suffering,’ the destruction of the taints comes about; knowing and seeing ‘This is the way leading to the cessation of suffering,’ the destruction of the taints comes about. ^5-317h
+knowing and seeing ‘This is the cessation of suffering,’ the destruction of the taints comes about; knowing and seeing ‘This is the way leading to the cessation of suffering,’ ^5-317h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-317i]]
 
-Knowing in this way, monks, seeing in this way, the destruction of the taints comes about"?[^f54] ^5-317i
+the destruction of the taints comes about. Knowing in this way, monks, seeing in this way, the destruction of the taints comes about"?[^f54] ^5-317i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-317j]]
 
@@ -8879,11 +8897,11 @@ Should it not be said that "an arahant has lack of knowledge"? Yes. But isn't it
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-317u]]
 
-might not know the right road from the wrong one, might not know the names of grasses, sticks and trees? Yes. If an arahant might not know the personal and family names of women and men, might not know the right road from the wrong one, might not know the names of grasses, sticks and trees, ^5-317u
+might not know the right road from the wrong one, might not know the names of grasses, sticks and trees? Yes. If an arahant might not know the personal and family names of women and men, might not know the right road from the wrong one, ^5-317u
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-317v]]
 
-then surely you must also say: "An arahant has lack of knowledge."
+might not know the names of grasses, sticks and trees, then surely you must also say: "An arahant has lack of knowledge."
 An arahant might not know the personal and family names of women and men, ^5-317v
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-317w]]
@@ -8948,11 +8966,11 @@ Does an arahant have no uncertainty about the teacher, no uncertainty about the 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-318l]]
 
-If an arahant has no uncertainty about the teacher, no uncertainty about the teaching …pe… about things dependently arisen through specific conditionality, ^5-318l
+If an arahant has no uncertainty about the teacher, no uncertainty about the teaching …pe… about things dependently arisen through specific conditionality, then surely you must not say: ^5-318l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-318m]]
 
-then surely you must not say: "An arahant has uncertainty."
+"An arahant has uncertainty."
 Does an ordinary person have uncertainty, and does that person have uncertainty about the teacher, uncertainty about the teaching …pe… ^5-318m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-318n]]
@@ -8978,10 +8996,11 @@ Does an arahant have uncertainty? Yes. But isn't it the case that an arahant's l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-319b]]
 
-If an arahant's lust is abandoned, cut off at the root, made like a palm stump, done away with, no longer subject to arising in the future, then surely you must not say: "An arahant has uncertainty." ^5-319b
+If an arahant's lust is abandoned, cut off at the root, made like a palm stump, done away with, no longer subject to arising in the future, then surely you must not say: ^5-319b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-319c]]
 
+"An arahant has uncertainty."
 Does an arahant have uncertainty? Yes. But isn't it the case that an arahant's hatred is abandoned …pe… delusion is abandoned …pe… fearlessness of wrongdoing is abandoned …pe… ^5-319c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-319d]]
@@ -8990,11 +9009,11 @@ that the arahant has developed the path for the abandoning of lust …pe… deve
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-319e]]
 
-developed the awakening factors; isn't it the case that an arahant is free of lust, free from hatred, free from delusion …pe… what is to be realized has been realized? ^5-319e
+developed the awakening factors; isn't it the case that an arahant is free of lust, free from hatred, free from delusion …pe… what is to be realized has been realized? Yes. ^5-319e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-319f]]
 
-Yes. If an arahant is free of lust, free from hatred, free from delusion …pe… what is to be realized has been realized, then surely you must not say: "An arahant has uncertainty." ^5-319f
+If an arahant is free of lust, free from hatred, free from delusion …pe… what is to be realized has been realized, then surely you must not say: "An arahant has uncertainty." ^5-319f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-320a]]
 
@@ -9212,11 +9231,11 @@ Is an ordinary person helped by others, ^5-322e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-322f]]
 
-and are they led by others, trusting in others, dependent on others, bound up with others — do they not know, not see, are they confused and not clearly comprehending? ^5-322f
+and are they led by others, trusting in others, dependent on others, bound up with others — do they not know, not see, are they confused and not clearly comprehending? Yes. ^5-322f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-322g]]
 
-Yes. Is an arahant helped by others, and are they led by others, trusting in others, dependent on others, bound up with others — do they not know, not see, are they confused and not clearly comprehending? ^5-322g
+Is an arahant helped by others, and are they led by others, trusting in others, dependent on others, bound up with others — do they not know, not see, are they confused and not clearly comprehending? ^5-322g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-322h]]
 
@@ -9284,31 +9303,32 @@ about things dependently arisen through specific conditionality? That should not
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-323a]]
 
-Is an arahant helped by others? Yes. But isn't it the case that an arahant's lust is abandoned, cut off at the root, made like a palm stump, done away with, no longer subject to arising in the future? Yes. ^5-323a
+Is an arahant helped by others? Yes. But isn't it the case that an arahant's lust is abandoned, cut off at the root, made like a palm stump, done away with, no longer subject to arising in the future? ^5-323a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-323b]]
 
-If an arahant's lust is abandoned, cut off at the root, made like a palm stump, done away with, no longer subject to arising in the future, then surely you must not say: "An arahant is helped by others." ^5-323b
+Yes. If an arahant's lust is abandoned, cut off at the root, made like a palm stump, done away with, no longer subject to arising in the future, then surely you must not say: ^5-323b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-323c]]
 
-Is an arahant helped by others? Yes. But isn't it the case that an arahant's hatred is abandoned …pe… delusion is abandoned …pe… ^5-323c
+"An arahant is helped by others."
+Is an arahant helped by others? Yes. But isn't it the case that an arahant's hatred is abandoned …pe… ^5-323c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-323d]]
 
-fearlessness of wrongdoing is abandoned, cut off at the root, made like a palm stump, done away with, no longer subject to arising in the future …pe… that the arahant has developed the path for the abandoning of lust …pe… ^5-323d
+delusion is abandoned …pe… fearlessness of wrongdoing is abandoned, cut off at the root, made like a palm stump, done away with, no longer subject to arising in the future …pe… ^5-323d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-323e]]
 
-developed the awakening factors …pe… for the abandoning of hatred …pe… has developed the path for the abandoning of fearlessness of wrongdoing …pe… ^5-323e
+that the arahant has developed the path for the abandoning of lust …pe… developed the awakening factors …pe… for the abandoning of hatred …pe… has developed the path for the abandoning of fearlessness of wrongdoing …pe… ^5-323e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-323f]]
 
-developed the awakening factors …pe… isn't it the case that an arahant is free of lust, free from hatred, free from delusion …pe… what is to be realized has been realized? ^5-323f
+developed the awakening factors …pe… isn't it the case that an arahant is free of lust, free from hatred, free from delusion …pe… what is to be realized has been realized? Yes. ^5-323f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-323g]]
 
-Yes. If an arahant is free of lust, free from hatred, free from delusion, and what is to be realized has been realized, then surely you must not say: "An arahant is helped by others." ^5-323g
+If an arahant is free of lust, free from hatred, free from delusion, and what is to be realized has been realized, then surely you must not say: "An arahant is helped by others." ^5-323g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-324a]]
 
@@ -9557,19 +9577,19 @@ Does one who has entered the attainment have verbal expression? Yes. What is the
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-328c]]
 
 Does knowledge have sound as its range? That should not be said.
-Does one who has entered the attainment have verbal expression, while knowledge has the truths as its range and the ear has sound as its range? ^5-328c
+Does one who has entered the attainment have verbal expression, while knowledge has the truths as its range and the ear has sound as its range? Yes. ^5-328c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-328d]]
 
-Yes. If knowledge has the truths as its range and the ear has sound as its range, then surely you must not say: "One who has entered the attainment has verbal expression." ^5-328d
+If knowledge has the truths as its range and the ear has sound as its range, then surely you must not say: "One who has entered the attainment has verbal expression." ^5-328d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-328e]]
 
-Does one who has entered the attainment have verbal expression, while knowledge has the truths as its range and the ear has sound as its range? ^5-328e
+Does one who has entered the attainment have verbal expression, while knowledge has the truths as its range and the ear has sound as its range? Yes. Do two contacts, ^5-328e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-328f]]
 
-Yes. Do two contacts, two feelings, two perceptions, two volitions, two states of consciousness come together? That should not be said. ^5-328f
+two feelings, two perceptions, two volitions, two states of consciousness come together? That should not be said. ^5-328f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-329a]]
 
@@ -9591,11 +9611,11 @@ the base of infinite consciousness … the base of nothingness …pe… the base
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-329e]]
 
 That should not be said. …pe…
-Does one who has entered the earth kasiṇa attainment have no verbal expression? ^5-329e
+Does one who has entered the earth kasiṇa attainment have no verbal expression? Yes. ^5-329e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-329f]]
 
-Yes. If one who has entered the earth kasiṇa attainment has no verbal expression, then surely you must not say: "One who has entered the attainment has verbal expression." ^5-329f
+If one who has entered the earth kasiṇa attainment has no verbal expression, then surely you must not say: "One who has entered the attainment has verbal expression." ^5-329f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-329g]]
 
@@ -9603,11 +9623,11 @@ Does one who has entered the water kasiṇa … the fire kasiṇa … the air ka
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-329h]]
 
-the base of infinite space … the base of infinite consciousness … the base of nothingness … the base of neither perception nor non-perception have no verbal expression? ^5-329h
+the base of infinite space … the base of infinite consciousness … the base of nothingness … the base of neither perception nor non-perception have no verbal expression? Yes. ^5-329h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-329i]]
 
-Yes. If one who has entered the base of neither perception nor non-perception has no verbal expression, then surely you must not say: "One who has entered the attainment has verbal expression." ^5-329i
+If one who has entered the base of neither perception nor non-perception has no verbal expression, then surely you must not say: "One who has entered the attainment has verbal expression." ^5-329i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-329j]]
 
@@ -9628,24 +9648,24 @@ Does one who has entered a mundane meditative attainment have no verbal expressi
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-329n]]
 
-Yes. If one who has entered a mundane meditative attainment has no verbal expression, ^5-329n
+Yes. If one who has entered a mundane meditative attainment has no verbal expression, then surely you must not say: ^5-329n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-329o]]
 
-then surely you must not say: "One who has entered the attainment has verbal expression."
-Does one who has entered the first mundane jhāna have no verbal expression? ^5-329o
+"One who has entered the attainment has verbal expression."
+Does one who has entered the first mundane jhāna have no verbal expression? Yes. ^5-329o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-329p]]
 
-Yes. If one who has entered the first mundane jhāna has no verbal expression, then surely you must not say: "One who has entered the attainment has verbal expression." ^5-329p
+If one who has entered the first mundane jhāna has no verbal expression, then surely you must not say: "One who has entered the attainment has verbal expression." ^5-329p
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-329q]]
 
-Does one who has entered the second mundane jhāna … the third jhāna … the fourth jhāna have no verbal expression? ^5-329q
+Does one who has entered the second mundane jhāna … the third jhāna … the fourth jhāna have no verbal expression? Yes. ^5-329q
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-329r]]
 
-Yes. If one who has entered the fourth mundane jhāna has no verbal expression, then surely you must not say: "One who has entered the attainment has verbal expression." ^5-329r
+If one who has entered the fourth mundane jhāna has no verbal expression, then surely you must not say: "One who has entered the attainment has verbal expression." ^5-329r
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-330a]]
 
@@ -9705,11 +9725,11 @@ Should it not be said that "one who has entered the attainment has verbal expres
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-332b]]
 
-and that "one who has entered the first jhāna has thinking and holding the thought"? Yes. If the Blessed One declared that thinking and holding the thought are verbal formations, and that "one who has entered the first jhāna has thinking and holding the thought," ^5-332b
+and that "one who has entered the first jhāna has thinking and holding the thought"? Yes. If the Blessed One declared that thinking and holding the thought are verbal formations, ^5-332b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-332c]]
 
-then surely you must also say: "One who has entered the attainment has verbal expression." ^5-332c
+and that "one who has entered the first jhāna has thinking and holding the thought," then surely you must also say: "One who has entered the attainment has verbal expression." ^5-332c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-332d]]
 
@@ -9737,11 +9757,11 @@ Should it not be said that "one who has entered the attainment has verbal expres
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-332j]]
 
-and that "one who has entered the first jhāna has thinking and holding the thought"? Yes. If the Blessed One declared that speech originates from thinking, and that "one who has entered the first jhāna has thinking and holding the thought," ^5-332j
+and that "one who has entered the first jhāna has thinking and holding the thought"? Yes. If the Blessed One declared that speech originates from thinking, ^5-332j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-332k]]
 
-then surely you must also say: "One who has entered the attainment has verbal expression." ^5-332k
+and that "one who has entered the first jhāna has thinking and holding the thought," then surely you must also say: "One who has entered the attainment has verbal expression." ^5-332k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-332l]]
 
@@ -9879,11 +9899,11 @@ Is uttering "suffering" a factor of the path, included in the path? Yes. Do all 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-334b]]
 
-Do all who speak the word "suffering" develop the path? Yes. Foolish ordinary people speak the word "suffering" — do foolish ordinary people develop the path? ^5-334b
+Do all who speak the word "suffering" develop the path? Yes. Foolish ordinary people speak the word "suffering" — ^5-334b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-334c]]
 
-That should not be said. One who has killed their mother … one who has killed their father … one who has killed an arahant … one who has shed a Buddha's blood … ^5-334c
+do foolish ordinary people develop the path? That should not be said. One who has killed their mother … one who has killed their father … one who has killed an arahant … one who has shed a Buddha's blood … ^5-334c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-334d]]
 
@@ -9992,19 +10012,19 @@ accompanied by wrong view … accompanied by doubt … accompanied by sluggishne
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-336d]]
 
 That should not be said. …pe…
-Does a single state of consciousness stay for a whole day? Yes. ^5-336d
+Does a single state of consciousness stay for a whole day? Yes. With the very consciousness with which one sees a visible form with the eye, ^5-336d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-336e]]
 
-With the very consciousness with which one sees a visible form with the eye, does one hear a sound with the ear …pe… smell a smell with the nose … taste a taste with the tongue … ^5-336e
+does one hear a sound with the ear …pe… smell a smell with the nose … taste a taste with the tongue … ^5-336e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-336f]]
 
-touch a tangible with the body … know a mind-object with the mind …pe… with the very consciousness with which one knows a mind-object with the mind, does one see a visible form with the eye …pe… ^5-336f
+touch a tangible with the body … know a mind-object with the mind …pe… with the very consciousness with which one knows a mind-object with the mind, does one see a visible form with the eye …pe… hear a sound with the ear … ^5-336f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-336g]]
 
-hear a sound with the ear … smell a smell with the nose … taste a taste with the tongue …pe… touch a tangible with the body? That should not be said. …pe…
+smell a smell with the nose … taste a taste with the tongue …pe… touch a tangible with the body? That should not be said. …pe…
 Does a single state of consciousness stay for a whole day? ^5-336g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-336h]]
@@ -10088,18 +10108,20 @@ stay for two thousand eons … stay for four thousand eons … stay for eight th
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-337q]]
 
-is the lifespan of the Akaniṭṭha gods sixteen thousand eons, and does a single state of consciousness of the Akaniṭṭha gods stay for sixteen thousand eons? That should not be said. ^5-337q
+is the lifespan of the Akaniṭṭha gods sixteen thousand eons, and does a single state of consciousness of the Akaniṭṭha gods stay for sixteen thousand eons? ^5-337q
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-337r]]
 
-Does the consciousness of the gods who have reached the base of infinite space arise moment by moment and cease moment by moment? Yes. ^5-337r
+That should not be said.
+Does the consciousness of the gods who have reached the base of infinite space arise moment by moment and cease moment by moment? ^5-337r
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-337s]]
 
-Do the gods who have reached the base of infinite space pass away moment by moment and arise moment by moment? That should not be said. ^5-337s
+Yes. Do the gods who have reached the base of infinite space pass away moment by moment and arise moment by moment? ^5-337s
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-337t]]
 
+That should not be said.
 Does a single state of consciousness of the gods who have reached the base of infinite space stay for their whole lifespan? Yes. ^5-337t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-337u]]
@@ -10350,11 +10372,11 @@ That should not be said. Does one develop the path of arahantship gradually? Yes
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-340a]]
 
-What does a person practising for the realization of the fruit of stream-entry abandon by seeing suffering? ^5-340a
+What does a person practising for the realization of the fruit of stream-entry abandon by seeing suffering? They abandon a quarter of identity view, ^5-340a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-340b]]
 
-They abandon a quarter of identity view, doubt, clinging to rites and rituals, and the defilements that go together with them. Are they a quarter a stream-enterer and a quarter not a stream-enterer; a quarter one who has attained, ^5-340b
+doubt, clinging to rites and rituals, and the defilements that go together with them. Are they a quarter a stream-enterer and a quarter not a stream-enterer; a quarter one who has attained, ^5-340b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-340c]]
 
@@ -10370,11 +10392,11 @@ possessing unwavering confidence in the Buddha, … in the teaching …pe… in 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-340f]]
 
-What do they abandon by seeing the origin …pe… by seeing the cessation …pe… by seeing the path? ^5-340f
+What do they abandon by seeing the origin …pe… by seeing the cessation …pe… by seeing the path? They abandon a quarter of identity view, ^5-340f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-340g]]
 
-They abandon a quarter of identity view, doubt, clinging to rites and rituals, and the defilements that go together with them. Are they a quarter a stream-enterer and a quarter not a stream-enterer; a quarter one who has attained, ^5-340g
+doubt, clinging to rites and rituals, and the defilements that go together with them. Are they a quarter a stream-enterer and a quarter not a stream-enterer; a quarter one who has attained, ^5-340g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-340h]]
 
@@ -10390,11 +10412,11 @@ possessing unwavering confidence in the Buddha, … in the teaching …pe… in 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-341a]]
 
-What does a person practising for the realization of the fruit of once-returning abandon by seeing suffering? ^5-341a
+What does a person practising for the realization of the fruit of once-returning abandon by seeing suffering? They abandon a quarter of gross sensual lust, ^5-341a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-341b]]
 
-They abandon a quarter of gross sensual lust, gross ill will, and the defilements that go together with them. Are they a quarter a once-returner and a quarter not a once-returner; ^5-341b
+gross ill will, and the defilements that go together with them. Are they a quarter a once-returner and a quarter not a once-returner; ^5-341b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-341c]]
 
@@ -10406,11 +10428,11 @@ and a quarter one who does not dwell having touched it with the body? That shoul
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-341e]]
 
-by seeing the path? They abandon a quarter of gross sensual lust, gross ill will, and the defilements that go together with them. ^5-341e
+by seeing the path? They abandon a quarter of gross sensual lust, gross ill will, and the defilements that go together with them. Are they a quarter a once-returner ^5-341e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-341f]]
 
-Are they a quarter a once-returner and a quarter not a once-returner; a quarter one who has attained, obtained, reached and realized the fruit of once-returning, who dwells having entered it and dwells having touched it with the body, ^5-341f
+and a quarter not a once-returner; a quarter one who has attained, obtained, reached and realized the fruit of once-returning, who dwells having entered it and dwells having touched it with the body, ^5-341f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-341g]]
 
@@ -10524,11 +10546,11 @@ what is to be realized realized, and for a quarter is what is to be realized not
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-344a]]
 
-Should a person practising for the realization of the fruit of stream-entry, while seeing suffering, be called "one who is practising"? Yes. ^5-344a
+Should a person practising for the realization of the fruit of stream-entry, while seeing suffering, be called "one who is practising"? ^5-344a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-344b]]
 
-When suffering has been seen, should they be called "established in the fruit"? That should not be said. While seeing the origin …pe… ^5-344b
+Yes. When suffering has been seen, should they be called "established in the fruit"? That should not be said. While seeing the origin …pe… ^5-344b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-344c]]
 
@@ -10536,11 +10558,11 @@ while seeing the cessation, should they be called "one who is practising"? Yes. 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-344d]]
 
-Should a person practising for the realization of the fruit of stream-entry, while seeing the path, be called "one who is practising," and when the path has been seen, be called "established in the fruit"? Yes. ^5-344d
+Should a person practising for the realization of the fruit of stream-entry, while seeing the path, be called "one who is practising," and when the path has been seen, be called "established in the fruit"? ^5-344d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-344e]]
 
-While seeing suffering, should they be called "one who is practising," and when suffering has been seen, be called "established in the fruit"? ^5-344e
+Yes. While seeing suffering, should they be called "one who is practising," and when suffering has been seen, be called "established in the fruit"? ^5-344e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-344f]]
 
@@ -10565,11 +10587,11 @@ and when the path has been seen, should it not be said that they "should be call
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-344k]]
 
-while seeing the cessation, should they be called "one who is practising," and when the cessation has been seen, should it not be said that they "should be called established in the fruit"? ^5-344k
+while seeing the cessation, should they be called "one who is practising," and when the cessation has been seen, should it not be said that they "should be called established in the fruit"? Yes. ^5-344k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-344l]]
 
-Yes. While seeing the path, should they be called "one who is practising," and when the path has been seen, should it not be said that they "should be called established in the fruit"? That should not be said. …pe… ^5-344l
+While seeing the path, should they be called "one who is practising," and when the path has been seen, should it not be said that they "should be called established in the fruit"? That should not be said. …pe… ^5-344l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-344m]]
 
@@ -10594,11 +10616,11 @@ When suffering[^f79] has been seen, have the four truths been seen? Yes. Is the 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-345b]]
 
 That should not be said. …pe…
-When the aggregate of material form[^f80] has been seen as impermanent, have the five aggregates been seen as impermanent? ^5-345b
+When the aggregate of material form[^f80] has been seen as impermanent, have the five aggregates been seen as impermanent? Yes. ^5-345b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-345c]]
 
-Yes. Is the aggregate of material form the five aggregates? That should not be said. …pe…
+Is the aggregate of material form the five aggregates? That should not be said. …pe…
 When the eye base[^f81] has been seen as impermanent, ^5-345c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-345d]]
@@ -10607,11 +10629,11 @@ have the twelve bases been seen as impermanent? Yes. Is the eye base the twelve 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-345e]]
 
-When the eye element[^f82] has been seen as impermanent, have the eighteen elements been seen as impermanent? ^5-345e
+When the eye element[^f82] has been seen as impermanent, have the eighteen elements been seen as impermanent? Yes. ^5-345e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-345f]]
 
-Yes. Is the eye element the eighteen elements? That should not be said. …pe…
+Is the eye element the eighteen elements? That should not be said. …pe…
 When the eye faculty[^f83] has been seen as impermanent, ^5-345f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-345g]]
@@ -10640,11 +10662,11 @@ Does one realize the fruit of stream-entry by seventy-seven kinds of knowledge? 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-346a]]
 
-Should it not be said that "breakthrough is gradual"? Yes. ^5-346a
+Should it not be said that "breakthrough is gradual"? Yes. But did the Blessed One not say: "Monks, ^5-346a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-346b]]
 
-But did the Blessed One not say: "Monks, just as the great ocean slopes gradually, inclines gradually, shelves gradually, and does not drop off abruptly; likewise, monks, ^5-346b
+just as the great ocean slopes gradually, inclines gradually, shelves gradually, and does not drop off abruptly; likewise, monks, ^5-346b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-346c]]
 
@@ -10689,11 +10711,11 @@ whoever sees the way leading to the cessation of suffering also sees suffering, 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-346l]]
 
 Is there really such a discourse? Yes. In that case it should not be said that "breakthrough is gradual."
-Is breakthrough gradual? ^5-346l
+Is breakthrough gradual? Yes. ^5-346l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-346m]]
 
-Yes. But did the Blessed One not say:
+But did the Blessed One not say:
 "Together with their attainment of vision,
 three things are abandoned:
 identity view and doubt, ^5-346m
@@ -10703,24 +10725,24 @@ identity view and doubt, ^5-346m
 and rites and rituals, whatever there may be;
 they are freed from the four states of loss,
 and incapable of committing the six grave wrongs"?
-Is there really such a discourse? ^5-346n
+Is there really such a discourse? Yes. ^5-346n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-346o]]
 
-Yes. In that case it should not be said that "breakthrough is gradual."
-Is breakthrough gradual? Yes. ^5-346o
+In that case it should not be said that "breakthrough is gradual."
+Is breakthrough gradual? Yes. But did the Blessed One not say: "Monks, ^5-346o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-346p]]
 
-But did the Blessed One not say: "Monks, at the time when the dust-free, stainless eye of the teaching arises in a noble disciple — ‘whatever is subject to origin is all subject to cessation’ — together with the arising of vision, ^5-346p
+at the time when the dust-free, stainless eye of the teaching arises in a noble disciple — ‘whatever is subject to origin is all subject to cessation’ — together with the arising of vision, ^5-346p
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-346q]]
 
-monks, three fetters are abandoned in the noble disciple: identity view, doubt, and clinging to rites and rituals"? Is there really such a discourse? ^5-346q
+monks, three fetters are abandoned in the noble disciple: identity view, doubt, and clinging to rites and rituals"? ^5-346q
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-346r]]
 
-Yes. In that case it should not be said that "breakthrough is gradual."
+Is there really such a discourse? Yes. In that case it should not be said that "breakthrough is gradual."
 The Discussion of Gradual Breakthrough is complete. ^5-346r
 
 #### The Second Chapter ^5-10-11-0
@@ -10752,11 +10774,11 @@ Yes. If people understand the speech of the Buddha, the Blessed One, with mundan
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-347f]]
 
 "The speech of the Buddha, the Blessed One, is supramundane."
-But isn't it the case that ordinary people understand the speech of the Buddha, the Blessed One? ^5-347f
+But isn't it the case that ordinary people understand the speech of the Buddha, the Blessed One? Yes. ^5-347f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-347g]]
 
-Yes. If ordinary people understand the speech of the Buddha, the Blessed One, then surely you must not say: "The speech of the Buddha, the Blessed One, is supramundane." ^5-347g
+If ordinary people understand the speech of the Buddha, the Blessed One, then surely you must not say: "The speech of the Buddha, the Blessed One, is supramundane." ^5-347g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-348a]]
 
@@ -10802,11 +10824,11 @@ But isn't it the case that a supramundane state is not a basis for lust, not ent
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-349d]]
 
-If a supramundane state is not a basis for lust, not enticing, not desirable, not intoxicating, not binding, not infatuating, then surely you must not say: "The speech of the Buddha, ^5-349d
+If a supramundane state is not a basis for lust, not enticing, not desirable, not intoxicating, not binding, not infatuating, then surely you must not say: ^5-349d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-349e]]
 
-the Blessed One, is supramundane."
+"The speech of the Buddha, the Blessed One, is supramundane."
 Is the speech of the Buddha, the Blessed One, supramundane? Yes. ^5-349e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-349f]]
@@ -10820,11 +10842,11 @@ But isn't it the case that a supramundane state is not a basis for hatred, not a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-349h]]
 
-Yes. If a supramundane state is not a basis for hatred, not a basis for anger, not a basis for resentment, then surely you must not say: "The speech of the Buddha, ^5-349h
+Yes. If a supramundane state is not a basis for hatred, not a basis for anger, not a basis for resentment, then surely you must not say: ^5-349h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-349i]]
 
-the Blessed One, is supramundane."
+"The speech of the Buddha, the Blessed One, is supramundane."
 Is the speech of the Buddha, the Blessed One, supramundane? Yes. ^5-349i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-349j]]
@@ -10854,11 +10876,11 @@ Is the speech of the Buddha, the Blessed One, supramundane? Yes. Do all who hear
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-350b]]
 
 That should not be said. …pe…
-Do all who hear the speech of the Buddha, the Blessed One, develop the path? Yes. ^5-350b
+Do all who hear the speech of the Buddha, the Blessed One, develop the path? ^5-350b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-350c]]
 
-Foolish ordinary people hear the speech of the Buddha, the Blessed One — do foolish ordinary people develop the path? ^5-350c
+Yes. Foolish ordinary people hear the speech of the Buddha, the Blessed One — do foolish ordinary people develop the path? ^5-350c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-350d]]
 
@@ -10886,11 +10908,11 @@ Likewise, the Blessed One, with mundane speech, speaks of both mundane and supra
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-352a]]
 
-Is the speech of the Buddha, the Blessed One, mundane when he speaks of the mundane, and supramundane when he speaks of the supramundane? Yes. ^5-352a
+Is the speech of the Buddha, the Blessed One, mundane when he speaks of the mundane, and supramundane when he speaks of the supramundane? ^5-352a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-352b]]
 
-When he speaks of the mundane, does it strike a mundane ear, and when he speaks of the supramundane, does it strike a supramundane ear; ^5-352b
+Yes. When he speaks of the mundane, does it strike a mundane ear, and when he speaks of the supramundane, does it strike a supramundane ear; ^5-352b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-352c]]
 
@@ -10906,11 +10928,11 @@ Should it not be said that "the speech of the Buddha, the Blessed One, is mundan
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-352f]]
 
-But isn't it the case that the Blessed One speaks of both mundane and supramundane phenomena? Yes. If the Blessed One speaks of both mundane and supramundane phenomena, then surely you must also say: ^5-352f
+But isn't it the case that the Blessed One speaks of both mundane and supramundane phenomena? Yes. If the Blessed One speaks of both mundane and supramundane phenomena, ^5-352f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-352g]]
 
-"The speech of the Buddha, the Blessed One, is mundane when he speaks of the mundane, and supramundane when he speaks of the supramundane." ^5-352g
+then surely you must also say: "The speech of the Buddha, the Blessed One, is mundane when he speaks of the mundane, and supramundane when he speaks of the supramundane." ^5-352g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-352h]]
 
@@ -11045,15 +11067,15 @@ Yes. Are a disciple's past effort, past conduct, explanation of the teaching and
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-354f]]
 
 explanation of the teaching and instruction in the teaching? That should not be said. …pe…
-Is the power of the Tathāgata shared with disciples? Yes. ^5-354f
+Is the power of the Tathāgata shared with disciples? ^5-354f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-354g]]
 
-Is the Tathāgata a conqueror, a teacher, a Fully Awakened Buddha, all-knowing, all-seeing, lord of the teaching, the authority for the teaching? Yes. ^5-354g
+Yes. Is the Tathāgata a conqueror, a teacher, a Fully Awakened Buddha, all-knowing, all-seeing, lord of the teaching, the authority for the teaching? ^5-354g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-354h]]
 
-Is a disciple a conqueror, a teacher, a Fully Awakened Buddha, all-knowing, all-seeing, lord of the teaching, the authority for the teaching? ^5-354h
+Yes. Is a disciple a conqueror, a teacher, a Fully Awakened Buddha, all-knowing, all-seeing, lord of the teaching, the authority for the teaching? ^5-354h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-354i]]
 
@@ -11079,55 +11101,55 @@ Yes. Is a disciple all-knowing, all-seeing? That should not be said. …pe… ^5
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-355a]]
 
-Does a disciple know what is possible and what is impossible? Yes. ^5-355a
+Does a disciple know what is possible and what is impossible? Yes. If a disciple knows what is possible and what is impossible, then surely you must also say: ^5-355a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-355b]]
 
-If a disciple knows what is possible and what is impossible, then surely you must also say: "The knowledge, as it really is, of what is possible and what is impossible, a power of the Tathāgata, is shared with disciples." ^5-355b
+"The knowledge, as it really is, of what is possible and what is impossible, a power of the Tathāgata, is shared with disciples." ^5-355b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-355c]]
 
-Does a disciple know the result of actions undertaken in the past, the future and the present, in terms of their circumstances and their causes? ^5-355c
+Does a disciple know the result of actions undertaken in the past, the future and the present, in terms of their circumstances and their causes? Yes. ^5-355c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-355d]]
 
-Yes. ^5-355d
+If a disciple knows the result of actions undertaken in the past, the future and the present, in terms of their circumstances and their causes, then surely you must also say: ^5-355d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-355e]]
 
-If a disciple knows the result of actions undertaken in the past, the future and the present, in terms of their circumstances and their causes, then surely you must also say: "The knowledge, as it really is, of the result of actions undertaken in the past, the future and the present, in terms of their circumstances and their causes, a power of the Tathāgata, is shared with disciples." ^5-355e
+"The knowledge, as it really is, of the result of actions undertaken in the past, the future and the present, in terms of their circumstances and their causes, a power of the Tathāgata, is shared with disciples." ^5-355e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-355f]]
 
-Does a disciple know the way leading to all destinations? Yes. ^5-355f
+Does a disciple know the way leading to all destinations? Yes. If a disciple knows the way leading to all destinations, then surely you must also say: ^5-355f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-355g]]
 
-If a disciple knows the way leading to all destinations, then surely you must also say: "The knowledge, as it really is, of the way leading to all destinations, a power of the Tathāgata, is shared with disciples." ^5-355g
+"The knowledge, as it really is, of the way leading to all destinations, a power of the Tathāgata, is shared with disciples." ^5-355g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-355h]]
 
-Does a disciple know the world with its many elements and its different elements? Yes. ^5-355h
+Does a disciple know the world with its many elements and its different elements? Yes. If a disciple knows the world with its many elements and its different elements, then surely you must also say: ^5-355h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-355i]]
 
-If a disciple knows the world with its many elements and its different elements, then surely you must also say: "The knowledge, as it really is, of the world with its many elements and its different elements, a power of the Tathāgata, is shared with disciples." ^5-355i
+"The knowledge, as it really is, of the world with its many elements and its different elements, a power of the Tathāgata, is shared with disciples." ^5-355i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-355j]]
 
-Does a disciple know the different inclinations of beings? Yes. ^5-355j
+Does a disciple know the different inclinations of beings? Yes. If a disciple knows the different inclinations of beings, then surely you must also say: ^5-355j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-355k]]
 
-If a disciple knows the different inclinations of beings, then surely you must also say: "The knowledge, as it really is, of the different inclinations of beings, a power of the Tathāgata, is shared with disciples." ^5-355k
+"The knowledge, as it really is, of the different inclinations of beings, a power of the Tathāgata, is shared with disciples." ^5-355k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-355l]]
 
-Does a disciple know the defilement, the cleansing and the emergence of the jhānas, liberations, concentrations and attainments? ^5-355l
+Does a disciple know the defilement, the cleansing and the emergence of the jhānas, liberations, concentrations and attainments? Yes. ^5-355l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-355m]]
 
-Yes. If a disciple knows the defilement, the cleansing and the emergence of the jhānas, liberations, concentrations and attainments, then surely you must also say: ^5-355m
+If a disciple knows the defilement, the cleansing and the emergence of the jhānas, liberations, concentrations and attainments, then surely you must also say: ^5-355m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-355n]]
 
@@ -11135,24 +11157,25 @@ Yes. If a disciple knows the defilement, the cleansing and the emergence of the 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-355o]]
 
-Does a disciple know the recollection of past lives? Yes. ^5-355o
+Does a disciple know the recollection of past lives? Yes. If a disciple knows the recollection of past lives, then surely you must also say: ^5-355o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-355p]]
 
-If a disciple knows the recollection of past lives, then surely you must also say: "The knowledge, as it really is, of the recollection of past lives, a power of the Tathāgata, is shared with disciples."
+"The knowledge, as it really is, of the recollection of past lives, a power of the Tathāgata, is shared with disciples."
 Does a disciple know the passing away and rebirth of beings? Yes. ^5-355p
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-355q]]
 
-If a disciple knows the passing away and rebirth of beings, then surely you must also say: "The knowledge, as it really is, of the passing away and rebirth of beings, a power of the Tathāgata, is shared with disciples." ^5-355q
+If a disciple knows the passing away and rebirth of beings, then surely you must also say: "The knowledge, as it really is, of the passing away and rebirth of beings, ^5-355q
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-355r]]
 
-But isn't it the case that the Tathāgata's taints are destroyed and a disciple's taints are destroyed too? ^5-355r
+a power of the Tathāgata, is shared with disciples."
+But isn't it the case that the Tathāgata's taints are destroyed and a disciple's taints are destroyed too? Yes. ^5-355r
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-355s]]
 
-Yes. Is there any difference between the Tathāgata and a disciple, between one destruction of the taints and the other, between one liberation and the other? There is not. ^5-355s
+Is there any difference between the Tathāgata and a disciple, between one destruction of the taints and the other, between one liberation and the other? There is not. ^5-355s
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-355t]]
 
@@ -11178,19 +11201,19 @@ Yes. Is the knowledge, as it really is, of the passing away and rebirth of being
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-356d]]
 
 That should not be said. …pe…
-Is the knowledge, as it really is, of what is possible and what is impossible, a power of the Tathāgata, not shared with disciples? ^5-356d
+Is the knowledge, as it really is, of what is possible and what is impossible, a power of the Tathāgata, not shared with disciples? Yes. ^5-356d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-356e]]
 
-Yes. Is the knowledge, as it really is, of the destruction of the taints, a power of the Tathāgata, not shared with disciples? That should not be said. …pe… ^5-356e
+Is the knowledge, as it really is, of the destruction of the taints, a power of the Tathāgata, not shared with disciples? That should not be said. …pe… ^5-356e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-356f]]
 
-Is the knowledge, as it really is, of the passing away and rebirth of beings, a power of the Tathāgata, not shared with disciples? ^5-356f
+Is the knowledge, as it really is, of the passing away and rebirth of beings, a power of the Tathāgata, not shared with disciples? Yes. ^5-356f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-356g]]
 
-Yes. Is the knowledge, as it really is, of the destruction of the taints, a power of the Tathāgata, not shared with disciples? That should not be said. …pe… ^5-356g
+Is the knowledge, as it really is, of the destruction of the taints, a power of the Tathāgata, not shared with disciples? That should not be said. …pe… ^5-356g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-356h]]
 
@@ -11397,11 +11420,11 @@ the signless as its object …pe… the desireless as its object? Yes. Of the no
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-362c]]
 
 should it not be said that they "have the desireless as their object"? That should not be said. …pe…
-Is the knowledge, as it really is, of the destruction of the taints, a power of the Tathāgata, noble? Yes. ^5-362c
+Is the knowledge, as it really is, of the destruction of the taints, a power of the Tathāgata, noble? ^5-362c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-362d]]
 
-Is the knowledge, as it really is, of what is possible and what is impossible, a power of the Tathāgata, noble? That should not be said. …pe… ^5-362d
+Yes. Is the knowledge, as it really is, of what is possible and what is impossible, a power of the Tathāgata, noble? That should not be said. …pe… ^5-362d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-362e]]
 
@@ -11723,11 +11746,11 @@ Is the eighth person a stream-enterer, one who has attained, obtained, reached a
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-368c]]
 
 That should not be said. …pe…
-Is the eighth person's obsession by doubt abandoned? ^5-368c
+Is the eighth person's obsession by doubt abandoned? Yes. ^5-368c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-368d]]
 
-Yes. Is the eighth person a stream-enterer, one who has attained the fruit of stream-entry …pe… who dwells having touched it with the body? That should not be said. …pe… ^5-368d
+Is the eighth person a stream-enterer, one who has attained the fruit of stream-entry …pe… who dwells having touched it with the body? That should not be said. …pe… ^5-368d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-368e]]
 
@@ -11747,11 +11770,11 @@ Is the eighth person's obsession by doubt abandoned? Yes. Is the eighth person's
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-368i]]
 
-That should not be said …pe… Is the eighth person's obsession by doubt abandoned? ^5-368i
+That should not be said …pe… Is the eighth person's obsession by doubt abandoned? Yes. ^5-368i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-368j]]
 
-Yes. Is the eighth person's tendency to views … clinging to rites and rituals abandoned? That should not be said. …pe… ^5-368j
+Is the eighth person's tendency to views … clinging to rites and rituals abandoned? That should not be said. …pe… ^5-368j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-368k]]
 
@@ -11759,11 +11782,11 @@ Is the eighth person's tendency to views not abandoned? Yes. Is the eighth perso
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-368l]]
 
-That should not be said …pe… Is the eighth person's tendency to views not abandoned? ^5-368l
+That should not be said …pe… Is the eighth person's tendency to views not abandoned? Yes. ^5-368l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-368m]]
 
-Yes. Is the eighth person's obsession by doubt not abandoned? That should not be said. …pe…
+Is the eighth person's obsession by doubt not abandoned? That should not be said. …pe…
 Is the eighth person's tendency to doubt … ^5-368m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-368n]]
@@ -11772,53 +11795,52 @@ clinging to rites and rituals not abandoned? Yes. Is the eighth person's obsessi
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-368o]]
 
-That should not be said …pe… Is the eighth person's clinging to rites and rituals not abandoned? ^5-368o
+That should not be said …pe… Is the eighth person's clinging to rites and rituals not abandoned? Yes. ^5-368o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-368p]]
 
-Yes. Is the eighth person's obsession by doubt not abandoned? That should not be said. …pe… ^5-368p
+Is the eighth person's obsession by doubt not abandoned? That should not be said. …pe… ^5-368p
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-369a]]
 
-Is the eighth person's obsession by views abandoned? Yes. Has the eighth person developed the path for the abandoning of obsession by views? ^5-369a
+Is the eighth person's obsession by views abandoned? Yes. Has the eighth person developed the path for the abandoning of obsession ^5-369a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-369b]]
 
-That should not be said …pe… Is the eighth person's obsession by views abandoned? Yes. ^5-369b
+by views? That should not be said …pe… Is the eighth person's obsession by views abandoned? Yes. ^5-369b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-369c]]
 
-Has the eighth person developed the foundations of mindfulness …pe… the right efforts …pe… the awakening factors for the abandoning of obsession by views? That should not be said. ^5-369c
+Has the eighth person developed the foundations of mindfulness …pe… the right efforts …pe… the awakening factors for the abandoning of obsession by views? ^5-369c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-369d]]
 
-Is the eighth person's obsession by doubt abandoned? Yes. Has the eighth person developed the path …pe… the awakening factors for the abandoning of obsession by doubt? ^5-369d
+That should not be said.
+Is the eighth person's obsession by doubt abandoned? Yes. ^5-369d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-369e]]
 
-That should not be said. …pe…
-Has the eighth person not developed the path for the abandoning of obsession by views? Yes. ^5-369e
+Has the eighth person developed the path …pe… the awakening factors for the abandoning of obsession by doubt? That should not be said. …pe… ^5-369e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-369f]]
 
-Was it abandoned by what is not the path — by something mundane, subject to taints …pe… subject to defilement? That should not be said …pe… ^5-369f
+Has the eighth person not developed the path for the abandoning of obsession by views? Yes. Was it abandoned by what is not the path — by something mundane, subject to taints …pe… ^5-369f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-369g]]
 
-Has the eighth person not developed the foundations of mindfulness …pe… the awakening factors for the abandoning of obsession by views? Yes. ^5-369g
+subject to defilement? That should not be said …pe… Has the eighth person not developed the foundations of mindfulness …pe… the awakening factors for the abandoning of obsession by views? ^5-369g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-369h]]
 
-Was it abandoned by what is not the path — by something mundane, subject to taints …pe… subject to defilement? ^5-369h
+Yes. Was it abandoned by what is not the path — by something mundane, subject to taints …pe… subject to defilement? That should not be said. …pe… ^5-369h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-369i]]
 
-That should not be said. …pe…
-Has the eighth person not developed the path …pe… the foundations of mindfulness …pe… the awakening factors for the abandoning of obsession by doubt? Yes. ^5-369i
+Has the eighth person not developed the path …pe… the foundations of mindfulness …pe… the awakening factors for the abandoning of obsession by doubt? ^5-369i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-369j]]
 
-Was it abandoned by what is not the path — by something mundane, subject to taints …pe… subject to defilement? That should not be said. …pe… ^5-369j
+Yes. Was it abandoned by what is not the path — by something mundane, subject to taints …pe… subject to defilement? That should not be said. …pe… ^5-369j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-370a]]
 
@@ -11834,21 +11856,19 @@ Should it not be said that "the eighth person's obsession by doubt is abandoned"
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-370d]]
 
-If it will not arise, then surely you must also say: "The eighth person's obsession by doubt is abandoned."
-Is the eighth person's obsession by views abandoned on the grounds that it will not arise? ^5-370d
+If it will not arise, then surely you must also say: "The eighth person's obsession by doubt is abandoned." ^5-370d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-370e]]
 
-Yes. Is the eighth person's tendency to views abandoned on the grounds that it will not arise? ^5-370e
+Is the eighth person's obsession by views abandoned on the grounds that it will not arise? Yes. ^5-370e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-370f]]
 
-That should not be said. …pe…
-Is the eighth person's obsession by views abandoned on the grounds that it will not arise? ^5-370f
+Is the eighth person's tendency to views abandoned on the grounds that it will not arise? That should not be said. …pe… ^5-370f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-370g]]
 
-Yes. ^5-370g
+Is the eighth person's obsession by views abandoned on the grounds that it will not arise? Yes. ^5-370g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-370h]]
 
@@ -11857,20 +11877,20 @@ Is the eighth person's tendency to doubt … clinging to rites and rituals aband
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-370i]]
 
 That should not be said. …pe…
-Is the eighth person's obsession by doubt abandoned on the grounds that it will not arise? Yes. ^5-370i
+Is the eighth person's obsession by doubt abandoned on the grounds that it will not arise? ^5-370i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-370j]]
 
-Is the eighth person's tendency to doubt … clinging to rites and rituals abandoned on the grounds that it will not arise? ^5-370j
+Yes. Is the eighth person's tendency to doubt … clinging to rites and rituals abandoned on the grounds that it will not arise? ^5-370j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-370k]]
 
 That should not be said. …pe…
-Is the eighth person's obsession by views abandoned on the grounds that it will not arise? Yes. ^5-370k
+Is the eighth person's obsession by views abandoned on the grounds that it will not arise? ^5-370k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-370l]]
 
-Is the obsession by views of a person at the change of lineage abandoned on the grounds that it will not arise? ^5-370l
+Yes. Is the obsession by views of a person at the change of lineage abandoned on the grounds that it will not arise? ^5-370l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-370m]]
 
@@ -12141,11 +12161,11 @@ Does the physical eye, when supported by mental states, become the divine eye? Y
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-374b]]
 
 That should not be said. …pe…
-Does the physical eye, when supported by mental states, become the divine eye? ^5-374b
+Does the physical eye, when supported by mental states, become the divine eye? Yes. ^5-374b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-374c]]
 
-Yes. Does the divine eye, when supported by mental states, become the eye of wisdom? That should not be said. …pe…
+Does the divine eye, when supported by mental states, become the eye of wisdom? That should not be said. …pe…
 Does the physical eye, when supported by mental states, become the divine eye? ^5-374c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-374d]]
@@ -12163,20 +12183,20 @@ But did the Blessed One not declare three eyes — the physical eye, the divine 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-374g]]
 
 the divine eye, the eye of wisdom — then surely you must not say: "There are only two eyes."
-Are there only two eyes? Yes. ^5-374g
+Are there only two eyes? Yes. But did the Blessed One not say: ^5-374g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-374h]]
 
-But did the Blessed One not say: "Monks, there are these three eyes! Which three? The physical eye, the divine eye, the eye of wisdom — these, monks, are the three eyes. ^5-374h
+"Monks, there are these three eyes! Which three? The physical eye, the divine eye, the eye of wisdom — these, monks, are the three eyes. ^5-374h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-374i]]
 
 "The physical eye, the divine eye, and the unsurpassed eye of wisdom —
-these three eyes were taught by the highest of persons.
-"The arising of the physical eye is the path to the divine eye; ^5-374i
+these three eyes were taught by the highest of persons. ^5-374i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-374j]]
 
+"The arising of the physical eye is the path to the divine eye;
 and when knowledge arose, the unsurpassed eye of wisdom,
 by obtaining that eye one is released from all suffering"?[^f91] ^5-374j
 
@@ -12238,11 +12258,11 @@ Does the physical ear, when supported by mental states, become the divine ear? Y
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-376b]]
 
 That should not be said. …pe…
-Does the physical ear, when supported by mental states, become the divine ear? Yes. ^5-376b
+Does the physical ear, when supported by mental states, become the divine ear? Yes. Is there only one ear? ^5-376b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-376c]]
 
-Is there only one ear? That should not be said. …pe…
+That should not be said. …pe…
 Is there only one ear? Yes. But did the Blessed One not declare two ears: "the physical ear, the divine ear"? Yes. ^5-376c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-376d]]
@@ -12318,11 +12338,11 @@ who has not obtained, not reached, not realized the divine eye, who knows how be
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-378c]]
 
-If there is anyone without the divine eye, who has not obtained, not reached, not realized the divine eye, who knows how beings fare according to their actions, ^5-378c
+If there is anyone without the divine eye, who has not obtained, not reached, not realized the divine eye, who knows how beings fare according to their actions, then surely you must not say: ^5-378c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-378d]]
 
-then surely you must not say: "Knowledge of how beings fare according to their actions is the divine eye."
+"Knowledge of how beings fare according to their actions is the divine eye."
 Is knowledge of how beings fare according to their actions the divine eye? Yes. ^5-378d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-378e]]
@@ -12332,11 +12352,11 @@ Does the venerable Sāriputta have the knowledge of how beings fare according to
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-378f]]
 
 then surely you must not say: "Knowledge of how beings fare according to their actions is the divine eye."
-Is knowledge of how beings fare according to their actions the divine eye? ^5-378f
+Is knowledge of how beings fare according to their actions the divine eye? Yes. ^5-378f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-378g]]
 
-Yes. Does the venerable Sāriputta have the knowledge of how beings fare according to their actions? Yes. Does the venerable Sāriputta have the divine eye? That should not be said. …pe… ^5-378g
+Does the venerable Sāriputta have the knowledge of how beings fare according to their actions? Yes. Does the venerable Sāriputta have the divine eye? That should not be said. …pe… ^5-378g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-378h]]
 
@@ -12382,11 +12402,11 @@ there is restraint among the gods" should be said but "there is non-restraint am
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-379f]]
 
-But if "there is non-restraint among the gods, such that restraint from that non-restraint is moral discipline" should not be said, then surely "restraint from non-restraint is moral discipline, ^5-379f
+But if "there is non-restraint among the gods, such that restraint from that non-restraint is moral discipline" should not be said, then surely ^5-379f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-379g]]
 
-there is restraint among the gods" should not be said either. What you say here — that "restraint from non-restraint is moral discipline, ^5-379g
+"restraint from non-restraint is moral discipline, there is restraint among the gods" should not be said either. What you say here — that "restraint from non-restraint is moral discipline, ^5-379g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-379h]]
 
@@ -12480,11 +12500,11 @@ Is theirs a five-aggregate existence, destination, abode of beings, round of reb
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-381f]]
 
-But isn't theirs a single-aggregate existence, destination, abode of beings, round of rebirth, mode of birth, acquisition of individual existence? ^5-381f
+But isn't theirs a single-aggregate existence, destination, abode of beings, round of rebirth, mode of birth, acquisition of individual existence? Yes. ^5-381f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-381g]]
 
-Yes. If theirs is a single-aggregate existence, destination, abode of beings, round of rebirth, mode of birth, acquisition of individual existence, then surely you must not say: "There is perception among beings without perception." ^5-381g
+If theirs is a single-aggregate existence, destination, abode of beings, round of rebirth, mode of birth, acquisition of individual existence, then surely you must not say: "There is perception among beings without perception." ^5-381g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-381h]]
 
@@ -12510,19 +12530,19 @@ Yes. Is there perception among beings without perception, and is that a five-agg
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-382e]]
 
 That should not be said. …pe…
-Is there perception among humans, and do they do with that perception what is to be done by perception? ^5-382e
+Is there perception among humans, and do they do with that perception what is to be done by perception? Yes. ^5-382e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-382f]]
 
-Yes. Is there perception among beings without perception, and do they do with that perception what is to be done by perception? That should not be said. …pe… ^5-382f
+Is there perception among beings without perception, and do they do with that perception what is to be done by perception? That should not be said. …pe… ^5-382f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-382g]]
 
-Is there perception among beings without perception, and is that an existence without perception, a destination without perception, an abode of beings without perception, a round of rebirth without perception, a mode of birth without perception, an acquisition of individual existence without perception? ^5-382g
+Is there perception among beings without perception, and is that an existence without perception, a destination without perception, an abode of beings without perception, a round of rebirth without perception, a mode of birth without perception, an acquisition of individual existence without perception? Yes. ^5-382g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-382h]]
 
-Yes. Is there perception among humans, and is that an existence without perception, a destination without perception …pe… an acquisition of individual existence without perception? That should not be said. …pe… ^5-382h
+Is there perception among humans, and is that an existence without perception, a destination without perception …pe… an acquisition of individual existence without perception? That should not be said. …pe… ^5-382h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-382i]]
 
@@ -12594,21 +12614,21 @@ But isn't it an existence with perception, a destination with perception, an abo
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-384d]]
 
-Yes. If it is an existence with perception, a destination with perception …pe… an acquisition of individual existence with perception, ^5-384d
+Yes. If it is an existence with perception, a destination with perception …pe… an acquisition of individual existence with perception, then surely you must not say: ^5-384d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-384e]]
 
-then surely you must not say: "In the base of neither perception nor non-perception it should not be said that ‘there is perception.’"
+"In the base of neither perception nor non-perception it should not be said that ‘there is perception.’"
 In the base of neither perception nor non-perception, should it not be said that "there is perception"? Yes. ^5-384e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-384f]]
 
 Is it a single-aggregate existence, destination …pe… acquisition of individual existence? That should not be said. …pe…
-But isn't it a four-aggregate existence, destination …pe… acquisition of individual existence? ^5-384f
+But isn't it a four-aggregate existence, destination …pe… acquisition of individual existence? Yes. ^5-384f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-384g]]
 
-Yes. If it is a four-aggregate existence, destination …pe… acquisition of individual existence, then surely you must not say: "In the base of neither perception nor non-perception it should not be said that ‘there is perception.’" ^5-384g
+If it is a four-aggregate existence, destination …pe… acquisition of individual existence, then surely you must not say: "In the base of neither perception nor non-perception it should not be said that ‘there is perception.’" ^5-384g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-385a]]
 
@@ -12625,11 +12645,11 @@ and is that an existence without perception, a destination without perception, a
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-385d]]
 
 That should not be said. …pe…
-Among beings without perception, should it not be said that "there is perception," and is that a single-aggregate existence, destination …pe… acquisition of individual existence? ^5-385d
+Among beings without perception, should it not be said that "there is perception," and is that a single-aggregate existence, destination …pe… acquisition of individual existence? Yes. ^5-385d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-385e]]
 
-Yes. In the base of neither perception nor non-perception, should it not be said that "there is perception," and is that a single-aggregate existence, destination, abode of beings, round of rebirth, mode of birth, acquisition of individual existence? ^5-385e
+In the base of neither perception nor non-perception, should it not be said that "there is perception," and is that a single-aggregate existence, destination, abode of beings, round of rebirth, mode of birth, acquisition of individual existence? ^5-385e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-385f]]
 
@@ -12642,19 +12662,19 @@ Yes. Among beings without perception, should it not be said that "there is perce
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-385h]]
 
-In the base of neither perception nor non-perception, should it not be said that "there is perception," and is that a four-aggregate existence, destination …pe… acquisition of individual existence? ^5-385h
+In the base of neither perception nor non-perception, should it not be said that "there is perception," and is that a four-aggregate existence, destination …pe… acquisition of individual existence? Yes. ^5-385h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-385i]]
 
-Yes. Among beings without perception, should it not be said that "there is perception," and is that a four-aggregate existence, destination …pe… acquisition of individual existence? That should not be said. …pe… ^5-385i
+Among beings without perception, should it not be said that "there is perception," and is that a four-aggregate existence, destination …pe… acquisition of individual existence? That should not be said. …pe… ^5-385i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-385j]]
 
-In the base of neither perception nor non-perception, should it not be said that "there is perception"? Yes. But isn't the base of neither perception nor non-perception a four-aggregate existence? ^5-385j
+In the base of neither perception nor non-perception, should it not be said that "there is perception"? Yes. But isn't the base of neither perception nor non-perception a four-aggregate existence? Yes. ^5-385j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-385k]]
 
-Yes. If the base of neither perception nor non-perception is a four-aggregate existence, then surely you must not say: "In the base of neither perception nor non-perception it should not be said that ‘there is perception.’" ^5-385k
+If the base of neither perception nor non-perception is a four-aggregate existence, then surely you must not say: "In the base of neither perception nor non-perception it should not be said that ‘there is perception.’" ^5-385k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-386a]]
 
@@ -12691,16 +12711,16 @@ In the base of neither perception nor non-perception, should it not be said eith
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-386i]]
 
-Yes. If the base of neither perception nor non-perception is a four-aggregate existence, then surely you must not say: ^5-386i
+Yes. If the base of neither perception nor non-perception is a four-aggregate existence, then surely you must not say: "In the base of neither perception ^5-386i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-386j]]
 
-"In the base of neither perception nor non-perception it should not be said either that ‘there is perception’ or that ‘there is not.’"
-Is the base of neither perception nor non-perception a four-aggregate existence, and in the base of neither perception nor non-perception should it not be said either that "there is perception" or that "there is not"? ^5-386j
+nor non-perception it should not be said either that ‘there is perception’ or that ‘there is not.’"
+Is the base of neither perception nor non-perception a four-aggregate existence, and in the base of neither perception ^5-386j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-386k]]
 
-Yes. Is the base of infinite space …pe… the base of infinite consciousness …pe… ^5-386k
+nor non-perception should it not be said either that "there is perception" or that "there is not"? Yes. Is the base of infinite space …pe… the base of infinite consciousness …pe… ^5-386k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-386l]]
 
@@ -12794,11 +12814,11 @@ Can a householder be an arahant? Yes. But isn't it the case that the wanderer Va
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-387h]]
 
-"Master Gotama, is there any householder who, without abandoning the fetter of household life, ^5-387h
+"Master Gotama, is there any householder who, without abandoning the fetter of household life, makes an end of suffering at the breakup of the body?" — ^5-387h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-387i]]
 
-makes an end of suffering at the breakup of the body?" — "Vaccha, there is no householder who, without abandoning the fetter of household life, makes an end of suffering at the breakup of the body"? ^5-387i
+"Vaccha, there is no householder who, without abandoning the fetter of household life, makes an end of suffering at the breakup of the body"? ^5-387i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-387j]]
 
@@ -12853,11 +12873,11 @@ Does one not become a stream-enterer at the moment of rebirth? Yes. ^5-388c
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-388d]]
 
 If one does not become a stream-enterer at the moment of rebirth, then surely you must not say: "One is an arahant at the moment of rebirth."
-Does one not become a once-returner at the moment of rebirth? Yes. ^5-388d
+Does one not become a once-returner at the moment of rebirth? ^5-388d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-388e]]
 
-If one does not become a once-returner at the moment of rebirth, then surely you must not say: "One is an arahant at the moment of rebirth." ^5-388e
+Yes. If one does not become a once-returner at the moment of rebirth, then surely you must not say: "One is an arahant at the moment of rebirth." ^5-388e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-388f]]
 
@@ -12883,11 +12903,11 @@ The Elder Mahāmoggallāna …pe… ^5-389d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-389e]]
 
-the Elder Mahākassapa …pe… the Elder Mahākaccāna …pe… the Elder Mahākoṭṭhika …pe… was the Elder Mahāpanthaka not an arahant at the moment of rebirth? Yes. ^5-389e
+the Elder Mahākassapa …pe… the Elder Mahākaccāna …pe… the Elder Mahākoṭṭhika …pe… was the Elder Mahāpanthaka not an arahant at the moment of rebirth? ^5-389e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-389f]]
 
-If the Elder Mahāpanthaka was not an arahant at the moment of rebirth, then surely you must not say: "One is an arahant at the moment of rebirth." ^5-389f
+Yes. If the Elder Mahāpanthaka was not an arahant at the moment of rebirth, then surely you must not say: "One is an arahant at the moment of rebirth." ^5-389f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-390a]]
 
@@ -12957,11 +12977,11 @@ Is an arahant's eye free of taints? Yes. Is it the path, the fruit, nibbāna, th
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-391e]]
 
-An arahant's ear …pe… an arahant's nose … an arahant's tongue … is an arahant's body free of taints? That should not be said. …pe… Is an arahant's body free of taints? Yes. ^5-391e
+An arahant's ear …pe… an arahant's nose … an arahant's tongue … is an arahant's body free of taints? That should not be said. …pe… Is an arahant's body free of taints? ^5-391e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-391f]]
 
-Is it the path, the fruit, nibbāna, the path of stream-entry, the fruit of stream-entry …pe… an awakening factor? That should not be said. …pe… ^5-391f
+Yes. Is it the path, the fruit, nibbāna, the path of stream-entry, the fruit of stream-entry …pe… an awakening factor? That should not be said. …pe… ^5-391f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-391g]]
 
@@ -12974,11 +12994,11 @@ Yes. Is a phenomenon free of taints liable to be seized and restrained, liable t
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-391i]]
 
 That should not be said. …pe…
-Could poison affect an arahant's body, could a weapon affect it, could fire affect it? ^5-391i
+Could poison affect an arahant's body, could a weapon affect it, could fire affect it? Yes. ^5-391i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-391j]]
 
-Yes. Could poison affect a phenomenon free of taints, could a weapon affect it, could fire affect it? That should not be said. …pe… ^5-391j
+Could poison affect a phenomenon free of taints, could a weapon affect it, could fire affect it? That should not be said. …pe… ^5-391j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-391k]]
 
@@ -13103,11 +13123,11 @@ Is a non-returner a stream-enterer, one with at most seven more lives, one who g
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-393j]]
 
 Yes. Is a non-returner a once-returner? That should not be said. …pe…
-Does a once-returner possess the fruit of stream-entry? Yes. ^5-393j
+Does a once-returner possess the fruit of stream-entry? ^5-393j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-393k]]
 
-Is a once-returner a stream-enterer, one with at most seven more lives, one who goes from family to family, one with a single seed left (one more rebirth)? That should not be said. …pe… ^5-393k
+Yes. Is a once-returner a stream-enterer, one with at most seven more lives, one who goes from family to family, one with a single seed left (one more rebirth)? That should not be said. …pe… ^5-393k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-394a]]
 
@@ -13129,24 +13149,24 @@ Should one who possesses the fruit of non-returning be called "a non-returner"? 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-394e]]
 
 Is that very arahant a non-returner? That should not be said. …pe…
-Should one who possesses the fruit of stream-entry be called "a stream-enterer"? ^5-394e
+Should one who possesses the fruit of stream-entry be called "a stream-enterer"? Yes. ^5-394e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-394f]]
 
-Yes. Does a non-returner possess the fruit of stream-entry? Yes. Is that very non-returner a stream-enterer? That should not be said. …pe… ^5-394f
+Does a non-returner possess the fruit of stream-entry? Yes. Is that very non-returner a stream-enterer? That should not be said. …pe… ^5-394f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-394g]]
 
-Should one who possesses the fruit of once-returning be called "a once-returner"? Yes. Does a non-returner possess the fruit of once-returning? ^5-394g
+Should one who possesses the fruit of once-returning be called "a once-returner"? Yes. Does a non-returner possess the fruit of once-returning? Yes. ^5-394g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-394h]]
 
-Yes. Is that very non-returner a once-returner? That should not be said. …pe…
-Should one who possesses the fruit of stream-entry be called "a stream-enterer"? ^5-394h
+Is that very non-returner a once-returner? That should not be said. …pe…
+Should one who possesses the fruit of stream-entry be called "a stream-enterer"? Yes. ^5-394h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-394i]]
 
-Yes. Does a once-returner possess the fruit of stream-entry? Yes. Is that very once-returner a stream-enterer? That should not be said. …pe… ^5-394i
+Does a once-returner possess the fruit of stream-entry? Yes. Is that very once-returner a stream-enterer? That should not be said. …pe… ^5-394i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-395a]]
 
@@ -13164,20 +13184,20 @@ Has an arahant passed beyond the path of stream-entry, passed beyond identity vi
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-395d]]
 
 hatred that leads to the realms of misery and delusion that leads to the realms of misery, and yet possesses them? That should not be said. …pe…
-Does an arahant possess the fruit of once-returning? ^5-395d
+Does an arahant possess the fruit of once-returning? Yes. ^5-395d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-395e]]
 
-Yes. But isn't it the case that an arahant has passed beyond the fruit of once-returning? Yes. If an arahant has passed beyond the fruit of once-returning, ^5-395e
+But isn't it the case that an arahant has passed beyond the fruit of once-returning? Yes. If an arahant has passed beyond the fruit of once-returning, then surely you must not say: ^5-395e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-395f]]
 
-then surely you must not say: "An arahant possesses the fruit of once-returning."
-Has an arahant passed beyond the fruit of once-returning and yet possesses it? ^5-395f
+"An arahant possesses the fruit of once-returning."
+Has an arahant passed beyond the fruit of once-returning and yet possesses it? Yes. ^5-395f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-395g]]
 
-Yes. Has an arahant passed beyond the path of once-returning, passed beyond gross sensual lust and gross ill will, and yet possesses them? ^5-395g
+Has an arahant passed beyond the path of once-returning, passed beyond gross sensual lust and gross ill will, and yet possesses them? ^5-395g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-395h]]
 
@@ -13199,24 +13219,24 @@ Does a non-returner possess the fruit of stream-entry? Yes. ^5-395k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-395l]]
 
-But isn't it the case that a non-returner has passed beyond the fruit of stream-entry? Yes. If a non-returner has passed beyond the fruit of stream-entry, ^5-395l
+But isn't it the case that a non-returner has passed beyond the fruit of stream-entry? Yes. If a non-returner has passed beyond the fruit of stream-entry, then surely you must not say: ^5-395l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-395m]]
 
-then surely you must not say: "A non-returner possesses the fruit of stream-entry."
-Has a non-returner passed beyond the fruit of stream-entry and yet possesses it? ^5-395m
+"A non-returner possesses the fruit of stream-entry."
+Has a non-returner passed beyond the fruit of stream-entry and yet possesses it? Yes. ^5-395m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-395n]]
 
-Yes. Has a non-returner passed beyond the path of stream-entry, passed beyond identity view …pe… delusion that leads to the realms of misery, and yet possesses them? That should not be said. …pe… ^5-395n
+Has a non-returner passed beyond the path of stream-entry, passed beyond identity view …pe… delusion that leads to the realms of misery, and yet possesses them? That should not be said. …pe… ^5-395n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-395o]]
 
-Does a non-returner possess the fruit of once-returning? Yes. But isn't it the case that a non-returner has passed beyond the fruit of once-returning? ^5-395o
+Does a non-returner possess the fruit of once-returning? Yes. But isn't it the case that a non-returner has passed beyond the fruit of once-returning? Yes. ^5-395o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-395p]]
 
-Yes. If a non-returner has passed beyond the fruit of once-returning, then surely you must not say: "A non-returner possesses the fruit of once-returning." ^5-395p
+If a non-returner has passed beyond the fruit of once-returning, then surely you must not say: "A non-returner possesses the fruit of once-returning." ^5-395p
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-395q]]
 
@@ -13229,32 +13249,32 @@ Does a once-returner possess the fruit of stream-entry? Yes. ^5-395r
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-395s]]
 
-But isn't it the case that a once-returner has passed beyond the fruit of stream-entry? Yes. If a once-returner has passed beyond the fruit of stream-entry, ^5-395s
+But isn't it the case that a once-returner has passed beyond the fruit of stream-entry? Yes. If a once-returner has passed beyond the fruit of stream-entry, then surely you must not say: ^5-395s
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-395t]]
 
-then surely you must not say: "A once-returner possesses the fruit of stream-entry."
-Has a once-returner passed beyond the fruit of stream-entry and yet possesses it? ^5-395t
+"A once-returner possesses the fruit of stream-entry."
+Has a once-returner passed beyond the fruit of stream-entry and yet possesses it? Yes. ^5-395t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-395u]]
 
-Yes. Has a once-returner passed beyond the path of stream-entry, passed beyond identity view …pe… delusion that leads to the realms of misery, and yet possesses them? That should not be said. …pe… ^5-395u
+Has a once-returner passed beyond the path of stream-entry, passed beyond identity view …pe… delusion that leads to the realms of misery, and yet possesses them? That should not be said. …pe… ^5-395u
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-396a]]
 
-Should it not be said that "An arahant possesses four fruits"? Yes. But isn't it the case that an arahant has obtained four fruits and has not fallen away from them? ^5-396a
+Should it not be said that "An arahant possesses four fruits"? Yes. But isn't it the case that an arahant has obtained four fruits and has not fallen away from them? Yes. ^5-396a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-396b]]
 
-Yes. If an arahant has obtained four fruits and has not fallen away from them, then surely you must also say: "An arahant possesses four fruits." ^5-396b
+If an arahant has obtained four fruits and has not fallen away from them, then surely you must also say: "An arahant possesses four fruits." ^5-396b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-396c]]
 
-Should it not be said that "A non-returner possesses three fruits"? Yes. But isn't it the case that a non-returner has obtained three fruits and has not fallen away from them? ^5-396c
+Should it not be said that "A non-returner possesses three fruits"? Yes. But isn't it the case that a non-returner has obtained three fruits and has not fallen away from them? Yes. ^5-396c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-396d]]
 
-Yes. If a non-returner has obtained three fruits and has not fallen away from them, then surely you must also say: "A non-returner possesses three fruits." ^5-396d
+If a non-returner has obtained three fruits and has not fallen away from them, then surely you must also say: "A non-returner possesses three fruits." ^5-396d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-396e]]
 
@@ -13354,11 +13374,11 @@ With that awakening, does one do what is to be done by awakening? Yes. ^5-398c
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-398d]]
 
 With that awakening, does one fully understand suffering, abandon its origin, realize its cessation, and cultivate the path? That should not be said. …pe…
-Is one a Buddha by awakening? Yes. ^5-398d
+Is one a Buddha by awakening? ^5-398d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-398e]]
 
-Is one a Buddha by future awakening? That should not be said. …pe…
+Yes. Is one a Buddha by future awakening? That should not be said. …pe…
 Is one a Buddha by future awakening? Yes. With that awakening, does one do what is to be done by awakening? ^5-398e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-398f]]
@@ -13369,11 +13389,11 @@ With that awakening, does one do what is to be done by awakening? Yes. With that
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-398g]]
 
 That should not be said. …pe…
-Is one a Buddha by present awakening, and with that awakening does one do what is to be done by awakening? Yes. ^5-398g
+Is one a Buddha by present awakening, and with that awakening does one do what is to be done by awakening? ^5-398g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-398h]]
 
-Is one a Buddha by past awakening, and with that awakening does one do what is to be done by awakening? That should not be said. …pe… ^5-398h
+Yes. Is one a Buddha by past awakening, and with that awakening does one do what is to be done by awakening? That should not be said. …pe… ^5-398h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-398i]]
 
@@ -13414,19 +13434,19 @@ Yes. Is one a Buddha by present awakening, yet with that awakening does not full
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-398q]]
 
 That should not be said. …pe…
-Is one a Buddha by future awakening, yet with that awakening does not do what is to be done by awakening? ^5-398q
+Is one a Buddha by future awakening, yet with that awakening does not do what is to be done by awakening? Yes. ^5-398q
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-398r]]
 
-Yes. Is one a Buddha by present awakening, yet with that awakening does not do what is to be done by awakening? That should not be said. …pe… ^5-398r
+Is one a Buddha by present awakening, yet with that awakening does not do what is to be done by awakening? That should not be said. …pe… ^5-398r
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-398s]]
 
-Is one a Buddha by future awakening, yet with that awakening does not fully understand suffering …pe… or cultivate the path? ^5-398s
+Is one a Buddha by future awakening, yet with that awakening does not fully understand suffering …pe… or cultivate the path? Yes. ^5-398s
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-398t]]
 
-Yes. Is one a Buddha by present awakening, yet with that awakening does not fully understand suffering …pe… or cultivate the path? That should not be said. …pe… ^5-398t
+Is one a Buddha by present awakening, yet with that awakening does not fully understand suffering …pe… or cultivate the path? That should not be said. …pe… ^5-398t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-399a]]
 
@@ -13444,11 +13464,11 @@ Should it not be said that "One is a Buddha by awakening"? Yes. But isn't it the
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-399d]]
 
 If one is a Buddha through obtaining awakening, then surely you must also say: "One is a Buddha by awakening."
-Since one is a Buddha through obtaining awakening, is one a Buddha by awakening? Yes. ^5-399d
+Since one is a Buddha through obtaining awakening, is one a Buddha by awakening? ^5-399d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-399e]]
 
-Is the obtaining of awakening itself awakening? That should not be said. …pe…
+Yes. Is the obtaining of awakening itself awakening? That should not be said. …pe…
 The Discussion of Being a Buddha by Awakening is complete. ^5-399e
 
 #### The Fourth Chapter ^5-12-7-0
@@ -13565,19 +13585,19 @@ these are the thirty-two marks of a great man; for a great man who possesses the
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-402c]]
 
-they become a king, a wheel-turning king, righteous, a king who rules by righteousness, ruler of the four quarters, victorious, ^5-402c
+they become a king, a wheel-turning king, righteous, a king who rules by righteousness, ruler of the four quarters, victorious, one who has secured the stability of the country, possessing the seven treasures. ^5-402c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-402d]]
 
-one who has secured the stability of the country, possessing the seven treasures. These are their seven treasures, namely: the wheel treasure, the elephant treasure, the horse treasure, the jewel treasure, the woman treasure, ^5-402d
+These are their seven treasures, namely: the wheel treasure, the elephant treasure, the horse treasure, the jewel treasure, the woman treasure, ^5-402d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-402e]]
 
-the householder treasure, and the counsellor treasure as the seventh. They have more than a thousand sons, brave, heroic in form, ^5-402e
+the householder treasure, and the counsellor treasure as the seventh. They have more than a thousand sons, brave, heroic in form, crushers of enemy armies. ^5-402e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-402f]]
 
-crushers of enemy armies. They live having conquered this earth, bounded by the ocean, without rod, without weapon, by righteousness. ^5-402f
+They live having conquered this earth, bounded by the ocean, without rod, without weapon, by righteousness. ^5-402f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-402g]]
 
@@ -13594,11 +13614,11 @@ The Discussion of the Marks is complete. ^5-402h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-403a]]
 
-In the teaching of the Blessed One Kassapa, had the bodhisatta entered the fixed course and lived the holy life[^f97]? Yes. ^5-403a
+In the teaching of the Blessed One Kassapa, had the bodhisatta entered the fixed course and lived the holy life[^f97]? ^5-403a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-403b]]
 
-Was the bodhisatta a disciple of the Blessed One Kassapa? That should not be said. …pe…
+Yes. Was the bodhisatta a disciple of the Blessed One Kassapa? That should not be said. …pe…
 Was the bodhisatta a disciple of the Blessed One Kassapa? ^5-403b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-403c]]
@@ -13609,10 +13629,11 @@ Having been a disciple, does one become a Buddha? Yes. Is one then learned throu
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-403d]]
 
 That should not be said. …pe…
-Is one learned through what one has heard from others? Yes. But isn't it the case that the Blessed One is self-awakened? Yes. If the Blessed One is self-awakened, then surely you must not say: "One is learned through what one has heard from others." ^5-403d
+Is one learned through what one has heard from others? Yes. But isn't it the case that the Blessed One is self-awakened? Yes. If the Blessed One is self-awakened, then surely you must not say: ^5-403d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-403e]]
 
+"One is learned through what one has heard from others."
 In the teaching of the Blessed One Kassapa, had the bodhisatta entered the fixed course and lived the holy life? ^5-403e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-403f]]
@@ -13625,11 +13646,11 @@ But isn't it the case that at the foot of the tree of awakening the Blessed One 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-403h]]
 
-If at the foot of the tree of awakening the Blessed One awakened to four fruits of the ascetic life, then surely you must not say: "In the teaching of the Blessed One Kassapa, ^5-403h
+If at the foot of the tree of awakening the Blessed One awakened to four fruits of the ascetic life, then surely you must not say: ^5-403h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-403i]]
 
-the bodhisatta had entered the fixed course and lived the holy life." ^5-403i
+"In the teaching of the Blessed One Kassapa, the bodhisatta had entered the fixed course and lived the holy life." ^5-403i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-404a]]
 
@@ -13659,11 +13680,11 @@ Citta the householder and Hatthaka of Āḷavī entered the fixed course and liv
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-404g]]
 
-are Citta the householder and Hatthaka of Āḷavī disciples of the Blessed One? Yes. The bodhisatta had entered the fixed course and lived the holy life in the teaching of the Blessed One Kassapa; was the bodhisatta a disciple of the Blessed One Kassapa? ^5-404g
+are Citta the householder and Hatthaka of Āḷavī disciples of the Blessed One? Yes. The bodhisatta had entered the fixed course ^5-404g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-404h]]
 
-That should not be said. …pe… ^5-404h
+and lived the holy life in the teaching of the Blessed One Kassapa; was the bodhisatta a disciple of the Blessed One Kassapa? That should not be said. …pe… ^5-404h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-404i]]
 
@@ -13802,20 +13823,20 @@ four consciousnesses, four kinds of faith, four kinds of energy, four kinds of m
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-406d]]
 
 That should not be said. …pe…
-Does the person practising for the realization of the fruit of non-returning possess two fruits? ^5-406d
+Does the person practising for the realization of the fruit of non-returning possess two fruits? Yes. ^5-406d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-406e]]
 
-Yes. Does the person practising for the realization of the fruit of non-returning possess three contacts, three feelings …pe… three kinds of wisdom? ^5-406e
+Does the person practising for the realization of the fruit of non-returning possess three contacts, three feelings …pe… three kinds of wisdom? ^5-406e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-406f]]
 
 That should not be said. …pe…
-Does the person practising for the realization of the fruit of once-returning possess the fruit of stream-entry? ^5-406f
+Does the person practising for the realization of the fruit of once-returning possess the fruit of stream-entry? Yes. ^5-406f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-406g]]
 
-Yes. Does the person practising for the realization of the fruit of once-returning possess two contacts, two feelings …pe… two kinds of wisdom? ^5-406g
+Does the person practising for the realization of the fruit of once-returning possess two contacts, two feelings …pe… two kinds of wisdom? ^5-406g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-406h]]
 
@@ -13858,11 +13879,11 @@ Is the person practising for the realization of the fruit of non-returning a str
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-406q]]
 
 That should not be said. …pe…
-Does the person practising for the realization of the fruit of non-returning possess the fruit of once-returning? Yes. ^5-406q
+Does the person practising for the realization of the fruit of non-returning possess the fruit of once-returning? ^5-406q
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-406r]]
 
-Is the person practising for the realization of the fruit of non-returning a once-returner? That should not be said. …pe… ^5-406r
+Yes. Is the person practising for the realization of the fruit of non-returning a once-returner? That should not be said. …pe… ^5-406r
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-406s]]
 
@@ -13874,51 +13895,50 @@ Is the person practising for the realization of the fruit of once-returning a st
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-407a]]
 
-Should one who possesses the fruit of stream-entry be called a stream-enterer? ^5-407a
+Should one who possesses the fruit of stream-entry be called a stream-enterer? Yes. ^5-407a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-407b]]
 
-Yes. Does the person practising for the realization of arahantship possess the fruit of stream-entry? Yes. Is that very person practising for the realization of arahantship a stream-enterer? ^5-407b
+Does the person practising for the realization of arahantship possess the fruit of stream-entry? Yes. ^5-407b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-407c]]
 
-That should not be said. …pe…
+Is that very person practising for the realization of arahantship a stream-enterer? That should not be said. …pe…
 Should one who possesses the fruit of once-returning be called a once-returner? Yes. ^5-407c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-407d]]
 
-Does the person practising for the realization of arahantship possess the fruit of once-returning? Yes. Is that very person practising for the realization of arahantship a once-returner? ^5-407d
+Does the person practising for the realization of arahantship possess the fruit of once-returning? Yes. ^5-407d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-407e]]
 
-That should not be said. …pe…
+Is that very person practising for the realization of arahantship a once-returner? That should not be said. …pe…
 Should one who possesses the fruit of non-returning be called a non-returner? Yes. ^5-407e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-407f]]
 
-Does the person practising for the realization of arahantship possess the fruit of non-returning? Yes. Is that very person practising for the realization of arahantship a non-returner? ^5-407f
+Does the person practising for the realization of arahantship possess the fruit of non-returning? Yes. ^5-407f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-407g]]
 
-That should not be said. …pe…
-Should one who possesses the fruit of stream-entry be called a stream-enterer? Yes. ^5-407g
+Is that very person practising for the realization of arahantship a non-returner? That should not be said. …pe…
+Should one who possesses the fruit of stream-entry be called a stream-enterer? ^5-407g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-407h]]
 
-Does the person practising for the realization of the fruit of non-returning possess the fruit of stream-entry? Yes. ^5-407h
+Yes. Does the person practising for the realization of the fruit of non-returning possess the fruit of stream-entry? Yes. ^5-407h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-407i]]
 
-Is that very person practising for the realization of the fruit of non-returning a stream-enterer? ^5-407i
+Is that very person practising for the realization of the fruit of non-returning a stream-enterer? That should not be said. …pe… ^5-407i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-407j]]
 
-That should not be said. …pe…
-Should one who possesses the fruit of once-returning be called a once-returner? Yes. Does the person practising for the realization of the fruit of non-returning possess the fruit of once-returning? ^5-407j
+Should one who possesses the fruit of once-returning be called a once-returner? Yes. ^5-407j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-407k]]
 
-Yes. Is that very person practising for the realization of the fruit of non-returning a once-returner? ^5-407k
+Does the person practising for the realization of the fruit of non-returning possess the fruit of once-returning? Yes. Is that very person practising for the realization of the fruit of non-returning a once-returner? ^5-407k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-407l]]
 
@@ -13939,11 +13959,11 @@ Does the person practising for the realization of arahantship possess the fruit 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-408b]]
 
-But isn't it the case that the person practising for the realization of arahantship has passed beyond the fruit of stream-entry? ^5-408b
+But isn't it the case that the person practising for the realization of arahantship has passed beyond the fruit of stream-entry? Yes. ^5-408b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-408c]]
 
-Yes. If the person practising for the realization of arahantship has passed beyond the fruit of stream-entry, then surely you must not say: ^5-408c
+If the person practising for the realization of arahantship has passed beyond the fruit of stream-entry, then surely you must not say: ^5-408c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-408d]]
 
@@ -13959,20 +13979,20 @@ Yes. Has the person practising for the realization of arahantship passed beyond 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-408g]]
 
-passed beyond identity view, doubt, clinging to rites and rituals, lust that leads to the realms of misery, hatred that leads to the realms of misery and delusion that leads to the realms of misery, and yet possesses them? ^5-408g
+passed beyond identity view, doubt, clinging to rites and rituals, lust that leads to the realms of misery, hatred that leads to the realms of misery and delusion that leads to the realms of misery, ^5-408g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-408h]]
 
-That should not be said. …pe…
+and yet possesses them? That should not be said. …pe…
 Does the person practising for the realization of arahantship possess the fruit of once-returning? ^5-408h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-408i]]
 
-Yes. But isn't it the case that the person practising for the realization of arahantship has passed beyond the fruit of once-returning? ^5-408i
+Yes. But isn't it the case that the person practising for the realization of arahantship has passed beyond the fruit of once-returning? Yes. ^5-408i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-408j]]
 
-Yes. If the person practising for the realization of arahantship has passed beyond the fruit of once-returning, then surely you must not say: ^5-408j
+If the person practising for the realization of arahantship has passed beyond the fruit of once-returning, then surely you must not say: ^5-408j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-408k]]
 
@@ -13980,24 +14000,24 @@ Yes. If the person practising for the realization of arahantship has passed beyo
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-408l]]
 
-Has the person practising for the realization of arahantship passed beyond the fruit of once-returning and yet possesses it? ^5-408l
+Has the person practising for the realization of arahantship passed beyond the fruit of once-returning and yet possesses it? Yes. ^5-408l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-408m]]
 
-Yes. Has the person practising for the realization of arahantship passed beyond the path of once-returning, passed beyond gross sensual lust and gross ill will, and yet possesses them? ^5-408m
+Has the person practising for the realization of arahantship passed beyond the path of once-returning, passed beyond gross sensual lust and gross ill will, ^5-408m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-408n]]
 
-That should not be said. …pe…
-Does the person practising for the realization of arahantship possess the fruit of non-returning? Yes. ^5-408n
+and yet possesses them? That should not be said. …pe…
+Does the person practising for the realization of arahantship possess the fruit of non-returning? ^5-408n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-408o]]
 
-But isn't it the case that the person practising for the realization of arahantship has passed beyond the fruit of non-returning? ^5-408o
+Yes. But isn't it the case that the person practising for the realization of arahantship has passed beyond the fruit of non-returning? Yes. ^5-408o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-408p]]
 
-Yes. If the person practising for the realization of arahantship has passed beyond the fruit of non-returning, then surely you must not say: ^5-408p
+If the person practising for the realization of arahantship has passed beyond the fruit of non-returning, then surely you must not say: ^5-408p
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-408q]]
 
@@ -14009,11 +14029,11 @@ Has the person practising for the realization of arahantship passed beyond the f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-408s]]
 
-Yes. ^5-408s
+Yes. Has the person practising for the realization of arahantship passed beyond the path of non-returning, ^5-408s
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-408t]]
 
-Has the person practising for the realization of arahantship passed beyond the path of non-returning, passed beyond even subtle sensual lust and even subtle ill will, and yet possesses them? That should not be said. …pe… ^5-408t
+passed beyond even subtle sensual lust and even subtle ill will, and yet possesses them? That should not be said. …pe… ^5-408t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-409a]]
 
@@ -14021,11 +14041,11 @@ Does the person practising for the realization of the fruit of non-returning pos
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-409b]]
 
-But isn't it the case that the person practising for the realization of the fruit of non-returning has passed beyond the fruit of stream-entry? ^5-409b
+But isn't it the case that the person practising for the realization of the fruit of non-returning has passed beyond the fruit of stream-entry? Yes. ^5-409b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-409c]]
 
-Yes. If the person practising for the realization of the fruit of non-returning has passed beyond the fruit of stream-entry, then surely you must not say: ^5-409c
+If the person practising for the realization of the fruit of non-returning has passed beyond the fruit of stream-entry, then surely you must not say: ^5-409c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-409d]]
 
@@ -14033,24 +14053,24 @@ Yes. If the person practising for the realization of the fruit of non-returning 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-409e]]
 
-Has the person practising for the realization of the fruit of non-returning passed beyond the fruit of stream-entry and yet possesses it? ^5-409e
+Has the person practising for the realization of the fruit of non-returning passed beyond the fruit of stream-entry and yet possesses it? Yes. ^5-409e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-409f]]
 
-Yes. Has the person practising for the realization of the fruit of non-returning passed beyond the path of stream-entry, passed beyond identity view …pe… delusion that leads to the realms of misery, and yet possesses them? ^5-409f
+Has the person practising for the realization of the fruit of non-returning passed beyond the path of stream-entry, passed beyond identity view …pe… delusion that leads to the realms of misery, ^5-409f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-409g]]
 
-That should not be said. …pe…
+and yet possesses them? That should not be said. …pe…
 Does the person practising for the realization of the fruit of non-returning possess the fruit of once-returning? ^5-409g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-409h]]
 
-Yes. But isn't it the case that the person practising for the realization of the fruit of non-returning has passed beyond the fruit of once-returning? ^5-409h
+Yes. But isn't it the case that the person practising for the realization of the fruit of non-returning has passed beyond the fruit of once-returning? Yes. ^5-409h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-409i]]
 
-Yes. If the person practising for the realization of the fruit of non-returning has passed beyond the fruit of once-returning, then surely you must not say: ^5-409i
+If the person practising for the realization of the fruit of non-returning has passed beyond the fruit of once-returning, then surely you must not say: ^5-409i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-409j]]
 
@@ -14074,11 +14094,11 @@ Does the person practising for the realization of the fruit of once-returning po
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-410b]]
 
-But isn't it the case that the person practising for the realization of the fruit of once-returning has passed beyond the fruit of stream-entry? ^5-410b
+But isn't it the case that the person practising for the realization of the fruit of once-returning has passed beyond the fruit of stream-entry? Yes. ^5-410b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-410c]]
 
-Yes. If the person practising for the realization of the fruit of once-returning has passed beyond the fruit of stream-entry, then surely you must not say: ^5-410c
+If the person practising for the realization of the fruit of once-returning has passed beyond the fruit of stream-entry, then surely you must not say: ^5-410c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-410d]]
 
@@ -14199,12 +14219,11 @@ Another Discussion of Possessing is complete. ^5-412l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-413a]]
 
-Is arahantship the abandoning of all fetters? Yes. Are all fetters abandoned by the path of arahantship? That should not be said. …pe…
-Are all fetters abandoned by the path of arahantship? ^5-413a
+Is arahantship the abandoning of all fetters? Yes. Are all fetters abandoned by the path of arahantship? That should not be said. …pe… ^5-413a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-413b]]
 
-Yes. By the path of arahantship, does one abandon identity view, doubt and clinging to rites and rituals? ^5-413b
+Are all fetters abandoned by the path of arahantship? Yes. By the path of arahantship, does one abandon identity view, doubt and clinging to rites and rituals? ^5-413b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-413c]]
 
@@ -14233,20 +14252,20 @@ By the path of arahantship, does one abandon gross sensual lust and gross ill wi
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-415b]]
 
-But isn't it the case that the Blessed One declared the fruit of once-returning to be the weakening of sensual lust and ill will? ^5-415b
+But isn't it the case that the Blessed One declared the fruit of once-returning to be the weakening of sensual lust and ill will? Yes. ^5-415b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-415c]]
 
-Yes. If the Blessed One declared the fruit of once-returning to be the weakening of sensual lust and ill will, then surely you must not say: ^5-415c
+If the Blessed One declared the fruit of once-returning to be the weakening of sensual lust and ill will, then surely you must not say: ^5-415c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-415d]]
 
 "All fetters are abandoned by the path of arahantship."
-Are all fetters abandoned by the path of arahantship? ^5-415d
+Are all fetters abandoned by the path of arahantship? Yes. ^5-415d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-415e]]
 
-Yes. By the path of arahantship, does one abandon even subtle sensual lust and even subtle ill will? That should not be said. …pe… ^5-415e
+By the path of arahantship, does one abandon even subtle sensual lust and even subtle ill will? That should not be said. …pe… ^5-415e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-416a]]
 
@@ -14271,19 +14290,19 @@ But isn't it the case that the Blessed One declared arahantship to be the comple
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-416f]]
 
-Yes. If the Blessed One declared arahantship to be the complete abandoning of desire for form, desire for the formless, conceit, ^5-416f
+Yes. If the Blessed One declared arahantship to be the complete abandoning of desire for form, desire for the formless, conceit, restlessness and ignorance, ^5-416f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-416g]]
 
-restlessness and ignorance, then surely you must not say: "All fetters are abandoned by the path of arahantship." ^5-416g
+then surely you must not say: "All fetters are abandoned by the path of arahantship." ^5-416g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-417a]]
 
-Should it not be said that "Arahantship is the abandoning of all fetters"? Yes. But isn't it the case that for an arahant all fetters are abandoned? ^5-417a
+Should it not be said that "Arahantship is the abandoning of all fetters"? Yes. But isn't it the case that for an arahant all fetters are abandoned? Yes. ^5-417a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-417b]]
 
-Yes. If for an arahant all fetters are abandoned, then surely you must also say: "Arahantship is the abandoning of all fetters." ^5-417b
+If for an arahant all fetters are abandoned, then surely you must also say: "Arahantship is the abandoning of all fetters." ^5-417b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-417c]]
 
@@ -14342,11 +14361,11 @@ Yes. Is it the knowledge of a non-returner, the knowledge of one who has attaine
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-418j]]
 
-That should not be said. …pe… Is the knowledge of liberation of the person practising for the realization of arahantship liberated? ^5-418j
+That should not be said. …pe… Is the knowledge of liberation of the person practising for the realization of arahantship liberated? Yes. ^5-418j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-418k]]
 
-Yes. Is it the knowledge of an arahant, the knowledge of one who has attained, obtained, reached and realized arahantship? That should not be said. …pe… ^5-418k
+Is it the knowledge of an arahant, the knowledge of one who has attained, obtained, reached and realized arahantship? That should not be said. …pe… ^5-418k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-419a]]
 
@@ -14374,11 +14393,11 @@ Yes. Is the knowledge of liberation of the person practising for the realization
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-419g]]
 
-That should not be said. …pe… Is the knowledge of liberation of a person possessing the fruit of arahantship liberated? ^5-419g
+That should not be said. …pe… Is the knowledge of liberation of a person possessing the fruit of arahantship liberated? Yes. ^5-419g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-419h]]
 
-Yes. Is the knowledge of liberation of the person practising for the realization of arahantship liberated? That should not be said. …pe… ^5-419h
+Is the knowledge of liberation of the person practising for the realization of arahantship liberated? That should not be said. …pe… ^5-419h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-420a]]
 
@@ -14427,11 +14446,11 @@ does the learner dwell having touched it with the body? That should not be said.
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-421c]]
 
-that the learner does not dwell having entered upon it, since it is unseen, unknown and unrealized; that the learner does not dwell having touched it with the body? ^5-421c
+that the learner does not dwell having entered upon it, since it is unseen, unknown and unrealized; that the learner does not dwell having touched it with the body? Yes. ^5-421c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-421d]]
 
-Yes. If a learner does not know and does not see the adept's state, does not dwell having entered upon it, ^5-421d
+If a learner does not know and does not see the adept's state, does not dwell having entered upon it, ^5-421d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-421e]]
 
@@ -14492,11 +14511,11 @@ The Discussion of the Knowledge of an Adept is complete. ^5-423c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-424a]]
 
-For one who has entered the meditative attainment of the earth kasiṇa (a focus disc for meditation), is there distorted knowledge? Yes. ^5-424a
+For one who has entered the meditative attainment of the earth kasiṇa (a focus disc for meditation), is there distorted knowledge? Yes. Is it the distortion of taking the impermanent as permanent? ^5-424a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-424b]]
 
-Is it the distortion of taking the impermanent as permanent? That should not be said. …pe… Of taking suffering as happiness …pe… of taking what is not self as self …pe… is it the distortion of taking the foul as attractive? That should not be said. …pe… ^5-424b
+That should not be said. …pe… Of taking suffering as happiness …pe… of taking what is not self as self …pe… is it the distortion of taking the foul as attractive? That should not be said. …pe… ^5-424b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-424c]]
 
@@ -14524,19 +14543,19 @@ For one who has entered the meditative attainment of the earth kasiṇa, is ther
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-425b]]
 
-That should not be said. …pe… For one who has entered the meditative attainment of the earth kasiṇa, is there distorted knowledge, and is it unwholesome? ^5-425b
+That should not be said. …pe… For one who has entered the meditative attainment of the earth kasiṇa, is there distorted knowledge, and is it unwholesome? Yes. ^5-425b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-425c]]
 
-Yes. Is the distortion of taking suffering as happiness …pe… of taking what is not self as self …pe… of taking the foul as attractive wholesome? That should not be said. …pe… ^5-425c
+Is the distortion of taking suffering as happiness …pe… of taking what is not self as self …pe… of taking the foul as attractive wholesome? That should not be said. …pe… ^5-425c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-426a]]
 
-For one who has entered the meditative attainment of the earth kasiṇa, is there distorted knowledge? Yes. Would an arahant enter the meditative attainment of the earth kasiṇa? ^5-426a
+For one who has entered the meditative attainment of the earth kasiṇa, is there distorted knowledge? Yes. Would an arahant enter the meditative attainment of the earth kasiṇa? Yes. ^5-426a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-426b]]
 
-Yes. If an arahant would enter the meditative attainment of the earth kasiṇa, then surely you must not say: "For one who has entered the meditative attainment of the earth kasiṇa, there is distorted knowledge." ^5-426b
+If an arahant would enter the meditative attainment of the earth kasiṇa, then surely you must not say: "For one who has entered the meditative attainment of the earth kasiṇa, there is distorted knowledge." ^5-426b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-426c]]
 
@@ -14553,19 +14572,19 @@ Does an arahant have distortion of perception, distortion of mind, distortion of
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-426f]]
 
-Does an arahant not have distortion of perception, distortion of mind, distortion of view? ^5-426f
+Does an arahant not have distortion of perception, distortion of mind, distortion of view? Yes. ^5-426f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-426g]]
 
-Yes. If an arahant does not have distortion of perception, distortion of mind, distortion of view, then surely you must not say: "An arahant has distortion." ^5-426g
+If an arahant does not have distortion of perception, distortion of mind, distortion of view, then surely you must not say: "An arahant has distortion." ^5-426g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-427a]]
 
-Should it not be said that for one who has entered the meditative attainment of the earth kasiṇa there is distorted knowledge? ^5-427a
+Should it not be said that for one who has entered the meditative attainment of the earth kasiṇa there is distorted knowledge? Yes. ^5-427a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-427b]]
 
-Yes. For one entering the meditative attainment of the earth kasiṇa, is everything earth? That should not be said. ^5-427b
+For one entering the meditative attainment of the earth kasiṇa, is everything earth? That should not be said. ^5-427b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-427c]]
 
@@ -14574,20 +14593,20 @@ For one who has entered the meditative attainment of the earth kasiṇa, is ther
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-427d]]
 
-Yes. But isn't it the case that earth exists, and that there is someone who enters upon earth as earth? ^5-427d
+Yes. But isn't it the case that earth exists, and that there is someone who enters upon earth as earth? Yes. ^5-427d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-427e]]
 
-Yes. If earth exists, and there is someone who enters upon earth as earth, then surely you must not say: ^5-427e
+If earth exists, and there is someone who enters upon earth as earth, then surely you must not say: ^5-427e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-427f]]
 
 "For one who has entered the meditative attainment of the earth kasiṇa, there is distorted knowledge."
-Earth exists; for one who enters upon earth as earth, is there distortion? Yes. ^5-427f
+Earth exists; for one who enters upon earth as earth, is there distortion? ^5-427f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-427g]]
 
-Nibbāna exists; for one who enters upon nibbāna as nibbāna, is there distortion? That should not be said. …pe… ^5-427g
+Yes. Nibbāna exists; for one who enters upon nibbāna as nibbāna, is there distortion? That should not be said. …pe… ^5-427g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-427h]]
 
@@ -14678,15 +14697,15 @@ The Discussion of the Fixed Course is complete. ^5-431c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-432a]]
 
-Is all knowledge analytical knowledge? Yes. Is conventional knowledge analytical knowledge? That should not be said. …pe… Is conventional knowledge analytical knowledge? ^5-432a
+Is all knowledge analytical knowledge? Yes. Is conventional knowledge analytical knowledge? That should not be said. …pe… Is conventional knowledge analytical knowledge? Yes. ^5-432a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-432b]]
 
-Yes. Have all who know convention attained analytical knowledge? That should not be said. …pe… Is all knowledge analytical knowledge? ^5-432b
+Have all who know convention attained analytical knowledge? That should not be said. …pe… Is all knowledge analytical knowledge? Yes. ^5-432b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-432c]]
 
-Yes. Is knowledge encompassing minds analytical knowledge? That should not be said. …pe… Is knowledge encompassing minds analytical knowledge? Yes. ^5-432c
+Is knowledge encompassing minds analytical knowledge? That should not be said. …pe… Is knowledge encompassing minds analytical knowledge? Yes. ^5-432c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-432d]]
 
@@ -14732,11 +14751,11 @@ Should it not be said that "Conventional knowledge has only truth as its object,
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-434b]]
 
-But isn't it the case that one who has entered the meditative attainment of the earth kasiṇa has knowledge, and that the earth kasiṇa lies within conventional truth? ^5-434b
+But isn't it the case that one who has entered the meditative attainment of the earth kasiṇa has knowledge, and that the earth kasiṇa lies within conventional truth? Yes. ^5-434b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-434c]]
 
-Yes. If one who has entered the meditative attainment of the earth kasiṇa has knowledge, and the earth kasiṇa lies within conventional truth, then surely you must also say: ^5-434c
+If one who has entered the meditative attainment of the earth kasiṇa has knowledge, and the earth kasiṇa lies within conventional truth, then surely you must also say: ^5-434c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-434d]]
 
@@ -14779,31 +14798,31 @@ Yes. If there is someone who understands "a mind with lust as a mind with lust,"
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-436c]]
 
 "Knowledge encompassing minds has only mind as its object, and no other object."
-But isn't there someone who understands a mind free from lust …pe… ^5-436c
+But isn't there someone who understands a mind free from lust …pe… a mind with hatred … ^5-436c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-436d]]
 
-a mind with hatred … a mind free from hatred … a mind with delusion … a mind free from delusion … a contracted mind … a scattered mind … ^5-436d
+a mind free from hatred … a mind with delusion … a mind free from delusion … a contracted mind … a scattered mind … ^5-436d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-436e]]
 
-a sublime mind … a mind that is not sublime … a surpassable mind … an unsurpassed mind … a concentrated mind … an unconcentrated mind … ^5-436e
+a sublime mind … a mind that is not sublime … a surpassable mind … an unsurpassed mind … a concentrated mind … an unconcentrated mind … a liberated mind …pe… ^5-436e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-436f]]
 
-a liberated mind …pe… an unliberated mind as "an unliberated mind"? Yes. If there is someone who understands an unliberated mind as "an unliberated mind," then surely you must not say: ^5-436f
+an unliberated mind as "an unliberated mind"? Yes. If there is someone who understands an unliberated mind as "an unliberated mind," ^5-436f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-436g]]
 
-"Knowledge encompassing minds has only mind as its object, and no other object." ^5-436g
+then surely you must not say: "Knowledge encompassing minds has only mind as its object, and no other object." ^5-436g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-437a]]
 
-Should knowledge that has contact as its object be called "knowledge encompassing minds"? Yes. If knowledge that has contact as its object should be called knowledge encompassing minds, then surely you must not say: ^5-437a
+Should knowledge that has contact as its object be called "knowledge encompassing minds"? Yes. If knowledge that has contact as its object should be called knowledge encompassing minds, ^5-437a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-437b]]
 
-"Knowledge encompassing minds has only mind as its object, and no other object." Knowledge that has feeling as its object …pe… knowledge that has perception as its object … knowledge that has volition as its object … ^5-437b
+then surely you must not say: "Knowledge encompassing minds has only mind as its object, and no other object." Knowledge that has feeling as its object …pe… knowledge that has perception as its object … knowledge that has volition as its object … ^5-437b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-437c]]
 
@@ -14811,11 +14830,11 @@ knowledge that has consciousness as its object … knowledge that has faith as i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-437d]]
 
-knowledge that has wisdom as its object … knowledge that has lust as its object … knowledge that has hatred as its object … knowledge that has delusion as its object …pe… ^5-437d
+knowledge that has wisdom as its object … knowledge that has lust as its object … knowledge that has hatred as its object … knowledge that has delusion as its object …pe… should knowledge that has fearlessness of wrongdoing ^5-437d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-437e]]
 
-should knowledge that has fearlessness of wrongdoing as its object be called "knowledge encompassing minds"? Yes. If knowledge that has fearlessness of wrongdoing as its object should be called knowledge encompassing minds, then surely you must not say: ^5-437e
+as its object be called "knowledge encompassing minds"? Yes. If knowledge that has fearlessness of wrongdoing as its object should be called knowledge encompassing minds, then surely you must not say: ^5-437e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-437f]]
 
@@ -14882,11 +14901,11 @@ Should it not be said that "There is knowledge of the future"? Yes. But did the 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-440b]]
 
-from fire, or from water, or from dissension"[^f101]? Is there really such a discourse? ^5-440b
+from fire, or from water, or from dissension"[^f101]? ^5-440b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-440c]]
 
-Yes. In that case, there is knowledge of the future.
+Is there really such a discourse? Yes. In that case, there is knowledge of the future.
 The Discussion of Knowledge of the Future is complete. ^5-440c
 
 #### The Fifth Chapter ^5-13-9-0
@@ -14895,15 +14914,15 @@ The Discussion of Knowledge of the Future is complete. ^5-440c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-441a]]
 
-Is there knowledge of the present? Yes. Does one know that knowledge by that very knowledge? That should not be said. …pe… Does one know that knowledge by that very knowledge? ^5-441a
+Is there knowledge of the present? Yes. Does one know that knowledge by that very knowledge? That should not be said. …pe… Does one know that knowledge by that very knowledge? Yes. ^5-441a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-441b]]
 
-Yes. Does one know that knowledge as "knowledge" by that very knowledge? That should not be said. …pe… Does one know that knowledge as "knowledge" by that very knowledge? ^5-441b
+Does one know that knowledge as "knowledge" by that very knowledge? That should not be said. …pe… Does one know that knowledge as "knowledge" by that very knowledge? Yes. ^5-441b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-441c]]
 
-Yes. Is that knowledge the object of that same knowledge? That should not be said. …pe…
+Is that knowledge the object of that same knowledge? That should not be said. …pe…
 Is that knowledge the object of that same knowledge? Yes. ^5-441c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-441d]]
@@ -14958,12 +14977,11 @@ Does a disciple have knowledge of the fruits? Yes. ^5-443a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-443b]]
 
-Does a disciple have knowledge of the higher and lower levels of the fruits, of the faculties, of persons? That should not be said. …pe…
-Does a disciple have knowledge of the fruits? ^5-443b
+Does a disciple have knowledge of the higher and lower levels of the fruits, of the faculties, of persons? That should not be said. …pe… ^5-443b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-443c]]
 
-Yes. Does a disciple make the designation of the aggregates, the designation of the sense bases, the designation of the elements, ^5-443c
+Does a disciple have knowledge of the fruits? Yes. Does a disciple make the designation of the aggregates, the designation of the sense bases, the designation of the elements, ^5-443c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-443d]]
 
@@ -14991,11 +15009,11 @@ Should it not be said that "A disciple has knowledge of the fruits"? Yes. Is a d
 
 In that case, a disciple has knowledge of the fruits …pe…
 The Discussion of Knowledge of the Fruits is complete.
-The Fifth Chapter. ^5-444b
+The Fifth Chapter.
+Its summary: ^5-444b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-444c]]
 
-Its summary:
 The knowledge of liberation is liberated; a learner has the knowledge of an adept; distorted knowledge; one who is not fixed has knowledge for going onto the fixed course; ^5-444c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-444d]]
@@ -15019,11 +15037,11 @@ Is the fixed course unconditioned? Yes. Is it nibbāna, a protection, a shelter,
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-445b]]
 
 Is the fixed course unconditioned, and is nibbāna unconditioned? Yes. Are there two unconditioned things? That should not be said. …pe…
-Are there two unconditioned things? ^5-445b
+Are there two unconditioned things? Yes. ^5-445b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-445c]]
 
-Yes. Are there two protections, two shelters, two refuges, two final resorts, two imperishables, two deathless states, two nibbānas? That should not be said. …pe…
+Are there two protections, two shelters, two refuges, two final resorts, two imperishables, two deathless states, two nibbānas? That should not be said. …pe…
 Are there two nibbānas? Yes. ^5-445c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-445d]]
@@ -15068,11 +15086,11 @@ Is the fixed course of stream-entry unconditioned …pe… ^5-446e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-446f]]
 
-the fixed course of arahantship unconditioned, and nibbāna unconditioned? Yes. Are there five unconditioned things? That should not be said. …pe… Are there five unconditioned things? ^5-446f
+the fixed course of arahantship unconditioned, and nibbāna unconditioned? Yes. Are there five unconditioned things? That should not be said. …pe… Are there five unconditioned things? Yes. ^5-446f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-446g]]
 
-Yes. Are there five protections …pe… or interval? That should not be said. …pe…
+Are there five protections …pe… or interval? That should not be said. …pe…
 Is the fixed course unconditioned? Yes. Is the fixed course of wrongness unconditioned? ^5-446g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-446h]]
@@ -15110,11 +15128,11 @@ Is there between the two nibbānas any higher and lower, any inferior and superi
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-449a]]
 
-Is dependent origination unconditioned? Yes. Is ignorance unconditioned? That should not be said. …pe… Is ignorance conditioned? Yes. ^5-449a
+Is dependent origination unconditioned? Yes. Is ignorance unconditioned? That should not be said. …pe… Is ignorance conditioned? ^5-449a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-449b]]
 
-Is dependent origination conditioned? That should not be said. …pe… Is dependent origination unconditioned? Yes. ^5-449b
+Yes. Is dependent origination conditioned? That should not be said. …pe… Is dependent origination unconditioned? Yes. ^5-449b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-449c]]
 
@@ -15166,11 +15184,11 @@ Whether Tathāgatas arise or do not arise, that element stands firm …pe… and
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-450f]]
 
-So, monks, the suchness there, the non-falsity, the not-otherwiseness, the specific conditionality — this, monks, is called dependent origination"[^f102]? ^5-450f
+So, monks, the suchness there, the non-falsity, the not-otherwiseness, the specific conditionality — this, monks, ^5-450f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-450g]]
 
-Is there really such a discourse? Yes. In that case, dependent origination is unconditioned. ^5-450g
+is called dependent origination"[^f102]? Is there really such a discourse? Yes. In that case, dependent origination is unconditioned. ^5-450g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-451a]]
 
@@ -15208,11 +15226,11 @@ is the stability of things, the order of things, there in "with birth as conditi
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-451i]]
 
-Yes. Are there twelve unconditioned things? That should not be said. …pe… Are there twelve unconditioned things? ^5-451i
+Yes. Are there twelve unconditioned things? That should not be said. …pe… Are there twelve unconditioned things? Yes. ^5-451i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-451j]]
 
-Yes. Are there twelve protections, twelve shelters …pe… or interval? That should not be said. …pe…
+Are there twelve protections, twelve shelters …pe… or interval? That should not be said. …pe…
 The Discussion of Dependent Origination is complete. ^5-451j
 
 #### The Sixth Chapter ^5-14-3-0
@@ -15233,19 +15251,19 @@ Is there among the four nibbānas any higher and lower, any inferior and superio
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-452d]]
 
-Is the truth of suffering unconditioned? Yes. Is suffering unconditioned? That should not be said. …pe… Is the truth of suffering unconditioned? Yes. ^5-452d
+Is the truth of suffering unconditioned? Yes. Is suffering unconditioned? That should not be said. …pe… Is the truth of suffering unconditioned? ^5-452d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-452e]]
 
-Are bodily suffering, mental suffering, sorrow, lamentation, pain, grief and despair unconditioned? ^5-452e
+Yes. Are bodily suffering, mental suffering, sorrow, lamentation, pain, grief and despair unconditioned? ^5-452e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-452f]]
 
-That should not be said. …pe… Is the truth of the origin unconditioned? Yes. Is the origin unconditioned? That should not be said. …pe… Is the truth of the origin unconditioned? Yes. ^5-452f
+That should not be said. …pe… Is the truth of the origin unconditioned? Yes. Is the origin unconditioned? That should not be said. …pe… Is the truth of the origin unconditioned? ^5-452f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-452g]]
 
-Are craving for sense pleasures, craving for continued existence and craving for non-existence unconditioned? That should not be said. …pe… Is the truth of the path unconditioned? ^5-452g
+Yes. Are craving for sense pleasures, craving for continued existence and craving for non-existence unconditioned? That should not be said. …pe… Is the truth of the path unconditioned? ^5-452g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-452h]]
 
@@ -15258,19 +15276,19 @@ Is suffering conditioned? Yes. Is the truth of suffering conditioned? ^5-452i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-452j]]
 
-That should not be said. …pe… Are bodily suffering, mental suffering, sorrow, lamentation, pain, grief and despair conditioned? Yes. ^5-452j
+That should not be said. …pe… Are bodily suffering, mental suffering, sorrow, lamentation, pain, grief and despair conditioned? ^5-452j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-452k]]
 
-Is the truth of suffering conditioned? That should not be said. …pe… Is the origin conditioned? Yes. ^5-452k
+Yes. Is the truth of suffering conditioned? That should not be said. …pe… Is the origin conditioned? Yes. ^5-452k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-452l]]
 
-Is the truth of the origin conditioned? That should not be said. …pe… Are craving for sense pleasures, craving for continued existence and craving for non-existence conditioned? ^5-452l
+Is the truth of the origin conditioned? That should not be said. …pe… Are craving for sense pleasures, craving for continued existence and craving for non-existence conditioned? Yes. ^5-452l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-452m]]
 
-Yes. Is the truth of the origin conditioned? That should not be said. …pe… Is the path conditioned? Yes. Is the truth of the path conditioned? ^5-452m
+Is the truth of the origin conditioned? That should not be said. …pe… Is the path conditioned? Yes. Is the truth of the path conditioned? ^5-452m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-452n]]
 
@@ -15282,11 +15300,11 @@ Is the truth of cessation unconditioned, and is cessation unconditioned? Yes. Is
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-453b]]
 
-That should not be said. …pe… Is the truth of cessation unconditioned, and is cessation unconditioned? Yes. Is the truth of the origin unconditioned, and is the origin unconditioned? ^5-453b
+That should not be said. …pe… Is the truth of cessation unconditioned, and is cessation unconditioned? Yes. Is the truth of the origin unconditioned, ^5-453b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-453c]]
 
-That should not be said. …pe… Is the truth of cessation unconditioned, and is cessation unconditioned? Yes. ^5-453c
+and is the origin unconditioned? That should not be said. …pe… Is the truth of cessation unconditioned, and is cessation unconditioned? Yes. ^5-453c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-453d]]
 
@@ -15299,11 +15317,11 @@ Is the truth of cessation unconditioned, while cessation is conditioned? That sh
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-453f]]
 
-Yes. Is the truth of cessation unconditioned, while cessation is conditioned? That should not be said. …pe… Is the truth of the path unconditioned, while the path is conditioned? ^5-453f
+Yes. Is the truth of cessation unconditioned, while cessation is conditioned? That should not be said. …pe… Is the truth of the path unconditioned, ^5-453f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-453g]]
 
-Yes. Is the truth of cessation unconditioned, while cessation is conditioned? That should not be said. …pe… ^5-453g
+while the path is conditioned? Yes. Is the truth of cessation unconditioned, while cessation is conditioned? That should not be said. …pe… ^5-453g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-454a]]
 
@@ -15315,19 +15333,19 @@ Should it not be said that "The four truths are unconditioned"? Yes. But did the
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-454c]]
 
-‘This is suffering’ — monks, this is real, this is not false, this is not otherwise …pe… ‘this is the origin of suffering’ …pe… ‘this is the cessation of suffering’ …pe… ^5-454c
+‘This is suffering’ — monks, this is real, this is not false, this is not otherwise …pe… ‘this is the origin of suffering’ …pe… ^5-454c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-454d]]
 
-‘this is the way leading to the cessation of suffering’ — this is real, this is not false, this is not otherwise. ^5-454d
+‘this is the cessation of suffering’ …pe… ‘this is the way leading to the cessation of suffering’ — this is real, this is not false, this is not otherwise. ^5-454d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-454e]]
 
-These, monks, are the four things that are real, not false, not otherwise"[^f103]? Is there really such a discourse? ^5-454e
+These, monks, are the four things that are real, not false, not otherwise"[^f103]? ^5-454e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-454f]]
 
-Yes. In that case, the four truths are unconditioned.
+Is there really such a discourse? Yes. In that case, the four truths are unconditioned.
 The Discussion of the Truths is complete. ^5-454f
 
 #### The Sixth Chapter ^5-14-4-0
@@ -15344,12 +15362,11 @@ That should not be said. …pe… Is the base of infinite space unconditioned, a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-455c]]
 
-That should not be said. …pe… Are there two unconditioned things? Yes. Are there two protections …pe… or interval? That should not be said. …pe…
-Is the base of infinite space unconditioned? ^5-455c
+That should not be said. …pe… Are there two unconditioned things? Yes. Are there two protections …pe… or interval? That should not be said. …pe… ^5-455c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-455d]]
 
-Yes. Is the base of infinite space a becoming, a destination, an abode of beings, the round of rebirth, a mode of birth, a station of consciousness, an acquisition of individual existence? ^5-455d
+Is the base of infinite space unconditioned? Yes. Is the base of infinite space a becoming, a destination, an abode of beings, the round of rebirth, a mode of birth, a station of consciousness, an acquisition of individual existence? ^5-455d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-455e]]
 
@@ -15358,15 +15375,15 @@ Yes. Is the unconditioned a becoming, a destination, an abode of beings, the rou
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-455f]]
 
 That should not be said. …pe…
-Is there action that leads to the base of infinite space? ^5-455f
+Is there action that leads to the base of infinite space? Yes. Is there action that leads to the unconditioned? ^5-455f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-455g]]
 
-Yes. Is there action that leads to the unconditioned? That should not be said. …pe… Are there beings who go to the base of infinite space? Yes. ^5-455g
+That should not be said. …pe… Are there beings who go to the base of infinite space? Yes. Are there beings who go to the unconditioned? ^5-455g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-455h]]
 
-Are there beings who go to the unconditioned? That should not be said. …pe…
+That should not be said. …pe…
 In the base of infinite space, are beings born, do they age, die, pass away and reappear? ^5-455h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-455i]]
@@ -15442,11 +15459,11 @@ For one emerging from the unconditioned, does the mental formation arise first, 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-458f]]
 
 That should not be said. …pe…
-Do three contacts touch one who has emerged from cessation — empty contact, signless contact, undirected contact? Yes. ^5-458f
+Do three contacts touch one who has emerged from cessation — empty contact, signless contact, undirected contact? ^5-458f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-458g]]
 
-Do three contacts touch one who has emerged from the unconditioned — empty contact, signless contact, undirected contact? ^5-458g
+Yes. Do three contacts touch one who has emerged from the unconditioned — empty contact, signless contact, undirected contact? ^5-458g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-458h]]
 
@@ -15559,11 +15576,11 @@ There is not. "Eye-consciousness arises dependent on the eye and on visible form
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-463f]]
 
-is there really such a discourse? Yes. If there really is the discourse "Eye-consciousness arises dependent on the eye and on visible forms," ^5-463f
+is there really such a discourse? Yes. If there really is the discourse "Eye-consciousness arises dependent on the eye ^5-463f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-463g]]
 
-then surely you must not say: "Eye-consciousness arises dependent on the eye and on space." ^5-463g
+and on visible forms," then surely you must not say: "Eye-consciousness arises dependent on the eye and on space." ^5-463g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-464a]]
 
@@ -15601,15 +15618,15 @@ Does eye-consciousness arise dependent on the eye and on the earth element? Yes.
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-465e]]
 
-"Eye-consciousness arises dependent on the eye and on the earth element" — is there really such a discourse? There is not. ^5-465e
+"Eye-consciousness arises dependent on the eye and on the earth element" — is there really such a discourse? There is not. "Eye-consciousness arises dependent on the eye ^5-465e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-465f]]
 
-"Eye-consciousness arises dependent on the eye and on visible forms" — is there really such a discourse? Yes. If there really is the discourse "Eye-consciousness arises dependent on the eye and on visible forms," ^5-465f
+and on visible forms" — is there really such a discourse? Yes. If there really is the discourse "Eye-consciousness arises dependent on the eye ^5-465f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-465g]]
 
-then surely you must not say: "Eye-consciousness arises dependent on the eye and on the earth element." ^5-465g
+and on visible forms," then surely you must not say: "Eye-consciousness arises dependent on the eye and on the earth element." ^5-465g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-466a]]
 
@@ -15661,15 +15678,15 @@ Does eye-consciousness arise dependent on the eye and on the eye faculty? Yes. ^
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-467d]]
 
-"Eye-consciousness arises dependent on the eye and on the eye faculty" — is there really such a discourse? There is not. ^5-467d
+"Eye-consciousness arises dependent on the eye and on the eye faculty" — is there really such a discourse? There is not. "Eye-consciousness arises dependent on the eye ^5-467d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-467e]]
 
-"Eye-consciousness arises dependent on the eye and on visible forms" — is there really such a discourse? Yes. If there really is the discourse "Eye-consciousness arises dependent on the eye and on visible forms," ^5-467e
+and on visible forms" — is there really such a discourse? Yes. If there really is the discourse "Eye-consciousness arises dependent on the eye ^5-467e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-467f]]
 
-then surely you must not say: "Eye-consciousness arises dependent on the eye and on the eye faculty." ^5-467f
+and on visible forms," then surely you must not say: "Eye-consciousness arises dependent on the eye and on the eye faculty." ^5-467f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-468a]]
 
@@ -15710,30 +15727,30 @@ Does eye-consciousness arise dependent on the eye and on bodily action? Yes. "Ey
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-469f]]
 
-— is there really such a discourse? Yes. If there really is the discourse "Eye-consciousness arises dependent on the eye and on visible forms," ^5-469f
+— is there really such a discourse? Yes. If there really is the discourse "Eye-consciousness arises dependent on the eye ^5-469f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-469g]]
 
-then surely you must not say: "Eye-consciousness arises dependent on the eye and on bodily action." ^5-469g
+and on visible forms," then surely you must not say: "Eye-consciousness arises dependent on the eye and on bodily action." ^5-469g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-470a]]
 
-Should it not be said that "Bodily action is visible"? Yes. But isn't it the case that one sees someone going forward, going back, looking ahead, looking around, bending and stretching? ^5-470a
+Should it not be said that "Bodily action is visible"? Yes. But isn't it the case that one sees someone going forward, going back, looking ahead, looking around, ^5-470a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-470b]]
 
-Yes. If one sees someone going forward, going back, looking ahead, looking around, bending and stretching, then surely you must also say: "Bodily action is visible." ^5-470b
+bending and stretching? Yes. If one sees someone going forward, going back, looking ahead, looking around, bending and stretching, then surely you must also say: ^5-470b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-470c]]
 
+"Bodily action is visible."
 The Discussion of Whether Bodily Action Is Visible is complete.
 The Sixth Chapter.
-Its summary:
-The fixed course is unconditioned; ^5-470c
+Its summary: ^5-470c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-470d]]
 
-dependent origination is unconditioned; the four truths are unconditioned; the four formless states are unconditioned; ^5-470d
+The fixed course is unconditioned; dependent origination is unconditioned; the four truths are unconditioned; the four formless states are unconditioned; ^5-470d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-470e]]
 
@@ -15862,11 +15879,11 @@ Are there no phenomena that are associated with some phenomena? Yes. ^5-473a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-473b]]
 
-But isn't it the case that there are some phenomena that are accompanied by some phenomena, arisen together with them, mixed with them, arising together, ceasing together, having the same base, having the same object? ^5-473b
+But isn't it the case that there are some phenomena that are accompanied by some phenomena, arisen together with them, mixed with them, arising together, ceasing together, having the same base, having the same object? Yes. ^5-473b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-473c]]
 
-Yes. If there are some phenomena that are accompanied by some phenomena, arisen together with them, mixed with them, arising together, ceasing together, having the same base, having the same object, then surely you must not say: ^5-473c
+If there are some phenomena that are accompanied by some phenomena, arisen together with them, mixed with them, arising together, ceasing together, having the same base, having the same object, then surely you must not say: ^5-473c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-473d]]
 
@@ -15887,11 +15904,11 @@ If the aggregate of feeling has arisen together with the aggregate of consciousn
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-473h]]
 
-The aggregate of perception … the aggregate of formations … has the aggregate of consciousness arisen together with the aggregate of feeling … with the aggregate of perception … with the aggregate of formations? ^5-473h
+The aggregate of perception … the aggregate of formations … has the aggregate of consciousness arisen together with the aggregate of feeling … with the aggregate of perception … with the aggregate of formations? Yes. ^5-473h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-473i]]
 
-Yes. If the aggregate of consciousness has arisen together with the aggregate of formations, then surely you must also say: "The aggregate of consciousness is associated with the aggregate of formations." ^5-473i
+If the aggregate of consciousness has arisen together with the aggregate of formations, then surely you must also say: "The aggregate of consciousness is associated with the aggregate of formations." ^5-473i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-474a]]
 
@@ -15924,11 +15941,11 @@ Has contact arisen together with consciousness? Yes. If contact has arisen toget
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-475e]]
 
-Feeling …pe… perception … volition … faith … energy … mindfulness … concentration … wisdom … lust … hatred … delusion …pe… has fearlessness of wrongdoing arisen together with consciousness? Yes. ^5-475e
+Feeling …pe… perception … volition … faith … energy … mindfulness … concentration … wisdom … lust … hatred … delusion …pe… has fearlessness of wrongdoing arisen together with consciousness? ^5-475e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-475f]]
 
-If fearlessness of wrongdoing has arisen together with consciousness, then surely you must also say: "Fearlessness of wrongdoing is a mental factor." ^5-475f
+Yes. If fearlessness of wrongdoing has arisen together with consciousness, then surely you must also say: "Fearlessness of wrongdoing is a mental factor." ^5-475f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-476a]]
 
@@ -15952,11 +15969,10 @@ Are known as not self by one who has understood; ^5-477a
 
 Knowing both of them, the inferior and the superior,
 The one of right vision knew them as subject to breaking up"?
-Is there really such a discourse? Yes. ^5-477b
+Is there really such a discourse? Yes. In that case, there is a mental factor. ^5-477b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-477c]]
 
-In that case, there is a mental factor.
 Is there no mental factor? Yes. But did the Blessed One not say: "Here, Kevaṭṭa, a monk declares the minds of other beings, of other persons, ^5-477c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-477d]]
@@ -15978,19 +15994,19 @@ Is giving a mental factor? Yes. Can a mental factor be given to others? That sho
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-478b]]
 
-Can a mental factor be given to others? Yes. Can contact be given to others? That should not be said. …pe… Can feeling …pe… ^5-478b
+Can a mental factor be given to others? Yes. Can contact be given to others? That should not be said. …pe… ^5-478b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-478c]]
 
-perception … volition … faith … energy … mindfulness … concentration … wisdom be given to others? That should not be said. …pe… ^5-478c
+Can feeling …pe… perception … volition … faith … energy … mindfulness … concentration … wisdom be given to others? That should not be said. …pe… ^5-478c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-479a]]
 
-Should it not be said that giving is a mental factor? Yes. Does giving have an undesirable fruit, an unlovely fruit, a disagreeable fruit, an unsatisfying fruit; does it have suffering as its outcome and suffering as its result? ^5-479a
+Should it not be said that giving is a mental factor? Yes. Does giving have an undesirable fruit, an unlovely fruit, a disagreeable fruit, an unsatisfying fruit; does it have suffering as its outcome ^5-479a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-479b]]
 
-That should not be said. …pe… But isn't it the case that giving has a desirable fruit, a lovely fruit, an agreeable fruit, a satisfying fruit; that it has happiness as its outcome and happiness as its result? ^5-479b
+and suffering as its result? That should not be said. …pe… But isn't it the case that giving has a desirable fruit, a lovely fruit, an agreeable fruit, a satisfying fruit; that it has happiness as its outcome and happiness as its result? ^5-479b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-479c]]
 
@@ -16007,11 +16023,11 @@ Yes. Does a robe have a desirable fruit, a lovely fruit, an agreeable fruit, a s
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-479f]]
 
-That should not be said. …pe… The Blessed One declared giving to have a desirable fruit; are almsfood, lodging, and medicine and requisites for the sick gifts? Yes. ^5-479f
+That should not be said. …pe… The Blessed One declared giving to have a desirable fruit; are almsfood, lodging, and medicine and requisites for the sick gifts? ^5-479f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-479g]]
 
-Do medicine and requisites for the sick have a desirable fruit, a lovely fruit, an agreeable fruit, a satisfying fruit; ^5-479g
+Yes. Do medicine and requisites for the sick have a desirable fruit, a lovely fruit, an agreeable fruit, a satisfying fruit; ^5-479g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-479h]]
 
@@ -16052,11 +16068,11 @@ monks, the noble disciple gives fearlessness to immeasurable beings, gives freed
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-480h]]
 
-Having given fearlessness, freedom from hostility and freedom from ill will to immeasurable beings, they come to share in immeasurable fearlessness, freedom from hostility and freedom from ill will. ^5-480h
+Having given fearlessness, freedom from hostility and freedom from ill will to immeasurable beings, they come to share in immeasurable fearlessness, freedom from hostility and freedom from ill will. This, monks, ^5-480h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-480i]]
 
-This, monks, is the first gift, a great gift, recognized as foremost, long standing, recognized as traditional, ancient, unadulterated, never adulterated before, which is not being adulterated and will not be adulterated, ^5-480i
+is the first gift, a great gift, recognized as foremost, long standing, recognized as traditional, ancient, unadulterated, never adulterated before, which is not being adulterated and will not be adulterated, ^5-480i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-480j]]
 
@@ -16080,11 +16096,11 @@ This, monks, is the fifth gift, a great gift, recognized as foremost, long stand
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-480o]]
 
-which is not being adulterated and will not be adulterated, and which is not rejected by wise ascetics and brahmins. ^5-480o
+which is not being adulterated and will not be adulterated, and which is not rejected by wise ascetics and brahmins. These, monks, are the five gifts, ^5-480o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-480p]]
 
-These, monks, are the five gifts, great gifts, recognized as foremost, long standing, recognized as traditional, ancient, unadulterated, never adulterated before, which are not being adulterated and will not be adulterated, ^5-480p
+great gifts, recognized as foremost, long standing, recognized as traditional, ancient, unadulterated, never adulterated before, which are not being adulterated and will not be adulterated, ^5-480p
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-480q]]
 
@@ -16108,19 +16124,19 @@ Is the thing to be given a gift? Yes. Does the thing to be given have a desirabl
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-482b]]
 
-That should not be said. …pe… The Blessed One declared giving to have a desirable fruit; is a robe a gift? ^5-482b
+That should not be said. …pe… The Blessed One declared giving to have a desirable fruit; is a robe a gift? Yes. ^5-482b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-482c]]
 
-Yes. Does a robe have a desirable fruit, a lovely fruit, an agreeable fruit, a satisfying fruit; does it have happiness as its outcome and happiness as its result? ^5-482c
+Does a robe have a desirable fruit, a lovely fruit, an agreeable fruit, a satisfying fruit; does it have happiness as its outcome and happiness as its result? ^5-482c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-482d]]
 
-That should not be said. …pe… The Blessed One declared giving to have a desirable fruit; is almsfood a gift … is lodging a gift … are medicine and requisites for the sick a gift? Yes. ^5-482d
+That should not be said. …pe… The Blessed One declared giving to have a desirable fruit; is almsfood a gift … is lodging a gift … are medicine and requisites for the sick a gift? ^5-482d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-482e]]
 
-Do medicine and requisites for the sick have a desirable fruit, a lovely fruit, an agreeable fruit, a satisfying fruit; do they have happiness as their outcome and happiness as their result? ^5-482e
+Yes. Do medicine and requisites for the sick have a desirable fruit, a lovely fruit, an agreeable fruit, a satisfying fruit; do they have happiness as their outcome and happiness as their result? ^5-482e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-482f]]
 
@@ -16234,11 +16250,11 @@ In that case it should not be said that "Wholesome and unwholesome, blameworthy 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-486a]]
 
-Should it not be said that "Merit arising from use grows"? Yes. But did the Blessed One not say: ^5-486a
+Should it not be said that "Merit arising from use grows"? Yes. But did the Blessed One not say:
+"Those who plant parks, who plant groves, the people who build bridges, ^5-486a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-486b]]
 
-"Those who plant parks, who plant groves, the people who build bridges,
 Who give a place for drinking water and a well, and who give a shelter —
 "For them, by day and by night, merit always grows; ^5-486b
 
@@ -16277,32 +16293,32 @@ the nutriment of happiness is measureless — heavenly, with happiness as its re
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-486k]]
 
-These, monks, are the four streams of merit, streams of wholesomeness, nutriments of happiness, heavenly, with happiness as their result, leading to heaven, which lead to what is desirable, lovely and agreeable, to welfare and happiness"[^f114]? ^5-486k
+These, monks, are the four streams of merit, streams of wholesomeness, nutriments of happiness, heavenly, with happiness as their result, leading to heaven, which lead to what is desirable, ^5-486k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-486l]]
 
-Is there really such a discourse? Yes. In that case, merit arising from use grows. ^5-486l
+lovely and agreeable, to welfare and happiness"[^f114]? Is there really such a discourse? Yes. In that case, merit arising from use grows. ^5-486l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-487a]]
 
-Does merit arising from use grow? Yes. When a giver gives a gift and the recipient, having received it, does not use it but throws it away or gives it away, is there merit? ^5-487a
+Does merit arising from use grow? Yes. When a giver gives a gift and the recipient, having received it, does not use it but throws it away or gives it away, ^5-487a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-487b]]
 
-Yes. If, when a giver gives a gift and the recipient, having received it, does not use it but throws it away or gives it away, there is merit, then surely you must not say: ^5-487b
+is there merit? Yes. If, when a giver gives a gift and the recipient, having received it, does not use it but throws it away or gives it away, there is merit, ^5-487b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-487c]]
 
-"Merit arising from use grows."
+then surely you must not say: "Merit arising from use grows."
 Does merit arising from use grow? Yes. When a giver gives a gift and, ^5-487c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-487d]]
 
-once the recipient has received it, kings carry it off, or thieves carry it off, or fire burns it, or water carries it away, or unloved heirs carry it off, is there merit? Yes. ^5-487d
+once the recipient has received it, kings carry it off, or thieves carry it off, or fire burns it, or water carries it away, or unloved heirs carry it off, is there merit? ^5-487d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-487e]]
 
-If, when a giver gives a gift and, once the recipient has received it, kings carry it off, or thieves carry it off, or fire burns it, or water carries it away, ^5-487e
+Yes. If, when a giver gives a gift and, once the recipient has received it, kings carry it off, or thieves carry it off, or fire burns it, or water carries it away, ^5-487e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-487f]]
 
@@ -16319,11 +16335,11 @@ Do they sustain themselves there by what is given from here? Yes. When people gi
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-488b]]
 
-give lodging from here, give medicine and requisites for the sick from here, give food from here, give meals from here, give drink from here, do they consume that drink there? ^5-488b
+give lodging from here, give medicine and requisites for the sick from here, give food from here, give meals from here, give drink from here, ^5-488b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-488c]]
 
-That should not be said. …pe…
+do they consume that drink there? That should not be said. …pe…
 Do they sustain themselves there by what is given from here? Yes. ^5-488c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-488d]]
@@ -16497,27 +16513,26 @@ Can a result of action be bought, sold, pledged, collected and gathered? That sh
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-493a]]
 
-Is the earth shared with others? Yes. Is a result of action shared with others? That should not be said. …pe…
-Is a result of action shared with others? ^5-493a
+Is the earth shared with others? Yes. Is a result of action shared with others? That should not be said. …pe… ^5-493a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-493b]]
 
-Yes. But did the Blessed One not say: ^5-493b
+Is a result of action shared with others? Yes. But did the Blessed One not say:
+"Not shared with others, a treasure that thieves cannot carry off — ^5-493b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-493c]]
 
-"Not shared with others, a treasure that thieves cannot carry off —
 Let a mortal make merit, if they would live a good life"[^f117]?
 Is there really such a discourse? ^5-493c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-493d]]
 
 Yes. In that case it should not be said that "A result of action is shared with others."
-Is the earth a result of action? ^5-493d
+Is the earth a result of action? Yes. ^5-493d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-493e]]
 
-Yes. Does the earth take shape first, and do beings arise afterwards? Yes. Does the result arise first, and do beings afterwards perform action to obtain the result? ^5-493e
+Does the earth take shape first, and do beings arise afterwards? Yes. Does the result arise first, and do beings afterwards perform action to obtain the result? ^5-493e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-493f]]
 
@@ -16539,11 +16554,11 @@ Do other beings make use of the earth? Yes. Do other beings make use of the resu
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-493j]]
 
-That should not be said. …pe… Do other beings make use of the result of the action of a wheel-turning king? Yes. ^5-493j
+That should not be said. …pe… Do other beings make use of the result of the action of a wheel-turning king? Yes. Do other beings make use of the contact, feeling, perception, ^5-493j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-493k]]
 
-Do other beings make use of the contact, feeling, perception, volition, consciousness, faith, energy, mindfulness, concentration and wisdom of a wheel-turning king? That should not be said. …pe… ^5-493k
+volition, consciousness, faith, energy, mindfulness, concentration and wisdom of a wheel-turning king? That should not be said. …pe… ^5-493k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-494a]]
 
@@ -16551,11 +16566,11 @@ Should it not be said that "The earth is a result of action"? Yes. But isn't it 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-494b]]
 
-Yes. If there is action that leads to lordship, action that leads to sovereignty, then surely you must also say: ^5-494b
+Yes. If there is action that leads to lordship, action that leads to sovereignty, ^5-494b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-494c]]
 
-"The earth is a result of action."
+then surely you must also say: "The earth is a result of action."
 The Discussion of Whether the Earth Is a Result of Action is complete. ^5-494c
 
 #### The Seventh Chapter ^5-15-8-0
@@ -16580,11 +16595,11 @@ do they have turning of the mind, mental engagement, bringing to mind, attention
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-495e]]
 
-But isn't it the case that they are not felt as pleasant, not felt as painful …pe… without an object; that they have no turning of the mind …pe… or aspiration? ^5-495e
+But isn't it the case that they are not felt as pleasant, not felt as painful …pe… without an object; that they have no turning of the mind …pe… or aspiration? Yes. ^5-495e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-495f]]
 
-Yes. If they are not felt as pleasant, not felt as painful …pe… without an object, and have no turning of the mind …pe… or aspiration, then surely you must not say: ^5-495f
+If they are not felt as pleasant, not felt as painful …pe… without an object, and have no turning of the mind …pe… or aspiration, then surely you must not say: ^5-495f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-495g]]
 
@@ -16597,15 +16612,16 @@ does it have turning of the mind …pe… aspiration? Yes. Aging and death are a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-495i]]
 
-having an object; do they have turning of the mind …pe… aspiration? That should not be said. …pe… ^5-495i
+having an object; do they have turning of the mind …pe… aspiration? That should not be said. …pe…
+Aging and death are a result; ^5-495i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-495j]]
 
-Aging and death are a result; are aging and death not felt as pleasant, not felt as painful …pe… without an object; do they have no turning of the mind …pe… aspiration? ^5-495j
+are aging and death not felt as pleasant, not felt as painful …pe… without an object; do they have no turning of the mind …pe… aspiration? Yes. ^5-495j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-495k]]
 
-Yes. Contact is a result; is contact not felt as pleasant, not felt as painful …pe… without an object; does it have no turning of the mind …pe… aspiration? That should not be said. …pe… ^5-495k
+Contact is a result; is contact not felt as pleasant, not felt as painful …pe… without an object; does it have no turning of the mind …pe… aspiration? That should not be said. …pe… ^5-495k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-496a]]
 
@@ -16614,11 +16630,11 @@ Are the aging and death of unwholesome states a result of unwholesome states? Ye
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-496b]]
 
 Are the aging and death of wholesome states a result of wholesome states? That should not be said. …pe…
-As for the aging and death of wholesome states, should it not be said that "They are a result of wholesome states"? Yes. ^5-496b
+As for the aging and death of wholesome states, should it not be said that "They are a result of wholesome states"? ^5-496b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-496c]]
 
-As for the aging and death of unwholesome states, should it not be said that "They are a result of unwholesome states"? That should not be said. …pe… ^5-496c
+Yes. As for the aging and death of unwholesome states, should it not be said that "They are a result of unwholesome states"? That should not be said. …pe… ^5-496c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-496d]]
 
@@ -16656,11 +16672,11 @@ Should it not be said that "Aging and death are a result"? Yes. But isn't it the
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-497b]]
 
-Yes. If there is action that leads to ugliness, action that leads to a short life, then surely you must also say: ^5-497b
+Yes. If there is action that leads to ugliness, action that leads to a short life, ^5-497b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-497c]]
 
-"Aging and death are a result."
+then surely you must also say: "Aging and death are a result."
 The Discussion of Whether Aging and Death Are a Result is complete. ^5-497c
 
 #### The Seventh Chapter ^5-15-9-0
@@ -16669,23 +16685,23 @@ The Discussion of Whether Aging and Death Are a Result is complete. ^5-497c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-498a]]
 
-Is there no result of the noble states? Yes. But isn't it the case that the ascetic life has great fruit, and brahminhood has great fruit? ^5-498a
+Is there no result of the noble states? Yes. But isn't it the case that the ascetic life has great fruit, and brahminhood has great fruit? Yes. ^5-498a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-498b]]
 
-Yes. If the ascetic life has great fruit, and brahminhood has great fruit, then surely you must not say: "There is no result of the noble states." ^5-498b
+If the ascetic life has great fruit, and brahminhood has great fruit, then surely you must not say: "There is no result of the noble states." ^5-498b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-498c]]
 
-Is there no result of the noble states? Yes. But isn't it the case that there is the fruit of stream-entry? Yes. If there is the fruit of stream-entry, then surely you must not say: "There is no result of the noble states." ^5-498c
+Is there no result of the noble states? Yes. But isn't it the case that there is the fruit of stream-entry? Yes. If there is the fruit of stream-entry, then surely you must not say: ^5-498c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-498d]]
 
-But isn't it the case that there is the fruit of once-returning …pe… the fruit of non-returning …pe… the fruit of arahantship? ^5-498d
+"There is no result of the noble states." But isn't it the case that there is the fruit of once-returning …pe… the fruit of non-returning …pe… the fruit of arahantship? Yes. ^5-498d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-498e]]
 
-Yes. If there is the fruit of arahantship, then surely you must not say: "There is no result of the noble states."
+If there is the fruit of arahantship, then surely you must not say: "There is no result of the noble states."
 Is the fruit of stream-entry not a result? Yes. ^5-498e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-498f]]
@@ -16712,11 +16728,11 @@ Is the fruit of once-returning …pe… the fruit of non-returning …pe… the 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-498k]]
 
-Yes. Is the fruit of stream-entry a result? That should not be said. …pe… Is the fruit of meditative development a result? ^5-498k
+Yes. Is the fruit of stream-entry a result? That should not be said. …pe… Is the fruit of meditative development a result? Yes. ^5-498k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-498l]]
 
-Yes. Is the fruit of once-returning …pe… the fruit of non-returning …pe… the fruit of arahantship a result? That should not be said. …pe… ^5-498l
+Is the fruit of once-returning …pe… the fruit of non-returning …pe… the fruit of arahantship a result? That should not be said. …pe… ^5-498l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-499a]]
 
@@ -16741,16 +16757,16 @@ Does what is wholesome in the sense sphere have a result and lead to accumulatio
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-500b]]
 
-That should not be said. …pe… Does what is wholesome in the fine-material sphere …pe… in the formless sphere have a result and lead to accumulation? ^5-500b
+That should not be said. …pe… Does what is wholesome in the fine-material sphere …pe… in the formless sphere have a result and lead to accumulation? Yes. ^5-500b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-500c]]
 
-Yes. Does what is wholesome and supramundane have a result and lead to accumulation? That should not be said. …pe…
-Does what is wholesome and supramundane have a result and lead to dismantling? ^5-500c
+Does what is wholesome and supramundane have a result and lead to accumulation? That should not be said. …pe…
+Does what is wholesome and supramundane have a result and lead to dismantling? Yes. ^5-500c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-500d]]
 
-Yes. Does what is wholesome in the sense sphere have a result and lead to dismantling? That should not be said. …pe… Does what is wholesome and supramundane have a result and lead to dismantling? Yes. ^5-500d
+Does what is wholesome in the sense sphere have a result and lead to dismantling? That should not be said. …pe… Does what is wholesome and supramundane have a result and lead to dismantling? Yes. ^5-500d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-500e]]
 
@@ -16763,25 +16779,24 @@ The Discussion of the Result of the Noble States is complete. ^5-500e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-501a]]
 
-Is a result a state that produces results? Yes. Is the result of that a state that produces results? That should not be said. …pe… Is the result of that a state that produces results? Yes. ^5-501a
+Is a result a state that produces results? Yes. Is the result of that a state that produces results? That should not be said. …pe… Is the result of that a state that produces results? ^5-501a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-501b]]
 
-Then for each one in turn is there no making an end of suffering, no cutting off of the cycle of rebirth, no complete nibbāna without clinging? That should not be said. …pe…
-Is a result a state that produces results? ^5-501b
+Yes. Then for each one in turn is there no making an end of suffering, no cutting off of the cycle of rebirth, no complete nibbāna without clinging? That should not be said. …pe… ^5-501b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-501c]]
 
-Yes. Are "result" and "a state that produces results," "a state that produces results" and "result," one and the same, the same in meaning, equal, alike in all parts, of the same kind? ^5-501c
+Is a result a state that produces results? Yes. Are "result" and "a state that produces results," "a state that produces results" and "result," one and the same, ^5-501c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-501d]]
 
-That should not be said. …pe…
-Is a result a state that produces results? Yes. ^5-501d
+the same in meaning, equal, alike in all parts, of the same kind? That should not be said. …pe…
+Is a result a state that produces results? Yes. Are a result and a state that produces results, ^5-501d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-501e]]
 
-Are a result and a state that produces results, a state that produces results and a result, accompanied by each other, arisen together, mixed, associated, arising together, ceasing together, having the same base, having the same object? ^5-501e
+a state that produces results and a result, accompanied by each other, arisen together, mixed, associated, arising together, ceasing together, having the same base, having the same object? ^5-501e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-501f]]
 
@@ -16799,11 +16814,11 @@ With the very same consciousness with which one kills a living being, is one tor
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-502a]]
 
-Should it not be said that "A result is a state that produces results"? Yes. But isn't it the case that the four non-material aggregates that are results are mutual conditions for one another? ^5-502a
+Should it not be said that "A result is a state that produces results"? Yes. But isn't it the case that the four non-material aggregates that are results are mutual conditions for one another? Yes. ^5-502a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-502b]]
 
-Yes. If the four non-material aggregates that are results are mutual conditions for one another, then surely you must also say: "A result is a state that produces results." ^5-502b
+If the four non-material aggregates that are results are mutual conditions for one another, then surely you must also say: "A result is a state that produces results." ^5-502b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-502c]]
 
@@ -16930,11 +16945,11 @@ In intermediate existence, do material form, feeling, perception, formations and
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-507a]]
 
-Does sense-pleasure existence exist, and is sense-pleasure existence an existence, a destination, an abode of beings, a round of rebirth, a mode of birth, a station of consciousness, an acquisition of individual existence? ^5-507a
+Does sense-pleasure existence exist, and is sense-pleasure existence an existence, a destination, an abode of beings, a round of rebirth, a mode of birth, a station of consciousness, an acquisition of individual existence? Yes. ^5-507a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-507b]]
 
-Yes. Does an intermediate existence exist, and is intermediate existence an existence, a destination, an abode of beings, a round of rebirth, a mode of birth, a station of consciousness, an acquisition of individual existence? That should not be said…pe… ^5-507b
+Does an intermediate existence exist, and is intermediate existence an existence, a destination, an abode of beings, a round of rebirth, a mode of birth, a station of consciousness, an acquisition of individual existence? That should not be said…pe… ^5-507b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-507c]]
 
@@ -16958,11 +16973,11 @@ That should not be said…pe… Is sense-pleasure existence a five-aggregate exi
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-507h]]
 
-Does existence with form exist, and is existence with form an existence, a destination, an abode of beings, a round of rebirth, a mode of birth, a station of consciousness, an acquisition of individual existence? ^5-507h
+Does existence with form exist, and is existence with form an existence, a destination, an abode of beings, a round of rebirth, a mode of birth, a station of consciousness, an acquisition of individual existence? Yes. ^5-507h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-507i]]
 
-Yes. Does an intermediate existence exist, and is intermediate existence an existence, a destination, an abode of beings, a round of rebirth, a mode of birth, a station of consciousness, an acquisition of individual existence? That should not be said…pe… ^5-507i
+Does an intermediate existence exist, and is intermediate existence an existence, a destination, an abode of beings, a round of rebirth, a mode of birth, a station of consciousness, an acquisition of individual existence? That should not be said…pe… ^5-507i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-507j]]
 
@@ -16986,11 +17001,11 @@ That should not be said…pe… Is existence with form a five-aggregate existenc
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-507o]]
 
-Does formless existence exist, and is formless existence an existence, a destination, an abode of beings, a round of rebirth, a mode of birth, a station of consciousness, an acquisition of individual existence? ^5-507o
+Does formless existence exist, and is formless existence an existence, a destination, an abode of beings, a round of rebirth, a mode of birth, a station of consciousness, an acquisition of individual existence? Yes. ^5-507o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-507p]]
 
-Yes. Does an intermediate existence exist, and is intermediate existence an existence, a destination, an abode of beings, a round of rebirth, a mode of birth, a station of consciousness, an acquisition of individual existence? That should not be said…pe… ^5-507p
+Does an intermediate existence exist, and is intermediate existence an existence, a destination, an abode of beings, a round of rebirth, a mode of birth, a station of consciousness, an acquisition of individual existence? That should not be said…pe… ^5-507p
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-507q]]
 
@@ -17018,19 +17033,20 @@ Does an intermediate existence exist? Yes. Does an intermediate existence exist 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-508b]]
 
-Does an intermediate existence not exist for all beings? Yes. If an intermediate existence does not exist for all beings, then surely you must not say: "An intermediate existence exists." ^5-508b
+Does an intermediate existence not exist for all beings? Yes. If an intermediate existence does not exist for all beings, then surely you must not say: ^5-508b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-508c]]
 
+"An intermediate existence exists."
 Does an intermediate existence exist? Yes. Does an intermediate existence exist for a person who has committed a deed with immediate result? That should not be said…pe… ^5-508c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-508d]]
 
-Does an intermediate existence not exist for a person who has committed a deed with immediate result? Yes. If an intermediate existence does not exist for a person who has committed a deed with immediate result, ^5-508d
+Does an intermediate existence not exist for a person who has committed a deed with immediate result? Yes. If an intermediate existence does not exist for a person who has committed a deed with immediate result, then surely you must not say: ^5-508d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-508e]]
 
-then surely you must not say: "An intermediate existence exists."
+"An intermediate existence exists."
 Does an intermediate existence exist for one who is not a person who has committed a deed with immediate result? Yes. Does an intermediate existence exist for a person who has committed a deed with immediate result? ^5-508e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-508f]]
@@ -17085,11 +17101,11 @@ The Discussion of Intermediate Existence is complete. ^5-509e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-510a]]
 
-Are the five strands of sensual pleasure alone the sense-pleasure element? Yes. But doesn't desire connected with them exist? ^5-510a
+Are the five strands of sensual pleasure alone the sense-pleasure element? Yes. But doesn't desire connected with them exist? Yes. ^5-510a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-510b]]
 
-Yes. If desire connected with them exists, then surely you must not say: "The five strands of sensual pleasure alone are the sense-pleasure element." ^5-510b
+If desire connected with them exists, then surely you must not say: "The five strands of sensual pleasure alone are the sense-pleasure element." ^5-510b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-510c]]
 
@@ -17146,11 +17162,11 @@ That should not be said…pe… In the strands of sensual pleasure, do Fully Awa
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-511f]]
 
 That should not be said…pe…
-Is the sense-pleasure element an existence, a destination, an abode of beings, a round of rebirth, a mode of birth, a station of consciousness, an acquisition of individual existence? ^5-511f
+Is the sense-pleasure element an existence, a destination, an abode of beings, a round of rebirth, a mode of birth, a station of consciousness, an acquisition of individual existence? Yes. ^5-511f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-511g]]
 
-Yes. Are the strands of sensual pleasure an existence, a destination, an abode of beings, a round of rebirth, a mode of birth, a station of consciousness, an acquisition of individual existence? That should not be said…pe… Does there exist action leading to rebirth in the sense-pleasure element? ^5-511g
+Are the strands of sensual pleasure an existence, a destination, an abode of beings, a round of rebirth, a mode of birth, a station of consciousness, an acquisition of individual existence? That should not be said…pe… Does there exist action leading to rebirth in the sense-pleasure element? ^5-511g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-511h]]
 
@@ -17175,11 +17191,11 @@ That should not be said…pe… Is the sense-pleasure element a five-aggregate e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-511m]]
 
-That should not be said…pe… In the sense-pleasure element, do Fully Awakened Buddhas arise, do solitary Buddhas arise, does a pair of chief disciples arise? ^5-511m
+That should not be said…pe… In the sense-pleasure element, do Fully Awakened Buddhas arise, do solitary Buddhas arise, does a pair of chief disciples arise? Yes. ^5-511m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-511n]]
 
-Yes. In the strands of sensual pleasure, do Fully Awakened Buddhas arise, do solitary Buddhas arise, does a pair of chief disciples arise? That should not be said…pe… ^5-511n
+In the strands of sensual pleasure, do Fully Awakened Buddhas arise, do solitary Buddhas arise, does a pair of chief disciples arise? That should not be said…pe… ^5-511n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-512a]]
 
@@ -17286,11 +17302,11 @@ Yes. Is material form an existence, a destination …pe… an acquisition of ind
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-515f]]
 
-Yes. Does there exist action leading to rebirth in material form? That should not be said…pe… Do there exist beings reborn in the material-form element? ^5-515f
+Yes. Does there exist action leading to rebirth in material form? That should not be said…pe… Do there exist beings reborn in the material-form element? Yes. ^5-515f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-515g]]
 
-Yes. Do there exist beings reborn in material form? That should not be said…pe…
+Do there exist beings reborn in material form? That should not be said…pe…
 Are beings born in the material-form element, and do they age, die, pass away and get reborn there? ^5-515g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-515h]]
@@ -17311,11 +17327,11 @@ Are material states the material-form element, and does material form exist in t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-516b]]
 
-That should not be said…pe… Is that very sense-pleasure element the material-form element? Yes. Does a person possessing sense-pleasure existence possess two existences — sense-pleasure existence and existence with form? ^5-516b
+That should not be said…pe… Is that very sense-pleasure element the material-form element? Yes. Does a person possessing sense-pleasure existence possess two existences — ^5-516b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-516c]]
 
-That should not be said.
+sense-pleasure existence and existence with form? That should not be said.
 The Discussion of the Material-Form Element is complete. ^5-516c
 
 #### The Eighth Chapter ^5-16-6-0
@@ -17370,11 +17386,11 @@ Are non-material states the immaterial element, and do feeling, perception, form
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-518b]]
 
-That should not be said…pe… Is that very sense-pleasure element the immaterial element? Yes. Does a person possessing sense-pleasure existence possess two existences — sense-pleasure existence and formless existence? ^5-518b
+That should not be said…pe… Is that very sense-pleasure element the immaterial element? Yes. Does a person possessing sense-pleasure existence possess two existences — ^5-518b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-518c]]
 
-That should not be said…pe…
+sense-pleasure existence and formless existence? That should not be said…pe…
 Are material states the material-form element, are non-material states the immaterial element, ^5-518c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-518d]]
@@ -17383,11 +17399,11 @@ and do material form, feeling, perception, formations and consciousness exist in
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-518e]]
 
-Is that very sense-pleasure element the material-form element and the immaterial element? Yes. ^5-518e
+Is that very sense-pleasure element the material-form element and the immaterial element? Yes. Does a person possessing sense-pleasure existence possess three existences — ^5-518e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-518f]]
 
-Does a person possessing sense-pleasure existence possess three existences — sense-pleasure existence, existence with form and formless existence? That should not be said…pe…
+sense-pleasure existence, existence with form and formless existence? That should not be said…pe…
 The Discussion of the Immaterial Element is complete. ^5-518f
 
 #### The Eighth Chapter ^5-16-7-0
@@ -17396,20 +17412,20 @@ The Discussion of the Immaterial Element is complete. ^5-518f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-519a]]
 
-Does an individual existence with six bases exist in the material-form element? Yes. Does the nose base exist there? Yes. ^5-519a
+Does an individual existence with six bases exist in the material-form element? Yes. Does the nose base exist there? Yes. Does the smell base exist there? ^5-519a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-519b]]
 
-Does the smell base exist there? That should not be said…pe… Does the tongue base exist there? Yes. Does the taste base exist there? That should not be said…pe… ^5-519b
+That should not be said…pe… Does the tongue base exist there? Yes. Does the taste base exist there? That should not be said…pe… ^5-519b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-519c]]
 
 Does the body base exist there? Yes. Does the tangible base exist there? That should not be said…pe…
-Does the smell base not exist there? ^5-519c
+Does the smell base not exist there? Yes. ^5-519c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-519d]]
 
-Yes. Does the nose base not exist there? That should not be said…pe… Does the taste base not exist there? Yes. Does the tongue base not exist there? ^5-519d
+Does the nose base not exist there? That should not be said…pe… Does the taste base not exist there? Yes. Does the tongue base not exist there? ^5-519d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-519e]]
 
@@ -17503,11 +17519,11 @@ but one does not smell that smell with that nose? Yes. Does the eye base exist t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-521k]]
 
-That should not be said…pe… Does the nose base exist there and the smell base exist, but one does not smell that smell with that nose? ^5-521k
+That should not be said…pe… Does the nose base exist there and the smell base exist, but one does not smell that smell with that nose? Yes. ^5-521k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-521l]]
 
-Yes. Does the ear base exist there and the sound base exist…pe… does the mind base exist there and the mind-object base exist, but one does not know that mind-object with that mind? ^5-521l
+Does the ear base exist there and the sound base exist…pe… does the mind base exist there and the mind-object base exist, but one does not know that mind-object with that mind? ^5-521l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-521m]]
 
@@ -17533,20 +17549,20 @@ Do root smell, heartwood smell, bark smell, leaf smell, flower smell, fruit smel
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-522c]]
 
 That should not be said…pe…
-Does the tongue base exist there and the taste base exist, and does one taste that taste with that tongue? Yes. ^5-522c
+Does the tongue base exist there and the taste base exist, and does one taste that taste with that tongue? Yes. Do root taste, trunk taste, ^5-522c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-522d]]
 
-Do root taste, trunk taste, bark taste, leaf taste, flower taste, fruit taste, sour, sweet, bitter, pungent, salty, alkaline, tart, astringent, delicious and not delicious exist there? ^5-522d
+bark taste, leaf taste, flower taste, fruit taste, sour, sweet, bitter, pungent, salty, alkaline, tart, astringent, delicious and not delicious exist there? ^5-522d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-522e]]
 
 That should not be said…pe…
-Does the body base exist there and the tangible base exist, and does one touch that tangible with that body? ^5-522e
+Does the body base exist there and the tangible base exist, and does one touch that tangible with that body? Yes. ^5-522e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-522f]]
 
-Yes. Do hard, soft, smooth, rough, pleasant to the touch, painful to the touch, heavy and light exist there? That should not be said…pe… ^5-522f
+Do hard, soft, smooth, rough, pleasant to the touch, painful to the touch, heavy and light exist there? That should not be said…pe… ^5-522f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-523a]]
 
@@ -17571,16 +17587,16 @@ Does material form exist in the formless? Yes. Is it existence with form, a dest
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-524b]]
 
-That should not be said…pe… But isn't it formless existence, a formless destination, a formless abode of beings, a formless round of rebirth, a formless mode of birth, a formless acquisition of individual existence? ^5-524b
+That should not be said…pe… But isn't it formless existence, a formless destination, a formless abode of beings, a formless round of rebirth, a formless mode of birth, a formless acquisition of individual existence? Yes. ^5-524b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-524c]]
 
-Yes. If it is formless existence …pe… a formless acquisition of individual existence, then surely you must not say: "Material form exists in the formless."
-Does material form exist in the formless? ^5-524c
+If it is formless existence …pe… a formless acquisition of individual existence, then surely you must not say: "Material form exists in the formless."
+Does material form exist in the formless? Yes. ^5-524c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-524d]]
 
-Yes. Is it a five-aggregate existence, a destination, an abode of beings, a round of rebirth, a mode of birth, a station of consciousness, an acquisition of individual existence? That should not be said…pe… But isn't it a four-aggregate existence …pe… ^5-524d
+Is it a five-aggregate existence, a destination, an abode of beings, a round of rebirth, a mode of birth, a station of consciousness, an acquisition of individual existence? That should not be said…pe… But isn't it a four-aggregate existence …pe… ^5-524d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-524e]]
 
@@ -17641,11 +17657,11 @@ The Discussion of Material Form in the Formless is complete. ^5-526d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-527a]]
 
-Is material bodily action produced by a wholesome mind wholesome? Yes. ^5-527a
+Is material bodily action produced by a wholesome mind wholesome? Yes. Does it have an object, ^5-527a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-527b]]
 
-Does it have an object, and do turning, mental engagement, bringing to mind, attention, volition, wish and aspiration exist for it? That should not be said…pe… ^5-527b
+and do turning, mental engagement, bringing to mind, attention, volition, wish and aspiration exist for it? That should not be said…pe… ^5-527b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-527c]]
 
@@ -17657,11 +17673,11 @@ and turning …pe… aspiration do not exist for it, then surely you must not sa
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-527e]]
 
-Is contact produced by a wholesome mind wholesome and with an object, and do turning …pe… aspiration exist for it? ^5-527e
+Is contact produced by a wholesome mind wholesome and with an object, and do turning …pe… aspiration exist for it? Yes. ^5-527e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-527f]]
 
-Yes. Is material bodily action produced by a wholesome mind wholesome and with an object, and do turning …pe… aspiration exist for it? ^5-527f
+Is material bodily action produced by a wholesome mind wholesome and with an object, and do turning …pe… aspiration exist for it? ^5-527f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-527g]]
 
@@ -17669,11 +17685,11 @@ That should not be said…pe… Are feeling…pe… perception… volition… fa
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-527h]]
 
-concentration…pe… wisdom produced by a wholesome mind wholesome and with an object, and do turning …pe… aspiration exist for it? ^5-527h
+concentration…pe… wisdom produced by a wholesome mind wholesome and with an object, and do turning …pe… aspiration exist for it? Yes. ^5-527h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-527i]]
 
-Yes. Is material bodily action produced by a wholesome mind wholesome and with an object, and do turning …pe… aspiration exist for it? That should not be said…pe… ^5-527i
+Is material bodily action produced by a wholesome mind wholesome and with an object, and do turning …pe… aspiration exist for it? That should not be said…pe… ^5-527i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-527j]]
 
@@ -17849,19 +17865,19 @@ Is material verbal action produced by a wholesome mind wholesome? Yes. Does it h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-532b]]
 
-That should not be said…pe… But isn't it the case that it is without an object, and that turning …pe… aspiration do not exist for it? ^5-532b
+That should not be said…pe… But isn't it the case that it is without an object, and that turning …pe… aspiration do not exist for it? Yes. ^5-532b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-532c]]
 
-Yes. If it is without an object, and turning …pe… aspiration do not exist for it, then surely you must not say: "Material verbal action produced by a wholesome mind is wholesome." ^5-532c
+If it is without an object, and turning …pe… aspiration do not exist for it, then surely you must not say: "Material verbal action produced by a wholesome mind is wholesome." ^5-532c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-532d]]
 
-Is contact produced by a wholesome mind wholesome and with an object, and do turning …pe… aspiration exist for it? ^5-532d
+Is contact produced by a wholesome mind wholesome and with an object, and do turning …pe… aspiration exist for it? Yes. ^5-532d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-532e]]
 
-Yes. Is material verbal action produced by a wholesome mind wholesome and with an object, and do turning …pe… aspiration exist for it? ^5-532e
+Is material verbal action produced by a wholesome mind wholesome and with an object, and do turning …pe… aspiration exist for it? ^5-532e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-532f]]
 
@@ -17869,11 +17885,11 @@ That should not be said…pe… Are feeling…pe… perception… volition… fa
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-532g]]
 
-mindfulness… concentration…pe… wisdom produced by a wholesome mind wholesome and with an object, and do turning …pe… aspiration exist for it? ^5-532g
+mindfulness… concentration…pe… wisdom produced by a wholesome mind wholesome and with an object, and do turning …pe… aspiration exist for it? Yes. ^5-532g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-532h]]
 
-Yes. Is material verbal action produced by a wholesome mind wholesome and with an object, and do turning …pe… aspiration exist for it? That should not be said…pe… ^5-532h
+Is material verbal action produced by a wholesome mind wholesome and with an object, and do turning …pe… aspiration exist for it? That should not be said…pe… ^5-532h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-532i]]
 
@@ -17885,28 +17901,28 @@ Yes. Is contact produced by a wholesome mind wholesome and without an object, an
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-532k]]
 
-That should not be said…pe… Is material verbal action produced by a wholesome mind wholesome and without an object, and do turning …pe… aspiration not exist for it? ^5-532k
+That should not be said…pe… Is material verbal action produced by a wholesome mind wholesome and without an object, and do turning …pe… aspiration not exist for it? Yes. ^5-532k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-532l]]
 
-Yes. Are feeling…pe… perception… volition… faith… energy… mindfulness… concentration…pe… wisdom produced by a wholesome mind wholesome and without an object, ^5-532l
+Are feeling…pe… perception… volition… faith… energy… mindfulness… concentration…pe… wisdom produced by a wholesome mind wholesome and without an object, ^5-532l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-532m]]
 
 and do turning …pe… aspiration not exist for it? That should not be said…pe…
-Is material verbal action produced by a wholesome mind wholesome? ^5-532m
+Is material verbal action produced by a wholesome mind wholesome? Yes. ^5-532m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-532n]]
 
-Yes. Is whatever material form is produced by a wholesome mind all wholesome? That should not be said…pe… As with bodily action, so with verbal action. ^5-532n
+Is whatever material form is produced by a wholesome mind all wholesome? That should not be said…pe… As with bodily action, so with verbal action. ^5-532n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-533a]]
 
-Is material bodily action produced by an unwholesome mind unwholesome? Yes. ^5-533a
+Is material bodily action produced by an unwholesome mind unwholesome? Yes. Does it have an object, ^5-533a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-533b]]
 
-Does it have an object, and do turning, mental engagement, bringing to mind, attention, volition, wish and aspiration exist for it? That should not be said…pe… ^5-533b
+and do turning, mental engagement, bringing to mind, attention, volition, wish and aspiration exist for it? That should not be said…pe… ^5-533b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-533c]]
 
@@ -17922,11 +17938,11 @@ then surely you must not say: "Material bodily action produced by an unwholesome
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-533f]]
 
-Is contact produced by an unwholesome mind unwholesome and with an object, and do turning …pe… aspiration exist for it? ^5-533f
+Is contact produced by an unwholesome mind unwholesome and with an object, and do turning …pe… aspiration exist for it? Yes. ^5-533f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-533g]]
 
-Yes. Is material bodily action produced by an unwholesome mind unwholesome and with an object, and do turning …pe… aspiration exist for it? ^5-533g
+Is material bodily action produced by an unwholesome mind unwholesome and with an object, and do turning …pe… aspiration exist for it? ^5-533g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-533h]]
 
@@ -17934,11 +17950,11 @@ That should not be said…pe… Are feeling…pe… perception… volition… lu
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-533i]]
 
-restlessness… shamelessness…pe… fearlessness of wrongdoing produced by an unwholesome mind unwholesome and with an object, and do turning …pe… aspiration exist for it? ^5-533i
+restlessness… shamelessness…pe… fearlessness of wrongdoing produced by an unwholesome mind unwholesome and with an object, and do turning …pe… aspiration exist for it? Yes. ^5-533i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-533j]]
 
-Yes. Is material bodily action produced by an unwholesome mind unwholesome and with an object, and do turning …pe… aspiration exist for it? That should not be said…pe… ^5-533j
+Is material bodily action produced by an unwholesome mind unwholesome and with an object, and do turning …pe… aspiration exist for it? That should not be said…pe… ^5-533j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-533k]]
 
@@ -17963,11 +17979,11 @@ sluggishness… restlessness… shamelessness…pe… fearlessness of wrongdoing
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-533p]]
 
 That should not be said…pe…
-Is material bodily action produced by an unwholesome mind unwholesome? ^5-533p
+Is material bodily action produced by an unwholesome mind unwholesome? Yes. ^5-533p
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-533q]]
 
-Yes. Is whatever material form is produced by an unwholesome mind all unwholesome? That should not be said…pe… ^5-533q
+Is whatever material form is produced by an unwholesome mind all unwholesome? That should not be said…pe… ^5-533q
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-534a]]
 
@@ -17983,11 +17999,11 @@ aspiration do not exist for it, then surely you must not say: "Material verbal a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-534d]]
 
-Is contact produced by an unwholesome mind unwholesome and with an object, and do turning …pe… aspiration exist for it? ^5-534d
+Is contact produced by an unwholesome mind unwholesome and with an object, and do turning …pe… aspiration exist for it? Yes. ^5-534d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-534e]]
 
-Yes. Is material verbal action produced by an unwholesome mind unwholesome and with an object, and do turning …pe… aspiration exist for it? ^5-534e
+Is material verbal action produced by an unwholesome mind unwholesome and with an object, and do turning …pe… aspiration exist for it? ^5-534e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-534f]]
 
@@ -17995,11 +18011,11 @@ That should not be said…pe… Are feeling…pe… perception … volition… l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-534g]]
 
-restlessness… shamelessness…pe… fearlessness of wrongdoing produced by an unwholesome mind unwholesome and with an object, and do turning …pe… aspiration exist for it? ^5-534g
+restlessness… shamelessness…pe… fearlessness of wrongdoing produced by an unwholesome mind unwholesome and with an object, and do turning …pe… aspiration exist for it? Yes. ^5-534g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-534h]]
 
-Yes. Is material verbal action produced by an unwholesome mind unwholesome and with an object, and do turning …pe… aspiration exist for it? That should not be said…pe… ^5-534h
+Is material verbal action produced by an unwholesome mind unwholesome and with an object, and do turning …pe… aspiration exist for it? That should not be said…pe… ^5-534h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-534i]]
 
@@ -18024,11 +18040,11 @@ sluggishness… restlessness… shamelessness…pe… fearlessness of wrongdoing
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-534n]]
 
 That should not be said…pe…
-Is material verbal action produced by an unwholesome mind unwholesome? ^5-534n
+Is material verbal action produced by an unwholesome mind unwholesome? Yes. ^5-534n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-534o]]
 
-Yes. Is whatever material form is produced by an unwholesome mind all unwholesome? That should not be said…pe… ^5-534o
+Is whatever material form is produced by an unwholesome mind all unwholesome? That should not be said…pe… ^5-534o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-535a]]
 
@@ -18072,15 +18088,15 @@ Is the visible-form base produced by an unwholesome mind without an object and u
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-536c]]
 
-Is material verbal action produced by an unwholesome mind without an object and unwholesome? ^5-536c
+Is material verbal action produced by an unwholesome mind without an object and unwholesome? Yes. ^5-536c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-536d]]
 
-Yes. Are the sound base …pe… the smell base …pe… the taste base …pe… the tangible base… the earth element… the water element… the fire element …pe… ^5-536d
+Are the sound base …pe… the smell base …pe… the taste base …pe… the tangible base… ^5-536d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-536e]]
 
-the air element, impure matter, tears, blood and sweat produced by an unwholesome mind without an object and unwholesome? ^5-536e
+the earth element… the water element… the fire element …pe… the air element, impure matter, tears, blood and sweat produced by an unwholesome mind without an object and unwholesome? ^5-536e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-536f]]
 
@@ -18093,11 +18109,11 @@ Is material verbal action produced by an unwholesome mind without an object and 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-536h]]
 
-Are the sound base …pe… the smell base… the taste base… the tangible base …pe… the earth element… the water element… the fire element …pe… ^5-536h
+Are the sound base …pe… the smell base… the taste base… the tangible base …pe… ^5-536h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-536i]]
 
-the air element, impure matter, tears, blood and sweat produced by an unwholesome mind without an object and indeterminate? Yes. ^5-536i
+the earth element… the water element… the fire element …pe… the air element, impure matter, tears, blood and sweat produced by an unwholesome mind without an object and indeterminate? Yes. ^5-536i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-536j]]
 
@@ -18117,41 +18133,41 @@ Is material verbal action produced by an unwholesome mind dissociated from conta
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-537d]]
 
-Are the sound base …pe… the smell base… the taste base… the tangible base… the earth element… the water element… the fire element …pe… ^5-537d
+Are the sound base …pe… the smell base… the taste base… the tangible base… the earth element… ^5-537d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-537e]]
 
-the air element, impure matter, tears, blood and sweat produced by an unwholesome mind dissociated from contact and unwholesome? ^5-537e
+the water element… the fire element …pe… the air element, impure matter, tears, blood and sweat produced by an unwholesome mind dissociated from contact and unwholesome? ^5-537e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-537f]]
 
 That should not be said…pe…
-Is the visible-form base produced by an unwholesome mind dissociated from contact and indeterminate? Yes. ^5-537f
+Is the visible-form base produced by an unwholesome mind dissociated from contact and indeterminate? ^5-537f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-537g]]
 
-Is material verbal action produced by an unwholesome mind without an object, dissociated from contact and indeterminate? ^5-537g
+Yes. Is material verbal action produced by an unwholesome mind without an object, dissociated from contact and indeterminate? ^5-537g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-537h]]
 
-That should not be said…pe… Are the sound base …pe… the smell base… the taste base… the tangible base… the earth element… the water element… the fire element …pe… ^5-537h
+That should not be said…pe… Are the sound base …pe… the smell base… the taste base… the tangible base… the earth element… ^5-537h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-537i]]
 
-the air element, impure matter, tears, blood and sweat produced by an unwholesome mind without an object, dissociated from contact and indeterminate? Yes. ^5-537i
+the water element… the fire element …pe… the air element, impure matter, tears, blood and sweat produced by an unwholesome mind without an object, dissociated from contact and indeterminate? ^5-537i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-537j]]
 
-Is material verbal action produced by an unwholesome mind without an object, dissociated from contact and indeterminate? ^5-537j
+Yes. Is material verbal action produced by an unwholesome mind without an object, dissociated from contact and indeterminate? ^5-537j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-537k]]
 
 That should not be said…pe…
-Is material verbal action produced by an unwholesome mind without an object, dissociated from contact and unwholesome? Yes. ^5-537k
+Is material verbal action produced by an unwholesome mind without an object, dissociated from contact and unwholesome? ^5-537k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-537l]]
 
-Is the visible-form base produced by an unwholesome mind without an object, dissociated from contact and unwholesome? ^5-537l
+Yes. Is the visible-form base produced by an unwholesome mind without an object, dissociated from contact and unwholesome? ^5-537l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-537m]]
 
@@ -18159,11 +18175,11 @@ That should not be said…pe… Is material verbal action produced by an unwhole
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-537n]]
 
-Yes. Are the sound base …pe… the smell base… the taste base… the tangible base… the earth element… the water element… the fire element …pe… ^5-537n
+Yes. Are the sound base …pe… the smell base… the taste base… the tangible base… the earth element… ^5-537n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-537o]]
 
-the air element, impure matter, tears, blood and sweat produced by an unwholesome mind without an object, dissociated from contact and unwholesome? ^5-537o
+the water element… the fire element …pe… the air element, impure matter, tears, blood and sweat produced by an unwholesome mind without an object, dissociated from contact and unwholesome? ^5-537o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-537p]]
 
@@ -18176,11 +18192,11 @@ Yes. Is material verbal action produced by an unwholesome mind without an object
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-537r]]
 
-That should not be said…pe… Are the sound base …pe… the smell base… the taste base… the tangible base… the earth element… the water element… the fire element …pe… ^5-537r
+That should not be said…pe… Are the sound base …pe… the smell base… the taste base… the tangible base… the earth element… the water element… ^5-537r
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-537s]]
 
-the air element, impure matter, tears, blood and sweat produced by an unwholesome mind without an object, dissociated from contact and indeterminate? Yes. ^5-537s
+the fire element …pe… the air element, impure matter, tears, blood and sweat produced by an unwholesome mind without an object, dissociated from contact and indeterminate? Yes. ^5-537s
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-537t]]
 
@@ -18343,11 +18359,11 @@ Yes. Do the life, duration, maintenance, sustenance, activity, continuance and p
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-540f]]
 
-That should not be said…pe… Do the life, duration, maintenance, sustenance, activity, continuance and protection of material states exist, but the material life faculty not exist? ^5-540f
+That should not be said…pe… Do the life, duration, maintenance, sustenance, activity, continuance and protection of material states exist, but the material life faculty not exist? Yes. ^5-540f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-540g]]
 
-Yes. Do the life, duration, maintenance, sustenance, activity, continuance and protection of non-material states exist, but the non-material life faculty not exist? ^5-540g
+Do the life, duration, maintenance, sustenance, activity, continuance and protection of non-material states exist, but the non-material life faculty not exist? ^5-540g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-540h]]
 
@@ -18356,34 +18372,33 @@ Is the life of non-material states the non-material life faculty? Yes. Is the li
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-540i]]
 
-That should not be said…pe… Should it not be said that the life of material states is "the material life faculty"? ^5-540i
+That should not be said…pe… Should it not be said that the life of material states is "the material life faculty"? Yes. ^5-540i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-540j]]
 
-Yes. Should it not be said that the life of non-material states is "the non-material life faculty"? That should not be said…pe… ^5-540j
+Should it not be said that the life of non-material states is "the non-material life faculty"? That should not be said…pe… ^5-540j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-541a]]
 
-Is the life of material states the non-material life faculty? Yes. Is the life of non-material states the material life faculty? ^5-541a
+Is the life of material states the non-material life faculty? Yes. Is the life of non-material states the material life faculty? That should not be said…pe… ^5-541a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-541b]]
 
-That should not be said…pe…
-Should it not be said that the life of non-material states is "the material life faculty"? Yes. Should it not be said that the life of material states is "the non-material life faculty"? ^5-541b
+Should it not be said that the life of non-material states is "the material life faculty"? Yes. Should it not be said that the life of material states ^5-541b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-541c]]
 
-That should not be said…pe…
+is "the non-material life faculty"? That should not be said…pe…
 Is the life of material and non-material states the non-material life faculty? Yes. ^5-541c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-541d]]
 
 Is the life of material and non-material states the material life faculty? That should not be said…pe…
-Should it not be said that the life of material and non-material states is "the material life faculty"? ^5-541d
+Should it not be said that the life of material ^5-541d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-541e]]
 
-Yes. Should it not be said that the life of material and non-material states is "the non-material life faculty"? ^5-541e
+and non-material states is "the material life faculty"? Yes. Should it not be said that the life of material and non-material states is "the non-material life faculty"? ^5-541e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-541f]]
 
@@ -18421,11 +18436,11 @@ Does the material life faculty not exist? Yes. Does the life faculty not exist f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-543b]]
 
-Does the life faculty exist for non-percipient beings? Yes. If the life faculty exists for non-percipient beings, ^5-543b
+Does the life faculty exist for non-percipient beings? Yes. If the life faculty exists for non-percipient beings, then surely you must not say: ^5-543b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-543c]]
 
-then surely you must not say: "The material life faculty does not exist." Does the life faculty exist for non-percipient beings? Yes. In which aggregate is it included? ^5-543c
+"The material life faculty does not exist." Does the life faculty exist for non-percipient beings? Yes. In which aggregate is it included? ^5-543c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-543d]]
 
@@ -18480,15 +18495,15 @@ That should not be said…pe… Does an arahant fall away from arahantship becau
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-546c]]
 
 That should not be said…pe…
-Does a stream-enterer not fall away from the fruit of stream-entry because of action? Yes. ^5-546c
+Does a stream-enterer not fall away from the fruit of stream-entry because of action? Yes. Does an arahant not fall away from arahantship because of action? ^5-546c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-546d]]
 
-Does an arahant not fall away from arahantship because of action? That should not be said …pe… Does a once-returner…pe… a non-returner not fall away from the fruit of non-returning because of action? Yes. ^5-546d
+That should not be said …pe… Does a once-returner…pe… a non-returner not fall away from the fruit of non-returning because of action? Yes. Does an arahant not fall away from arahantship because of action? ^5-546d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-546e]]
 
-Does an arahant not fall away from arahantship because of action? That should not be said…pe…
+That should not be said…pe…
 Does an arahant fall away from arahantship because of action? Yes. Is it because of the action of killing? ^5-546e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-546f]]
@@ -18510,11 +18525,11 @@ Because of which action? Well, because one slanders arahants. ^5-546i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-546j]]
 
-Does an arahant fall away from arahantship because of the action of slandering arahants? Yes. Do all who slander arahants realize arahantship? ^5-546j
+Does an arahant fall away from arahantship because of the action of slandering arahants? Yes. ^5-546j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-546k]]
 
-That should not be said…pe…
+Do all who slander arahants realize arahantship? That should not be said…pe…
 The Discussion of Action as a Cause is complete.
 The Eighth Chapter.
 Its summary: ^5-546k
@@ -18533,11 +18548,11 @@ an individual existence with six bases in the material-form element, material fo
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-547a]]
 
-Is there abandoning of the fetters for one who sees the benefit in nibbāna? Yes. But isn't it the case that the fetters are abandoned for one who attends to formations as impermanent? ^5-547a
+Is there abandoning of the fetters for one who sees the benefit in nibbāna? Yes. But isn't it the case that the fetters are abandoned for one who attends to formations as impermanent? Yes. ^5-547a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-547b]]
 
-Yes. If the fetters are abandoned for one who attends to formations as impermanent, then surely you must not say: "There is abandoning of the fetters for one who sees the benefit." ^5-547b
+If the fetters are abandoned for one who attends to formations as impermanent, then surely you must not say: "There is abandoning of the fetters for one who sees the benefit." ^5-547b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-547c]]
 
@@ -18553,11 +18568,11 @@ as hollow… as empty… as not-self… as dangerous…pe… as subject to chang
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-547f]]
 
-Yes. If the fetters are abandoned for one who attends to formations as subject to change, ^5-547f
+Yes. If the fetters are abandoned for one who attends to formations as subject to change, then surely you must not say: ^5-547f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-547g]]
 
-then surely you must not say: "There is abandoning of the fetters for one who sees the benefit."
+"There is abandoning of the fetters for one who sees the benefit."
 Does one attend to formations as impermanent and also see the benefit in nibbāna? ^5-547g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-547h]]
@@ -18603,11 +18618,11 @@ The Discussion of Seeing the Benefit is complete. ^5-548d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-549a]]
 
-Does a fetter have the deathless as its object? Yes. Is the deathless subject to fetters, subject to knots, subject to floods, subject to bonds, subject to hindrances, seized upon, subject to clinging, subject to defilement? ^5-549a
+Does a fetter have the deathless as its object? Yes. Is the deathless subject to fetters, subject to knots, subject to floods, subject to bonds, subject to hindrances, seized upon, ^5-549a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-549b]]
 
-That should not be said…pe… But isn't it the case that the deathless is not subject to fetters, not subject to knots …pe… not subject to defilement? ^5-549b
+subject to clinging, subject to defilement? That should not be said…pe… But isn't it the case that the deathless is not subject to fetters, not subject to knots …pe… not subject to defilement? ^5-549b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-549c]]
 
@@ -18619,14 +18634,15 @@ Does lust arise with regard to the deathless? Yes. Is the deathless a basis for 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-549e]]
 
-That should not be said…pe… But isn't it the case that the deathless is not a basis for lust, not enticing, not desirable, not intoxicating, not binding, not infatuating? ^5-549e
+That should not be said…pe… But isn't it the case that the deathless is not a basis for lust, not enticing, not desirable, not intoxicating, not binding, not infatuating? Yes. ^5-549e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-549f]]
 
-Yes. If the deathless is not a basis for lust, not enticing, not desirable, not intoxicating, not binding, not infatuating, then surely you must not say: "Lust arises with regard to the deathless." ^5-549f
+If the deathless is not a basis for lust, not enticing, not desirable, not intoxicating, not binding, not infatuating, then surely you must not say: ^5-549f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-549g]]
 
+"Lust arises with regard to the deathless."
 Does hatred arise with regard to the deathless? Yes. Is the deathless a basis for hatred, a basis for anger, a basis for aversion? ^5-549g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-549h]]
@@ -18635,10 +18651,11 @@ That should not be said…pe… But isn't it the case that the deathless is not 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-549i]]
 
-Yes. If the deathless is not a basis for hatred, not a basis for anger, not a basis for aversion, then surely you must not say: "Hatred arises with regard to the deathless." ^5-549i
+Yes. If the deathless is not a basis for hatred, not a basis for anger, not a basis for aversion, then surely you must not say: ^5-549i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-549j]]
 
+"Hatred arises with regard to the deathless."
 Does delusion arise with regard to the deathless? Yes. ^5-549j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-549k]]
@@ -18647,11 +18664,11 @@ Is the deathless a basis for delusion, causing lack of knowledge, causing blindn
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-549l]]
 
-But isn't it the case that the deathless is not a basis for delusion, not causing lack of knowledge, not causing blindness, fostering wisdom, on the side of freedom from distress, leading to nibbāna? ^5-549l
+But isn't it the case that the deathless is not a basis for delusion, not causing lack of knowledge, not causing blindness, fostering wisdom, on the side of freedom from distress, leading to nibbāna? Yes. ^5-549l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-549m]]
 
-Yes. If the deathless is not a basis for delusion, not causing lack of knowledge …pe… leading to nibbāna, then surely you must not say: "Delusion arises with regard to the deathless." ^5-549m
+If the deathless is not a basis for delusion, not causing lack of knowledge …pe… leading to nibbāna, then surely you must not say: "Delusion arises with regard to the deathless." ^5-549m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-550a]]
 
@@ -18663,11 +18680,11 @@ Do fetters arise with regard to the deathless, and is the deathless subject to f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-550c]]
 
-Does lust arise with regard to material form, and is material form a basis for lust, enticing, desirable, intoxicating, binding, infatuating? Yes. ^5-550c
+Does lust arise with regard to material form, and is material form a basis for lust, enticing, desirable, intoxicating, binding, infatuating? ^5-550c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-550d]]
 
-Does lust arise with regard to the deathless, and is the deathless a basis for lust …pe… infatuating? That should not be said…pe… ^5-550d
+Yes. Does lust arise with regard to the deathless, and is the deathless a basis for lust …pe… infatuating? That should not be said…pe… ^5-550d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-550e]]
 
@@ -18688,11 +18705,11 @@ Do fetters arise with regard to the deathless, ^5-550h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-550i]]
 
-and is the deathless not subject to fetters, not subject to knots, not subject to floods, not subject to bonds, not subject to hindrances, not seized upon, not subject to clinging, not subject to defilement? ^5-550i
+and is the deathless not subject to fetters, not subject to knots, not subject to floods, not subject to bonds, not subject to hindrances, not seized upon, not subject to clinging, not subject to defilement? Yes. ^5-550i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-550j]]
 
-Yes. Do fetters arise with regard to material form, and is material form not subject to fetters, not subject to knots …pe… not subject to defilement? That should not be said…pe… ^5-550j
+Do fetters arise with regard to material form, and is material form not subject to fetters, not subject to knots …pe… not subject to defilement? That should not be said…pe… ^5-550j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-550k]]
 
@@ -18789,12 +18806,11 @@ The Discussion of Material Form as Having an Object is complete. ^5-553b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-554a]]
 
-Are the underlying tendencies without an object? Yes. Are they material form, nibbāna, the eye base …pe… the tangible base? That should not be said…pe…
-Is the underlying tendency to sensual lust without an object? ^5-554a
+Are the underlying tendencies without an object? Yes. Are they material form, nibbāna, the eye base …pe… the tangible base? That should not be said…pe… ^5-554a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-554b]]
 
-Yes. Are sensual lust, obsession by sensual lust, the fetter of sensual lust, the flood of sensual pleasure, the bond of sensual pleasure and the hindrance of sensual desire without an object? ^5-554b
+Is the underlying tendency to sensual lust without an object? Yes. Are sensual lust, obsession by sensual lust, the fetter of sensual lust, the flood of sensual pleasure, the bond of sensual pleasure and the hindrance of sensual desire without an object? ^5-554b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-554c]]
 
@@ -18803,32 +18819,31 @@ That should not be said…pe… Do sensual lust, obsession by sensual lust, the 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-554d]]
 
 Yes. Does the underlying tendency to sensual lust have an object? That should not be said…pe…
-Is the underlying tendency to sensual lust without an object? ^5-554d
+Is the underlying tendency to sensual lust without an object? Yes. ^5-554d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-554e]]
 
-Yes. In which aggregate is it included? It is included in the aggregate of formations. ^5-554e
+In which aggregate is it included? It is included in the aggregate of formations. Is the aggregate of formations without an object? ^5-554e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-554f]]
 
-Is the aggregate of formations without an object? That should not be said…pe… Is the aggregate of formations without an object? Yes. Are the aggregate of feeling, the aggregate of perception and the aggregate of consciousness without an object? ^5-554f
+That should not be said…pe… Is the aggregate of formations without an object? Yes. Are the aggregate of feeling, the aggregate of perception and the aggregate of consciousness without an object? ^5-554f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-554g]]
 
 That should not be said…pe…
-Is the underlying tendency to sensual lust, included in the aggregate of formations, without an object? ^5-554g
+Is the underlying tendency to sensual lust, included in the aggregate of formations, without an object? Yes. ^5-554g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-554h]]
 
-Yes. Is sensual lust, included in the aggregate of formations, without an object? That should not be said…pe… Does sensual lust, included in the aggregate of formations, have an object? ^5-554h
+Is sensual lust, included in the aggregate of formations, without an object? That should not be said…pe… Does sensual lust, included in the aggregate of formations, have an object? ^5-554h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-554i]]
 
-Yes. Does the underlying tendency to sensual lust, included in the aggregate of formations, have an object? ^5-554i
+Yes. Does the underlying tendency to sensual lust, included in the aggregate of formations, have an object? That should not be said…pe… ^5-554i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-554j]]
 
-That should not be said…pe…
 Is the underlying tendency to sensual lust, included in the aggregate of formations, without an object, while sensual lust, included in the aggregate of formations, has an object? ^5-554j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-554k]]
@@ -18845,11 +18860,11 @@ Are the aggregate of feeling, the aggregate of perception and the aggregate of c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-555a]]
 
-Are the underlying tendency to aversion, the underlying tendency to conceit, the underlying tendency to views, the underlying tendency to doubt, the underlying tendency to lust for existence and the underlying tendency to ignorance without an object? Yes. Are ignorance, ^5-555a
+Are the underlying tendency to aversion, the underlying tendency to conceit, the underlying tendency to views, the underlying tendency to doubt, the underlying tendency to lust for existence and the underlying tendency to ignorance without an object? Yes. ^5-555a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-555b]]
 
-the flood of ignorance, the bond of ignorance, the underlying tendency to ignorance, obsession by ignorance, the fetter of ignorance and the hindrance of ignorance without an object? ^5-555b
+Are ignorance, the flood of ignorance, the bond of ignorance, the underlying tendency to ignorance, obsession by ignorance, the fetter of ignorance and the hindrance of ignorance without an object? ^5-555b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-555c]]
 
@@ -18886,11 +18901,11 @@ Yes. Is the aggregate of formations partly with an object and partly without an 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-555k]]
 
-That should not be said…pe… Is the aggregate of formations partly with an object and partly without an object? ^5-555k
+That should not be said…pe… Is the aggregate of formations partly with an object and partly without an object? Yes. ^5-555k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-555l]]
 
-Yes. Are the aggregate of feeling, the aggregate of perception and the aggregate of consciousness partly with an object and partly without an object? That should not be said…pe… ^5-555l
+Are the aggregate of feeling, the aggregate of perception and the aggregate of consciousness partly with an object and partly without an object? That should not be said…pe… ^5-555l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-556a]]
 
@@ -18915,20 +18930,19 @@ The Discussion of Underlying Tendencies as Without an Object is complete. ^5-556
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-557a]]
 
-Is knowledge without an object? Yes. Is it material form, nibbāna, the eye base …pe… the tangible base? That should not be said…pe… Is knowledge without an object? Yes. ^5-557a
+Is knowledge without an object? Yes. Is it material form, nibbāna, the eye base …pe… the tangible base? That should not be said…pe… Is knowledge without an object? ^5-557a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-557b]]
 
-Are wisdom, the wisdom faculty, the power of wisdom, right view and the awakening factor of investigation of states without an object? That should not be said…pe… ^5-557b
+Yes. Are wisdom, the wisdom faculty, the power of wisdom, right view and the awakening factor of investigation of states without an object? That should not be said…pe… ^5-557b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-557c]]
 
-Do wisdom, the wisdom faculty, the power of wisdom, right view and the awakening factor of investigation of states have an object? Yes. Does knowledge have an object? That should not be said…pe…
-Is knowledge without an object? ^5-557c
+Do wisdom, the wisdom faculty, the power of wisdom, right view and the awakening factor of investigation of states have an object? Yes. Does knowledge have an object? That should not be said…pe… ^5-557c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-557d]]
 
-Yes. In which aggregate is it included? It is included in the aggregate of formations. Is the aggregate of formations without an object? ^5-557d
+Is knowledge without an object? Yes. In which aggregate is it included? It is included in the aggregate of formations. Is the aggregate of formations without an object? ^5-557d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-557e]]
 
@@ -18945,11 +18959,11 @@ Is wisdom, included in the aggregate of formations, without an object? That shou
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-557h]]
 
 Does knowledge, included in the aggregate of formations, have an object? That should not be said…pe…
-Is knowledge, included in the aggregate of formations, without an object, while wisdom, included in the aggregate of formations, has an object? ^5-557h
+Is knowledge, included in the aggregate of formations, without an object, ^5-557h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-557i]]
 
-Yes. Is the aggregate of formations partly with an object and partly without an object? ^5-557i
+while wisdom, included in the aggregate of formations, has an object? Yes. Is the aggregate of formations partly with an object and partly without an object? ^5-557i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-557j]]
 
@@ -18965,11 +18979,11 @@ Should it not be said that "knowledge is without an object"? Yes. Should an arah
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-558b]]
 
-That should not be said…pe… In that case, knowledge is without an object. Should an arahant at the moment of eye-consciousness be called "one with wisdom"? ^5-558b
+That should not be said…pe… In that case, knowledge is without an object. Should an arahant at the moment of eye-consciousness be called "one with wisdom"? Yes. ^5-558b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-558c]]
 
-Yes. Does that wisdom have an object? That should not be said…pe… In that case, wisdom is without an object.
+Does that wisdom have an object? That should not be said…pe… In that case, wisdom is without an object.
 The Discussion of Knowledge as Without an Object is complete. ^5-558c
 
 #### The Ninth Chapter ^5-17-6-0
@@ -18990,32 +19004,32 @@ Or else, if it is without an object, then surely you must not say: "It has a pas
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-559d]]
 
-Is consciousness with a past object without an object? Yes. But isn't it the case that turning …pe… aspiration exist with regard to the past? ^5-559d
+Is consciousness with a past object without an object? Yes. But isn't it the case that turning …pe… aspiration exist with regard to the past? Yes. ^5-559d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-559e]]
 
-Yes. If turning …pe… aspiration exist with regard to the past, then surely you must not say: "Consciousness with a past object is without an object." ^5-559e
+If turning …pe… aspiration exist with regard to the past, then surely you must not say: "Consciousness with a past object is without an object." ^5-559e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-560a]]
 
-Is consciousness with a future object without an object? Yes. But doesn't it have a future object? Yes. If it has a future object, ^5-560a
+Is consciousness with a future object without an object? Yes. But doesn't it have a future object? Yes. If it has a future object, then surely you must not say: ^5-560a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-560b]]
 
-then surely you must not say: "Consciousness with a future object is without an object." To say that consciousness with a future object is without an object is wrong. Or else, if it is without an object, then surely you must not say: "It has a future object." ^5-560b
+"Consciousness with a future object is without an object." To say that consciousness with a future object is without an object is wrong. Or else, if it is without an object, then surely you must not say: ^5-560b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-560c]]
 
-To say that what is without an object has a future object is wrong.
-Is consciousness with a future object without an object? ^5-560c
+"It has a future object." To say that what is without an object has a future object is wrong.
+Is consciousness with a future object without an object? Yes. ^5-560c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-560d]]
 
-Yes. But isn't it the case that turning …pe… aspiration exist with regard to the future? Yes. If turning …pe… aspiration exist with regard to the future, ^5-560d
+But isn't it the case that turning …pe… aspiration exist with regard to the future? Yes. If turning …pe… aspiration exist with regard to the future, then surely you must not say: ^5-560d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-560e]]
 
-then surely you must not say: "Consciousness with a future object is without an object."
+"Consciousness with a future object is without an object."
 Do turning …pe… aspiration exist with regard to the present, and does consciousness with a present object have an object? ^5-560e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-560f]]
@@ -19042,19 +19056,19 @@ Yes. Do turning …pe… aspiration exist with regard to the present, and is con
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-560k]]
 
 That should not be said…pe…
-Do turning …pe… aspiration exist with regard to the future, and is consciousness with a future object without an object? ^5-560k
+Do turning …pe… aspiration exist with regard to the future, and is consciousness with a future object without an object? Yes. ^5-560k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-560l]]
 
-Yes. Do turning …pe… aspiration exist with regard to the present, and is consciousness with a present object without an object? That should not be said…pe… ^5-560l
+Do turning …pe… aspiration exist with regard to the present, and is consciousness with a present object without an object? That should not be said…pe… ^5-560l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-561a]]
 
-Should it not be said that "consciousness with a past or future object is without an object"? Yes. But isn't it the case that the past and the future do not exist? ^5-561a
+Should it not be said that "consciousness with a past or future object is without an object"? Yes. But isn't it the case that the past and the future do not exist? Yes. ^5-561a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-561b]]
 
-Yes. If the past and the future do not exist, then surely you must also say: "Consciousness with a past or future object is without an object."…pe…
+If the past and the future do not exist, then surely you must also say: "Consciousness with a past or future object is without an object."…pe…
 The Discussion of Past and Future Objects is complete. ^5-561b
 
 #### The Ninth Chapter ^5-17-7-0
@@ -19072,28 +19086,28 @@ accompanied by joy, accompanied by sadness, accompanied by equanimity, accompani
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-562c]]
 
 accompanied by wisdom, accompanied by lust, accompanied by hatred …pe… accompanied by fearlessness of wrongdoing? That should not be said…pe…
-Is all consciousness accompanied by thinking? Yes. ^5-562c
+Is all consciousness accompanied by thinking? ^5-562c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-562d]]
 
-But doesn't concentration without thinking, with examining only, exist? Yes. If concentration without thinking, with examining only, exists, ^5-562d
+Yes. But doesn't concentration without thinking, with examining only, exist? Yes. If concentration without thinking, with examining only, exists, then surely you must not say: ^5-562d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-562e]]
 
-then surely you must not say: "All consciousness is accompanied by thinking."
+"All consciousness is accompanied by thinking."
 Is all consciousness accompanied by thinking? Yes. But doesn't concentration without thinking and without examining exist? Yes. ^5-562e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-562f]]
 
-If concentration without thinking and without examining exists, then surely you must not say: "All consciousness is accompanied by thinking." Is all consciousness accompanied by thinking? Yes. ^5-562f
+If concentration without thinking and without examining exists, then surely you must not say: "All consciousness is accompanied by thinking." Is all consciousness accompanied by thinking? ^5-562f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-562g]]
 
-But were three kinds of concentration not declared by the Blessed One — concentration with thinking and with examining, concentration without thinking with examining only, and concentration without thinking and without examining[^f130]? Yes. ^5-562g
+Yes. But were three kinds of concentration not declared by the Blessed One — concentration with thinking and with examining, concentration without thinking with examining only, and concentration without thinking and without examining[^f130]? ^5-562g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-562h]]
 
-If three kinds of concentration were declared by the Blessed One — concentration with thinking and with examining, concentration without thinking with examining only, ^5-562h
+Yes. If three kinds of concentration were declared by the Blessed One — concentration with thinking and with examining, concentration without thinking with examining only, ^5-562h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-562i]]
 
@@ -19119,19 +19133,19 @@ for one reflecting in every way, is the outflow of consciousness sound; for one 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-563d]]
 
 That should not be said…pe…
-For one who is thinking and examining in every way, is the outflow of thinking sound? ^5-563d
+For one who is thinking and examining in every way, is the outflow of thinking sound? Yes. ^5-563d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-563e]]
 
-Yes. Is the outflow of thinking, as sound, cognizable by the ear, does it strike the ear, does it come within range of the ear? That should not be said…pe… ^5-563e
+Is the outflow of thinking, as sound, cognizable by the ear, does it strike the ear, does it come within range of the ear? That should not be said…pe… ^5-563e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-563f]]
 
-But isn't it the case that the outflow of thinking, as sound, is not cognizable by the ear, does not strike the ear, does not come within range of the ear? ^5-563f
+But isn't it the case that the outflow of thinking, as sound, is not cognizable by the ear, does not strike the ear, does not come within range of the ear? Yes. ^5-563f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-563g]]
 
-Yes. If the outflow of thinking, as sound, is not cognizable by the ear, does not strike the ear, does not come within range of the ear, then surely you must not say: ^5-563g
+If the outflow of thinking, as sound, is not cognizable by the ear, does not strike the ear, does not come within range of the ear, then surely you must not say: ^5-563g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-563h]]
 
@@ -19257,11 +19271,11 @@ That should not be said…pe… But isn't it the case that one who wishes to go 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-566l]]
 
-one who wishes to look ahead looks ahead, one who wishes to look around looks around, one who wishes to bend a limb bends it, one who wishes to stretch a limb stretches it? ^5-566l
+one who wishes to look ahead looks ahead, one who wishes to look around looks around, one who wishes to bend a limb bends it, one who wishes to stretch a limb stretches it? Yes. ^5-566l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-566m]]
 
-Yes. If one who wishes to go forward goes forward …pe… one who wishes to stretch a limb stretches it, then surely you must not say: "Bodily action is not in accordance with the mind." ^5-566m
+If one who wishes to go forward goes forward …pe… one who wishes to stretch a limb stretches it, then surely you must not say: "Bodily action is not in accordance with the mind." ^5-566m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-567a]]
 
@@ -19269,11 +19283,11 @@ Should it not be said that "bodily action is not in accordance with the mind"? Y
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-567b]]
 
-thinking "I will stretch out one limb," stretches out another? Yes. If there is someone who, thinking "I will go to one place," goes to another …pe… thinking "I will stretch out one limb," stretches out another, ^5-567b
+thinking "I will stretch out one limb," stretches out another? Yes. If there is someone who, thinking "I will go to one place," goes to another …pe… thinking "I will stretch out one limb," ^5-567b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-567c]]
 
-then surely you must also say: "Bodily action is not in accordance with the mind."
+stretches out another, then surely you must also say: "Bodily action is not in accordance with the mind."
 The Discussion of Bodily Action Not in Accordance with the Mind is complete. ^5-567c
 
 #### The Ninth Chapter ^5-17-11-0
@@ -19306,11 +19320,11 @@ Yes. Does one possess three aggregates of material form? That should not be said
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-569c]]
 
-possess the five future aggregates, possess the five present aggregates? ^5-569c
+possess the five future aggregates, possess the five present aggregates? Yes. ^5-569c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-569d]]
 
-Yes. Does one possess fifteen aggregates? That should not be said…pe…
+Does one possess fifteen aggregates? That should not be said…pe…
 Does one possess the past eye base, ^5-569d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-569e]]
@@ -19327,11 +19341,11 @@ possess the twelve present bases? Yes. Does one possess thirty-six bases? That s
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-569h]]
 
-Does one possess the past eye element, possess the future eye element, possess the present eye element? Yes. ^5-569h
+Does one possess the past eye element, possess the future eye element, possess the present eye element? ^5-569h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-569i]]
 
-Does one possess three eye elements? That should not be said…pe… Does one possess the eighteen past elements, ^5-569i
+Yes. Does one possess three eye elements? That should not be said…pe… Does one possess the eighteen past elements, ^5-569i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-569j]]
 
@@ -19356,18 +19370,19 @@ possess the twenty-two present faculties? Yes. Does one possess sixty-six facult
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-570a]]
 
-Should it not be said that "one possesses the past and the future"? Yes. ^5-570a
+Should it not be said that "one possesses the past and the future"? Yes. But doesn't there exist one who meditates on the eight liberations, ^5-570a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-570b]]
 
-But doesn't there exist one who meditates on the eight liberations, who obtains the four jhānas at will, who obtains the nine attainments of successive abiding? Yes. ^5-570b
+who obtains the four jhānas at will, who obtains the nine attainments of successive abiding? Yes. ^5-570b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-570c]]
 
-If there exists one who meditates on the eight liberations, who obtains the four jhānas at will, who obtains the nine attainments of successive abiding, then surely you must also say: "One possesses the past and the future." ^5-570c
+If there exists one who meditates on the eight liberations, who obtains the four jhānas at will, who obtains the nine attainments of successive abiding, then surely you must also say: ^5-570c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-570d]]
 
+"One possesses the past and the future."
 The Discussion of Possessing the Past and the Future is complete.
 The Ninth Chapter. ^5-570d
 
@@ -19416,11 +19431,11 @@ That should not be said…pe… Is there a coming together of nine aggregates; d
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-571g]]
 
 of two consciousnesses? That should not be said…pe…
-When the five rebirth-seeking aggregates have not ceased, does functional knowledge arise? ^5-571g
+When the five rebirth-seeking aggregates have not ceased, does functional knowledge arise? Yes. ^5-571g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-571h]]
 
-Yes. Is there a coming together of six aggregates; do six aggregates come face to face? That should not be said…pe… Is there a coming together of six aggregates; ^5-571h
+Is there a coming together of six aggregates; do six aggregates come face to face? That should not be said…pe… Is there a coming together of six aggregates; ^5-571h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-571i]]
 
@@ -19445,20 +19460,20 @@ Is the material form of one possessing the path the path? Yes. Does it have an o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-573b]]
 
-That should not be said…pe… But isn't it the case that it is without an object, and that turning …pe… aspiration do not exist for it? Yes. ^5-573b
+That should not be said…pe… But isn't it the case that it is without an object, and that turning …pe… aspiration do not exist for it? Yes. If it is without an object, ^5-573b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-573c]]
 
-If it is without an object, and turning …pe… aspiration do not exist for it, then surely you must not say: "The material form of one possessing the path is the path."
-Is right speech the path? ^5-573c
+and turning …pe… aspiration do not exist for it, then surely you must not say: "The material form of one possessing the path is the path."
+Is right speech the path? Yes. ^5-573c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-573d]]
 
-Yes. Does it have an object, and do turning …pe… aspiration exist for it? That should not be said…pe… But isn't it the case that it is without an object, and that turning …pe… aspiration do not exist for it? ^5-573d
+Does it have an object, and do turning …pe… aspiration exist for it? That should not be said…pe… But isn't it the case that it is without an object, and that turning …pe… aspiration do not exist for it? Yes. ^5-573d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-573e]]
 
-Yes. If it is without an object, and turning …pe… aspiration do not exist for it, then surely you must not say: "Right speech is the path."
+If it is without an object, and turning …pe… aspiration do not exist for it, then surely you must not say: "Right speech is the path."
 Are right action …pe… right livelihood the path? ^5-573e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-573f]]
@@ -19550,11 +19565,11 @@ that they do not experience each other's field and range; that they do not arise
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-576e]]
 
-that they do not arise simultaneously with one another; that they do not arise immediately after one another — isn't it the case that the five kinds of consciousness are without mental engagement? Yes. ^5-576e
+that they do not arise simultaneously with one another; that they do not arise immediately after one another — isn't it the case that the five kinds of consciousness are without mental engagement? ^5-576e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-576f]]
 
-If the five kinds of consciousness are without mental engagement, then surely you must not say: "Development of the path exists for one possessing the five kinds of consciousness." ^5-576f
+Yes. If the five kinds of consciousness are without mental engagement, then surely you must not say: "Development of the path exists for one possessing the five kinds of consciousness." ^5-576f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-577a]]
 
@@ -19570,11 +19585,11 @@ That should not be said…pe… Does eye-consciousness arise dependent on the ey
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-577d]]
 
-"Eye-consciousness arises dependent on the eye and emptiness" — is there really such a discourse? There is not. ^5-577d
+"Eye-consciousness arises dependent on the eye and emptiness" — is there really such a discourse? There is not. "Eye-consciousness arises dependent on the eye and visible forms" — ^5-577d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-577e]]
 
-"Eye-consciousness arises dependent on the eye and visible forms" — is there really such a discourse? Yes. If there really is such a discourse: ^5-577e
+is there really such a discourse? Yes. If there really is such a discourse: ^5-577e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-577f]]
 
@@ -19595,11 +19610,11 @@ with regard to volition… with regard to consciousness… with regard to the ey
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-578d]]
 
 That should not be said…pe…
-Does development of the path exist for one possessing mind-consciousness, and does mind-consciousness arise with regard to emptiness? Yes. ^5-578d
+Does development of the path exist for one possessing mind-consciousness, and does mind-consciousness arise with regard to emptiness? ^5-578d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-578e]]
 
-Does development of the path exist for one possessing eye-consciousness, and does eye-consciousness arise with regard to emptiness? ^5-578e
+Yes. Does development of the path exist for one possessing eye-consciousness, and does eye-consciousness arise with regard to emptiness? ^5-578e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-578f]]
 
@@ -19615,11 +19630,11 @@ That should not be said…pe… Does development of the path exist for one posse
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-578i]]
 
-with regard to feeling…pe… with regard to a tangible? Yes. ^5-578i
+with regard to feeling…pe… with regard to a tangible? Yes. Does development of the path exist for one possessing eye-consciousness, ^5-578i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-578j]]
 
-Does development of the path exist for one possessing eye-consciousness, and does eye-consciousness arise with regard to contact… with regard to feeling…pe… with regard to a tangible? That should not be said…pe… ^5-578j
+and does eye-consciousness arise with regard to contact… with regard to feeling…pe… with regard to a tangible? That should not be said…pe… ^5-578j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-579a]]
 
@@ -19627,15 +19642,15 @@ Should it not be said that "development of the path exists for one possessing th
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-579b]]
 
-a monk, seeing a visible form with the eye, does not grasp at its signs and does not grasp at its details…pe… hearing a sound with the ear…pe… smelling a smell with the nose…pe… tasting a taste with the tongue…pe… ^5-579b
+a monk, seeing a visible form with the eye, does not grasp at its signs and does not grasp at its details…pe… hearing a sound with the ear…pe… smelling a smell with the nose…pe… ^5-579b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-579c]]
 
-touching a tangible with the body, does not grasp at its signs and does not grasp at its details"?[^f131] Is there really such a discourse? ^5-579c
+tasting a taste with the tongue…pe… touching a tangible with the body, does not grasp at its signs and does not grasp at its details"?[^f131] ^5-579c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-579d]]
 
-Yes. In that case, development of the path exists for one possessing the five kinds of consciousness.
+Is there really such a discourse? Yes. In that case, development of the path exists for one possessing the five kinds of consciousness.
 The Discussion of the Path for One Possessing the Five Kinds of Consciousness is complete. ^5-579d
 
 #### The Tenth Chapter ^5-18-4-0
@@ -19660,11 +19675,11 @@ that they do not experience each other's field and range; that they do not arise
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-580e]]
 
-that they do not arise simultaneously with one another; that they do not arise immediately after one another — isn't it the case that the five kinds of consciousness are without mental engagement? Yes. ^5-580e
+that they do not arise simultaneously with one another; that they do not arise immediately after one another — isn't it the case that the five kinds of consciousness are without mental engagement? ^5-580e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-580f]]
 
-If the five kinds of consciousness are without mental engagement, then surely you must not say: "The five kinds of consciousness are both wholesome and unwholesome." ^5-580f
+Yes. If the five kinds of consciousness are without mental engagement, then surely you must not say: "The five kinds of consciousness are both wholesome and unwholesome." ^5-580f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-581a]]
 
@@ -19676,15 +19691,15 @@ Does eye-consciousness arise with regard to emptiness? Yes. Does eye-consciousne
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-581c]]
 
-Does eye-consciousness arise dependent on the eye and emptiness? Yes. "Eye-consciousness arises dependent on the eye and emptiness" — is there really such a discourse? ^5-581c
+Does eye-consciousness arise dependent on the eye and emptiness? Yes. "Eye-consciousness arises dependent on the eye and emptiness" — ^5-581c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-581d]]
 
-There is not. "Eye-consciousness arises dependent on the eye and visible forms" — is there really such a discourse? ^5-581d
+is there really such a discourse? There is not. "Eye-consciousness arises dependent on the eye and visible forms" — ^5-581d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-581e]]
 
-Yes. If there really is such a discourse: ^5-581e
+is there really such a discourse? Yes. If there really is such a discourse: ^5-581e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-581f]]
 
@@ -19705,11 +19720,11 @@ with regard to consciousness… with regard to the eye…pe… with regard to th
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-582d]]
 
 That should not be said…pe…
-Is mind-consciousness both wholesome and unwholesome, and does mind-consciousness arise with regard to emptiness? Yes. ^5-582d
+Is mind-consciousness both wholesome and unwholesome, and does mind-consciousness arise with regard to emptiness? ^5-582d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-582e]]
 
-Is eye-consciousness both wholesome and unwholesome, and does eye-consciousness arise with regard to emptiness? ^5-582e
+Yes. Is eye-consciousness both wholesome and unwholesome, and does eye-consciousness arise with regard to emptiness? ^5-582e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-582f]]
 
@@ -19725,11 +19740,11 @@ That should not be said…pe… Is mind-consciousness both wholesome and unwhole
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-582i]]
 
-with regard to consciousness…pe… with regard to the body … with regard to sound …pe… with regard to a tangible? ^5-582i
+with regard to consciousness…pe… with regard to the body … with regard to sound …pe… with regard to a tangible? Yes. ^5-582i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-582j]]
 
-Yes. Is eye-consciousness both wholesome and unwholesome, and does eye-consciousness arise with regard to contact…pe… with regard to a tangible? That should not be said…pe… ^5-582j
+Is eye-consciousness both wholesome and unwholesome, and does eye-consciousness arise with regard to contact…pe… with regard to a tangible? That should not be said…pe… ^5-582j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-583a]]
 
@@ -19741,11 +19756,11 @@ a monk, seeing a visible form with the eye, grasps at its signs…pe… does not
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-583c]]
 
-touching a tangible with the body, grasps at its signs…pe… does not grasp at its signs"? Is there really such a discourse? Yes. ^5-583c
+touching a tangible with the body, grasps at its signs…pe… does not grasp at its signs"? Is there really such a discourse? ^5-583c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-583d]]
 
-In that case, the five kinds of consciousness are both wholesome and unwholesome.
+Yes. In that case, the five kinds of consciousness are both wholesome and unwholesome.
 The Discussion of the Five Kinds of Consciousness as Both Wholesome and Unwholesome is complete. ^5-583d
 
 #### The Tenth Chapter ^5-18-5-0
@@ -19754,11 +19769,11 @@ The Discussion of the Five Kinds of Consciousness as Both Wholesome and Unwholes
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-584a]]
 
-Do the five kinds of consciousness have mental engagement? Yes. But don't the five kinds of consciousness have a base that has arisen and an object that has arisen? ^5-584a
+Do the five kinds of consciousness have mental engagement? Yes. But don't the five kinds of consciousness have a base that has arisen and an object that has arisen? Yes. ^5-584a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-584b]]
 
-Yes. If the five kinds of consciousness have a base that has arisen and an object that has arisen, then surely you must not say: "The five kinds of consciousness have mental engagement." ^5-584b
+If the five kinds of consciousness have a base that has arisen and an object that has arisen, then surely you must not say: "The five kinds of consciousness have mental engagement." ^5-584b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-584c]]
 
@@ -19770,11 +19785,11 @@ an unbroken base and an unbroken object, different bases and different objects; 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-584e]]
 
-that they do not arise uninterrupted; that they do not arise simultaneously with one another — isn't it the case that the five kinds of consciousness do not arise immediately after one another? ^5-584e
+that they do not arise uninterrupted; that they do not arise simultaneously with one another — isn't it the case that the five kinds of consciousness do not arise immediately after one another? Yes. ^5-584e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-584f]]
 
-Yes. If the five kinds of consciousness do not arise immediately after one another, then surely you must not say: "The five kinds of consciousness have mental engagement." ^5-584f
+If the five kinds of consciousness do not arise immediately after one another, then surely you must not say: "The five kinds of consciousness have mental engagement." ^5-584f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-585a]]
 
@@ -19794,11 +19809,11 @@ Does eye-consciousness arise dependent on the eye and emptiness? Yes. "Eye-consc
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-585e]]
 
-If there really is such a discourse: "Eye-consciousness arises dependent on the eye and visible forms," ^5-585e
+If there really is such a discourse: "Eye-consciousness arises dependent on the eye and visible forms," then surely you must not say: ^5-585e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-585f]]
 
-then surely you must not say: "Eye-consciousness arises dependent on the eye and emptiness."
+"Eye-consciousness arises dependent on the eye and emptiness."
 Does eye-consciousness have mental engagement? Yes. ^5-585f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-585g]]
@@ -19865,11 +19880,11 @@ mundane volition, mundane consciousness, mundane faith, mundane energy, mundane 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-587e]]
 
 That should not be said…pe…
-Does one possessing the path possess both mundane and supramundane moral discipline? ^5-587e
+Does one possessing the path possess both mundane and supramundane moral discipline? Yes. ^5-587e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-587f]]
 
-Yes. Does one possessing the path possess both mundane and supramundane contact …pe… both mundane and supramundane wisdom? ^5-587f
+Does one possessing the path possess both mundane and supramundane contact …pe… both mundane and supramundane wisdom? ^5-587f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-587g]]
 
@@ -19893,16 +19908,15 @@ That should not be said…pe… Does one possessing the path possess mundane rig
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-588e]]
 
-Does one possessing the path possess mundane right view…pe… mundane right concentration? ^5-588e
+Does one possessing the path possess mundane right view…pe… mundane right concentration? That should not be said…pe… ^5-588e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-588f]]
 
-That should not be said…pe…
-Does one possessing the path possess both mundane and supramundane right speech? Yes. Does one possessing the path possess both mundane and supramundane right view? ^5-588f
+Does one possessing the path possess both mundane and supramundane right speech? Yes. Does one possessing the path possess both mundane ^5-588f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-588g]]
 
-That should not be said…pe… Does one possessing the path possess both mundane and supramundane right speech? Yes. ^5-588g
+and supramundane right view? That should not be said…pe… Does one possessing the path possess both mundane and supramundane right speech? Yes. ^5-588g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-588h]]
 
@@ -19915,19 +19929,19 @@ both mundane and supramundane right mindfulness…pe… both mundane and supramu
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-588j]]
 
 That should not be said…pe…
-Does one possessing the path possess both mundane and supramundane right action…pe… right livelihood? Yes. ^5-588j
+Does one possessing the path possess both mundane and supramundane right action…pe… right livelihood? ^5-588j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-588k]]
 
-Does one possessing the path possess both mundane and supramundane right view? That should not be said…pe… ^5-588k
+Yes. Does one possessing the path possess both mundane and supramundane right view? That should not be said…pe… ^5-588k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-588l]]
 
-Does one possessing the path possess both mundane and supramundane right livelihood? Yes. ^5-588l
+Does one possessing the path possess both mundane and supramundane right livelihood? Yes. Does one possessing the path possess both mundane ^5-588l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-588m]]
 
-Does one possessing the path possess both mundane and supramundane right intention…pe… both mundane and supramundane right concentration? That should not be said…pe… ^5-588m
+and supramundane right intention…pe… both mundane and supramundane right concentration? That should not be said…pe… ^5-588m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-589a]]
 
@@ -19952,11 +19966,11 @@ Is moral discipline not a mental factor? Yes. Is it material form…pe… nibbā
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-590b]]
 
-That should not be said…pe… Is moral discipline not a mental factor? Yes. Is contact not a mental factor? That should not be said …pe… Is moral discipline not a mental factor? ^5-590b
+That should not be said…pe… Is moral discipline not a mental factor? Yes. Is contact not a mental factor? That should not be said …pe… Is moral discipline not a mental factor? Yes. ^5-590b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-590c]]
 
-Yes. Are feeling…pe… perception…pe… volition…pe… faith…pe… energy…pe… mindfulness…pe… concentration…pe… wisdom not mental factors? That should not be said…pe… ^5-590c
+Are feeling…pe… perception…pe… volition…pe… faith…pe… energy…pe… mindfulness…pe… concentration…pe… wisdom not mental factors? That should not be said…pe… ^5-590c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-590d]]
 
@@ -19977,11 +19991,11 @@ Does faith have a desirable fruit, and is faith a mental factor? Yes. ^5-591b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-591c]]
 
-Does moral discipline have a desirable fruit, and is moral discipline a mental factor? That should not be said…pe… Do energy…pe… mindfulness…pe… concentration…pe… wisdom have a desirable fruit, and is wisdom a mental factor? Yes. ^5-591c
+Does moral discipline have a desirable fruit, and is moral discipline a mental factor? That should not be said…pe… Do energy…pe… mindfulness…pe… concentration…pe… wisdom have a desirable fruit, and is wisdom a mental factor? ^5-591c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-591d]]
 
-Does moral discipline have a desirable fruit, and is moral discipline a mental factor? That should not be said…pe…
+Yes. Does moral discipline have a desirable fruit, and is moral discipline a mental factor? That should not be said…pe…
 Does moral discipline have a desirable fruit, and is moral discipline not a mental factor? ^5-591d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-591e]]
@@ -19994,16 +20008,16 @@ Yes. Do energy…pe… mindfulness…pe… concentration…pe… wisdom have a d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-592a]]
 
-Is moral discipline not a mental factor? Yes. Is it without fruit and without result? That should not be said…pe… But doesn't it bear fruit and have a result? ^5-592a
+Is moral discipline not a mental factor? Yes. Is it without fruit and without result? That should not be said…pe… But doesn't it bear fruit and have a result? Yes. ^5-592a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-592b]]
 
-Yes. If it bears fruit and has a result, then surely you must not say: "Moral discipline is not a mental factor."…pe…
-Is the eye base not a mental factor and without result? ^5-592b
+If it bears fruit and has a result, then surely you must not say: "Moral discipline is not a mental factor."…pe…
+Is the eye base not a mental factor and without result? Yes. ^5-592b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-592c]]
 
-Yes. Is moral discipline not a mental factor and without result? That should not be said…pe… Are the ear base…pe… the body base …pe… the visible-form base…pe… ^5-592c
+Is moral discipline not a mental factor and without result? That should not be said…pe… Are the ear base…pe… the body base …pe… the visible-form base…pe… ^5-592c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-592d]]
 
@@ -20012,32 +20026,32 @@ Is moral discipline not a mental factor and with a result? ^5-592d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-592e]]
 
-Yes. Is the eye base not a mental factor and with a result? That should not be said…pe… Is moral discipline not a mental factor and with a result? ^5-592e
+Yes. Is the eye base not a mental factor and with a result? That should not be said…pe… Is moral discipline not a mental factor and with a result? Yes. ^5-592e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-592f]]
 
-Yes. Are the ear base…pe… the body base… the visible-form base…pe… the tangible base not mental factors and with a result? That should not be said…pe… ^5-592f
+Are the ear base…pe… the body base… the visible-form base…pe… the tangible base not mental factors and with a result? That should not be said…pe… ^5-592f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-593a]]
 
-Is right speech not a mental factor? Yes. Is right view not a mental factor? That should not be said…pe… Is right speech not a mental factor? ^5-593a
+Is right speech not a mental factor? Yes. Is right view not a mental factor? That should not be said…pe… Is right speech not a mental factor? Yes. ^5-593a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-593b]]
 
-Yes. Are right intention…pe… right effort…pe… right mindfulness…pe… right concentration not mental factors? That should not be said…pe… Are right action…pe… ^5-593b
+Are right intention…pe… right effort…pe… right mindfulness…pe… right concentration not mental factors? That should not be said…pe… Are right action…pe… ^5-593b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-593c]]
 
-right livelihood not mental factors? Yes. Is right view not a mental factor? That should not be said…pe… Is right livelihood not a mental factor? ^5-593c
+right livelihood not mental factors? Yes. Is right view not a mental factor? That should not be said…pe… Is right livelihood not a mental factor? Yes. ^5-593c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-593d]]
 
-Yes. Are right intention… right effort… right mindfulness… right concentration not mental factors? That should not be said…pe…
-Is right view a mental factor? ^5-593d
+Are right intention… right effort… right mindfulness… right concentration not mental factors? That should not be said…pe…
+Is right view a mental factor? Yes. ^5-593d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-593e]]
 
-Yes. Is right speech a mental factor? That should not be said…pe… Is right view a mental factor? Yes. Are right action…pe… right livelihood mental factors? ^5-593e
+Is right speech a mental factor? That should not be said…pe… Is right view a mental factor? Yes. Are right action…pe… right livelihood mental factors? ^5-593e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-593f]]
 
@@ -20066,11 +20080,11 @@ Does moral discipline not move along with consciousness? Yes. Is it material for
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-595b]]
 
-Does moral discipline not move along with consciousness? Yes. Does contact not move along with consciousness? That should not be said…pe… Does moral discipline not move along with consciousness? ^5-595b
+Does moral discipline not move along with consciousness? Yes. Does contact not move along with consciousness? That should not be said…pe… Does moral discipline not move along with consciousness? Yes. ^5-595b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-595c]]
 
-Yes. Do feeling…pe… perception… volition… faith… energy… mindfulness… concentration…pe… wisdom not move along with consciousness? That should not be said…pe… ^5-595c
+Do feeling…pe… perception… volition… faith… energy… mindfulness… concentration…pe… wisdom not move along with consciousness? That should not be said…pe… ^5-595c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-595d]]
 
@@ -20158,23 +20172,23 @@ thinks thoughts of harming, does moral discipline grow? Yes. Is there a coming t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-599c]]
 
-That should not be said…pe… Is there a coming together of two contacts…pe… of two consciousnesses? Yes. Do wholesome and unwholesome, ^5-599c
+That should not be said…pe… Is there a coming together of two contacts…pe… of two consciousnesses? Yes. ^5-599c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-599d]]
 
-blameworthy and blameless, inferior and refined, dark and bright phenomena that are counterparts of each other come face to face? That should not be said…pe… ^5-599d
+Do wholesome and unwholesome, blameworthy and blameless, inferior and refined, dark and bright phenomena that are counterparts of each other come face to face? That should not be said…pe… ^5-599d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-599e]]
 
-Do wholesome and unwholesome, ^5-599e
+Do wholesome and unwholesome, blameworthy and blameless, inferior and refined, dark and bright phenomena that are counterparts of each other come face to face? ^5-599e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-599f]]
 
-blameworthy and blameless, inferior and refined, dark and bright phenomena that are counterparts of each other come face to face? Yes. But did the Blessed One not say: "Monks, ^5-599f
+Yes. But did the Blessed One not say: "Monks, there are these four things that are very far apart. What four? ^5-599f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-599g]]
 
-there are these four things that are very far apart. What four? The sky and the earth, monks — this is the first pair very far apart…pe… therefore the teaching of the good is far from the bad"? Is there really such a discourse? Yes. ^5-599g
+The sky and the earth, monks — this is the first pair very far apart…pe… therefore the teaching of the good is far from the bad"? Is there really such a discourse? Yes. ^5-599g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-599h]]
 
@@ -20215,11 +20229,11 @@ Is showing respect moral discipline, is rising to greet moral discipline, is rai
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-601e]]
 
-is offering a bed moral discipline, is offering water for the feet moral discipline, is offering a foot-scraper moral discipline, is rubbing another's back while bathing moral discipline? ^5-601e
+is offering a bed moral discipline, is offering water for the feet moral discipline, is offering a foot-scraper moral discipline, is rubbing another's back while bathing moral discipline? Yes. ^5-601e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-601f]]
 
-Yes. Is it abstention from killing living beings? That should not be said…pe… Is it abstention from liquor, wine and intoxicants, the basis of heedlessness? That should not be said…pe… ^5-601f
+Is it abstention from killing living beings? That should not be said…pe… Is it abstention from liquor, wine and intoxicants, the basis of heedlessness? That should not be said…pe… ^5-601f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-602]]
 
@@ -20249,23 +20263,23 @@ That should not be said…pe… Do both merit and demerit grow? Yes. Is there a 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-603e]]
 
-That should not be said…pe… Is there a coming together of two contacts…pe… of two consciousnesses? Yes. Do wholesome and unwholesome, ^5-603e
+That should not be said…pe… Is there a coming together of two contacts…pe… of two consciousnesses? Yes. ^5-603e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-603f]]
 
-blameworthy and blameless, inferior and refined, dark and bright phenomena that are counterparts of each other come face to face? That should not be said…pe… ^5-603f
+Do wholesome and unwholesome, blameworthy and blameless, inferior and refined, dark and bright phenomena that are counterparts of each other come face to face? That should not be said…pe… ^5-603f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-603g]]
 
-Do wholesome and unwholesome, ^5-603g
+Do wholesome and unwholesome, blameworthy and blameless, inferior and refined, dark and bright phenomena that are counterparts of each other come face to face? ^5-603g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-603h]]
 
-blameworthy and blameless, inferior and refined, dark and bright phenomena that are counterparts of each other come face to face? Yes. But did the Blessed One not say: "Monks, ^5-603h
+Yes. But did the Blessed One not say: "Monks, there are these four things that are very far apart. What four? ^5-603h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-603i]]
 
-there are these four things that are very far apart. What four? The sky and the earth, monks — this is the first pair very far apart…pe… therefore the teaching of the good is far from the bad"? Is there really such a discourse? Yes. ^5-603i
+The sky and the earth, monks — this is the first pair very far apart…pe… therefore the teaching of the good is far from the bad"? Is there really such a discourse? Yes. ^5-603i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-603j]]
 
@@ -20312,11 +20326,11 @@ Are the underlying tendencies indeterminate? Yes. Are they indeterminate results
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-605b]]
 
 the tangible base? That should not be said…pe…
-Is the underlying tendency to sensual lust indeterminate? ^5-605b
+Is the underlying tendency to sensual lust indeterminate? Yes. ^5-605b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-605c]]
 
-Yes. Are sensual lust, obsession by sensual lust, the fetter of sensual lust, the flood of sensual pleasure, the bond of sensual pleasure and the hindrance of sensual desire indeterminate? ^5-605c
+Are sensual lust, obsession by sensual lust, the fetter of sensual lust, the flood of sensual pleasure, the bond of sensual pleasure and the hindrance of sensual desire indeterminate? ^5-605c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-605d]]
 
@@ -20351,11 +20365,11 @@ That should not be said…pe… Are view, the flood of views, the bond of views,
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-605k]]
 
 Yes. Is the underlying tendency to views unwholesome? That should not be said…pe…
-Is the underlying tendency to doubt indeterminate? ^5-605k
+Is the underlying tendency to doubt indeterminate? Yes. ^5-605k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-605l]]
 
-Yes. Are doubt, obsession by doubt, the fetter of doubt and the hindrance of doubt indeterminate? ^5-605l
+Are doubt, obsession by doubt, the fetter of doubt and the hindrance of doubt indeterminate? ^5-605l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-605m]]
 
@@ -20396,20 +20410,19 @@ Yes. Do wholesome and unwholesome phenomena come face to face? That should not b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-606c]]
 
-In that case, the underlying tendencies are indeterminate. When wholesome or indeterminate consciousness is occurring in an ordinary person, should that person be called "one with lust"? ^5-606c
+In that case, the underlying tendencies are indeterminate. When wholesome or indeterminate consciousness is occurring in an ordinary person, should that person be called "one with lust"? Yes. ^5-606c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-606d]]
 
-Yes. Do wholesome and unwholesome phenomena come face to face? That should not be said…pe… In that case, lust is indeterminate. ^5-606d
+Do wholesome and unwholesome phenomena come face to face? That should not be said…pe… In that case, lust is indeterminate. ^5-606d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-607a]]
 
-Are the underlying tendencies without roots? Yes. Are they material form, nibbāna, the eye base …pe… the tangible base? That should not be said…pe…
-Is the underlying tendency to sensual lust without roots? ^5-607a
+Are the underlying tendencies without roots? Yes. Are they material form, nibbāna, the eye base …pe… the tangible base? That should not be said…pe… ^5-607a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-607b]]
 
-Yes. Are sensual lust, obsession by sensual lust, the fetter of sensual lust and the hindrance of sensual desire without roots? ^5-607b
+Is the underlying tendency to sensual lust without roots? Yes. Are sensual lust, obsession by sensual lust, the fetter of sensual lust and the hindrance of sensual desire without roots? ^5-607b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-607c]]
 
@@ -20429,15 +20442,15 @@ That should not be said …pe… Are ignorance, the flood of ignorance …pe… 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-608a]]
 
-Should it not be said that "the underlying tendencies are without roots"? Yes. When wholesome or indeterminate consciousness is occurring in an ordinary person, should that person be called "one with underlying tendencies"? ^5-608a
+Should it not be said that "the underlying tendencies are without roots"? Yes. When wholesome or indeterminate consciousness is occurring in an ordinary person, should that person be called "one with underlying tendencies"? Yes. ^5-608a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-608b]]
 
-Yes. Do the underlying tendencies have a root through that root? That should not be said…pe… In that case, the underlying tendencies are without roots. ^5-608b
+Do the underlying tendencies have a root through that root? That should not be said…pe… In that case, the underlying tendencies are without roots. When wholesome or indeterminate consciousness is occurring in an ordinary person, ^5-608b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-608c]]
 
-When wholesome or indeterminate consciousness is occurring in an ordinary person, should that person be called "one with lust"? Yes. Does lust have a root through that root? That should not be said…pe… In that case, lust is without roots. ^5-608c
+should that person be called "one with lust"? Yes. Does lust have a root through that root? That should not be said…pe… In that case, lust is without roots. ^5-608c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-609a]]
 
@@ -20513,11 +20526,11 @@ Is the underlying tendency to ignorance dissociated from consciousness? Yes. In 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-612b]]
 
-Is the aggregate of formations dissociated from consciousness? That should not be said. Is the aggregate of formations dissociated from consciousness? Yes. ^5-612b
+Is the aggregate of formations dissociated from consciousness? That should not be said. Is the aggregate of formations dissociated from consciousness? ^5-612b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-612c]]
 
-Are the aggregate of feeling and the aggregate of perception dissociated from consciousness? That should not be said…pe… ^5-612c
+Yes. Are the aggregate of feeling and the aggregate of perception dissociated from consciousness? That should not be said…pe… ^5-612c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-612d]]
 
@@ -20574,11 +20587,11 @@ When lack of knowledge has gone and consciousness dissociated from knowledge is 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-614b]]
 
-That should not be said…pe… When lack of knowledge has gone and consciousness dissociated from knowledge is occurring, should it not be said that one is "one with knowledge"? ^5-614b
+That should not be said…pe… When lack of knowledge has gone and consciousness dissociated from knowledge is occurring, should it not be said that one is "one with knowledge"? Yes. ^5-614b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-614c]]
 
-Yes. When hatred has gone… when delusion has gone… when the defilements have gone, should it not be said that one is "free of defilements"? That should not be said…pe… ^5-614c
+When hatred has gone… when delusion has gone… when the defilements have gone, should it not be said that one is "free of defilements"? That should not be said…pe… ^5-614c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-614d]]
 
@@ -20594,11 +20607,11 @@ Yes. When lack of knowledge has gone and consciousness dissociated from knowledg
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-615a]]
 
-When lack of knowledge has gone and consciousness dissociated from knowledge is occurring, should it be said that one is "one with knowledge"? ^5-615a
+When lack of knowledge has gone and consciousness dissociated from knowledge is occurring, should it be said that one is "one with knowledge"? Yes. ^5-615a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-615b]]
 
-Yes. Is one "one with knowledge" through past knowledge, through knowledge that has ceased, gone and subsided? That should not be said…pe…
+Is one "one with knowledge" through past knowledge, through knowledge that has ceased, gone and subsided? That should not be said…pe…
 The Discussion of Knowledge is complete. ^5-615b
 
 #### The Eleventh Chapter ^5-19-3-0
@@ -20636,19 +20649,19 @@ That should not be said…pe… Is knowledge, included in the aggregate of forma
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-616h]]
 
-Is wisdom, included in the aggregate of formations, dissociated from consciousness? That should not be said…pe… Is wisdom, included in the aggregate of formations, associated with consciousness? Yes. ^5-616h
+Is wisdom, included in the aggregate of formations, dissociated from consciousness? That should not be said…pe… Is wisdom, included in the aggregate of formations, associated with consciousness? ^5-616h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-616i]]
 
-Is knowledge, included in the aggregate of formations, associated with consciousness? That should not be said…pe… ^5-616i
+Yes. Is knowledge, included in the aggregate of formations, associated with consciousness? That should not be said…pe… ^5-616i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-616j]]
 
-Is knowledge, included in the aggregate of formations, dissociated from consciousness, while wisdom, included in the aggregate of formations, is associated with consciousness? Yes. ^5-616j
+Is knowledge, included in the aggregate of formations, dissociated from consciousness, while wisdom, included in the aggregate of formations, is associated with consciousness? ^5-616j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-616k]]
 
-Is the aggregate of formations partly associated with consciousness and partly dissociated from consciousness? ^5-616k
+Yes. Is the aggregate of formations partly associated with consciousness and partly dissociated from consciousness? ^5-616k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-616l]]
 
@@ -20697,15 +20710,16 @@ Yes. For one who speaks the words "This is the cessation of suffering," does the
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-618e]]
 
-That should not be said…pe… For one who speaks the words "This is suffering," does the knowledge "This is suffering" occur? ^5-618e
+That should not be said…pe… For one who speaks the words "This is suffering," does the knowledge "This is suffering" occur? Yes. ^5-618e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-618f]]
 
-Yes. For one who speaks the words "This is the path," does the knowledge "This is the path" occur? That should not be said…pe… ^5-618f
+For one who speaks the words "This is the path," does the knowledge "This is the path" occur? That should not be said…pe…
+For one who speaks the words "This is the origin," ^5-618f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-618g]]
 
-For one who speaks the words "This is the origin," does the knowledge "This is the origin" not occur? Yes. For one who speaks the words "This is suffering," does the knowledge "This is suffering" not occur? ^5-618g
+does the knowledge "This is the origin" not occur? Yes. For one who speaks the words "This is suffering," does the knowledge "This is suffering" not occur? ^5-618g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-618h]]
 
@@ -20717,11 +20731,11 @@ Yes. For one who speaks the words "This is suffering," does the knowledge "This 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-619a]]
 
-For one who speaks the words "This is suffering," does the knowledge "This is suffering" occur? Yes. For one who speaks the words "Material form is impermanent," does the knowledge "Material form is impermanent" occur? ^5-619a
+For one who speaks the words "This is suffering," does the knowledge "This is suffering" occur? Yes. For one who speaks the words "Material form is impermanent," ^5-619a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-619b]]
 
-That should not be said…pe… For one who speaks the words "This is suffering," does the knowledge "This is suffering" occur? ^5-619b
+does the knowledge "Material form is impermanent" occur? That should not be said…pe… For one who speaks the words "This is suffering," does the knowledge "This is suffering" occur? ^5-619b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-619c]]
 
@@ -20738,32 +20752,33 @@ Yes. For one who speaks the words "Material form is not-self," does the knowledg
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-619f]]
 
-That should not be said…pe… For one who speaks the words "This is suffering," does the knowledge "This is suffering" occur? ^5-619f
+That should not be said…pe… For one who speaks the words "This is suffering," does the knowledge "This is suffering" occur? Yes. ^5-619f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-619g]]
 
-Yes. Feeling … perception… formations… for one who speaks the words "Consciousness is not-self," does the knowledge "Consciousness is not-self" occur? ^5-619g
+Feeling … perception… formations… for one who speaks the words "Consciousness is not-self," does the knowledge "Consciousness is not-self" occur? ^5-619g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-619h]]
 
 That should not be said…pe…
-For one who speaks the words "Material form is impermanent," does the knowledge "Material form is impermanent" not occur? ^5-619h
+For one who speaks the words "Material form is impermanent," does the knowledge "Material form is impermanent" not occur? Yes. ^5-619h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-619i]]
 
-Yes. For one who speaks the words "This is suffering," does the knowledge "This is suffering" not occur? That should not be said…pe… ^5-619i
+For one who speaks the words "This is suffering," does the knowledge "This is suffering" not occur? That should not be said…pe… Feeling… ^5-619i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-619j]]
 
-Feeling… perception… formations… for one who speaks the words "Consciousness is impermanent," does the knowledge "Consciousness is impermanent" not occur? ^5-619j
+perception… formations… for one who speaks the words "Consciousness is impermanent," does the knowledge "Consciousness is impermanent" not occur? Yes. ^5-619j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-619k]]
 
-Yes. For one who speaks the words "This is suffering," does the knowledge "This is suffering" not occur? That should not be said…pe… ^5-619k
+For one who speaks the words "This is suffering," does the knowledge "This is suffering" not occur? That should not be said…pe…
+For one who speaks the words "Material form is not-self," ^5-619k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-619l]]
 
-For one who speaks the words "Material form is not-self," does the knowledge "Material form is not-self" not occur? Yes. For one who speaks the words "This is suffering," does the knowledge "This is suffering" not occur? ^5-619l
+does the knowledge "Material form is not-self" not occur? Yes. For one who speaks the words "This is suffering," does the knowledge "This is suffering" not occur? ^5-619l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-619m]]
 
@@ -20797,11 +20812,11 @@ Could one possessing the strength of psychic power last for an eon? Yes. Could o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-621c]]
 
-That should not be said…pe… Could one possessing the strength of psychic power last for an eon? Yes. Could one last for two eons, last for three eons, last for four eons? ^5-621c
+That should not be said…pe… Could one possessing the strength of psychic power last for an eon? Yes. Could one last for two eons, last for three eons, ^5-621c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-621d]]
 
-That should not be said…pe… Could one possessing the strength of psychic power last for an eon? Yes. ^5-621d
+last for four eons? That should not be said…pe… Could one possessing the strength of psychic power last for an eon? Yes. ^5-621d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-621e]]
 
@@ -20873,11 +20888,11 @@ for four things there is no guarantor — no ascetic or brahmin or god or Māra 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-624c]]
 
-Which four? That what is subject to aging should not age: ‘Let it not age’ — for this there is no guarantor, no ascetic or brahmin or god or Māra or Brahmā or anyone at all in the world. ^5-624c
+Which four? That what is subject to aging should not age: ‘Let it not age’ — for this there is no guarantor, ^5-624c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-624d]]
 
-That what is subject to sickness should not get sick: ‘Let it not get sick’…pe… that what is subject to death should not die: ‘Let it not die’…pe… ^5-624d
+no ascetic or brahmin or god or Māra or Brahmā or anyone at all in the world. That what is subject to sickness should not get sick: ‘Let it not get sick’…pe… that what is subject to death should not die: ‘Let it not die’…pe… ^5-624d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-624e]]
 
@@ -20902,11 +20917,11 @@ The Discussion of the Strength of Psychic Power is complete. ^5-624h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-625a]]
 
-Is the continuity of mind concentration? Yes. Is a past continuity of mind concentration? That should not be said …pe… Is the continuity of mind concentration? ^5-625a
+Is the continuity of mind concentration? Yes. Is a past continuity of mind concentration? That should not be said …pe… Is the continuity of mind concentration? Yes. ^5-625a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-625b]]
 
-Yes. Is a future continuity of mind concentration? That should not be said…pe… Is the continuity of mind concentration? Yes. But isn't the past ceased and the future unborn? ^5-625b
+Is a future continuity of mind concentration? That should not be said…pe… Is the continuity of mind concentration? Yes. But isn't the past ceased and the future unborn? ^5-625b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-625c]]
 
@@ -21004,11 +21019,11 @@ That should not be said…pe… Is the aging of that aging fully formed? Yes. Th
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-628e]]
 
 no cutting off of the cycle of rebirth, no complete nibbāna without clinging? That should not be said…pe…
-Is death fully formed? ^5-628e
+Is death fully formed? Yes. ^5-628e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-628f]]
 
-Yes. Is the death of that death fully formed? That should not be said. Is the death of that death fully formed? Yes. ^5-628f
+Is the death of that death fully formed? That should not be said. Is the death of that death fully formed? Yes. ^5-628f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-628g]]
 
@@ -21037,11 +21052,11 @@ Is feeling…pe… perception… formations…pe… consciousness fully formed, 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-629f]]
 
-Is impermanence fully formed, and does the impermanence of impermanence exist? That should not be said …pe… Is consciousness fully formed, and does the aging of consciousness exist? Yes. Is aging fully formed, and does the aging of aging exist? ^5-629f
+Is impermanence fully formed, and does the impermanence of impermanence exist? That should not be said …pe… Is consciousness fully formed, and does the aging of consciousness exist? Yes. ^5-629f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-629g]]
 
-That should not be said…pe…
+Is aging fully formed, and does the aging of aging exist? That should not be said…pe…
 Is consciousness fully formed, and does the breaking up of consciousness exist, does its disappearance exist? ^5-629g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-629h]]
@@ -21074,11 +21089,11 @@ Is restraint of the body faculty bodily action? ^5-630b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-630c]]
 
-Yes. Is restraint of the eye faculty eye action? That should not be said…pe… is restraint of the body faculty bodily action? Yes. ^5-630c
+Yes. Is restraint of the eye faculty eye action? That should not be said…pe… is restraint of the body faculty bodily action? ^5-630c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-630d]]
 
-Restraint of the ear faculty…pe… restraint of the nose faculty…pe… is restraint of the tongue faculty tongue action? ^5-630d
+Yes. Restraint of the ear faculty…pe… restraint of the nose faculty…pe… is restraint of the tongue faculty tongue action? ^5-630d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-630e]]
 
@@ -21175,23 +21190,25 @@ Is resultant indeterminate volition without result? Yes. If resultant indetermin
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-634b]]
 
-Is functional indeterminate volition without result? Yes. If functional indeterminate volition is without result, then surely you must not say: "All volition has a result." ^5-634b
+Is functional indeterminate volition without result? Yes. If functional indeterminate volition is without result, then surely you must not say: ^5-634b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-634c]]
 
+"All volition has a result."
 Is resultant indeterminate volition of the sense sphere, of the fine-material sphere, of the formless sphere, and not included in any sphere without result? ^5-634c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-634d]]
 
-Yes. If resultant indeterminate volition not included in any sphere is without result, then surely you must not say: "All volition has a result." ^5-634d
+Yes. If resultant indeterminate volition not included in any sphere is without result, then surely you must not say: ^5-634d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-634e]]
 
-Is functional indeterminate volition of the sense sphere, of the fine-material sphere and of the formless sphere without result? ^5-634e
+"All volition has a result."
+Is functional indeterminate volition of the sense sphere, of the fine-material sphere and of the formless sphere without result? Yes. ^5-634e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-634f]]
 
-Yes. If functional indeterminate volition of the formless sphere is without result, then surely you must not say: "All volition has a result." ^5-634f
+If functional indeterminate volition of the formless sphere is without result, then surely you must not say: "All volition has a result." ^5-634f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-635a]]
 
@@ -21224,27 +21241,27 @@ associated with volition, associated with consciousness, does it have an object;
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-636d]]
 
-That should not be said…pe… But isn't it the case that it is not felt as pleasant, not felt as painful…pe… has no object, and has no turning…pe… aspiration? ^5-636d
+That should not be said…pe… But isn't it the case that it is not felt as pleasant, not felt as painful…pe… has no object, and has no turning…pe… aspiration? Yes. ^5-636d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-636e]]
 
-Yes. If it is not felt as pleasant…pe… has no object, and has no turning…pe… aspiration, then surely you must not say: "Sound is a result." ^5-636e
+If it is not felt as pleasant…pe… has no object, and has no turning…pe… aspiration, then surely you must not say: "Sound is a result." ^5-636e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-636f]]
 
-Is contact a result, is contact felt as pleasant…pe… does it have an object, does it have turning…pe… aspiration? ^5-636f
+Is contact a result, is contact felt as pleasant…pe… does it have an object, does it have turning…pe… aspiration? Yes. ^5-636f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-636g]]
 
-Yes. Is sound a result, is sound felt as pleasant…pe… does it have an object, does it have turning…pe… aspiration? That should not be said…pe… ^5-636g
+Is sound a result, is sound felt as pleasant…pe… does it have an object, does it have turning…pe… aspiration? That should not be said…pe… ^5-636g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-636h]]
 
-Is sound a result, is sound not felt as pleasant…pe… without an object, does it have no turning…pe… aspiration? ^5-636h
+Is sound a result, is sound not felt as pleasant…pe… without an object, does it have no turning…pe… aspiration? Yes. ^5-636h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-636i]]
 
-Yes. Is contact a result, is contact not felt as pleasant, not felt as painful…pe… without an object, does it have no turning…pe… aspiration? That should not be said…pe… ^5-636i
+Is contact a result, is contact not felt as pleasant, not felt as painful…pe… without an object, does it have no turning…pe… aspiration? That should not be said…pe… ^5-636i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-637a]]
 
@@ -21265,19 +21282,19 @@ Is the eye base a result? Yes. Is it felt as pleasant, felt as painful…pe… d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-638b]]
 
-That should not be said…pe… But isn't it the case that it is not felt as pleasant…pe… has no object, and has no turning…pe… aspiration? ^5-638b
+That should not be said…pe… But isn't it the case that it is not felt as pleasant…pe… has no object, and has no turning…pe… aspiration? Yes. ^5-638b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-638c]]
 
-Yes. If it is not felt as pleasant…pe… has no object, and has no turning…pe… aspiration, then surely you must not say: "The eye base is a result."…pe… ^5-638c
+If it is not felt as pleasant…pe… has no object, and has no turning…pe… aspiration, then surely you must not say: "The eye base is a result."…pe… ^5-638c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-638d]]
 
-Is contact a result, is contact felt as pleasant…pe… does it have an object, does it have turning…pe… aspiration? ^5-638d
+Is contact a result, is contact felt as pleasant…pe… does it have an object, does it have turning…pe… aspiration? Yes. ^5-638d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-638e]]
 
-Yes. Is the eye base a result, is the eye base felt as pleasant…pe… does it have an object, does it have turning…pe… aspiration? That should not be said…pe… ^5-638e
+Is the eye base a result, is the eye base felt as pleasant…pe… does it have an object, does it have turning…pe… aspiration? That should not be said…pe… ^5-638e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-638f]]
 
@@ -21459,11 +21476,11 @@ deprive their father of life…pe… deprive an arahant of life…pe… with a c
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-648c]]
 
 That should not be said…pe…
-Would a person accomplished in view intentionally deprive a living being of life? ^5-648c
+Would a person accomplished in view intentionally deprive a living being of life? Yes. ^5-648c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-648d]]
 
-Yes. Is a person accomplished in view disrespectful toward the Teacher? That should not be said…pe… toward the teaching…pe… toward the Community…pe… disrespectful toward the training? ^5-648d
+Is a person accomplished in view disrespectful toward the Teacher? That should not be said…pe… toward the teaching…pe… toward the Community…pe… disrespectful toward the training? ^5-648d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-648e]]
 
@@ -21484,11 +21501,11 @@ If a person accomplished in view is respectful toward the training, then surely 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-649a]]
 
-Is a person accomplished in view disrespectful toward the Teacher? Yes. Would a person accomplished in view defecate, urinate or spit on a shrine of the Buddha, or pass a shrine of the Buddha disrespectfully? ^5-649a
+Is a person accomplished in view disrespectful toward the Teacher? Yes. Would a person accomplished in view defecate, urinate or spit on a shrine of the Buddha, ^5-649a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-649b]]
 
-That should not be said…pe…
+or pass a shrine of the Buddha disrespectfully? That should not be said…pe…
 Would a person accomplished in view intentionally deprive a living being of life? ^5-649b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-649c]]
@@ -21542,19 +21559,19 @@ then surely you must not say: "A person accomplished in view has abandoned bad d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-651a]]
 
-Has a person accomplished in view abandoned bad destinations, and would a person accomplished in view feel greed for visible forms belonging to the lower realms? ^5-651a
+Has a person accomplished in view abandoned bad destinations, and would a person accomplished in view feel greed for visible forms belonging to the lower realms? Yes. ^5-651a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-651b]]
 
-Yes. Has an arahant abandoned bad destinations, and would an arahant feel greed for visible forms belonging to the lower realms? That should not be said…pe… has a person accomplished in view abandoned bad destinations, ^5-651b
+Has an arahant abandoned bad destinations, and would an arahant feel greed for visible forms belonging to the lower realms? That should not be said…pe… has a person accomplished in view abandoned bad destinations, ^5-651b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-651c]]
 
-and would a person accomplished in view feel greed for sounds… smells… tastes… tangibles belonging to the lower realms…pe… accept partridges, quails, peacocks and pheasants? ^5-651c
+and would a person accomplished in view feel greed for sounds… smells… tastes… tangibles belonging to the lower realms…pe… accept partridges, quails, peacocks and pheasants? Yes. ^5-651c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-651d]]
 
-Yes. Has an arahant abandoned bad destinations, and would an arahant accept partridges, quails, peacocks and pheasants? That should not be said…pe… ^5-651d
+Has an arahant abandoned bad destinations, and would an arahant accept partridges, quails, peacocks and pheasants? That should not be said…pe… ^5-651d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-651e]]
 
@@ -21654,23 +21671,23 @@ would one who lasts for an eon last for the eon? Yes. Would they last for two eo
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-656a]]
 
-Would one who lasts for an eon last for the eon? Yes. Where does one who lasts for an eon go when the eon is burning? They go to another world-system. Do they go when dead, or do they go through the air? ^5-656a
+Would one who lasts for an eon last for the eon? Yes. Where does one who lasts for an eon go when the eon is burning? They go to another world-system. ^5-656a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-656b]]
 
-They go when dead. Does the action that makes one last for an eon ripen on some later occasion? ^5-656b
+Do they go when dead, or do they go through the air? They go when dead. Does the action that makes one last for an eon ripen on some later occasion? ^5-656b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-656c]]
 
-That should not be said…pe…[^f140] do they go through the air? ^5-656c
+That should not be said…pe…[^f140] ^5-656c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-656d]]
 
-Yes[^f141]. Does one who lasts for an eon have psychic power? ^5-656d
+do they go through the air? Yes[^f141]. ^5-656d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-656e]]
 
-That should not be said…pe… does one who lasts for an eon have psychic power? Yes. ^5-656e
+Does one who lasts for an eon have psychic power? That should not be said…pe… does one who lasts for an eon have psychic power? Yes. ^5-656e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-656f]]
 
@@ -21758,19 +21775,19 @@ deprived an arahant of life… with a corrupt mind shed the blood of a Tathāgat
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-661c]]
 
-Is a person engaged in a deed with immediate result, having withdrawn from that action, dispelled remorse, and removed regret, incapable of entering the fixed course of rightness? ^5-661c
+Is a person engaged in a deed with immediate result, having withdrawn from that action, dispelled remorse, and removed regret, ^5-661c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-661d]]
 
-Yes. Have they deprived their mother of life… deprived their father of life…pe… split the Community? That should not be said…pe… ^5-661d
+incapable of entering the fixed course of rightness? Yes. Have they deprived their mother of life… deprived their father of life…pe… split the Community? That should not be said…pe… ^5-661d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-661e]]
 
-Is a person engaged in a deed with immediate result, having withdrawn from that action, dispelled remorse, and removed regret, incapable of entering the fixed course of rightness? ^5-661e
+Is a person engaged in a deed with immediate result, having withdrawn from that action, dispelled remorse, and removed regret, ^5-661e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-661f]]
 
-Yes. But isn't it the case that that action has been withdrawn from, remorse has been dispelled, and regret has been removed? Yes. ^5-661f
+incapable of entering the fixed course of rightness? Yes. But isn't it the case that that action has been withdrawn from, remorse has been dispelled, and regret has been removed? Yes. ^5-661f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-661g]]
 
@@ -21782,11 +21799,11 @@ having withdrawn from that action, dispelled remorse, and removed regret, is inc
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-662a]]
 
-Would a person engaged in a deed with immediate result enter the fixed course of rightness? Yes. But isn't it the case that they were engaged in that action? Yes. If they were engaged in that action, then surely you must not say: ^5-662a
+Would a person engaged in a deed with immediate result enter the fixed course of rightness? Yes. But isn't it the case that they were engaged in that action? Yes. If they were engaged in that action, ^5-662a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-662b]]
 
-"A person engaged in a deed with immediate result would enter the fixed course of rightness."
+then surely you must not say: "A person engaged in a deed with immediate result would enter the fixed course of rightness."
 The Discussion of One Engaged in a Deed with Immediate Result is complete. ^5-662b
 
 #### The Thirteenth Chapter ^5-21-4-0
@@ -21808,11 +21825,12 @@ That should not be said…pe… having formerly developed the path of stream-ent
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-663d]]
 
-of non-returning…pe… the path of arahantship, do they afterwards enter the fixed course of arahantship? That should not be said…pe… ^5-663d
+of non-returning…pe… the path of arahantship, do they afterwards enter the fixed course of arahantship? That should not be said…pe…
+Having formerly developed a foundation of mindfulness…pe… ^5-663d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-663e]]
 
-Having formerly developed a foundation of mindfulness…pe… a right exertion… a base of psychic power… a faculty… a power… an awakening factor, do they afterwards enter the fixed course? That should not be said…pe… ^5-663e
+a right exertion… a base of psychic power… a faculty… a power… an awakening factor, do they afterwards enter the fixed course? That should not be said…pe… ^5-663e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-664a]]
 
@@ -21842,11 +21860,11 @@ Is lust associated with consciousness, and is the path associated with conscious
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-665d]]
 
-of two consciousnesses? That should not be said…pe… is lust unwholesome, and is the path wholesome? ^5-665d
+of two consciousnesses? That should not be said…pe… is lust unwholesome, and is the path wholesome? Yes. ^5-665d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-665e]]
 
-Yes. Do wholesome and unwholesome, blameworthy and blameless, inferior and superior, dark and bright phenomena that are counterparts come face to face? That should not be said…pe… ^5-665e
+Do wholesome and unwholesome, blameworthy and blameless, inferior and superior, dark and bright phenomena that are counterparts come face to face? That should not be said…pe… ^5-665e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-666a]]
 
@@ -21867,11 +21885,11 @@ Does one who is hindered abandon a hindrance? Yes. ^5-666d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-666e]]
 
-But did the Blessed One not say: "With their consciousness thus concentrated, purified, cleansed, without blemish, free from impurities, pliable, workable, steady and imperturbable, they direct their consciousness to the knowledge of the destruction of the taints"? ^5-666e
+But did the Blessed One not say: "With their consciousness thus concentrated, purified, cleansed, without blemish, free from impurities, pliable, workable, steady and imperturbable, ^5-666e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-666f]]
 
-Is there really such a discourse? Yes. In that case it should not be said that "one who is hindered abandons a hindrance."…pe… ^5-666f
+they direct their consciousness to the knowledge of the destruction of the taints"? Is there really such a discourse? Yes. In that case it should not be said that "one who is hindered abandons a hindrance."…pe… ^5-666f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-667a]]
 
@@ -21905,28 +21923,28 @@ Is lust associated with consciousness, and is the path associated with conscious
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-668d]]
 
-of two consciousnesses? That should not be said…pe… is lust unwholesome, and is the path wholesome? ^5-668d
+of two consciousnesses? That should not be said…pe… is lust unwholesome, and is the path wholesome? Yes. ^5-668d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-668e]]
 
-Yes. Do wholesome and unwholesome, blameworthy and blameless, inferior and superior, dark and bright phenomena that are counterparts come face to face? That should not be said…pe… ^5-668e
+Do wholesome and unwholesome, blameworthy and blameless, inferior and superior, dark and bright phenomena that are counterparts come face to face? That should not be said…pe… ^5-668e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-669a]]
 
-Do wholesome and unwholesome…pe… phenomena come face to face? Yes. But did the Blessed One not say: "Monks, these four things are very far apart from each other! Which four? ^5-669a
+Do wholesome and unwholesome…pe… phenomena come face to face? Yes. But did the Blessed One not say: "Monks, these four things are very far apart from each other! ^5-669a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-669b]]
 
-The sky, monks, and the earth — this is the first pair very far apart…pe… therefore the teaching of the good is far from the bad"? Is there really such a discourse? Yes. ^5-669b
+Which four? The sky, monks, and the earth — this is the first pair very far apart…pe… therefore the teaching of the good is far from the bad"? ^5-669b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-669c]]
 
-In that case it should not be said that "wholesome and unwholesome…pe… phenomena come face to face."
-Does one who is face to face with a fetter abandon that fetter? Yes. ^5-669c
+Is there really such a discourse? Yes. In that case it should not be said that "wholesome and unwholesome…pe… phenomena come face to face."
+Does one who is face to face with a fetter abandon that fetter? ^5-669c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-669d]]
 
-But did the Blessed One not say: "With their consciousness thus concentrated…pe… they direct their consciousness to the knowledge of the destruction of the taints"? ^5-669d
+Yes. But did the Blessed One not say: "With their consciousness thus concentrated…pe… they direct their consciousness to the knowledge of the destruction of the taints"? ^5-669d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-669e]]
 
@@ -21968,16 +21986,16 @@ with that thinking think that same thinking, with that holding of the thought ex
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-671e]]
 
 with that mindfulness remember that same mindfulness, with that wisdom understand that same wisdom? That should not be said…pe…
-Is longing for jhāna associated with consciousness, and is jhāna associated with consciousness? ^5-671e
+Is longing for jhāna associated with consciousness, and is jhāna associated with consciousness? Yes. ^5-671e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-671f]]
 
-Yes. Is there a coming together of two contacts…pe… of two consciousnesses? That should not be said…pe…
-Is longing for jhāna unwholesome, and is jhāna wholesome? ^5-671f
+Is there a coming together of two contacts…pe… of two consciousnesses? That should not be said…pe…
+Is longing for jhāna unwholesome, and is jhāna wholesome? Yes. ^5-671f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-671g]]
 
-Yes. Do wholesome and unwholesome, blameworthy and blameless, inferior and superior, dark and bright phenomena that are counterparts come face to face? That should not be said…pe… ^5-671g
+Do wholesome and unwholesome, blameworthy and blameless, inferior and superior, dark and bright phenomena that are counterparts come face to face? That should not be said…pe… ^5-671g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-672a]]
 
@@ -21997,11 +22015,11 @@ In that case it should not be said that "wholesome and unwholesome, blameworthy 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-673a]]
 
-Should it not be said that "one in meditative attainment relishes it, and longing for jhāna has jhāna as its object"? Yes. ^5-673a
+Should it not be said that "one in meditative attainment relishes it, and longing for jhāna has jhāna as its object"? Yes. But did the Blessed One not say: ^5-673a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-673b]]
 
-But did the Blessed One not say: "Here, monks, a monk, quite secluded from sensual pleasures, secluded from unwholesome states, dwells having entered the first jhāna; ^5-673b
+"Here, monks, a monk, quite secluded from sensual pleasures, secluded from unwholesome states, dwells having entered the first jhāna; ^5-673b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-673c]]
 
@@ -22009,11 +22027,11 @@ they relish it, desire it, and find satisfaction in it; with the stilling of thi
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-673d]]
 
-dwells having entered the fourth jhāna; they relish it, desire it, and find satisfaction in it"[^f143]? Is there really such a discourse? Yes. ^5-673d
+dwells having entered the fourth jhāna; they relish it, desire it, and find satisfaction in it"[^f143]? ^5-673d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-673e]]
 
-In that case, one in meditative attainment relishes it, and longing for jhāna has jhāna as its object.
+Is there really such a discourse? Yes. In that case, one in meditative attainment relishes it, and longing for jhāna has jhāna as its object.
 The Discussion of One in Meditative Attainment Relishing It is complete. ^5-673e
 
 #### The Thirteenth Chapter ^5-21-8-0
@@ -22022,11 +22040,11 @@ The Discussion of One in Meditative Attainment Relishing It is complete. ^5-673e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-674a]]
 
-Is there lust for the unpleasant? Yes. Do beings delight in suffering; are there some who wish for, yearn for, seek, search for and look for suffering, and remain clinging to suffering? ^5-674a
+Is there lust for the unpleasant? Yes. Do beings delight in suffering; are there some who wish for, yearn for, seek, search for and look for suffering, ^5-674a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-674b]]
 
-That should not be said…pe… But isn't it the case that beings delight in happiness, ^5-674b
+and remain clinging to suffering? That should not be said…pe… But isn't it the case that beings delight in happiness, ^5-674b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-674c]]
 
@@ -22034,10 +22052,11 @@ that there are some who wish for, yearn for, seek, search for and look for happi
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-674d]]
 
-yearn for, seek, search for and look for happiness, and remain clinging to happiness, then surely you must not say: "There is lust for the unpleasant." ^5-674d
+yearn for, seek, search for and look for happiness, and remain clinging to happiness, then surely you must not say: ^5-674d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-674e]]
 
+"There is lust for the unpleasant."
 Is there lust for the unpleasant? Yes. Does the tendency to lust lie latent in painful feeling, and does the tendency to aversion lie latent in pleasant feeling? ^5-674e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-674f]]
@@ -22094,11 +22113,11 @@ Is craving for mental objects indeterminate? Yes. But isn't it the case that the
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-677b]]
 
 "Craving for mental objects is indeterminate."
-Is craving for mental objects indeterminate? Yes. But isn't it the case that the Blessed One declared greed to be unwholesome, and that craving for mental objects is greed? ^5-677b
+Is craving for mental objects indeterminate? Yes. But isn't it the case that the Blessed One declared greed to be unwholesome, and that craving for mental objects is greed? Yes. ^5-677b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-677c]]
 
-Yes. If the Blessed One declared greed to be unwholesome, and craving for mental objects is greed, then surely you must not say: "Craving for mental objects is indeterminate." ^5-677c
+If the Blessed One declared greed to be unwholesome, and craving for mental objects is greed, then surely you must not say: "Craving for mental objects is indeterminate." ^5-677c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-678a]]
 
@@ -22130,11 +22149,11 @@ Is there really such a discourse? Yes. In that case it should not be said that "
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-680a]]
 
-Should it not be said that "craving for mental objects is indeterminate"? Yes. But isn't it the case that it is craving for mental objects? ^5-680a
+Should it not be said that "craving for mental objects is indeterminate"? Yes. But isn't it the case that it is craving for mental objects? Yes. ^5-680a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-680b]]
 
-Yes. If it is craving for mental objects, then surely you must also say: "Craving for mental objects is indeterminate."
+If it is craving for mental objects, then surely you must also say: "Craving for mental objects is indeterminate."
 The Discussion of Craving for Mental Objects as Indeterminate is complete. ^5-680b
 
 #### The Thirteenth Chapter ^5-21-10-0
@@ -22167,11 +22186,11 @@ If the Blessed One declared craving to be the origin of suffering, then surely y
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-682c]]
 
-Is craving for mental objects not the origin of suffering? Yes. But isn't it the case that the Blessed One declared greed to be the origin of suffering, and that craving for mental objects is greed? ^5-682c
+Is craving for mental objects not the origin of suffering? Yes. But isn't it the case that the Blessed One declared greed to be the origin of suffering, and that craving for mental objects is greed? Yes. ^5-682c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-682d]]
 
-Yes. If the Blessed One declared greed to be the origin of suffering, and craving for mental objects is greed, then surely you must not say: "Craving for mental objects is not the origin of suffering." ^5-682d
+If the Blessed One declared greed to be the origin of suffering, and craving for mental objects is greed, then surely you must not say: "Craving for mental objects is not the origin of suffering." ^5-682d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-683a]]
 
@@ -22204,11 +22223,11 @@ Is there really such a discourse? Yes. In that case it should not be said that "
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-685a]]
 
-Should it not be said that "craving for mental objects is not the origin of suffering"? Yes. But isn't it the case that it is craving for mental objects? ^5-685a
+Should it not be said that "craving for mental objects is not the origin of suffering"? Yes. But isn't it the case that it is craving for mental objects? Yes. ^5-685a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-685b]]
 
-Yes. If it is craving for mental objects, then surely you must also say: "Craving for mental objects is not the origin of suffering."
+If it is craving for mental objects, then surely you must also say: "Craving for mental objects is not the origin of suffering."
 The Discussion of Craving for Mental Objects as Not the Origin of Suffering is complete. ^5-685b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-685c]]
@@ -22236,11 +22255,11 @@ Does an unwholesome root link up with a wholesome root? Yes. Is the turning…pe
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-686b]]
 
 aspiration for the arising of the unwholesome the very same as the turning…pe… aspiration for the arising of the wholesome? That should not be said…pe…
-An unwholesome root links up with a wholesome root, yet should it not be said that "the turning…pe… ^5-686b
+An unwholesome root links up with a wholesome root, ^5-686b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-686c]]
 
-aspiration for the arising of the unwholesome is the very same as the turning…pe… aspiration for the arising of the wholesome"? ^5-686c
+yet should it not be said that "the turning…pe… aspiration for the arising of the unwholesome is the very same as the turning…pe… aspiration for the arising of the wholesome"? ^5-686c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-686d]]
 
@@ -22260,14 +22279,15 @@ Does an unwholesome root link up with a wholesome root? Yes. Does an unwholesome
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-687b]]
 
-Does the wholesome arise in one who attends unwisely? That should not be said…pe… But isn't it the case that the wholesome arises in one who attends wisely? Yes. ^5-687b
+Does the wholesome arise in one who attends unwisely? That should not be said…pe… But isn't it the case that the wholesome arises in one who attends wisely? ^5-687b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-687c]]
 
-If the wholesome arises in one who attends wisely, then surely you must not say: "An unwholesome root links up with a wholesome root." ^5-687c
+Yes. If the wholesome arises in one who attends wisely, then surely you must not say: ^5-687c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-687d]]
 
+"An unwholesome root links up with a wholesome root."
 Does an unwholesome root link up with a wholesome root? Yes. ^5-687d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-687e]]
@@ -22284,16 +22304,16 @@ sympathetic joy immediately after discontent, equanimity immediately after avers
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-688a]]
 
-Does a wholesome root link up with an unwholesome root? Yes. Is the turning…pe… aspiration for the arising of the wholesome the very same as the turning…pe… ^5-688a
+Does a wholesome root link up with an unwholesome root? Yes. Is the turning…pe… ^5-688a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-688b]]
 
-aspiration for the arising of the unwholesome? That should not be said…pe…
-A wholesome root links up with an unwholesome root, yet should it not be said that "the turning…pe… ^5-688b
+aspiration for the arising of the wholesome the very same as the turning…pe… aspiration for the arising of the unwholesome? That should not be said…pe…
+A wholesome root links up with an unwholesome root, ^5-688b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-688c]]
 
-aspiration for the arising of the wholesome is the very same as the turning…pe… aspiration for the arising of the unwholesome"? ^5-688c
+yet should it not be said that "the turning…pe… aspiration for the arising of the wholesome is the very same as the turning…pe… aspiration for the arising of the unwholesome"? ^5-688c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-688d]]
 
@@ -22313,14 +22333,15 @@ Does a wholesome root link up with an unwholesome root? Yes. Does the wholesome 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-689b]]
 
-Does the unwholesome arise in one who attends wisely? That should not be said…pe… But isn't it the case that the unwholesome arises in one who attends unwisely? Yes. ^5-689b
+Does the unwholesome arise in one who attends wisely? That should not be said…pe… But isn't it the case that the unwholesome arises in one who attends unwisely? ^5-689b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-689c]]
 
-If the unwholesome arises in one who attends unwisely, then surely you must not say: "A wholesome root links up with an unwholesome root." ^5-689c
+Yes. If the unwholesome arises in one who attends unwisely, then surely you must not say: ^5-689c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-689d]]
 
+"A wholesome root links up with an unwholesome root."
 Does a wholesome root link up with an unwholesome root? Yes. ^5-689d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-689e]]
@@ -22469,11 +22490,11 @@ Does ear-consciousness arise dependent on the eye and visible forms? ^5-694d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-694e]]
 
-Yes. "Ear-consciousness arises dependent on the eye and visible forms" — is there really such a discourse? ^5-694e
+Yes. "Ear-consciousness arises dependent on the eye and visible forms" — is there really such a discourse? There is not. ^5-694e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-694f]]
 
-There is not. "Eye-consciousness arises dependent on the eye and visible forms" — is there really such a discourse? Yes. ^5-694f
+"Eye-consciousness arises dependent on the eye and visible forms" — is there really such a discourse? Yes. ^5-694f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-694g]]
 
@@ -22528,11 +22549,11 @@ Does tongue-consciousness arise dependent on the tongue and tastes? ^5-696c
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-696d]]
 
 Yes. Does body-consciousness arise dependent on the tongue and tastes? That should not be said…pe…
-Does body-consciousness arise dependent on the tongue and tastes? Yes. ^5-696d
+Does body-consciousness arise dependent on the tongue and tastes? ^5-696d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-696e]]
 
-"Body-consciousness arises dependent on the tongue and tastes" — is there really such a discourse? There is not. ^5-696e
+Yes. "Body-consciousness arises dependent on the tongue and tastes" — is there really such a discourse? There is not. ^5-696e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-696f]]
 
@@ -22556,11 +22577,11 @@ sings and plays music, and sees a visible form, hears a sound, smells a smell, t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-697c]]
 
-If there is someone who dances, sings and plays music, and sees a visible form, hears a sound, smells a smell, tastes a taste, and touches a tangible, then surely you must also say: ^5-697c
+If there is someone who dances, sings and plays music, and sees a visible form, hears a sound, smells a smell, tastes a taste, and touches a tangible, ^5-697c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-697d]]
 
-"The five kinds of consciousness arise immediately after one another."
+then surely you must also say: "The five kinds of consciousness arise immediately after one another."
 The Discussion of the Proximity Condition is complete. ^5-697d
 
 #### The Fourteenth Chapter ^5-22-4-0
@@ -22593,11 +22614,11 @@ Should it not be said that "noble material form is derived from the great elemen
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-699b]]
 
-the four great elements and material form derived from the four great elements"[^f147]? Is there really such a discourse? ^5-699b
+the four great elements and material form derived from the four great elements"[^f147]? ^5-699b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-699c]]
 
-Yes. In that case, noble material form is derived from the great elements.
+Is there really such a discourse? Yes. In that case, noble material form is derived from the great elements.
 The Discussion of Noble Material Form is complete. ^5-699c
 
 #### The Fourteenth Chapter ^5-22-5-0
@@ -22646,16 +22667,16 @@ Is the tendency to doubt different from obsession by doubt? Yes. ^5-700i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-700j]]
 
-Is doubt different from obsession by doubt? That should not be said…pe… is doubt the very same as obsession by doubt? Yes. Is the tendency to doubt the very same as obsession by doubt? ^5-700j
+Is doubt different from obsession by doubt? That should not be said…pe… is doubt the very same as obsession by doubt? Yes. ^5-700j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-700k]]
 
-That should not be said…pe…
-Is the tendency to lust for existence different from obsession by lust for existence? Yes. Is lust for existence different from obsession by lust for existence? ^5-700k
+Is the tendency to doubt the very same as obsession by doubt? That should not be said…pe…
+Is the tendency to lust for existence different from obsession by lust for existence? ^5-700k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-700l]]
 
-That should not be said…pe… is lust for existence the very same as obsession by lust for existence? Yes. ^5-700l
+Yes. Is lust for existence different from obsession by lust for existence? That should not be said…pe… is lust for existence the very same as obsession by lust for existence? Yes. ^5-700l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-700m]]
 
@@ -22664,11 +22685,11 @@ Is the tendency to ignorance different from obsession by ignorance? Yes. ^5-700m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-700n]]
 
-Is ignorance different from obsession by ignorance? That should not be said…pe… is ignorance the very same as obsession by ignorance? Yes. ^5-700n
+Is ignorance different from obsession by ignorance? That should not be said…pe… is ignorance the very same as obsession by ignorance? ^5-700n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-700o]]
 
-Is the tendency to ignorance the very same as obsession by ignorance? That should not be said…pe… ^5-700o
+Yes. Is the tendency to ignorance the very same as obsession by ignorance? That should not be said…pe… ^5-700o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-701a]]
 
@@ -22709,10 +22730,11 @@ That should not be said…pe… But isn't there a mind with lust, a mind with ha
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-702e]]
 
-If there is a mind with lust, a mind with hatred, a mind with delusion…pe… unwholesome mind, a defiled mind, then surely you must not say: "Obsession is dissociated from consciousness." ^5-702e
+If there is a mind with lust, a mind with hatred, a mind with delusion…pe… unwholesome mind, a defiled mind, then surely you must not say: ^5-702e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-702f]]
 
+"Obsession is dissociated from consciousness."
 The Discussion of Obsession as Dissociated from Consciousness is complete. ^5-702f
 
 #### The Fourteenth Chapter ^5-22-7-0
@@ -22721,15 +22743,15 @@ The Discussion of Obsession as Dissociated from Consciousness is complete. ^5-70
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-703a]]
 
-Does lust for material form lie latent in the material-form element, and is it included in the material-form element? Yes. ^5-703a
+Does lust for material form lie latent in the material-form element, and is it included in the material-form element? Yes. Does it seek attainment, does it seek rebirth, is it a pleasant abiding here and now; ^5-703a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-703b]]
 
-Does it seek attainment, does it seek rebirth, is it a pleasant abiding here and now; is it accompanied by, arisen together with, mixed with, associated with, arising at one with, ceasing at one with, having the same base as, having the same object as a mind that seeks attainment, a rebirth-seeking mind, a mind of pleasant abiding here and now? ^5-703b
+is it accompanied by, arisen together with, mixed with, associated with, arising at one with, ceasing at one with, having the same base as, ^5-703b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-703c]]
 
-That should not be said…pe… ^5-703c
+having the same object as a mind that seeks attainment, a rebirth-seeking mind, a mind of pleasant abiding here and now? That should not be said…pe… ^5-703c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-703d]]
 
@@ -22746,11 +22768,11 @@ If it does not seek attainment, does not seek rebirth, is not a pleasant abiding
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-703g]]
 
 "Lust for material form lies latent in the material-form element, and is included in the material-form element."…pe…
-Does lust for material form lie latent in the material-form element, and is it included in the material-form element? ^5-703g
+Does lust for material form lie latent in the material-form element, and is it included in the material-form element? Yes. ^5-703g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-703h]]
 
-Yes. Does lust for sounds lie latent in the sound element, and is it included in the sound element? That should not be said…pe… does lust for material form lie latent in the material-form element, and is it included in the material-form element? ^5-703h
+Does lust for sounds lie latent in the sound element, and is it included in the sound element? That should not be said…pe… does lust for material form lie latent in the material-form element, and is it included in the material-form element? ^5-703h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-703i]]
 
@@ -22767,11 +22789,11 @@ Lust for material form lies latent in the material-form element, yet should it n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-703l]]
 
-lust for tastes…pe… lust for tangibles lies latent in the tangible element, yet should it not be said that "it is included in the tangible element"? Yes. ^5-703l
+lust for tastes…pe… lust for tangibles lies latent in the tangible element, yet should it not be said that "it is included in the tangible element"? ^5-703l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-703m]]
 
-Lust for material form lies latent in the material-form element, yet should it not be said that "it is included in the material-form element"? That should not be said…pe… ^5-703m
+Yes. Lust for material form lies latent in the material-form element, yet should it not be said that "it is included in the material-form element"? That should not be said…pe… ^5-703m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-704a]]
 
@@ -22787,11 +22809,11 @@ having the same object as a mind that seeks attainment, a rebirth-seeking mind, 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-704d]]
 
-But isn't it the case that it does not seek attainment, does not seek rebirth, is not a pleasant abiding here and now, and is not accompanied by a mind that seeks attainment…pe… having the same object? ^5-704d
+But isn't it the case that it does not seek attainment, does not seek rebirth, is not a pleasant abiding here and now, and is not accompanied by a mind that seeks attainment…pe… having the same object? Yes. ^5-704d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-704e]]
 
-Yes. If it does not seek attainment, does not seek rebirth…pe… having the same object, then surely you must not say: "Lust for the immaterial lies latent in the immaterial element, ^5-704e
+If it does not seek attainment, does not seek rebirth…pe… having the same object, then surely you must not say: "Lust for the immaterial lies latent in the immaterial element, ^5-704e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-704f]]
 
@@ -22800,28 +22822,28 @@ Does lust for the immaterial lie latent in the immaterial element, and is it inc
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-704g]]
 
-and is it included in the sound element? That should not be said…pe… does lust for the immaterial lie latent in the immaterial element, and is it included in the immaterial element? ^5-704g
+and is it included in the sound element? That should not be said…pe… does lust for the immaterial lie latent in the immaterial element, and is it included in the immaterial element? Yes. ^5-704g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-704h]]
 
-Yes. Does lust for smells…pe… lust for tastes…pe… lust for tangibles lie latent in the tangible element, and is it included in the tangible element? ^5-704h
+Does lust for smells…pe… lust for tastes…pe… lust for tangibles lie latent in the tangible element, and is it included in the tangible element? ^5-704h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-704i]]
 
 That should not be said…pe…
-Lust for sounds lies latent in the sound element, yet should it not be said that "it is included in the sound element"? ^5-704i
+Lust for sounds lies latent in the sound element, yet should it not be said that "it is included in the sound element"? Yes. ^5-704i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-704j]]
 
-Yes. Lust for the immaterial lies latent in the immaterial element, yet should it not be said that "it is included in the immaterial element"? That should not be said…pe… lust for smells…pe… ^5-704j
+Lust for the immaterial lies latent in the immaterial element, yet should it not be said that "it is included in the immaterial element"? That should not be said…pe… lust for smells…pe… ^5-704j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-704k]]
 
-lust for tastes…pe… lust for tangibles lies latent in the tangible element, yet should it not be said that "it is included in the tangible element"? Yes. ^5-704k
+lust for tastes…pe… lust for tangibles lies latent in the tangible element, yet should it not be said that "it is included in the tangible element"? ^5-704k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-704l]]
 
-Lust for the immaterial lies latent in the immaterial element, yet should it not be said that "it is included in the immaterial element"? That should not be said…pe… ^5-704l
+Yes. Lust for the immaterial lies latent in the immaterial element, yet should it not be said that "it is included in the immaterial element"? That should not be said…pe… ^5-704l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-705a]]
 
@@ -22829,11 +22851,11 @@ Should it not be said that "lust for material form lies latent in the material-f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-705b]]
 
-Yes. But isn't it the case that sensual lust lies latent in the sense-pleasure element, and is included in the sense-pleasure element? ^5-705b
+Yes. But isn't it the case that sensual lust lies latent in the sense-pleasure element, and is included in the sense-pleasure element? Yes. ^5-705b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-705c]]
 
-Yes. If sensual lust lies latent in the sense-pleasure element and is included in the sense-pleasure element, then surely you must also say: "Lust for material form lies latent in the material-form element and is included in the material-form element, ^5-705c
+If sensual lust lies latent in the sense-pleasure element and is included in the sense-pleasure element, then surely you must also say: "Lust for material form lies latent in the material-form element and is included in the material-form element, ^5-705c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-705d]]
 
@@ -22918,10 +22940,11 @@ Should it not be said that "speculative views are indeterminate"? Yes. But did t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-708e]]
 
-‘the Tathāgata neither exists nor does not exist after death’ — this, Vaccha, is left indeterminate"[^f151]? Is there really such a discourse? Yes. In that case, speculative views are indeterminate. ^5-708e
+‘the Tathāgata neither exists nor does not exist after death’ — this, Vaccha, is left indeterminate"[^f151]? Is there really such a discourse? ^5-708e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-708f]]
 
+Yes. In that case, speculative views are indeterminate.
 Are speculative views indeterminate? Yes. But did the Blessed One not say: "Monks, for an individual with wrong view, ^5-708f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-708g]]
@@ -22930,11 +22953,11 @@ whatever bodily action is undertaken and carried out in accordance with that vie
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-708h]]
 
-whatever formations — all those phenomena lead to what is undesired, unloved and disagreeable, to harm and to suffering"[^f152]? Is there really such a discourse? ^5-708h
+whatever formations — all those phenomena lead to what is undesired, unloved and disagreeable, to harm and to suffering"[^f152]? ^5-708h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-708i]]
 
-Yes. In that case it should not be said that "speculative views are indeterminate."
+Is there really such a discourse? Yes. In that case it should not be said that "speculative views are indeterminate."
 The Discussion of the Indeterminate is complete. ^5-708i
 
 #### The Fourteenth Chapter ^5-22-9-0
@@ -22955,11 +22978,11 @@ a foundation of mindfulness, a right exertion, a base of psychic power, a facult
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-710a]]
 
-Should it not be said that "speculative views are not included in any sphere"? Yes. Should an ordinary person be said to be "free of lust for sensual pleasures"? ^5-710a
+Should it not be said that "speculative views are not included in any sphere"? Yes. Should an ordinary person be said to be "free of lust for sensual pleasures"? Yes. ^5-710a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-710b]]
 
-Yes. Should they be said to be "free of views"? That should not be said. In that case, speculative views are not included in any sphere.
+Should they be said to be "free of views"? That should not be said. In that case, speculative views are not included in any sphere.
 The Discussion of Not Being Included is complete. ^5-710b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-710c]]
@@ -22987,11 +23010,11 @@ Is conditionality fixed? Yes. But isn't it the case that investigation is a root
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-711b]]
 
 "It is a condition by way of root condition, and a condition by way of predominance condition."
-But isn't it the case that the predominance of desire is predominance over the states arisen together with it? ^5-711b
+But isn't it the case that the predominance of desire is predominance over the states arisen together with it? Yes. ^5-711b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-711c]]
 
-Yes. If the predominance of desire is predominance over the states arisen together with it, then surely you must also say: "It is a condition by way of predominance condition, and a condition by way of co-arising condition." ^5-711c
+If the predominance of desire is predominance over the states arisen together with it, then surely you must also say: "It is a condition by way of predominance condition, and a condition by way of co-arising condition." ^5-711c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-712a]]
 
@@ -23081,11 +23104,11 @@ But isn't it the case that each preceding wholesome state is a condition, by way
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-716b]]
 
-If each preceding wholesome state is a condition, by way of proximity condition, for each succeeding wholesome state, and this is also repetition, ^5-716b
+If each preceding wholesome state is a condition, by way of proximity condition, for each succeeding wholesome state, ^5-716b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-716c]]
 
-then surely you must also say: "It is a condition by way of proximity condition, and a condition by way of repetition condition." ^5-716c
+and this is also repetition, then surely you must also say: "It is a condition by way of proximity condition, and a condition by way of repetition condition." ^5-716c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-716d]]
 
@@ -23093,23 +23116,24 @@ But isn't it the case that each preceding unwholesome state is a condition, by w
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-716e]]
 
-If each preceding unwholesome state is a condition, by way of proximity condition, for each succeeding unwholesome state, and this is also repetition, then surely you must also say: ^5-716e
+If each preceding unwholesome state is a condition, by way of proximity condition, for each succeeding unwholesome state, and this is also repetition, ^5-716e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-716f]]
 
-"It is a condition by way of proximity condition, and a condition by way of repetition condition." ^5-716f
+then surely you must also say: "It is a condition by way of proximity condition, and a condition by way of repetition condition."
+But isn't it the case that each preceding functional indeterminate state is a condition, ^5-716f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-716g]]
 
-But isn't it the case that each preceding functional indeterminate state is a condition, by way of proximity condition, for each succeeding functional indeterminate state, and that this is also repetition? Yes. ^5-716g
+by way of proximity condition, for each succeeding functional indeterminate state, and that this is also repetition? Yes. ^5-716g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-716h]]
 
-If each preceding functional indeterminate state is a condition, by way of proximity condition, for each succeeding functional indeterminate state, and this is also repetition, ^5-716h
+If each preceding functional indeterminate state is a condition, by way of proximity condition, for each succeeding functional indeterminate state, ^5-716h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-716i]]
 
-then surely you must also say: "It is a condition by way of proximity condition, and a condition by way of repetition condition." ^5-716i
+and this is also repetition, then surely you must also say: "It is a condition by way of proximity condition, and a condition by way of repetition condition." ^5-716i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-717a]]
 
@@ -23126,19 +23150,19 @@ The Discussion of Conditionality is complete. ^5-717b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-718a]]
 
-Formations are conditioned only by ignorance; should it not be said that "ignorance is also conditioned by formations"? Yes. But isn't it the case that ignorance has arisen together with formations? ^5-718a
+Formations are conditioned only by ignorance; should it not be said that "ignorance is also conditioned by formations"? Yes. But isn't it the case that ignorance has arisen together with formations? Yes. ^5-718a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-718b]]
 
-Yes. If ignorance has arisen together with formations, then surely you must also say: "Formations are conditioned by ignorance, and ignorance is also conditioned by formations." ^5-718b
+If ignorance has arisen together with formations, then surely you must also say: "Formations are conditioned by ignorance, and ignorance is also conditioned by formations." ^5-718b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-718c]]
 
-Clinging is conditioned only by craving; should it not be said that "craving is also conditioned by clinging"? Yes. But isn't it the case that craving has arisen together with clinging? ^5-718c
+Clinging is conditioned only by craving; should it not be said that "craving is also conditioned by clinging"? Yes. But isn't it the case that craving has arisen together with clinging? Yes. ^5-718c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-718d]]
 
-Yes. If craving has arisen together with clinging, then surely you must also say: "Clinging is conditioned by craving, and craving is also conditioned by clinging." ^5-718d
+If craving has arisen together with clinging, then surely you must also say: "Clinging is conditioned by craving, and craving is also conditioned by clinging." ^5-718d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-719a]]
 
@@ -23180,11 +23204,11 @@ perception…pe… formations…pe… is it consciousness? That should not be sa
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-720d]]
 
-That should not be said…pe… feeling…pe… perception…pe… formations…pe… is it consciousness? That should not be said…pe… is present time fully formed? Yes. ^5-720d
+That should not be said…pe… feeling…pe… perception…pe… formations…pe… is it consciousness? That should not be said…pe… is present time fully formed? ^5-720d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-720e]]
 
-Is it material form? That should not be said…pe… feeling…pe… perception…pe… formations…pe… is it consciousness? ^5-720e
+Yes. Is it material form? That should not be said…pe… feeling…pe… perception…pe… formations…pe… is it consciousness? ^5-720e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-720f]]
 
@@ -23201,11 +23225,11 @@ are present material form, feeling, perception, formations and consciousness pre
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-720i]]
 
-Are the five past aggregates past time, the five future aggregates future time, and the five present aggregates present time? ^5-720i
+Are the five past aggregates past time, the five future aggregates future time, and the five present aggregates present time? Yes. ^5-720i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-720j]]
 
-Yes. Are there fifteen times? That should not be said…pe…
+Are there fifteen times? That should not be said…pe…
 Are the twelve past sense bases past time, the twelve future sense bases future time, ^5-720j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-720k]]
@@ -23272,11 +23296,11 @@ or one may talk, monks, with regard to future time: ‘Thus it will be in future
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-723d]]
 
-‘Thus it is now in the present.’ These, monks, are the three points of discussion"? Is there really such a discourse? Yes. ^5-723d
+‘Thus it is now in the present.’ These, monks, are the three points of discussion"? ^5-723d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-723e]]
 
-In that case, a short while is fully formed.
+Is there really such a discourse? Yes. In that case, a short while is fully formed.
 The Discussion of the Moment, the Instant and the Short While is complete. ^5-723e
 
 #### The Fifteenth Chapter ^5-23-5-0
@@ -23330,11 +23354,11 @@ of the bases of psychic power… of the faculties… of the powers… of the awa
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-727a]]
 
-Should it not be said that "the aging and death of supramundane states is supramundane"? Yes. Is it mundane? ^5-727a
+Should it not be said that "the aging and death of supramundane states is supramundane"? Yes. ^5-727a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-727b]]
 
-That should not be said. In that case, it is supramundane.
+Is it mundane? That should not be said. In that case, it is supramundane.
 The Discussion of Aging and Death is complete. ^5-727b
 
 #### The Fifteenth Chapter ^5-23-7-0
@@ -23393,23 +23417,24 @@ feeling at the point of death, perception at the point of death, volition at the
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-732c]]
 
-does one who has entered the cessation of perception and feeling have no contact at the point of death, no feeling at the point of death, no perception at the point of death, no volition at the point of death, no consciousness at the point of death? ^5-732c
+does one who has entered the cessation of perception and feeling have no contact at the point of death, no feeling at the point of death, no perception at the point of death, no volition at the point of death, ^5-732c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-732d]]
 
-Yes. ^5-732d
+no consciousness at the point of death? Yes. If one who has entered the cessation of perception and feeling has no contact at the point of death, ^5-732d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-732e]]
 
-If one who has entered the cessation of perception and feeling has no contact at the point of death, no feeling at the point of death, no perception at the point of death, no volition at the point of death, no consciousness at the point of death, then surely you must not say: ^5-732e
+no feeling at the point of death, no perception at the point of death, no volition at the point of death, no consciousness at the point of death, then surely you must not say: ^5-732e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-732f]]
 
-"One who has entered the cessation of perception and feeling would die." ^5-732f
+"One who has entered the cessation of perception and feeling would die."
+Would one who has entered the cessation of perception and feeling die? ^5-732f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-732g]]
 
-Would one who has entered the cessation of perception and feeling die? Yes. Does one who has entered the cessation of perception and feeling have contact, feeling, perception, volition and consciousness? ^5-732g
+Yes. Does one who has entered the cessation of perception and feeling have contact, feeling, perception, volition and consciousness? ^5-732g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-732h]]
 
@@ -23425,10 +23450,11 @@ That should not be said…pe… But isn't it the case that there is dying for on
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-732k]]
 
-Yes. If there is dying for one with contact…pe… dying for one with consciousness, then surely you must not say: "One who has entered the cessation of perception and feeling would die." ^5-732k
+Yes. If there is dying for one with contact…pe… dying for one with consciousness, then surely you must not say: ^5-732k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-732l]]
 
+"One who has entered the cessation of perception and feeling would die."
 Would one who has entered the cessation of perception and feeling die? ^5-732l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-732m]]
@@ -23449,19 +23475,19 @@ and fire would not affect it, then surely you must not say: "One who has entered
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-732q]]
 
-Would one who has entered the cessation of perception and feeling die? Yes. Would poison affect the body of one who has entered the cessation of perception and feeling, would a weapon affect it, would fire affect it? ^5-732q
+Would one who has entered the cessation of perception and feeling die? Yes. Would poison affect the body of one who has entered the cessation of perception and feeling, ^5-732q
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-732r]]
 
-Yes. Have they not entered the cessation? That should not be said…pe… ^5-732r
+would a weapon affect it, would fire affect it? Yes. Have they not entered the cessation? That should not be said…pe… ^5-732r
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-733a]]
 
-Would one who has entered the cessation of perception and feeling not die? Yes. Is there a fixed course by means of which one who has entered the cessation of perception and feeling is fixed so as not to die? ^5-733a
+Would one who has entered the cessation of perception and feeling not die? Yes. Is there a fixed course by means of which one who has entered the cessation of perception ^5-733a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-733b]]
 
-There is not. If there is no fixed course by means of which one who has entered the cessation of perception and feeling is fixed so as not to die, ^5-733b
+and feeling is fixed so as not to die? There is not. If there is no fixed course by means of which one who has entered the cessation of perception and feeling is fixed so as not to die, ^5-733b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-733c]]
 
@@ -23469,11 +23495,11 @@ then surely you must not say: "One who has entered the cessation of perception a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-734a]]
 
-Would one possessing eye-consciousness not die? Yes. Is there a fixed course by means of which one possessing eye-consciousness is fixed so as not to die? There is not. ^5-734a
+Would one possessing eye-consciousness not die? Yes. Is there a fixed course by means of which one possessing eye-consciousness is fixed so as not to die? ^5-734a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-734b]]
 
-If there is no fixed course by means of which one possessing eye-consciousness is fixed so as not to die, ^5-734b
+There is not. If there is no fixed course by means of which one possessing eye-consciousness is fixed so as not to die, ^5-734b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-734c]]
 
@@ -23515,11 +23541,11 @@ Yes. Does one who has entered the cessation of perception and feeling have conta
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-735h]]
 
-That should not be said…pe… does one who has entered the cessation of perception and feeling have no contact, feeling, perception, volition or consciousness? ^5-735h
+That should not be said…pe… does one who has entered the cessation of perception and feeling have no contact, feeling, perception, volition or consciousness? Yes. ^5-735h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-735i]]
 
-Yes. Is there development of the path for one without contact…pe… for one without consciousness? That should not be said…pe… But isn't it the case that there is development of the path for one with contact…pe… ^5-735i
+Is there development of the path for one without contact…pe… for one without consciousness? That should not be said…pe… But isn't it the case that there is development of the path for one with contact…pe… ^5-735i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-735j]]
 
@@ -23575,11 +23601,11 @@ Does the accumulation of action arise together with the action? ^5-738a
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-738b]]
 
 Yes. Is the accumulation of action that arises together with wholesome action wholesome? That should not be said…pe…
-Is the accumulation of action that arises together with wholesome action wholesome? ^5-738b
+Is the accumulation of action that arises together with wholesome action wholesome? Yes. ^5-738b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-738c]]
 
-Yes. Is the accumulation of action that arises together with action associated with pleasant feeling associated with pleasant feeling? That should not be said…pe… with painful feeling…pe… ^5-738c
+Is the accumulation of action that arises together with action associated with pleasant feeling associated with pleasant feeling? That should not be said…pe… with painful feeling…pe… ^5-738c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-738d]]
 
@@ -23592,11 +23618,11 @@ Does the accumulation of action arise together with the action? Yes. Is the accu
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-739b]]
 
 That should not be said…pe…
-Is the accumulation of action that arises together with unwholesome action unwholesome? ^5-739b
+Is the accumulation of action that arises together with unwholesome action unwholesome? Yes. ^5-739b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-739c]]
 
-Yes. Is the accumulation of action that arises together with action associated with pleasant feeling associated with pleasant feeling? That should not be said…pe… with painful feeling…pe… ^5-739c
+Is the accumulation of action that arises together with action associated with pleasant feeling associated with pleasant feeling? That should not be said…pe… with painful feeling…pe… ^5-739c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-739d]]
 
@@ -23621,11 +23647,11 @@ Does the accumulation of action arise together with consciousness, and when cons
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-740e]]
 
-Does the accumulation of action arise together with consciousness, and when consciousness breaks up, does the accumulation of action not break up? ^5-740e
+Does the accumulation of action arise together with consciousness, and when consciousness breaks up, does the accumulation of action not break up? Yes. ^5-740e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-740f]]
 
-Yes. Does action arise together with consciousness, and when consciousness breaks up, does action not break up? That should not be said…pe… ^5-740f
+Does action arise together with consciousness, and when consciousness breaks up, does action not break up? That should not be said…pe… ^5-740f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-741a]]
 
@@ -23638,11 +23664,11 @@ Is the accumulation of action in the action, and is the result produced from the
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-741c]]
 
 That should not be said…pe…
-Is the accumulation of action in the action, is the result produced from the accumulation of action, and does the result have an object? ^5-741c
+Is the accumulation of action in the action, is the result produced from the accumulation of action, and does the result have an object? Yes. ^5-741c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-741d]]
 
-Yes. Does the accumulation of action have an object? That should not be said…pe… does the accumulation of action have no object? Yes. Does the result have no object? That should not be said…pe… ^5-741d
+Does the accumulation of action have an object? That should not be said…pe… does the accumulation of action have no object? Yes. Does the result have no object? That should not be said…pe… ^5-741d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-742a]]
 
@@ -23838,15 +23864,15 @@ The Discussion of Upholding the Mind is complete. ^5-746b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-747a]]
 
-Does one person give happiness to another? Yes. Does one person give suffering to another? That should not be said…pe… does one person not give suffering to another? Yes. ^5-747a
+Does one person give happiness to another? Yes. Does one person give suffering to another? That should not be said…pe… does one person not give suffering to another? ^5-747a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-747b]]
 
-Does one person not give happiness to another? That should not be said…pe… does one person give happiness to another? Yes. ^5-747b
+Yes. Does one person not give happiness to another? That should not be said…pe… does one person give happiness to another? ^5-747b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-747c]]
 
-Does one person give to another the giver's own happiness, give the happiness of others, give that person's happiness? ^5-747c
+Yes. Does one person give to another the giver's own happiness, give the happiness of others, give that person's happiness? ^5-747c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-747d]]
 
@@ -23884,11 +23910,11 @@ The Discussion of Giving Happiness is complete. ^5-748d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-749a]]
 
-Does one attend to things all at once? Yes. Does one understand that consciousness by that same consciousness? That should not be said…pe… does one understand that consciousness by that same consciousness? ^5-749a
+Does one attend to things all at once? Yes. Does one understand that consciousness by that same consciousness? That should not be said…pe… does one understand that consciousness by that same consciousness? Yes. ^5-749a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-749b]]
 
-Yes. Does one understand that consciousness by that same consciousness as "consciousness"? That should not be said…pe… does one understand that consciousness by that same consciousness as "consciousness"? ^5-749b
+Does one understand that consciousness by that same consciousness as "consciousness"? That should not be said…pe… does one understand that consciousness by that same consciousness as "consciousness"? ^5-749b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-749c]]
 
@@ -23975,11 +24001,11 @@ While attending to the present as "present," does one attend to the past as "pas
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-752b]]
 
-That should not be said…pe… while attending to the present as "present," does one attend to the past as "past"? Yes. ^5-752b
+That should not be said…pe… while attending to the present as "present," does one attend to the past as "past"? ^5-752b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-752c]]
 
-Is there a coming together of two contacts…pe… of two consciousnesses? That should not be said…pe… ^5-752c
+Yes. Is there a coming together of two contacts…pe… of two consciousnesses? That should not be said…pe… ^5-752c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-752d]]
 
@@ -23987,11 +24013,11 @@ While attending to the present as "present," does one attend to the future as "f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-752e]]
 
-That should not be said…pe… while attending to the present as "present," does one attend to the future as "future"? Yes. ^5-752e
+That should not be said…pe… while attending to the present as "present," does one attend to the future as "future"? ^5-752e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-752f]]
 
-Is there a coming together of two contacts…pe… of two consciousnesses? That should not be said…pe… ^5-752f
+Yes. Is there a coming together of two contacts…pe… of two consciousnesses? That should not be said…pe… ^5-752f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-752g]]
 
@@ -24008,17 +24034,17 @@ and attend to the future as "future"? Yes. Is there a coming together of three c
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-753a]]
 
 Should it not be said that "one attends to things all at once"? Yes. But did the Blessed One not say:
-"‘All formations are impermanent’ — when one sees this with wisdom,
-then one becomes weary of suffering: ^5-753a
+"‘All formations are impermanent’ — when one sees this with wisdom, ^5-753a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-753b]]
 
-this is the path to purification.
-"‘All formations are suffering’ — when one sees this with wisdom, ^5-753b
+then one becomes weary of suffering: this is the path to purification.
+"‘All formations are suffering’ — when one sees this with wisdom,
+then one becomes weary of suffering: ^5-753b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-753c]]
 
-then one becomes weary of suffering: this is the path to purification.
+this is the path to purification.
 "‘All phenomena are not-self’ — when one sees this with wisdom,
 then one becomes weary of suffering: this is the path to purification"[^f158]? ^5-753c
 
@@ -24042,11 +24068,11 @@ Is material form a root? Yes. Does it have an object; does it have turning…pe�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-754c]]
 
-That should not be said…pe… But isn't it the case that it has no object, and has no turning…pe… aspiration? ^5-754c
+That should not be said…pe… But isn't it the case that it has no object, and has no turning…pe… aspiration? Yes. ^5-754c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-754d]]
 
-Yes. If it has no object, and has no turning…pe… aspiration, then surely you must not say: "Material form is a root." ^5-754d
+If it has no object, and has no turning…pe… aspiration, then surely you must not say: "Material form is a root." ^5-754d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-755a]]
 
@@ -24092,11 +24118,11 @@ Does material form have roots? Yes. With non-greed as its root? That should not 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-757b]]
 
 with greed as its root…pe… with hatred as its root…pe… with delusion as its root? That should not be said…pe…
-Does material form have roots? ^5-757b
+Does material form have roots? Yes. ^5-757b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-757c]]
 
-Yes. Does it have an object; does it have turning…pe… aspiration? That should not be said…pe… But isn't it the case that it has no object, and has no turning…pe… aspiration? ^5-757c
+Does it have an object; does it have turning…pe… aspiration? That should not be said…pe… But isn't it the case that it has no object, and has no turning…pe… aspiration? ^5-757c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-757d]]
 
@@ -24132,11 +24158,11 @@ Does non-hate have roots…pe… does fearlessness of wrongdoing have roots and 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-759a]]
 
-Should it not be said that "material form has roots"? Yes. But isn't it the case that material form is dependent on conditions? ^5-759a
+Should it not be said that "material form has roots"? Yes. But isn't it the case that material form is dependent on conditions? Yes. ^5-759a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-759b]]
 
-Yes. If material form is dependent on conditions, then surely you must also say: "Material form has roots."
+If material form is dependent on conditions, then surely you must also say: "Material form has roots."
 The Discussion of Material Form as Having Roots is complete. ^5-759b
 
 #### The Sixteenth Chapter ^5-24-7-0
@@ -24149,11 +24175,11 @@ Is material form wholesome? Yes. Does it have an object; does it have turning…
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-760b]]
 
-That should not be said…pe… But isn't it the case that it has no object, and has no turning…pe… aspiration? ^5-760b
+That should not be said…pe… But isn't it the case that it has no object, and has no turning…pe… aspiration? Yes. ^5-760b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-760c]]
 
-Yes. If it has no object, and has no turning…pe… aspiration, then surely you must not say: "Material form is wholesome." ^5-760c
+If it has no object, and has no turning…pe… aspiration, then surely you must not say: "Material form is wholesome." ^5-760c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-761a]]
 
@@ -24187,11 +24213,11 @@ Is material form unwholesome? Yes. Does it have an object; does it have turning�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-762b]]
 
-That should not be said…pe… But isn't it the case that it has no object, and has no turning…pe… aspiration? ^5-762b
+That should not be said…pe… But isn't it the case that it has no object, and has no turning…pe… aspiration? Yes. ^5-762b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-762c]]
 
-Yes. If it has no object, and has no turning…pe… aspiration, then surely you must not say: "Material form is unwholesome."…pe… ^5-762c
+If it has no object, and has no turning…pe… aspiration, then surely you must not say: "Material form is unwholesome."…pe… ^5-762c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-763a]]
 
@@ -24248,11 +24274,11 @@ associated with contact…pe… associated with consciousness, does it have an o
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-765d]]
 
-That should not be said…pe… But isn't it the case that it is not felt as pleasant, not felt as painful…pe… has no object, and has no turning…pe… aspiration? ^5-765d
+That should not be said…pe… But isn't it the case that it is not felt as pleasant, not felt as painful…pe… has no object, and has no turning…pe… aspiration? Yes. ^5-765d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-765e]]
 
-Yes. If it is not felt as pleasant, not felt as painful…pe… has no object, and has no turning…pe… aspiration, then surely you must not say: "Material form is a result." ^5-765e
+If it is not felt as pleasant, not felt as painful…pe… has no object, and has no turning…pe… aspiration, then surely you must not say: "Material form is a result." ^5-765e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-766a]]
 
@@ -24264,11 +24290,11 @@ Is material form a result, is material form felt as pleasant, felt as painful…
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-766c]]
 
-Is material form a result, is material form not felt as pleasant, not felt as painful…pe… without an object, does it have no turning…pe… aspiration? ^5-766c
+Is material form a result, is material form not felt as pleasant, not felt as painful…pe… without an object, does it have no turning…pe… aspiration? Yes. ^5-766c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-766d]]
 
-Yes. Is contact a result, is contact not felt as pleasant, not felt as painful…pe… without an object, does it have no turning…pe… aspiration? That should not be said…pe… ^5-766d
+Is contact a result, is contact not felt as pleasant, not felt as painful…pe… without an object, does it have no turning…pe… aspiration? That should not be said…pe… ^5-766d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-767a]]
 
@@ -24305,11 +24331,11 @@ That should not be said…pe… But isn't it the case that it does not seek atta
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-768e]]
 
-and is not accompanied by, arisen together with, mixed with, associated with, arising at one with, ceasing at one with, having the same base as, having the same object as a mind that seeks attainment, a rebirth-seeking mind, a mind of pleasant abiding here and now? ^5-768e
+and is not accompanied by, arisen together with, mixed with, associated with, arising at one with, ceasing at one with, having the same base as, having the same object as a mind that seeks attainment, ^5-768e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-768f]]
 
-Yes. If it does not seek attainment, does not seek rebirth, is not a pleasant abiding here and now, ^5-768f
+a rebirth-seeking mind, a mind of pleasant abiding here and now? Yes. If it does not seek attainment, does not seek rebirth, is not a pleasant abiding here and now, ^5-768f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-768g]]
 
@@ -24358,11 +24384,11 @@ Is lust for material form included in the material-form element? Yes. Does it se
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-771b]]
 
-is it accompanied by, arisen together with, mixed with, associated with, arising at one with, ceasing at one with, having the same base as, having the same object as a mind that seeks attainment, a rebirth-seeking mind, a mind of pleasant abiding here and now? ^5-771b
+is it accompanied by, arisen together with, mixed with, associated with, arising at one with, ceasing at one with, having the same base as, having the same object as a mind that seeks attainment, ^5-771b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-771c]]
 
-That should not be said…pe… But isn't it the case that it does not seek attainment, does not seek rebirth, is not a pleasant abiding here and now, ^5-771c
+a rebirth-seeking mind, a mind of pleasant abiding here and now? That should not be said…pe… But isn't it the case that it does not seek attainment, does not seek rebirth, is not a pleasant abiding here and now, ^5-771c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-771d]]
 
@@ -24383,15 +24409,15 @@ is lust for material form included in the material-form element? Yes. Is lust fo
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-772c]]
 
 That should not be said…pe…
-Should it not be said of lust for sounds that "it is included in the sound element"? Yes. Should it not be said of lust for material form that "it is included in the material-form element"? ^5-772c
+Should it not be said of lust for sounds that "it is included in the sound element"? Yes. ^5-772c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-772d]]
 
-That should not be said…pe… should it not be said of lust for smells…pe… lust for tastes…pe… lust for tangibles that "it is included in the tangible element"? ^5-772d
+Should it not be said of lust for material form that "it is included in the material-form element"? That should not be said…pe… should it not be said of lust for smells…pe… lust for tastes…pe… ^5-772d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-772e]]
 
-Yes. Should it not be said of lust for material form that "it is included in the material-form element"? That should not be said…pe… ^5-772e
+lust for tangibles that "it is included in the tangible element"? Yes. Should it not be said of lust for material form that "it is included in the material-form element"? That should not be said…pe… ^5-772e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-773a]]
 
@@ -24403,11 +24429,11 @@ That should not be said…pe… is lust for the immaterial included in the immat
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-773c]]
 
-is it accompanied by, arisen together with, mixed with, associated with, arising at one with, ceasing at one with, having the same base as, having the same object as a mind that seeks attainment, a rebirth-seeking mind, a mind of pleasant abiding here and now? ^5-773c
+is it accompanied by, arisen together with, mixed with, associated with, arising at one with, ceasing at one with, having the same base as, having the same object as a mind that seeks attainment, ^5-773c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-773d]]
 
-That should not be said…pe… But isn't it the case that it does not seek attainment, does not seek rebirth, is not a pleasant abiding here and now, ^5-773d
+a rebirth-seeking mind, a mind of pleasant abiding here and now? That should not be said…pe… But isn't it the case that it does not seek attainment, does not seek rebirth, is not a pleasant abiding here and now, ^5-773d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-773e]]
 
@@ -24432,23 +24458,23 @@ is lust for the immaterial included in the immaterial element? Yes. Is lust for 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-774c]]
 
 That should not be said…pe…
-Should it not be said of lust for sounds that "it is included in the sound element"? Yes. Should it not be said of lust for the immaterial that "it is included in the immaterial element"? ^5-774c
+Should it not be said of lust for sounds that "it is included in the sound element"? Yes. ^5-774c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-774d]]
 
-That should not be said…pe… should it not be said of lust for smells…pe… lust for tastes…pe… lust for tangibles that "it is included in the tangible element"? ^5-774d
+Should it not be said of lust for the immaterial that "it is included in the immaterial element"? That should not be said…pe… should it not be said of lust for smells…pe… lust for tastes…pe… ^5-774d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-774e]]
 
-Yes. Should it not be said of lust for the immaterial that "it is included in the immaterial element"? That should not be said…pe… ^5-774e
+lust for tangibles that "it is included in the tangible element"? Yes. Should it not be said of lust for the immaterial that "it is included in the immaterial element"? That should not be said…pe… ^5-774e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-775a]]
 
-Should it not be said that "lust for material form is included in the material-form element, and lust for the immaterial is included in the immaterial element"? ^5-775a
+Should it not be said that "lust for material form is included in the material-form element, and lust for the immaterial is included in the immaterial element"? Yes. ^5-775a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-775b]]
 
-Yes. But isn't it the case that sensual lust is included in the sense-pleasure element? Yes. If sensual lust is included in the sense-pleasure element, ^5-775b
+But isn't it the case that sensual lust is included in the sense-pleasure element? Yes. If sensual lust is included in the sense-pleasure element, ^5-775b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-775c]]
 
@@ -24499,28 +24525,28 @@ perform action that leads to heavenly good fortune, perform action that leads to
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-778a]]
 
-Does an arahant have an accumulation of merit? Yes. Does an arahant build up? That should not be said…pe… does an arahant tear down? That should not be said…pe… does an arahant abandon…pe… ^5-778a
+Does an arahant have an accumulation of merit? Yes. Does an arahant build up? That should not be said…pe… does an arahant tear down? That should not be said…pe… ^5-778a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-778b]]
 
-does an arahant cling…pe… does an arahant scatter…pe… does an arahant bind…pe… does an arahant put out…pe… does an arahant kindle? ^5-778b
+does an arahant abandon…pe… does an arahant cling…pe… does an arahant scatter…pe… does an arahant bind…pe… does an arahant put out…pe… does an arahant kindle? ^5-778b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-778c]]
 
-That should not be said…pe… But isn't it the case that an arahant neither builds up nor tears down, but remains established, having torn down? Yes. If an arahant neither builds up nor tears down, but remains established, having torn down, then surely you must not say: ^5-778c
+That should not be said…pe… But isn't it the case that an arahant neither builds up nor tears down, but remains established, having torn down? Yes. If an arahant neither builds up nor tears down, but remains established, having torn down, ^5-778c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-778d]]
 
-"An arahant has an accumulation of merit."
+then surely you must not say: "An arahant has an accumulation of merit."
 But isn't it the case that an arahant neither abandons nor clings, but remains established, having abandoned; ^5-778d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-778e]]
 
-neither scatters nor binds, but remains established, having scattered; neither puts out nor kindles, but remains established, having put out? ^5-778e
+neither scatters nor binds, but remains established, having scattered; neither puts out nor kindles, but remains established, having put out? Yes. ^5-778e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-778f]]
 
-Yes. If an arahant neither puts out nor kindles, but remains established, having put out, then surely you must not say: "An arahant has an accumulation of merit." ^5-778f
+If an arahant neither puts out nor kindles, but remains established, having put out, then surely you must not say: "An arahant has an accumulation of merit." ^5-778f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-779a]]
 
@@ -24537,11 +24563,11 @@ give medicines and requisites for the sick… give food… give meals… give dr
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-779d]]
 
-pay homage to a shrine… place garlands on a shrine… place scents… place ointment…pe… pass around a shrine keeping it on their right? ^5-779d
+pay homage to a shrine… place garlands on a shrine… place scents… place ointment…pe… ^5-779d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-779e]]
 
-Yes. If an arahant would pass around a shrine keeping it on their right, ^5-779e
+pass around a shrine keeping it on their right? Yes. If an arahant would pass around a shrine keeping it on their right, ^5-779e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-779f]]
 
@@ -24554,11 +24580,11 @@ The Discussion of an Arahant's Accumulation of Merit is complete. ^5-779f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-780a]]
 
-Is there no untimely death for an arahant? Yes. Is there no one who kills an arahant? That should not be said…pe… is there someone who kills an arahant? Yes. ^5-780a
+Is there no untimely death for an arahant? Yes. Is there no one who kills an arahant? That should not be said…pe… is there someone who kills an arahant? ^5-780a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-780b]]
 
-Is there untimely death for an arahant? That should not be said…pe… is there no untimely death for an arahant? Yes. ^5-780b
+Yes. Is there untimely death for an arahant? That should not be said…pe… is there no untimely death for an arahant? Yes. ^5-780b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-780c]]
 
@@ -24578,11 +24604,11 @@ Is there no untimely death for an arahant? Yes. Would poison not affect an araha
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-781b]]
 
-That should not be said…pe… But isn't it the case that poison would affect an arahant's body, a weapon would affect it, fire would affect it? ^5-781b
+That should not be said…pe… But isn't it the case that poison would affect an arahant's body, a weapon would affect it, fire would affect it? Yes. ^5-781b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-781c]]
 
-Yes. If poison would affect an arahant's body, a weapon would affect it, and fire would affect it, then surely you must not say: "There is no untimely death for an arahant." ^5-781c
+If poison would affect an arahant's body, a weapon would affect it, and fire would affect it, then surely you must not say: "There is no untimely death for an arahant." ^5-781c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-781d]]
 
@@ -24615,11 +24641,11 @@ That should not be said…pe… is all this due to action? Yes. Is all this due 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-784a]]
 
-Is all this due to the result of action? Yes. Would one kill a living being through the result of action? Yes. Does killing living beings bear fruit? ^5-784a
+Is all this due to the result of action? Yes. Would one kill a living being through the result of action? Yes. Does killing living beings bear fruit? Yes. ^5-784a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-784b]]
 
-Yes. Does the result of action bear fruit? That should not be said…pe… does the result of action bear no fruit? Yes. Does killing living beings bear no fruit? That should not be said…pe… ^5-784b
+Does the result of action bear fruit? That should not be said…pe… does the result of action bear no fruit? Yes. Does killing living beings bear no fruit? That should not be said…pe… ^5-784b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-784c]]
 
@@ -24631,11 +24657,11 @@ carry off plunder… rob a single house… lie in ambush on the road… go to an
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-784e]]
 
-through the result of action would one give a gift… give a robe… give almsfood… give lodging… give medicines and requisites for the sick? Yes. ^5-784e
+through the result of action would one give a gift… give a robe… give almsfood… give lodging… give medicines and requisites for the sick? ^5-784e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-784f]]
 
-Do medicines and requisites for the sick bear fruit? Yes. Does the result of action bear fruit? ^5-784f
+Yes. Do medicines and requisites for the sick bear fruit? Yes. Does the result of action bear fruit? ^5-784f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-784g]]
 
@@ -24680,11 +24706,11 @@ conditioned, dependently arisen, subject to destruction, subject to passing, sub
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-786d]]
 
-dependently arisen, subject to destruction, subject to passing, subject to fading, subject to cessation, subject to change, ^5-786d
+dependently arisen, subject to destruction, subject to passing, subject to fading, subject to cessation, subject to change, then surely you must not say: ^5-786d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-786e]]
 
-then surely you must not say: "Only what is bound up with the faculties is suffering."
+"Only what is bound up with the faculties is suffering."
 Is what is not bound up with the faculties impermanent, conditioned, dependently arisen…pe… subject to change, and yet not suffering? ^5-786e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-786f]]
@@ -24726,11 +24752,11 @@ is the holy life likewise lived under the Blessed One for the full understanding
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-788c]]
 
-just as suffering bound up with the faculties, once fully understood, does not arise again, does suffering not bound up with the faculties, once fully understood, likewise not arise again? That should not be said. ^5-788c
+just as suffering bound up with the faculties, once fully understood, does not arise again, does suffering not bound up with the faculties, once fully understood, likewise not arise again? ^5-788c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-788d]]
 
-In that case, only what is bound up with the faculties is suffering.
+That should not be said. In that case, only what is bound up with the faculties is suffering.
 The Discussion of What Is Bound Up with the Faculties is complete. ^5-788d
 
 #### The Seventeenth Chapter ^5-25-5-0
@@ -24747,11 +24773,11 @@ Yes. Are there only three noble truths? That should not be said…pe… are ther
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-789c]]
 
-suffering, the origin of suffering, the cessation of suffering, and the way leading to the cessation of suffering? Yes. ^5-789c
+suffering, the origin of suffering, the cessation of suffering, and the way leading to the cessation of suffering? Yes. If the Blessed One declared four noble truths — suffering, ^5-789c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-789d]]
 
-If the Blessed One declared four noble truths — suffering, the origin of suffering, the cessation of suffering, and the way leading to the cessation of suffering — then surely you must not say: "There are only three noble truths." ^5-789d
+the origin of suffering, the cessation of suffering, and the way leading to the cessation of suffering — then surely you must not say: "There are only three noble truths." ^5-789d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-789e]]
 
@@ -24785,39 +24811,41 @@ The Discussion of Leaving Aside the Noble Path is complete. ^5-790c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-791a]]
 
-Should it not be said that "the Community receives offerings"? Yes. But isn't it the case that the Community is worthy of gifts, worthy of hospitality, worthy of offerings, worthy of reverential salutation, an unsurpassed field of merit for the world? ^5-791a
+Should it not be said that "the Community receives offerings"? Yes. But isn't it the case that the Community is worthy of gifts, worthy of hospitality, worthy of offerings, worthy of reverential salutation, ^5-791a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-791b]]
 
-Yes. If the Community is worthy of gifts, worthy of hospitality, worthy of offerings, ^5-791b
+an unsurpassed field of merit for the world? Yes. If the Community is worthy of gifts, worthy of hospitality, worthy of offerings, worthy of reverential salutation, an unsurpassed field of merit for the world, ^5-791b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-791c]]
 
-worthy of reverential salutation, an unsurpassed field of merit for the world, then surely you must also say: "The Community receives offerings." ^5-791c
+then surely you must also say: "The Community receives offerings."
+Should it not be said that "the Community receives offerings"? ^5-791c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-791d]]
 
-Should it not be said that "the Community receives offerings"? Yes. ^5-791d
+Yes. But isn't it the case that the Blessed One declared the four pairs of persons, the eight individuals, to be worthy of offerings? Yes. ^5-791d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-791e]]
 
-But isn't it the case that the Blessed One declared the four pairs of persons, the eight individuals, to be worthy of offerings? Yes. ^5-791e
+If the Blessed One declared the four pairs of persons, the eight individuals, to be worthy of offerings, then surely you must also say: ^5-791e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-791f]]
 
-If the Blessed One declared the four pairs of persons, the eight individuals, to be worthy of offerings, then surely you must also say: "The Community receives offerings." ^5-791f
+"The Community receives offerings."
+Should it not be said that "the Community receives offerings"? Yes. ^5-791f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-791g]]
 
-Should it not be said that "the Community receives offerings"? Yes. But aren't there some who give gifts to the Community? ^5-791g
+But aren't there some who give gifts to the Community? Yes. If there are some who give gifts to the Community, then surely you must also say: ^5-791g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-791h]]
 
-Yes. If there are some who give gifts to the Community, then surely you must also say: "The Community receives offerings." But aren't there some who give robes to the Community…pe… ^5-791h
+"The Community receives offerings." But aren't there some who give robes to the Community…pe… give almsfood… give lodging… ^5-791h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-791i]]
 
-give almsfood… give lodging… give medicines and requisites for the sick… give food… give meals…pe… give drink? ^5-791i
+give medicines and requisites for the sick… give food… give meals…pe… give drink? ^5-791i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-791j]]
 
@@ -24825,11 +24853,11 @@ Yes. If there are some who give drink to the Community, then surely you must als
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-791k]]
 
-Should it not be said that "the Community receives offerings"? Yes. But did the Blessed One not say: ^5-791k
+Should it not be said that "the Community receives offerings"? Yes. But did the Blessed One not say:
+"Like fire receiving the oblation, like the earth a great rain cloud, ^5-791k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-791l]]
 
-"Like fire receiving the oblation, like the earth a great rain cloud,
 the Community, accomplished in concentration, receives offerings"?
 Is there really such a discourse? Yes. In that case, the Community receives offerings. ^5-791l
 
@@ -24861,19 +24889,19 @@ Should it not be said that "the Community purifies offerings"? ^5-793c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-793d]]
 
-Yes. But isn't it the case that the Blessed One declared the four pairs of persons, the eight individuals, to be worthy of offerings? ^5-793d
+Yes. But isn't it the case that the Blessed One declared the four pairs of persons, the eight individuals, to be worthy of offerings? Yes. ^5-793d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-793e]]
 
-Yes. If the Blessed One declared the four pairs of persons, the eight individuals, to be worthy of offerings, then surely you must also say: "The Community purifies offerings." ^5-793e
+If the Blessed One declared the four pairs of persons, the eight individuals, to be worthy of offerings, then surely you must also say: "The Community purifies offerings." ^5-793e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-793f]]
 
-Should it not be said that "the Community purifies offerings"? Yes. But aren't there some who, having given a gift to the Community, make their offering succeed? ^5-793f
+Should it not be said that "the Community purifies offerings"? Yes. But aren't there some who, having given a gift to the Community, make their offering succeed? Yes. ^5-793f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-793g]]
 
-Yes. If there are some who, having given a gift to the Community, make their offering succeed, then surely you must also say: "The Community purifies offerings." ^5-793g
+If there are some who, having given a gift to the Community, make their offering succeed, then surely you must also say: "The Community purifies offerings." ^5-793g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-793h]]
 
@@ -24957,19 +24985,19 @@ Should it not be said that "what is given to the Community bears great fruit"? Y
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-797b]]
 
-But isn't it the case that the Community is worthy of gifts, worthy of hospitality, worthy of offerings, worthy of reverential salutation, an unsurpassed field of merit for the world? ^5-797b
+But isn't it the case that the Community is worthy of gifts, worthy of hospitality, worthy of offerings, worthy of reverential salutation, an unsurpassed field of merit for the world? Yes. ^5-797b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-797c]]
 
-Yes. If the Community is worthy of gifts…pe… an unsurpassed field of merit for the world, then surely you must also say: "What is given to the Community bears great fruit." ^5-797c
+If the Community is worthy of gifts…pe… an unsurpassed field of merit for the world, then surely you must also say: "What is given to the Community bears great fruit." ^5-797c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-797d]]
 
-Should it not be said that "what is given to the Community bears great fruit"? Yes. But isn't it the case that the Blessed One declared the four pairs of persons, the eight individuals, to be worthy of offerings? ^5-797d
+Should it not be said that "what is given to the Community bears great fruit"? Yes. But isn't it the case that the Blessed One declared the four pairs of persons, the eight individuals, to be worthy of offerings? Yes. ^5-797d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-797e]]
 
-Yes. If the Blessed One declared the four pairs of persons, the eight individuals, to be worthy of offerings, then surely you must also say: "What is given to the Community bears great fruit." ^5-797e
+If the Blessed One declared the four pairs of persons, the eight individuals, to be worthy of offerings, then surely you must also say: "What is given to the Community bears great fruit." ^5-797e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-798a]]
 
@@ -25049,20 +25077,20 @@ the chief of two-footed beings, the highest of two-footed beings, the most excel
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-799e]]
 
-Should it not be said that "what is given to the Buddha bears great fruit"? Yes. ^5-799e
+Should it not be said that "what is given to the Buddha bears great fruit"? Yes. Is there anyone equal to the Buddha in moral discipline, concentration and wisdom? There is not. ^5-799e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-799f]]
 
-Is there anyone equal to the Buddha in moral discipline, concentration and wisdom? There is not. If there is no one equal to the Buddha in moral discipline, concentration and wisdom, then surely you must also say: "What is given to the Buddha bears great fruit." ^5-799f
+If there is no one equal to the Buddha in moral discipline, concentration and wisdom, then surely you must also say: "What is given to the Buddha bears great fruit." ^5-799f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-799g]]
 
 Should it not be said that "what is given to the Buddha bears great fruit"? Yes. But did the Blessed One not say:
-"Neither in this world nor in the world beyond
-is anyone found better than or equal to the Buddha, ^5-799g
+"Neither in this world nor in the world beyond ^5-799g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-799h]]
 
+is anyone found better than or equal to the Buddha,
 who has reached the foremost place among those worthy of gifts
 for those who seek merit and look for abundant fruit"[^f168]? ^5-799h
 
@@ -25081,11 +25109,11 @@ Is a gift purified only by the giver, not by the recipient? Yes. ^5-800a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-800b]]
 
-But aren't there some recipients who are worthy of gifts, worthy of hospitality, worthy of offerings, worthy of reverential salutation, an unsurpassed field of merit for the world? ^5-800b
+But aren't there some recipients who are worthy of gifts, worthy of hospitality, worthy of offerings, worthy of reverential salutation, an unsurpassed field of merit for the world? Yes. ^5-800b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-800c]]
 
-Yes. If there are some recipients who are worthy of gifts, worthy of hospitality, worthy of offerings, worthy of reverential salutation, an unsurpassed field of merit for the world, then surely you must not say: ^5-800c
+If there are some recipients who are worthy of gifts, worthy of hospitality, worthy of offerings, worthy of reverential salutation, an unsurpassed field of merit for the world, then surely you must not say: ^5-800c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-800d]]
 
@@ -25094,11 +25122,11 @@ Is a gift purified only by the giver, not by the recipient? ^5-800d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-800e]]
 
-Yes. But isn't it the case that the Blessed One declared the four pairs of persons, the eight individuals, to be worthy of offerings? ^5-800e
+Yes. But isn't it the case that the Blessed One declared the four pairs of persons, the eight individuals, to be worthy of offerings? Yes. ^5-800e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-800f]]
 
-Yes. If the Blessed One declared the four pairs of persons, the eight individuals, to be worthy of offerings, then surely you must not say: ^5-800f
+If the Blessed One declared the four pairs of persons, the eight individuals, to be worthy of offerings, then surely you must not say: ^5-800f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-800g]]
 
@@ -25107,19 +25135,19 @@ Is a gift purified only by the giver, not by the recipient? ^5-800g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-800h]]
 
-Yes. But aren't there some who, having given a gift to a stream-enterer, make their offering succeed? ^5-800h
+Yes. But aren't there some who, having given a gift to a stream-enterer, make their offering succeed? Yes. ^5-800h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-800i]]
 
-Yes. If there are some who, having given a gift to a stream-enterer, make their offering succeed, then surely you must not say: "A gift is purified only by the giver, not by the recipient." ^5-800i
+If there are some who, having given a gift to a stream-enterer, make their offering succeed, then surely you must not say: "A gift is purified only by the giver, not by the recipient." ^5-800i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-800j]]
 
-But aren't there some who, having given a gift to a once-returner…pe… to a non-returner…pe… to an arahant, make their offering succeed? ^5-800j
+But aren't there some who, having given a gift to a once-returner…pe… to a non-returner…pe… to an arahant, make their offering succeed? Yes. ^5-800j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-800k]]
 
-Yes. If there are some who, having given a gift to an arahant, make their offering succeed, then surely you must not say: "A gift is purified only by the giver, not by the recipient." ^5-800k
+If there are some who, having given a gift to an arahant, make their offering succeed, then surely you must not say: "A gift is purified only by the giver, not by the recipient." ^5-800k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-801a]]
 
@@ -25167,15 +25195,15 @@ the Community purifies offerings; the Community eats, drinks, chews and tastes; 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-802a]]
 
-Should it not be said that "the Buddha, the Blessed One, stayed in the human world"? ^5-802a
+Should it not be said that "the Buddha, the Blessed One, stayed in the human world"? Yes. ^5-802a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-802b]]
 
-Yes. But isn't it the case that there are shrines, parks, monasteries, villages, towns, cities, kingdoms and regions where the Buddha lived? ^5-802b
+But isn't it the case that there are shrines, parks, monasteries, villages, towns, cities, kingdoms and regions where the Buddha lived? Yes. ^5-802b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-802c]]
 
-Yes. If there are shrines, parks, monasteries, villages, towns, cities, kingdoms and regions where the Buddha lived, then surely you must also say: ^5-802c
+If there are shrines, parks, monasteries, villages, towns, cities, kingdoms and regions where the Buddha lived, then surely you must also say: ^5-802c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-802d]]
 
@@ -25188,16 +25216,16 @@ became fully awakened at the foot of the tree of awakening, set the wheel of the
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-802f]]
 
-and attained final nibbāna at Kusinārā? Yes. If the Blessed One was born at Lumbinī …pe… and attained final nibbāna at Kusinārā, then surely you must also say: "The Buddha, ^5-802f
+and attained final nibbāna at Kusinārā? Yes. If the Blessed One was born at Lumbinī …pe… and attained final nibbāna at Kusinārā, then surely you must also say: ^5-802f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-802g]]
 
-the Blessed One, stayed in the human world."
-Should it not be said that "the Buddha, the Blessed One, stayed in the human world"? ^5-802g
+"The Buddha, the Blessed One, stayed in the human world."
+Should it not be said that "the Buddha, the Blessed One, stayed in the human world"? Yes. ^5-802g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-802h]]
 
-Yes. But did the Blessed One not say: "Monks, on one occasion I was staying at Ukkaṭṭhā, in the Subhaga Grove, at the foot of a royal sal tree"[^f170]; ^5-802h
+But did the Blessed One not say: "Monks, on one occasion I was staying at Ukkaṭṭhā, in the Subhaga Grove, at the foot of a royal sal tree"[^f170]; ^5-802h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-802i]]
 
@@ -25213,11 +25241,11 @@ Yes. But did the Blessed One not say: "Monks, on one occasion I was staying at U
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-802l]]
 
-on one occasion I was staying at Vesālī, in the Great Wood, in the hall with the peaked roof"[^f173]? Is there really such a discourse? ^5-802l
+on one occasion I was staying at Vesālī, in the Great Wood, in the hall with the peaked roof"[^f173]? ^5-802l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-802m]]
 
-Yes. In that case, the Buddha, the Blessed One, stayed in the human world. ^5-802m
+Is there really such a discourse? Yes. In that case, the Buddha, the Blessed One, stayed in the human world. ^5-802m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-803a]]
 
@@ -25329,11 +25357,11 @@ If the Blessed One is compassionate, works for the welfare of the world, has sym
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-807h]]
 
-Is there no compassion in the Buddha, the Blessed One? Yes. But isn't it the case that the Blessed One entered the attainment of great compassion? ^5-807h
+Is there no compassion in the Buddha, the Blessed One? Yes. But isn't it the case that the Blessed One entered the attainment of great compassion? Yes. ^5-807h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-807i]]
 
-Yes. If the Blessed One entered the attainment of great compassion, then surely you must not say: "There is no compassion in the Buddha, the Blessed One." ^5-807i
+If the Blessed One entered the attainment of great compassion, then surely you must not say: "There is no compassion in the Buddha, the Blessed One." ^5-807i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-808a]]
 
@@ -25388,19 +25416,19 @@ That should not be said…pe… Does one realize the four fruits of the ascetic 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-810c]]
 
 That should not be said…pe… by the path of once-returning …pe… by the path of non-returning? That should not be said…pe…
-By which path? By the path of arahantship. ^5-810c
+By which path? ^5-810c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-810d]]
 
-Does one abandon identity view, doubt, and clinging to rites and rituals by the path of arahantship? ^5-810d
+By the path of arahantship. Does one abandon identity view, doubt, and clinging to rites and rituals by the path of arahantship? ^5-810d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-810e]]
 
-That should not be said…pe… Does one abandon identity view, doubt, and clinging to rites and rituals by the path of arahantship? Yes. ^5-810e
+That should not be said…pe… Does one abandon identity view, doubt, and clinging to rites and rituals by the path of arahantship? ^5-810e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-810f]]
 
-But isn't it the case that the Blessed One declared the abandoning of the three fetters to be the fruit of stream-entry? Yes. ^5-810f
+Yes. But isn't it the case that the Blessed One declared the abandoning of the three fetters to be the fruit of stream-entry? Yes. ^5-810f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-810g]]
 
@@ -25413,27 +25441,28 @@ Does one abandon gross sensual lust and gross ill will by the path of arahantshi
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-810i]]
 
-That should not be said…pe… Does one abandon gross sensual lust and gross ill will by the path of arahantship? Yes. ^5-810i
+That should not be said…pe… Does one abandon gross sensual lust and gross ill will by the path of arahantship? ^5-810i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-810j]]
 
-But isn't it the case that the Blessed One declared the weakening of sensual lust and ill will to be the fruit of once-returning? Yes. ^5-810j
+Yes. But isn't it the case that the Blessed One declared the weakening of sensual lust and ill will to be the fruit of once-returning? Yes. ^5-810j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-810k]]
 
-If the Blessed One declared the weakening of sensual lust and ill will to be the fruit of once-returning, then surely you must not say: "One abandons gross sensual lust and gross ill will by the path of arahantship." ^5-810k
+If the Blessed One declared the weakening of sensual lust and ill will to be the fruit of once-returning, then surely you must not say: "One abandons gross sensual lust ^5-810k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-810l]]
 
+and gross ill will by the path of arahantship."
 Does one abandon subtle sensual lust and subtle ill will by the path of arahantship? ^5-810l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-810m]]
 
-That should not be said…pe… Does one abandon subtle sensual lust and subtle ill will by the path of arahantship? Yes. ^5-810m
+That should not be said…pe… Does one abandon subtle sensual lust and subtle ill will by the path of arahantship? ^5-810m
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-810n]]
 
-But isn't it the case that the Blessed One declared the abandoning of sensual lust and ill will without remainder to be the fruit of non-returning? Yes. ^5-810n
+Yes. But isn't it the case that the Blessed One declared the abandoning of sensual lust and ill will without remainder to be the fruit of non-returning? Yes. ^5-810n
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-810o]]
 
@@ -25457,11 +25486,11 @@ Did the Blessed One develop the path of once-returning …pe… the path of non-
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-812a]]
 
-Does the Blessed One realize the four fruits of the ascetic life by a single noble path, while disciples realize the four fruits of the ascetic life by four noble paths? Yes. ^5-812a
+Does the Blessed One realize the four fruits of the ascetic life by a single noble path, while disciples realize the four fruits of the ascetic life by four noble paths? ^5-812a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-812b]]
 
-Do disciples see what the Buddha, the Blessed One, has not seen, reach what he has not reached, ^5-812b
+Yes. Do disciples see what the Buddha, the Blessed One, has not seen, reach what he has not reached, ^5-812b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-812c]]
 
@@ -25500,10 +25529,11 @@ for one who does not aspire? That should not be said…pe… But isn't it the ca
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-813g]]
 
-Yes. If the second jhāna arises for one who turns the mind …pe… for one who aspires, then surely you must not say: "One passes from the first jhāna to the second jhāna." …pe… ^5-813g
+Yes. If the second jhāna arises for one who turns the mind …pe… for one who aspires, then surely you must not say: ^5-813g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-813h]]
 
+"One passes from the first jhāna to the second jhāna." …pe…
 Does one pass from the first jhāna to the second jhāna? Yes. ^5-813h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-813i]]
@@ -25588,11 +25618,11 @@ Yes. If the fourth jhāna arises for one who turns the mind …pe… for one who
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-815g]]
 
 "One passes from the third jhāna to the fourth jhāna."
-Does one pass from the third jhāna to the fourth jhāna? ^5-815g
+Does one pass from the third jhāna to the fourth jhāna? Yes. ^5-815g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-815h]]
 
-Yes. Does the third jhāna arise for one who attends to rapture as dangerous? Yes. Does the fourth jhāna arise for one who attends to rapture as dangerous? ^5-815h
+Does the third jhāna arise for one who attends to rapture as dangerous? Yes. Does the fourth jhāna arise for one who attends to rapture as dangerous? ^5-815h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-815i]]
 
@@ -25609,11 +25639,11 @@ Should it not be said that "one passes from jhāna to jhāna"? Yes. But did the 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-816b]]
 
-quite secluded from sensual pleasures …pe… enters and dwells in the fourth jhāna"[^f177]? Is there really such a discourse? ^5-816b
+quite secluded from sensual pleasures …pe… enters and dwells in the fourth jhāna"[^f177]? ^5-816b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-816c]]
 
-Yes. In that case, one passes from jhāna to jhāna.
+Is there really such a discourse? Yes. In that case, one passes from jhāna to jhāna.
 The Discussion of Passing from Jhāna to Jhāna is complete. ^5-816c
 
 #### The Eighteenth Chapter ^5-26-7-0
@@ -25636,11 +25666,11 @@ Is there an interval between jhānas? Yes. Is there an interval between jhānas 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-817d]]
 
 That should not be said…pe…
-Is there no interval between jhānas in between the second jhāna and the third jhāna? ^5-817d
+Is there no interval between jhānas in between the second jhāna and the third jhāna? Yes. ^5-817d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-817e]]
 
-Yes. If there is no interval between jhānas in between the second jhāna and the third jhāna, then surely you must not say: ^5-817e
+If there is no interval between jhānas in between the second jhāna and the third jhāna, then surely you must not say: ^5-817e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-817f]]
 
@@ -25703,11 +25733,11 @@ Is there concentration without thinking, with only holding the thought, in betwe
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-820b]]
 
-But isn't it the case that while concentration without thinking, with only holding the thought, is occurring, the first jhāna has ceased and the second jhāna has arisen? ^5-820b
+But isn't it the case that while concentration without thinking, with only holding the thought, is occurring, the first jhāna has ceased and the second jhāna has arisen? Yes. ^5-820b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-820c]]
 
-Yes. If, while concentration without thinking, with only holding the thought, is occurring, the first jhāna has ceased and the second jhāna has arisen, then surely you must not say: ^5-820c
+If, while concentration without thinking, with only holding the thought, is occurring, the first jhāna has ceased and the second jhāna has arisen, then surely you must not say: ^5-820c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-820d]]
 
@@ -25770,11 +25800,11 @@ Yes. Do two contacts …pe… two states of consciousness come together? That sh
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-824a]]
 
-Should it not be said that "one in a meditative attainment hears a sound"? Yes. But isn't it the case that the Blessed One declared sound to be a thorn to the first jhāna? ^5-824a
+Should it not be said that "one in a meditative attainment hears a sound"? Yes. But isn't it the case that the Blessed One declared sound to be a thorn to the first jhāna? Yes. ^5-824a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-824b]]
 
-Yes. If the Blessed One declared sound to be a thorn to the first jhāna, then surely you must also say: "One in a meditative attainment hears a sound." ^5-824b
+If the Blessed One declared sound to be a thorn to the first jhāna, then surely you must also say: "One in a meditative attainment hears a sound." ^5-824b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-825a]]
 
@@ -25811,27 +25841,27 @@ The Discussion of Hearing Sound is complete. ^5-825g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-826a]]
 
-Does one see a visible form with the eye? Yes. Does one see a visible form by means of material form? That should not be said…pe… Does one see a visible form by means of material form? ^5-826a
+Does one see a visible form with the eye? Yes. Does one see a visible form by means of material form? That should not be said…pe… Does one see a visible form by means of material form? Yes. ^5-826a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-826b]]
 
-Yes. Does one cognize a visible form by means of material form? That should not be said…pe… Does one cognize a visible form by means of material form? Yes. Is material form mind-consciousness? That should not be said…pe… ^5-826b
+Does one cognize a visible form by means of material form? That should not be said…pe… Does one cognize a visible form by means of material form? Yes. Is material form mind-consciousness? That should not be said…pe… ^5-826b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-826c]]
 
-Does one see a visible form with the eye? Yes. Does the eye have turning of the mind …pe… aspiration? That should not be said…pe… ^5-826c
+Does one see a visible form with the eye? Yes. Does the eye have turning of the mind …pe… aspiration? That should not be said…pe… But isn't it the case that the eye has no turning of the mind …pe… ^5-826c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-826d]]
 
-But isn't it the case that the eye has no turning of the mind …pe… no aspiration? Yes. If the eye has no turning of the mind …pe… no aspiration, then surely you must not say: "One sees a visible form with the eye." ^5-826d
+no aspiration? Yes. If the eye has no turning of the mind …pe… no aspiration, then surely you must not say: "One sees a visible form with the eye." ^5-826d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-826e]]
 
-Does one hear a sound with the ear …pe… smell a smell with the nose …pe… taste a taste with the tongue …pe… touch a tangible object with the body? Yes. Does one touch material form by means of material form? ^5-826e
+Does one hear a sound with the ear …pe… smell a smell with the nose …pe… taste a taste with the tongue …pe… touch a tangible object with the body? Yes. ^5-826e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-826f]]
 
-That should not be said…pe…
+Does one touch material form by means of material form? That should not be said…pe…
 Does one touch material form by means of material form? Yes. Does one cognize material form by means of material form? ^5-826f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-826g]]
@@ -25840,19 +25870,19 @@ That should not be said…pe… Does one cognize material form by means of mater
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-826h]]
 
-Yes. Does the body have turning of the mind …pe… aspiration? That should not be said…pe… But isn't it the case that the body has no turning of the mind …pe… no aspiration? ^5-826h
+Yes. Does the body have turning of the mind …pe… aspiration? That should not be said…pe… But isn't it the case that the body has no turning of the mind …pe… no aspiration? Yes. ^5-826h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-826i]]
 
-Yes. If the body has no turning of the mind …pe… no aspiration, then surely you must not say: "One touches a tangible object with the body." …pe… ^5-826i
+If the body has no turning of the mind …pe… no aspiration, then surely you must not say: "One touches a tangible object with the body." …pe… ^5-826i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-827a]]
 
-Should it not be said that "one sees a visible form with the eye" …pe… "one touches a tangible object with the body"? Yes. ^5-827a
+Should it not be said that "one sees a visible form with the eye" …pe… "one touches a tangible object with the body"? Yes. But did the Blessed One not say: ^5-827a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-827b]]
 
-But did the Blessed One not say: "Here, monks, a monk sees a visible form with the eye …pe… touches a tangible object with the body"[^f179]? ^5-827b
+"Here, monks, a monk sees a visible form with the eye …pe… touches a tangible object with the body"[^f179]? ^5-827b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-827c]]
 
@@ -25862,11 +25892,11 @@ Is there really such a discourse? Yes. In that case, one sees a visible form wit
 
 touches a tangible object with the body.
 The Discussion of Seeing a Visible Form with the Eye is complete.
-The Eighteenth Chapter. ^5-827d
+The Eighteenth Chapter.
+Its summary: ^5-827d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-827e]]
 
-Its summary:
 The Buddha, the Blessed One, stayed in the human world; the Dhamma was taught by the Buddha, the Blessed One; there is no compassion in the Buddha, the Blessed One; ^5-827e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-827f]]
@@ -25891,11 +25921,11 @@ make completely vanish what has completely vanished? That should not be said…p
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-828c]]
 
-Yes. If the past has ceased, then surely you must not say: "One abandons past defilements." Does one abandon past defilements? Yes. ^5-828c
+Yes. If the past has ceased, then surely you must not say: "One abandons past defilements." Does one abandon past defilements? ^5-828c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-828d]]
 
-But isn't it the case that the past does not exist? Yes. If the past does not exist, then surely you must not say: "One abandons past defilements." ^5-828d
+Yes. But isn't it the case that the past does not exist? Yes. If the past does not exist, then surely you must not say: "One abandons past defilements." ^5-828d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-829a]]
 
@@ -25937,11 +25967,11 @@ Do phenomena that are wholesome and unwholesome, blameworthy and blameless, infe
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-830f]]
 
-Yes. But did the Blessed One not say: "Monks, there are these four things that are very far apart from each other. ^5-830f
+Yes. But did the Blessed One not say: "Monks, there are these four things that are very far apart from each other. Which four? ^5-830f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-830g]]
 
-Which four? The sky and the earth, monks: this is the first pair that is very far apart …pe… therefore the teaching of the good is far from the bad"? ^5-830g
+The sky and the earth, monks: this is the first pair that is very far apart …pe… therefore the teaching of the good is far from the bad"? ^5-830g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-830h]]
 
@@ -25974,16 +26004,15 @@ That should not be said…pe… Should it not be said of the signless that "it i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-832d]]
 
-Should it not be said of emptiness that "it is included in the aggregate of formations"? That should not be said…pe… Should it not be said of the undirected that "it is included in the aggregate of formations"? ^5-832d
+Should it not be said of emptiness that "it is included in the aggregate of formations"? That should not be said…pe… ^5-832d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-832e]]
 
-Yes. Should it not be said of emptiness that "it is included in the aggregate of formations"? That should not be said…pe…
-Is emptiness included in the aggregate of formations? ^5-832e
+Should it not be said of the undirected that "it is included in the aggregate of formations"? Yes. Should it not be said of emptiness that "it is included in the aggregate of formations"? That should not be said…pe… ^5-832e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-832f]]
 
-Yes. Is the aggregate of formations not impermanent, not conditioned, not dependently arisen, not subject to destruction, ^5-832f
+Is emptiness included in the aggregate of formations? Yes. Is the aggregate of formations not impermanent, not conditioned, not dependently arisen, not subject to destruction, ^5-832f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-832g]]
 
@@ -26007,20 +26036,19 @@ That should not be said…pe… Is the emptiness of the aggregate of feeling …
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-833c]]
 
-Yes. Is the emptiness of the aggregate of formations included in the aggregate of consciousness? ^5-833c
+Yes. Is the emptiness of the aggregate of formations included in the aggregate of consciousness? That should not be said…pe… ^5-833c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-833d]]
 
-That should not be said…pe…
-Should it not be said of the emptiness of the aggregate of formations that "it is included in the aggregate of material form"? Yes. ^5-833d
+Should it not be said of the emptiness of the aggregate of formations that "it is included in the aggregate of material form"? Yes. Should it not be said of the emptiness of the aggregate of material form ^5-833d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-833e]]
 
-Should it not be said of the emptiness of the aggregate of material form that "it is included in the aggregate of formations"? ^5-833e
+that "it is included in the aggregate of formations"? That should not be said…pe… Should it not be said of the emptiness of the aggregate of formations ^5-833e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-833f]]
 
-That should not be said…pe… Should it not be said of the emptiness of the aggregate of formations that "it is included in the aggregate of feeling …pe… in the aggregate of perception … in the aggregate of consciousness"? Yes. ^5-833f
+that "it is included in the aggregate of feeling …pe… in the aggregate of perception … in the aggregate of consciousness"? Yes. ^5-833f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-833g]]
 
@@ -26066,20 +26094,21 @@ Is the fruit of stream-entry unconditioned? Yes. Is the path of stream-entry unc
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-836c]]
 
-That should not be said…pe… Is the path of stream-entry conditioned? Yes. Is the fruit of stream-entry conditioned? That should not be said…pe… ^5-836c
+That should not be said…pe… Is the path of stream-entry conditioned? Yes. Is the fruit of stream-entry conditioned? That should not be said…pe…
+Is the fruit of once-returning …pe… ^5-836c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-836d]]
 
-Is the fruit of once-returning …pe… the fruit of non-returning …pe… the fruit of arahantship unconditioned? Yes. Is the path of arahantship unconditioned? That should not be said…pe… Is the path of arahantship conditioned? Yes. ^5-836d
+the fruit of non-returning …pe… the fruit of arahantship unconditioned? Yes. Is the path of arahantship unconditioned? That should not be said…pe… Is the path of arahantship conditioned? ^5-836d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-836e]]
 
-Is the fruit of arahantship conditioned? That should not be said…pe…
-Is the fruit of stream-entry unconditioned, the fruit of once-returning …pe… the fruit of non-returning …pe… ^5-836e
+Yes. Is the fruit of arahantship conditioned? That should not be said…pe…
+Is the fruit of stream-entry unconditioned, the fruit of once-returning …pe… ^5-836e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-836f]]
 
-the fruit of arahantship unconditioned, and nibbāna unconditioned? Yes. Are there five unconditioned things? ^5-836f
+the fruit of non-returning …pe… the fruit of arahantship unconditioned, and nibbāna unconditioned? Yes. Are there five unconditioned things? ^5-836f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-836g]]
 
@@ -26120,11 +26149,12 @@ That should not be said…pe… Is the acquisition of medicine and requisites fo
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-838e]]
 
-That should not be said…pe… Are there two unconditioned things? Yes. Are there two protections …pe… or any interval between them? That should not be said…pe… ^5-838e
+That should not be said…pe… Are there two unconditioned things? Yes. Are there two protections …pe… or any interval between them? That should not be said…pe…
+Is the acquisition of robes unconditioned …pe… ^5-838e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-838f]]
 
-Is the acquisition of robes unconditioned …pe… of almsfood …pe… of lodgings …pe… is the acquisition of medicine and requisites for the sick unconditioned, and is nibbāna unconditioned? Yes. ^5-838f
+of almsfood …pe… of lodgings …pe… is the acquisition of medicine and requisites for the sick unconditioned, and is nibbāna unconditioned? Yes. ^5-838f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-838g]]
 
@@ -26208,11 +26238,11 @@ as for the nature of formations that formations have, isn't it the case that thi
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-842e]]
 
 That should not be said…pe…
-As for the nature of material form that material form has, isn't it the case that this nature of material form …pe… as for the nature of consciousness that consciousness has, isn't it the case that this nature of consciousness is unconditioned, and that nibbāna is unconditioned? ^5-842e
+As for the nature of material form that material form has, isn't it the case that this nature of material form …pe… as for the nature of consciousness that consciousness has, isn't it the case that this nature of consciousness is unconditioned, and that nibbāna is unconditioned? Yes. ^5-842e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-842f]]
 
-Yes. Are there six unconditioned things? That should not be said…pe… Are there six unconditioned things? Yes. Are there six protections …pe… or any interval between them? That should not be said…pe… ^5-842f
+Are there six unconditioned things? That should not be said…pe… Are there six unconditioned things? Yes. Are there six protections …pe… or any interval between them? That should not be said…pe… ^5-842f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-843a]]
 
@@ -26233,11 +26263,11 @@ Is the element of nibbāna wholesome? Yes. Does it have an object, and does it h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-844b]]
 
-That should not be said…pe… But isn't it the case that it has no object, and has no turning of the mind …pe… no aspiration? ^5-844b
+That should not be said…pe… But isn't it the case that it has no object, and has no turning of the mind …pe… no aspiration? Yes. ^5-844b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-844c]]
 
-Yes. If it has no object, and has no turning of the mind …pe… no aspiration, then surely you must not say: "The element of nibbāna is wholesome." ^5-844c
+If it has no object, and has no turning of the mind …pe… no aspiration, then surely you must not say: "The element of nibbāna is wholesome." ^5-844c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-845a]]
 
@@ -26347,11 +26377,11 @@ If the eternalist view would arise in a person fixed in the annihilationist view
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-850c]]
 
-Would the eternalist view not arise in a person fixed in the annihilationist view? Yes. Has it been abandoned? That should not be said…pe… Has it been abandoned? ^5-850c
+Would the eternalist view not arise in a person fixed in the annihilationist view? Yes. Has it been abandoned? That should not be said…pe… Has it been abandoned? Yes. ^5-850c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-850d]]
 
-Yes. By the path of stream-entry? That should not be said…pe… by the path of once-returning …pe… by the path of non-returning …pe… by the path of arahantship? ^5-850d
+By the path of stream-entry? That should not be said…pe… by the path of once-returning …pe… by the path of non-returning …pe… by the path of arahantship? ^5-850d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-850e]]
 
@@ -26380,23 +26410,24 @@ Since the Blessed One said: "Here, monks, a certain person possesses wholly blac
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-852b]]
 
-once sunk, stays sunk," is it for that reason that there is an absolutely fixed destiny for an ordinary person? Yes. ^5-852b
+once sunk, stays sunk," is it for that reason that there is an absolutely fixed destiny for an ordinary person? ^5-852b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-852c]]
 
-The Blessed One said: "Here, monks, a certain person, having emerged, sinks again"[^f183]. Is there really such a discourse? ^5-852c
+Yes. The Blessed One said: "Here, monks, a certain person, having emerged, sinks again"[^f183]. ^5-852c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-852d]]
 
-Yes. Does one always sink again after emerging? That should not be said…pe… ^5-852d
+Is there really such a discourse? Yes. Does one always sink again after emerging? That should not be said…pe…
+Since the Blessed One said: ^5-852d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-852e]]
 
-Since the Blessed One said: "Here, monks, a certain person possesses wholly black unwholesome states; that person, once sunk, stays sunk," is it for that reason that there is an absolutely fixed destiny for an ordinary person? ^5-852e
+"Here, monks, a certain person possesses wholly black unwholesome states; that person, once sunk, stays sunk," ^5-852e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-852f]]
 
-Yes. The Blessed One said: "Here, monks, a certain person, having emerged, ^5-852f
+is it for that reason that there is an absolutely fixed destiny for an ordinary person? Yes. The Blessed One said: "Here, monks, a certain person, having emerged, ^5-852f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-852g]]
 
@@ -26431,15 +26462,16 @@ Is there a mundane mind, and is there a mundane mind faculty? Yes. ^5-853d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-853e]]
 
-Is there mundane faith, and is there a mundane faculty of faith? That should not be said…pe… Is there a mundane mind, and is there a mundane mind faculty? ^5-853e
+Is there mundane faith, and is there a mundane faculty of faith? That should not be said…pe… Is there a mundane mind, and is there a mundane mind faculty? Yes. ^5-853e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-853f]]
 
-Yes. Is there mundane wisdom, and is there a mundane wisdom faculty? That should not be said…pe… ^5-853f
+Is there mundane wisdom, and is there a mundane wisdom faculty? That should not be said…pe…
+Is there mundane joy, and is there a mundane faculty of joy …pe… ^5-853f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-853g]]
 
-Is there mundane joy, and is there a mundane faculty of joy …pe… is there mundane life, and is there a mundane life faculty? Yes. Is there mundane faith, and is there a mundane faculty of faith? That should not be said…pe… ^5-853g
+is there mundane life, and is there a mundane life faculty? Yes. Is there mundane faith, and is there a mundane faculty of faith? That should not be said…pe… ^5-853g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-853h]]
 
@@ -26459,11 +26491,11 @@ Is there mundane faith, but no mundane faculty of faith? Yes. Is there mundane j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-854d]]
 
-is there mundane life, but no mundane life faculty? That should not be said…pe… Is there mundane wisdom, but no mundane wisdom faculty? ^5-854d
+is there mundane life, but no mundane life faculty? That should not be said…pe… Is there mundane wisdom, but no mundane wisdom faculty? Yes. ^5-854d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-854e]]
 
-Yes. Is there a mundane mind, but no mundane mind faculty …pe… is there mundane life, but no mundane life faculty? That should not be said…pe… ^5-854e
+Is there a mundane mind, but no mundane mind faculty …pe… is there mundane life, but no mundane life faculty? That should not be said…pe… ^5-854e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-855a]]
 
@@ -26471,16 +26503,16 @@ Is there supramundane faith, and is there a supramundane faculty of faith? Yes. 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-855b]]
 
-That should not be said…pe… Is there supramundane energy …pe… is there supramundane wisdom, and is there a supramundane wisdom faculty? ^5-855b
+That should not be said…pe… Is there supramundane energy …pe… is there supramundane wisdom, and is there a supramundane wisdom faculty? Yes. ^5-855b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-855c]]
 
-Yes. Is there mundane wisdom, and is there a mundane wisdom faculty? That should not be said…pe…
-Is there mundane faith, but no mundane faculty of faith? ^5-855c
+Is there mundane wisdom, and is there a mundane wisdom faculty? That should not be said…pe…
+Is there mundane faith, but no mundane faculty of faith? Yes. ^5-855c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-855d]]
 
-Yes. Is there supramundane faith, but no supramundane faculty of faith? That should not be said…pe… Is there mundane energy …pe… is there mundane wisdom, ^5-855d
+Is there supramundane faith, but no supramundane faculty of faith? That should not be said…pe… Is there mundane energy …pe… is there mundane wisdom, ^5-855d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-855e]]
 
@@ -26532,11 +26564,11 @@ That should not be said…pe… Does one who unintentionally deprives their moth
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-857c]]
 
 who unintentionally speaks falsely become a liar? That should not be said…pe…
-Does one who unintentionally kills a living being not become a killer of living beings? ^5-857c
+Does one who unintentionally kills a living being not become a killer of living beings? Yes. ^5-857c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-857d]]
 
-Yes. Does one who unintentionally deprives their mother of life not commit a deed with immediate result? That should not be said…pe… Does one who unintentionally takes what is not given …pe… ^5-857d
+Does one who unintentionally deprives their mother of life not commit a deed with immediate result? That should not be said…pe… Does one who unintentionally takes what is not given …pe… ^5-857d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-857e]]
 
@@ -26544,19 +26576,19 @@ who unintentionally speaks falsely not become a liar? Yes. Does one who unintent
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-858a]]
 
-Does one who unintentionally deprives their mother of life commit a deed with immediate result? Yes. "One who unintentionally deprives their mother of life commits a deed with immediate result" — is there really such a discourse? ^5-858a
+Does one who unintentionally deprives their mother of life commit a deed with immediate result? Yes. "One who unintentionally deprives their mother of life commits a deed with immediate result" — ^5-858a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-858b]]
 
-There is not. "One who intentionally deprives their mother of life commits a deed with immediate result" — is there really such a discourse? ^5-858b
+is there really such a discourse? There is not. "One who intentionally deprives their mother of life commits a deed with immediate result" — ^5-858b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-858c]]
 
-Yes. If there really is such a discourse: "One who intentionally deprives their mother of life commits a deed with immediate result," then surely you must not say: ^5-858c
+is there really such a discourse? Yes. If there really is such a discourse: "One who intentionally deprives their mother of life commits a deed ^5-858c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-858d]]
 
-"One who unintentionally deprives their mother of life commits a deed with immediate result." ^5-858d
+with immediate result," then surely you must not say: "One who unintentionally deprives their mother of life commits a deed with immediate result." ^5-858d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-859a]]
 
@@ -26565,16 +26597,16 @@ Should it not be said that "one who kills their mother has committed a deed with
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-859b]]
 
 "One who kills their mother has committed a deed with immediate result."
-Should it not be said that "one who kills their father has committed a deed with immediate result"? Yes. But isn't it the case that the father was deprived of life? ^5-859b
+Should it not be said that "one who kills their father has committed a deed with immediate result"? Yes. But isn't it the case that the father was deprived of life? Yes. ^5-859b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-859c]]
 
-Yes. If the father was deprived of life, then surely you must also say: "One who kills their father has committed a deed with immediate result."
-Should it not be said that "one who kills an arahant has committed a deed with immediate result"? ^5-859c
+If the father was deprived of life, then surely you must also say: "One who kills their father has committed a deed with immediate result."
+Should it not be said that "one who kills an arahant has committed a deed with immediate result"? Yes. ^5-859c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-859d]]
 
-Yes. But isn't it the case that the arahant was deprived of life? Yes. If the arahant was deprived of life, then surely you must also say: "One who kills an arahant has committed a deed with immediate result." ^5-859d
+But isn't it the case that the arahant was deprived of life? Yes. If the arahant was deprived of life, then surely you must also say: "One who kills an arahant has committed a deed with immediate result." ^5-859d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-859e]]
 
@@ -26629,11 +26661,11 @@ Does an ordinary person have no knowledge? Yes. Does an ordinary person have no 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-863b]]
 
-discrimination, careful discrimination? That should not be said…pe… But isn't it the case that an ordinary person has wisdom, understanding, investigation …pe… careful discrimination? ^5-863b
+discrimination, careful discrimination? That should not be said…pe… But isn't it the case that an ordinary person has wisdom, understanding, investigation …pe… careful discrimination? Yes. ^5-863b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-863c]]
 
-Yes. If an ordinary person has wisdom, understanding, investigation …pe… careful discrimination, then surely you must not say: "An ordinary person has no knowledge." ^5-863c
+If an ordinary person has wisdom, understanding, investigation …pe… careful discrimination, then surely you must not say: "An ordinary person has no knowledge." ^5-863c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-864a]]
 
@@ -26774,11 +26806,11 @@ The Discussion of Hell Wardens is complete. ^5-868p
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-869a]]
 
-Are there animals among the gods? Yes. Are there gods among the animals? That should not be said…pe… Are there animals among the gods? Yes. ^5-869a
+Are there animals among the gods? Yes. Are there gods among the animals? That should not be said…pe… Are there animals among the gods? ^5-869a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-869b]]
 
-Is the world of the gods the animal realm? That should not be said…pe… Are there animals among the gods? Yes. ^5-869b
+Yes. Is the world of the gods the animal realm? That should not be said…pe… Are there animals among the gods? Yes. ^5-869b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-869c]]
 
@@ -26786,11 +26818,11 @@ Are there insects, moths, mosquitoes, flies, snakes, scorpions, centipedes and e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-870a]]
 
-Are there no animals among the gods? Yes. But isn't it the case that there is an elephant there named Erāvaṇa, and a heavenly vehicle drawn by a thousand? ^5-870a
+Are there no animals among the gods? Yes. But isn't it the case that there is an elephant there named Erāvaṇa, and a heavenly vehicle drawn by a thousand? Yes. ^5-870a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-870b]]
 
-Yes. If there is an elephant there named Erāvaṇa, and a heavenly vehicle drawn by a thousand, then surely you must also say: "There are animals among the gods." ^5-870b
+If there is an elephant there named Erāvaṇa, and a heavenly vehicle drawn by a thousand, then surely you must also say: "There are animals among the gods." ^5-870b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-871a]]
 
@@ -26811,36 +26843,34 @@ Is the path fivefold? Yes. But isn't it the case that the Blessed One declared t
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-872b]]
 
-If the Blessed One declared the eightfold path, namely right view …pe… right concentration, then surely you must not say: "The path is fivefold."
-Is the path fivefold? Yes. ^5-872b
+If the Blessed One declared the eightfold path, namely right view …pe… right concentration, then surely you must not say: "The path is fivefold." ^5-872b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-872c]]
 
-But did the Blessed One not say:
-"Of paths, the eightfold is the best; of truths, the four statements;
-of phenomena, freedom from passion is the best; ^5-872c
+Is the path fivefold? Yes. But did the Blessed One not say:
+"Of paths, the eightfold is the best; of truths, the four statements; ^5-872c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-872d]]
 
-and of two-footed beings, the One with Vision"[^f189]?
+of phenomena, freedom from passion is the best; and of two-footed beings, the One with Vision"[^f189]?
 Is there really such a discourse? Yes. In that case, the path is eightfold. ^5-872d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-873a]]
 
-Is right speech a factor of the path, but not itself the path? Yes. Is right view a factor of the path, but not itself the path? That should not be said…pe… Is right speech a factor of the path, but not itself the path? ^5-873a
+Is right speech a factor of the path, but not itself the path? Yes. Is right view a factor of the path, but not itself the path? That should not be said…pe… Is right speech a factor of the path, ^5-873a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-873b]]
 
-Yes. Is right intention …pe… right effort …pe… right mindfulness …pe… right concentration a factor of the path, but not itself the path? ^5-873b
+but not itself the path? Yes. Is right intention …pe… right effort …pe… right mindfulness …pe… right concentration a factor of the path, but not itself the path? ^5-873b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-873c]]
 
 That should not be said…pe…
-Is right action …pe… right livelihood a factor of the path, but not itself the path? Yes. Is right view …pe… right concentration a factor of the path, but not itself the path? ^5-873c
+Is right action …pe… right livelihood a factor of the path, but not itself the path? Yes. Is right view …pe… right concentration a factor of the path, ^5-873c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-873d]]
 
-That should not be said…pe…
+but not itself the path? That should not be said…pe…
 Is right view a factor of the path, and also the path itself? Yes. Is right speech a factor of the path, and also the path itself? ^5-873d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-873e]]
@@ -26874,23 +26904,23 @@ Is the path fivefold? Yes. But did the Blessed One not say: "Subhadda, in whatev
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-875b]]
 
-no ascetic is found there, no second ascetic is found there, no third ascetic is found there, no fourth ascetic is found there. ^5-875b
+no ascetic is found there, no second ascetic is found there, no third ascetic is found there, ^5-875b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-875c]]
 
-And in whatever Dhamma and discipline the noble eightfold path is found, an ascetic is found there, ^5-875c
+no fourth ascetic is found there. And in whatever Dhamma and discipline the noble eightfold path is found, an ascetic is found there, ^5-875c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-875d]]
 
-a second …pe… a third …pe… a fourth ascetic is found there. In this Dhamma and discipline, Subhadda, the noble eightfold path is found. ^5-875d
+a second …pe… a third …pe… a fourth ascetic is found there. In this Dhamma and discipline, ^5-875d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-875e]]
 
-Here alone, Subhadda, is there an ascetic, here a second ascetic, here a third ascetic, here a fourth ascetic. The doctrines of others are empty of ascetics"[^f191]? ^5-875e
+Subhadda, the noble eightfold path is found. Here alone, Subhadda, is there an ascetic, here a second ascetic, here a third ascetic, here a fourth ascetic. ^5-875e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-875f]]
 
-Is there really such a discourse? Yes. In that case, the path is eightfold.
+The doctrines of others are empty of ascetics"[^f191]? Is there really such a discourse? Yes. In that case, the path is eightfold.
 The Discussion of the Path is complete. ^5-875f
 
 #### The Twentieth Chapter ^5-28-6-0
@@ -26903,11 +26933,11 @@ Is knowledge with twelve aspects supramundane? Yes. Are there twelve kinds of su
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-876b]]
 
-Yes. Are there twelve paths of stream-entry? That should not be said…pe… Are there twelve paths of stream-entry? ^5-876b
+Yes. Are there twelve paths of stream-entry? That should not be said…pe… Are there twelve paths of stream-entry? Yes. ^5-876b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-876c]]
 
-Yes. Are there twelve fruits of stream-entry? That should not be said…pe… Are there twelve paths of once-returning …pe… paths of non-returning …pe… paths of arahantship? ^5-876c
+Are there twelve fruits of stream-entry? That should not be said…pe… Are there twelve paths of once-returning …pe… paths of non-returning …pe… paths of arahantship? ^5-876c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-876d]]
 
@@ -26977,11 +27007,11 @@ Restraining, the accumulation of merit, stayed, the past, and one who kills thei
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-878a]]
 
-Has the teaching been made new? Yes. Have the foundations of mindfulness been made new? That should not be said…pe… Has the teaching been made new? Yes. ^5-878a
+Has the teaching been made new? Yes. Have the foundations of mindfulness been made new? That should not be said…pe… Has the teaching been made new? ^5-878a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-878b]]
 
-Have the right efforts …pe… the bases of psychic power …pe… the faculties …pe… the powers …pe… the awakening factors been made new? ^5-878b
+Yes. Have the right efforts …pe… the bases of psychic power …pe… the faculties …pe… the powers …pe… the awakening factors been made new? ^5-878b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-878c]]
 
@@ -27028,20 +27058,20 @@ The Discussion of the Teaching is complete. ^5-878k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-879a]]
 
-Is an ordinary person not separated from the phenomena of the three realms? Yes. Is an ordinary person not separated from the contacts of the three realms …pe… ^5-879a
+Is an ordinary person not separated from the phenomena of the three realms? Yes. Is an ordinary person not separated from the contacts of the three realms …pe… from the feelings of the three realms … ^5-879a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-879b]]
 
-from the feelings of the three realms … perceptions … volitions … states of consciousness … faith … energy … mindfulness … concentration …pe… from the wisdom of the three realms? ^5-879b
+perceptions … volitions … states of consciousness … faith … energy … mindfulness … concentration …pe… from the wisdom of the three realms? ^5-879b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-879c]]
 
 That should not be said…pe…
-Is an ordinary person not separated from the actions of the three realms? ^5-879c
+Is an ordinary person not separated from the actions of the three realms? Yes. At the moment when an ordinary person gives a robe, ^5-879c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-879d]]
 
-Yes. At the moment when an ordinary person gives a robe, at that moment do they enter and dwell in the first jhāna …pe… enter and dwell in the base of infinite space? ^5-879d
+at that moment do they enter and dwell in the first jhāna …pe… enter and dwell in the base of infinite space? ^5-879d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-879e]]
 
@@ -27075,19 +27105,19 @@ without abandoning doubt …pe… without abandoning clinging to rites and ritua
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-881c]]
 
 without abandoning fearlessness of wrongdoing? That should not be said…pe…
-Is there attainment of arahantship without abandoning some fetter? Yes. ^5-881c
+Is there attainment of arahantship without abandoning some fetter? ^5-881c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-881d]]
 
-Is an arahant with lust, with hatred, with delusion, with conceit, with contempt, with rivalry, with despair, with defilements? That should not be said…pe… ^5-881d
+Yes. Is an arahant with lust, with hatred, with delusion, with conceit, with contempt, with rivalry, with despair, with defilements? That should not be said…pe… ^5-881d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-881e]]
 
-But isn't it the case that an arahant is free from lust, free from hatred, free from delusion, free from conceit, free from contempt, free from rivalry, free from despair, free from defilements? ^5-881e
+But isn't it the case that an arahant is free from lust, free from hatred, free from delusion, free from conceit, free from contempt, free from rivalry, free from despair, free from defilements? Yes. ^5-881e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-881f]]
 
-Yes. If an arahant is free from lust …pe… free from defilements, then surely you must not say: "There is attainment of arahantship without abandoning some fetter." ^5-881f
+If an arahant is free from lust …pe… free from defilements, then surely you must not say: "There is attainment of arahantship without abandoning some fetter." ^5-881f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-882a]]
 
@@ -27159,11 +27189,11 @@ But isn't it the case that venerable Pilindavaccha resolved that the palace of S
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-884c]]
 
-Yes. If venerable Pilindavaccha resolved that the palace of Seniya Bimbisāra, king of Magadha, was simply gold, and it indeed became gold, ^5-884c
+Yes. If venerable Pilindavaccha resolved that the palace of Seniya Bimbisāra, king of Magadha, was simply gold, ^5-884c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-884d]]
 
-then surely you must also say: "Buddhas or disciples have the power of wishing."
+and it indeed became gold, then surely you must also say: "Buddhas or disciples have the power of wishing."
 The Discussion of Psychic Power is complete. ^5-884d
 
 #### The Twenty-First Chapter ^5-29-5-0
@@ -27230,12 +27260,11 @@ Are all phenomena fixed? Yes. Fixed in wrongness? That should not be said…pe�
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-887b]]
 
-That should not be said…pe… But isn't it the case that there is an unfixed group? Yes. If there is an unfixed group, then surely you must not say: "All phenomena are fixed."
-Are all phenomena fixed? ^5-887b
+That should not be said…pe… But isn't it the case that there is an unfixed group? Yes. If there is an unfixed group, then surely you must not say: "All phenomena are fixed." ^5-887b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-887c]]
 
-Yes. But isn't it the case that the Blessed One declared three groups: the group fixed in wrongness, the group fixed in rightness, and the unfixed group[^f194]? ^5-887c
+Are all phenomena fixed? Yes. But isn't it the case that the Blessed One declared three groups: the group fixed in wrongness, the group fixed in rightness, and the unfixed group[^f194]? ^5-887c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-887d]]
 
@@ -27281,12 +27310,11 @@ Are all actions fixed? Yes. Fixed in wrongness? That should not be said…pe… 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-889b]]
 
-That should not be said…pe… But isn't it the case that there is an unfixed group? Yes. If there is an unfixed group, then surely you must not say: "All actions are fixed."
-Are all actions fixed? ^5-889b
+That should not be said…pe… But isn't it the case that there is an unfixed group? Yes. If there is an unfixed group, then surely you must not say: "All actions are fixed." ^5-889b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-889c]]
 
-Yes. But isn't it the case that the Blessed One declared three groups: the group fixed in wrongness, the group fixed in rightness, and the unfixed group? Yes. ^5-889c
+Are all actions fixed? Yes. But isn't it the case that the Blessed One declared three groups: the group fixed in wrongness, the group fixed in rightness, and the unfixed group? Yes. ^5-889c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-889d]]
 
@@ -27294,11 +27322,11 @@ If the Blessed One declared three groups: the group fixed in wrongness, the grou
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-890a]]
 
-Is action to be experienced in this present life fixed in its character as to be experienced in this present life? ^5-890a
+Is action to be experienced in this present life fixed in its character as to be experienced in this present life? Yes. ^5-890a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-890b]]
 
-Yes. Fixed in wrongness? That should not be said…pe… Fixed in rightness? That should not be said…pe… ^5-890b
+Fixed in wrongness? That should not be said…pe… Fixed in rightness? That should not be said…pe… ^5-890b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-890c]]
 
@@ -27322,11 +27350,11 @@ become action to be experienced in some later life …pe… does action to be ex
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-891d]]
 
-does action to be experienced in some later life become action to be experienced in this present life, become action to be experienced in the next rebirth? ^5-891d
+does action to be experienced in some later life become action to be experienced in this present life, become action to be experienced in the next rebirth? That should not be said. ^5-891d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-891e]]
 
-That should not be said. In that case, action to be experienced in this present life is fixed in its character as to be experienced in this present life, action to be experienced in the next rebirth …pe… ^5-891e
+In that case, action to be experienced in this present life is fixed in its character as to be experienced in this present life, action to be experienced in the next rebirth …pe… ^5-891e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-891f]]
 
@@ -27358,11 +27386,11 @@ Is there final nibbāna without abandoning some fetter? Yes. Is there final nibb
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-892b]]
 
 without abandoning fearlessness of wrongdoing? That should not be said…pe…
-Is there final nibbāna without abandoning some fetter? Yes. ^5-892b
+Is there final nibbāna without abandoning some fetter? ^5-892b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-892c]]
 
-Is an arahant with lust …pe… with defilements? That should not be said…pe… But isn't it the case that an arahant is free from lust …pe… free from defilements? Yes. ^5-892c
+Yes. Is an arahant with lust …pe… with defilements? That should not be said…pe… But isn't it the case that an arahant is free from lust …pe… free from defilements? Yes. ^5-892c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-892d]]
 
@@ -27441,11 +27469,11 @@ The Discussion of Wholesome Consciousness is complete. ^5-895c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-896a]]
 
-Does an arahant attain final nibbāna while established in the imperturbable? Yes. But isn't it the case that an arahant attains final nibbāna while established in the ordinary mind? ^5-896a
+Does an arahant attain final nibbāna while established in the imperturbable? Yes. But isn't it the case that an arahant attains final nibbāna while established in the ordinary mind? Yes. ^5-896a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-896b]]
 
-Yes. If an arahant attains final nibbāna while established in the ordinary mind, then surely you must not say: "An arahant attains final nibbāna while established in the imperturbable." ^5-896b
+If an arahant attains final nibbāna while established in the ordinary mind, then surely you must not say: "An arahant attains final nibbāna while established in the imperturbable." ^5-896b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-896c]]
 
@@ -27462,11 +27490,11 @@ Does an arahant attain final nibbāna while established in the imperturbable? Ye
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-896f]]
 
-Does an arahant attain final nibbāna while established in consciousness that is functional and indeterminate? That should not be said…pe… But isn't it the case that an arahant attains final nibbāna while established in consciousness that is a result and indeterminate? ^5-896f
+Does an arahant attain final nibbāna while established in consciousness that is functional and indeterminate? That should not be said…pe… But isn't it the case that an arahant attains final nibbāna while established in consciousness that is a result and indeterminate? Yes. ^5-896f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-896g]]
 
-Yes. If an arahant attains final nibbāna while established in consciousness that is a result and indeterminate, then surely you must not say: "An arahant attains final nibbāna while established in the imperturbable." ^5-896g
+If an arahant attains final nibbāna while established in consciousness that is a result and indeterminate, then surely you must not say: "An arahant attains final nibbāna while established in the imperturbable." ^5-896g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-896h]]
 
@@ -27504,11 +27532,11 @@ If, for one lying in the womb, there is no teaching of the Dhamma, no listening 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-897e]]
 
 "There is a breakthrough to the Dhamma for one lying in the womb."
-Is there a breakthrough to the Dhamma for one lying in the womb? Yes. ^5-897e
+Is there a breakthrough to the Dhamma for one lying in the womb? Yes. But isn't it the case that there are two conditions for the arising of right view: ^5-897e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-897f]]
 
-But isn't it the case that there are two conditions for the arising of right view: the voice of another, and wise attention? Yes. If there are two conditions for the arising of right view: the voice of another, and wise attention, ^5-897f
+the voice of another, and wise attention? Yes. If there are two conditions for the arising of right view: the voice of another, and wise attention, ^5-897f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-897g]]
 
@@ -27555,11 +27583,11 @@ The Discussion of All Three is complete. ^5-900b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-901a]]
 
-Is all the consciousness of one who is dreaming indeterminate? Yes. Could one kill a living being in a dream? ^5-901a
+Is all the consciousness of one who is dreaming indeterminate? Yes. Could one kill a living being in a dream? Yes. ^5-901a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-901b]]
 
-Yes. If one could kill a living being in a dream, then surely you must not say: "All the consciousness of one who is dreaming is indeterminate." ^5-901b
+If one could kill a living being in a dream, then surely you must not say: "All the consciousness of one who is dreaming is indeterminate." ^5-901b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-901c]]
 
@@ -27579,11 +27607,11 @@ give a robe, give almsfood, give lodging, give medicine and requisites for the s
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-901g]]
 
-pay homage to a shrine, offer garlands at a shrine, offer scents, offer ointment …pe… walk around a shrine keeping it on the right? Yes. ^5-901g
+pay homage to a shrine, offer garlands at a shrine, offer scents, offer ointment …pe… walk around a shrine keeping it on the right? ^5-901g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-901h]]
 
-If one could in a dream walk around a shrine keeping it on the right, then surely you must not say: "All the consciousness of one who is dreaming is indeterminate." ^5-901h
+Yes. If one could in a dream walk around a shrine keeping it on the right, then surely you must not say: "All the consciousness of one who is dreaming is indeterminate." ^5-901h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-902a]]
 
@@ -27604,52 +27632,52 @@ The Discussion of the Indeterminate is complete. ^5-902c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-903a]]
 
-Is there no repetition condition at all? Yes. ^5-903a
+Is there no repetition condition at all? Yes. But did the Blessed One not say: "Monks, killing living beings, ^5-903a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-903b]]
 
-But did the Blessed One not say: "Monks, killing living beings, when pursued, developed and cultivated, leads to hell, leads to the animal realm, leads to the realm of ghosts; ^5-903b
+when pursued, developed and cultivated, leads to hell, leads to the animal realm, leads to the realm of ghosts; ^5-903b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-903c]]
 
-the lightest result of killing living beings, for one who becomes a human, leads to a short life"[^f196]? Is there really such a discourse? ^5-903c
+the lightest result of killing living beings, for one who becomes a human, leads to a short life"[^f196]? Is there really such a discourse? Yes. ^5-903c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-903d]]
 
-Yes. In that case, there is a repetition condition.
-Is there no repetition condition at all? Yes. ^5-903d
+In that case, there is a repetition condition.
+Is there no repetition condition at all? Yes. But did the Blessed One not say: "Monks, ^5-903d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-903e]]
 
-But did the Blessed One not say: "Monks, taking what is not given, when pursued, developed and cultivated, leads to hell, leads to the animal realm, leads to the realm of ghosts; ^5-903e
+taking what is not given, when pursued, developed and cultivated, leads to hell, leads to the animal realm, leads to the realm of ghosts; ^5-903e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-903f]]
 
-the lightest result of taking what is not given, for one who becomes a human, leads to loss of wealth …pe… ^5-903f
+the lightest result of taking what is not given, ^5-903f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-903g]]
 
-the lightest result of sexual misconduct, for one who becomes a human, leads to rivalry and enmity …pe… ^5-903g
+for one who becomes a human, leads to loss of wealth …pe… ^5-903g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-903h]]
 
-the lightest result of false speech, for one who becomes a human, leads to being falsely accused …pe… ^5-903h
+the lightest result of sexual misconduct, for one who becomes a human, leads to rivalry and enmity …pe… ^5-903h
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-903i]]
 
-the lightest result of divisive speech, for one who becomes a human, leads to being split from friends …pe… ^5-903i
+the lightest result of false speech, for one who becomes a human, leads to being falsely accused …pe… ^5-903i
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-903j]]
 
-the lightest result of harsh speech, for one who becomes a human, leads to hearing unpleasant sounds …pe… ^5-903j
+the lightest result of divisive speech, for one who becomes a human, leads to being split from friends …pe… ^5-903j
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-903k]]
 
-the lightest result of idle chatter, for one who becomes a human, leads to speech that is not accepted; monks, drinking liquor and wine, when pursued …pe… ^5-903k
+the lightest result of harsh speech, for one who becomes a human, leads to hearing unpleasant sounds …pe… ^5-903k
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-903l]]
 
-the lightest result of drinking liquor and wine, for one who becomes a human, leads to madness"[^f197]? ^5-903l
+the lightest result of idle chatter, for one who becomes a human, leads to speech that is not accepted; monks, drinking liquor and wine, when pursued …pe… the lightest result of drinking liquor and wine, for one who becomes a human, leads to madness"[^f197]? ^5-903l
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-903m]]
 
@@ -27666,11 +27694,11 @@ when pursued, developed and cultivated, leads to hell, leads to the animal realm
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-904c]]
 
 Is there really such a discourse? Yes. In that case, there is a repetition condition.
-Is there no repetition condition at all? Yes. ^5-904c
+Is there no repetition condition at all? ^5-904c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-904d]]
 
-But did the Blessed One not say: "Monks, wrong intention …pe… wrong concentration, when pursued, developed …pe… ^5-904d
+Yes. But did the Blessed One not say: "Monks, wrong intention …pe… wrong concentration, when pursued, developed …pe… ^5-904d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-904e]]
 
@@ -27769,11 +27797,11 @@ Is there really such a discourse? Yes. In that case it should not be said that "
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-907a]]
 
-Should it not be said that "all phenomena last for a single moment of consciousness"? Yes. Are all phenomena permanent, stable, eternal, not subject to change? That should not be said. ^5-907a
+Should it not be said that "all phenomena last for a single moment of consciousness"? Yes. Are all phenomena permanent, stable, eternal, not subject to change? ^5-907a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-907b]]
 
-In that case, all phenomena last for a single moment of consciousness.
+That should not be said. In that case, all phenomena last for a single moment of consciousness.
 The Discussion of the Momentary is complete.
 The Twenty-Second Chapter. ^5-907b
 
@@ -27804,11 +27832,11 @@ May sexual intercourse be engaged in with a shared intention? Yes. With a shared
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-908b]]
 
-become one whose root is cut, become one who has incurred defeat (an offence entailing expulsion)? That should not be said…pe… May sexual intercourse be engaged in with a shared intention? ^5-908b
+become one whose root is cut, become one who has incurred defeat (an offence entailing expulsion)? That should not be said…pe… May sexual intercourse be engaged in with a shared intention? Yes. ^5-908b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-908c]]
 
-Yes. With a shared intention, may a living being be killed, what is not given be taken, a falsehood be spoken, divisive words be spoken, ^5-908c
+With a shared intention, may a living being be killed, what is not given be taken, a falsehood be spoken, divisive words be spoken, ^5-908c
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-908d]]
 
@@ -27892,11 +27920,11 @@ Does the bodhisatta descend into a womb by acting at will through his own sovere
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-911f]]
 
-— is there really such a discourse? There is not. If there is no such discourse: "The bodhisatta descends into a womb by acting at will through his own sovereignty," ^5-911f
+— is there really such a discourse? There is not. If there is no such discourse: ^5-911f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-911g]]
 
-then surely you must not say: "The bodhisatta descends into a womb by acting at will through his own sovereignty." ^5-911g
+"The bodhisatta descends into a womb by acting at will through his own sovereignty," then surely you must not say: "The bodhisatta descends into a womb by acting at will through his own sovereignty." ^5-911g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-912a]]
 
@@ -27920,11 +27948,11 @@ Did the bodhisatta practise severe austerities by acting at will through his own
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-912f]]
 
-— is there really such a discourse? There is not. If there is no such discourse: "The bodhisatta practised severe austerities by acting at will through his own sovereignty," ^5-912f
+— is there really such a discourse? There is not. If there is no such discourse: "The bodhisatta practised severe austerities by acting ^5-912f
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-912g]]
 
-then surely you must not say: "The bodhisatta practised severe austerities by acting at will through his own sovereignty." ^5-912g
+at will through his own sovereignty," then surely you must not say: "The bodhisatta practised severe austerities by acting at will through his own sovereignty." ^5-912g
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-913a]]
 
@@ -27936,15 +27964,15 @@ adopt the view "the world is eternal" …pe… adopt the view "the Tathāgata ne
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-914a]]
 
-Did the bodhisatta acknowledge another teacher by acting at will through his own sovereignty? Yes. "The bodhisatta acknowledged another teacher by acting at will through his own sovereignty" — is there really such a discourse? ^5-914a
+Did the bodhisatta acknowledge another teacher by acting at will through his own sovereignty? Yes. "The bodhisatta acknowledged another teacher by acting at will through his own sovereignty" — ^5-914a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-914b]]
 
-There is not. If there is no such discourse: "The bodhisatta acknowledged another teacher by acting at will through his own sovereignty," then surely you must not say: ^5-914b
+is there really such a discourse? There is not. If there is no such discourse: "The bodhisatta acknowledged another teacher by acting at will through his own sovereignty," ^5-914b
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-914c]]
 
-"The bodhisatta acknowledged another teacher by acting at will through his own sovereignty."
+then surely you must not say: "The bodhisatta acknowledged another teacher by acting at will through his own sovereignty."
 The Discussion of Acting at Will through Sovereignty is complete. ^5-914c
 
 #### The Twenty-Third Chapter ^5-31-4-0
@@ -27969,11 +27997,11 @@ something that is not concentration but resembles concentration, something that 
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-916a]]
 
-Is there something that is not hatred but resembles hatred, something that is not delusion but resembles delusion, something that is not a defilement but resembles a defilement? ^5-916a
+Is there something that is not hatred but resembles hatred, something that is not delusion but resembles delusion, something that is not a defilement but resembles a defilement? Yes. ^5-916a
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-916b]]
 
-Yes. Is there something that is not contact but resembles contact …pe… something that is not wisdom but resembles wisdom? That should not be said…pe…
+Is there something that is not contact but resembles contact …pe… something that is not wisdom but resembles wisdom? That should not be said…pe…
 The Discussion of Counterfeits is complete. ^5-916b
 
 #### The Twenty-Third Chapter ^5-31-5-0
@@ -27994,12 +28022,11 @@ But isn't it the case that material form is impermanent, conditioned, dependentl
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-917d]]
 
-If material form is impermanent, conditioned …pe… subject to change, then surely you must not say: "Material form is not concretely produced."
-Is only suffering concretely produced? ^5-917d
+If material form is impermanent, conditioned …pe… subject to change, then surely you must not say: "Material form is not concretely produced." ^5-917d
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-917e]]
 
-Yes. But isn't it the case that the Blessed One declared that what is impermanent is suffering[^f201], and declared: "Material form is impermanent"? Yes. ^5-917e
+Is only suffering concretely produced? Yes. But isn't it the case that the Blessed One declared that what is impermanent is suffering[^f201], and declared: "Material form is impermanent"? Yes. ^5-917e
 
 ![[1-SOURCES/Text/pi-5-subtitle.md#^5-917f]]
 
